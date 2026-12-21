@@ -268,140 +268,12 @@ export interface GoogleDiscoveryEngineLicenseConfigStartDate {
   readonly year?: number;
 }
 
-export function googleDiscoveryEngineLicenseConfigStartDateToTerraform(struct?: GoogleDiscoveryEngineLicenseConfigStartDateOutputReference | GoogleDiscoveryEngineLicenseConfigStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function googleDiscoveryEngineLicenseConfigStartDateToTerraform(struct?: GoogleDiscoveryEngineLicenseConfigEndDateOutputReference | GoogleDiscoveryEngineLicenseConfigStartDate): any {
+  return googleDiscoveryEngineLicenseConfigEndDateToTerraform(struct);
 }
 
-
-export function googleDiscoveryEngineLicenseConfigStartDateToHclTerraform(struct?: GoogleDiscoveryEngineLicenseConfigStartDateOutputReference | GoogleDiscoveryEngineLicenseConfigStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDiscoveryEngineLicenseConfigStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDiscoveryEngineLicenseConfigStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDiscoveryEngineLicenseConfigStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: true, required: false
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  public resetDay() {
-    this._day = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: true, required: false
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  public resetMonth() {
-    this._month = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: true, required: false
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  public resetYear() {
-    this._year = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function googleDiscoveryEngineLicenseConfigStartDateToHclTerraform(struct?: GoogleDiscoveryEngineLicenseConfigEndDateOutputReference | GoogleDiscoveryEngineLicenseConfigStartDate): any {
+  return googleDiscoveryEngineLicenseConfigEndDateToHclTerraform(struct);
 }
 export interface GoogleDiscoveryEngineLicenseConfigTimeouts {
   /**
@@ -801,7 +673,7 @@ export class GoogleDiscoveryEngineLicenseConfig extends cdktn.TerraformResource 
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new GoogleDiscoveryEngineLicenseConfigStartDateOutputReference(this, "start_date");
+  private _startDate = new GoogleDiscoveryEngineLicenseConfigEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -809,7 +681,7 @@ export class GoogleDiscoveryEngineLicenseConfig extends cdktn.TerraformResource 
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): GoogleDiscoveryEngineLicenseConfigStartDate | undefined {
     return this._startDate.internalValue;
   }
 
@@ -846,7 +718,7 @@ export class GoogleDiscoveryEngineLicenseConfig extends cdktn.TerraformResource 
       subscription_term: cdktn.stringToTerraform(this._subscriptionTerm),
       subscription_tier: cdktn.stringToTerraform(this._subscriptionTier),
       end_date: googleDiscoveryEngineLicenseConfigEndDateToTerraform(this._endDate.internalValue),
-      start_date: googleDiscoveryEngineLicenseConfigStartDateToTerraform(this._startDate.internalValue),
+      start_date: googleDiscoveryEngineLicenseConfigEndDateToTerraform(this._startDate.internalValue),
       timeouts: googleDiscoveryEngineLicenseConfigTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -920,10 +792,10 @@ export class GoogleDiscoveryEngineLicenseConfig extends cdktn.TerraformResource 
         storageClassType: "GoogleDiscoveryEngineLicenseConfigEndDateList",
       },
       start_date: {
-        value: googleDiscoveryEngineLicenseConfigStartDateToHclTerraform(this._startDate.internalValue),
+        value: googleDiscoveryEngineLicenseConfigEndDateToHclTerraform(this._startDate.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleDiscoveryEngineLicenseConfigStartDateList",
+        storageClassType: "GoogleDiscoveryEngineLicenseConfigEndDateList",
       },
       timeouts: {
         value: googleDiscoveryEngineLicenseConfigTimeoutsToHclTerraform(this._timeouts.internalValue),

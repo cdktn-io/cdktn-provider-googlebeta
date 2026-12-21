@@ -1389,111 +1389,12 @@ export interface GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindo
   readonly startTime?: string;
 }
 
-export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToTerraform(struct?: GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowOutputReference | GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    end_time: cdktn.stringToTerraform(struct!.endTime),
-    start_time: cdktn.stringToTerraform(struct!.startTime),
-  }
+export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToTerraform(struct?: GoogleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowOutputReference | GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow): any {
+  return googleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowToTerraform(struct);
 }
 
-
-export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToHclTerraform(struct?: GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowOutputReference | GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    end_time: {
-      value: cdktn.stringToHclTerraform(struct!.endTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    start_time: {
-      value: cdktn.stringToHclTerraform(struct!.startTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endTime = this._endTime;
-    }
-    if (this._startTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.startTime = this._startTime;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._endTime = undefined;
-      this._startTime = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._endTime = value.endTime;
-      this._startTime = value.startTime;
-    }
-  }
-
-  // end_time - computed: true, optional: true, required: false
-  private _endTime?: string; 
-  public get endTime() {
-    return this.getStringAttribute('end_time');
-  }
-  public set endTime(value: string) {
-    this._endTime = value;
-  }
-  public resetEndTime() {
-    this._endTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endTimeInput() {
-    return this._endTime;
-  }
-
-  // start_time - computed: true, optional: true, required: false
-  private _startTime?: string; 
-  public get startTime() {
-    return this.getStringAttribute('start_time');
-  }
-  public set startTime(value: string) {
-    this._startTime = value;
-  }
-  public resetStartTime() {
-    this._startTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
-    return this._startTime;
-  }
+export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToHclTerraform(struct?: GoogleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowOutputReference | GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow): any {
+  return googleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowToHclTerraform(struct);
 }
 export interface GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindow {
   /**
@@ -1519,7 +1420,7 @@ export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindow
   }
   return {
     recurrence: cdktn.stringToTerraform(struct!.recurrence),
-    window: googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToTerraform(struct!.window),
+    window: googleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowToTerraform(struct!.window),
   }
 }
 
@@ -1537,10 +1438,10 @@ export function googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindow
       storageClassType: "string",
     },
     window: {
-      value: googleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowToHclTerraform(struct!.window),
+      value: googleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowToHclTerraform(struct!.window),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowList",
+      storageClassType: "GoogleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowList",
     },
   };
 
@@ -1603,7 +1504,7 @@ export class GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowOut
   }
 
   // window - computed: false, optional: true, required: false
-  private _window = new GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindowOutputReference(this, "window");
+  private _window = new GoogleEdgecontainerClusterMaintenancePolicyMaintenanceExclusionsWindowOutputReference(this, "window");
   public get window() {
     return this._window;
   }
@@ -1614,7 +1515,7 @@ export class GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowOut
     this._window.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get windowInput() {
+  public get windowInput(): GoogleEdgecontainerClusterMaintenancePolicyWindowRecurringWindowWindow | undefined {
     return this._window.internalValue;
   }
 }

@@ -1147,145 +1147,12 @@ export interface GoogleComputeDiskSourceSnapshotEncryptionKey {
   readonly rawKey?: string;
 }
 
-export function googleComputeDiskSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeDiskSourceSnapshotEncryptionKeyOutputReference | GoogleComputeDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-  }
+export function googleComputeDiskSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeDiskSourceImageEncryptionKeyOutputReference | GoogleComputeDiskSourceSnapshotEncryptionKey): any {
+  return googleComputeDiskSourceImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function googleComputeDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeDiskSourceSnapshotEncryptionKeyOutputReference | GoogleComputeDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeDiskSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeDiskSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeDiskSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // sha256 - computed: true, optional: false, required: false
-  public get sha256() {
-    return this.getStringAttribute('sha256');
-  }
+export function googleComputeDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeDiskSourceImageEncryptionKeyOutputReference | GoogleComputeDiskSourceSnapshotEncryptionKey): any {
+  return googleComputeDiskSourceImageEncryptionKeyToHclTerraform(struct);
 }
 export interface GoogleComputeDiskTimeouts {
   /**
@@ -2133,7 +2000,7 @@ export class GoogleComputeDisk extends cdktn.TerraformResource {
   }
 
   // source_snapshot_encryption_key - computed: false, optional: true, required: false
-  private _sourceSnapshotEncryptionKey = new GoogleComputeDiskSourceSnapshotEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
+  private _sourceSnapshotEncryptionKey = new GoogleComputeDiskSourceImageEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -2144,7 +2011,7 @@ export class GoogleComputeDisk extends cdktn.TerraformResource {
     this._sourceSnapshotEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceSnapshotEncryptionKeyInput() {
+  public get sourceSnapshotEncryptionKeyInput(): GoogleComputeDiskSourceSnapshotEncryptionKey | undefined {
     return this._sourceSnapshotEncryptionKey.internalValue;
   }
 
@@ -2203,7 +2070,7 @@ export class GoogleComputeDisk extends cdktn.TerraformResource {
       guest_os_features: cdktn.listMapper(googleComputeDiskGuestOsFeaturesToTerraform, true)(this._guestOsFeatures.internalValue),
       params: googleComputeDiskParamsToTerraform(this._params.internalValue),
       source_image_encryption_key: googleComputeDiskSourceImageEncryptionKeyToTerraform(this._sourceImageEncryptionKey.internalValue),
-      source_snapshot_encryption_key: googleComputeDiskSourceSnapshotEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+      source_snapshot_encryption_key: googleComputeDiskSourceImageEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
       timeouts: googleComputeDiskTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2409,10 +2276,10 @@ export class GoogleComputeDisk extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeDiskSourceImageEncryptionKeyList",
       },
       source_snapshot_encryption_key: {
-        value: googleComputeDiskSourceSnapshotEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+        value: googleComputeDiskSourceImageEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeDiskSourceSnapshotEncryptionKeyList",
+        storageClassType: "GoogleComputeDiskSourceImageEncryptionKeyList",
       },
       timeouts: {
         value: googleComputeDiskTimeoutsToHclTerraform(this._timeouts.internalValue),

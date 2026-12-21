@@ -422,136 +422,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    length: cdktn.numberToTerraform(struct!.length),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    length: {
-      value: cdktn.numberToHclTerraform(struct!.length),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._length !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.length = this._length;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._length = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._length = value.length;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // length - computed: false, optional: false, required: true
-  private _length?: number; 
-  public get length() {
-    return this.getNumberAttribute('length');
-  }
-  public set length(value: number) {
-    this._length = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lengthInput() {
-    return this._length;
-  }
-
-  // prefix - computed: false, optional: false, required: true
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal {
   /**
@@ -594,198 +469,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipa
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals {
   /**
@@ -841,287 +530,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipa
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    principal_selector: cdktn.stringToTerraform(struct!.principalSelector),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-    principal: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct!.principal),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    principal_selector: {
-      value: cdktn.stringToHclTerraform(struct!.principalSelector),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    principal: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct!.principal),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._principalSelector !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principalSelector = this._principalSelector;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    if (this._principal?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principal = this._principal?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._principalSelector = undefined;
-      this._suffix = undefined;
-      this._principal.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._principalSelector = value.principalSelector;
-      this._suffix = value.suffix;
-      this._principal.internalValue = value.principal;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // principal_selector - computed: false, optional: true, required: false
-  private _principalSelector?: string; 
-  public get principalSelector() {
-    return this.getStringAttribute('principal_selector');
-  }
-  public set principalSelector(value: string) {
-    this._principalSelector = value;
-  }
-  public resetPrincipalSelector() {
-    this._principalSelector = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalSelectorInput() {
-    return this._principalSelector;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-
-  // principal - computed: false, optional: true, required: false
-  private _principal = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipalOutputReference(this, "principal");
-  public get principal() {
-    return this._principal;
-  }
-  public putPrincipal(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsPrincipal) {
-    this._principal.internalValue = value;
-  }
-  public resetPrincipal() {
-    this._principal.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalInput() {
-    return this._principal.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount {
   /**
@@ -1164,198 +577,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResource
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet {
   /**
@@ -1367,82 +594,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResource
   readonly ids?: string[];
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ids),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ids),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ids !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ids = this._ids;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ids = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ids = value.ids;
-    }
-  }
-
-  // ids - computed: false, optional: true, required: false
-  private _ids?: string[]; 
-  public get ids() {
-    return this.getListAttribute('ids');
-  }
-  public set ids(value: string[]) {
-    this._ids = value;
-  }
-  public resetIds() {
-    this._ids = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idsInput() {
-    return this._ids;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources {
   /**
@@ -1460,142 +617,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResource
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam_service_account: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct!.iamServiceAccount),
-    tag_value_id_set: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct!.tagValueIdSet),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam_service_account: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct!.iamServiceAccount),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountList",
-    },
-    tag_value_id_set: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct!.tagValueIdSet),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iamServiceAccount?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamServiceAccount = this._iamServiceAccount?.internalValue;
-    }
-    if (this._tagValueIdSet?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValueIdSet = this._tagValueIdSet?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = undefined;
-      this._tagValueIdSet.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = value.iamServiceAccount;
-      this._tagValueIdSet.internalValue = value.tagValueIdSet;
-    }
-  }
-
-  // iam_service_account - computed: false, optional: true, required: false
-  private _iamServiceAccount = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccountOutputReference(this, "iam_service_account");
-  public get iamServiceAccount() {
-    return this._iamServiceAccount;
-  }
-  public putIamServiceAccount(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesIamServiceAccount) {
-    this._iamServiceAccount.internalValue = value;
-  }
-  public resetIamServiceAccount() {
-    this._iamServiceAccount.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamServiceAccountInput() {
-    return this._iamServiceAccount.internalValue;
-  }
-
-  // tag_value_id_set - computed: false, optional: true, required: false
-  private _tagValueIdSet = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSetOutputReference(this, "tag_value_id_set");
-  public get tagValueIdSet() {
-    return this._tagValueIdSet;
-  }
-  public putTagValueIdSet(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesTagValueIdSet) {
-    this._tagValueIdSet.internalValue = value;
-  }
-  public resetTagValueIdSet() {
-    this._tagValueIdSet.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueIdSetInput() {
-    return this._tagValueIdSet.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources {
   /**
@@ -1619,171 +645,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources {
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_blocks: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksToTerraform, true)(struct!.ipBlocks),
-    principals: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsToTerraform, true)(struct!.principals),
-    resources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesToTerraform, true)(struct!.resources),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_blocks: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksToHclTerraform, true)(struct!.ipBlocks),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksList",
-    },
-    principals: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsToHclTerraform, true)(struct!.principals),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsList",
-    },
-    resources: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesToHclTerraform, true)(struct!.resources),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipBlocks?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipBlocks = this._ipBlocks?.internalValue;
-    }
-    if (this._principals?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principals = this._principals?.internalValue;
-    }
-    if (this._resources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resources = this._resources?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipBlocks.internalValue = undefined;
-      this._principals.internalValue = undefined;
-      this._resources.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipBlocks.internalValue = value.ipBlocks;
-      this._principals.internalValue = value.principals;
-      this._resources.internalValue = value.resources;
-    }
-  }
-
-  // ip_blocks - computed: false, optional: true, required: false
-  private _ipBlocks = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocksList(this, "ip_blocks", false);
-  public get ipBlocks() {
-    return this._ipBlocks;
-  }
-  public putIpBlocks(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesIpBlocks[] | cdktn.IResolvable) {
-    this._ipBlocks.internalValue = value;
-  }
-  public resetIpBlocks() {
-    this._ipBlocks.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipBlocksInput() {
-    return this._ipBlocks.internalValue;
-  }
-
-  // principals - computed: false, optional: true, required: false
-  private _principals = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipalsList(this, "principals", false);
-  public get principals() {
-    return this._principals;
-  }
-  public putPrincipals(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesPrincipals[] | cdktn.IResolvable) {
-    this._principals.internalValue = value;
-  }
-  public resetPrincipals() {
-    this._principals.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalsInput() {
-    return this._principals.internalValue;
-  }
-
-  // resources - computed: false, optional: true, required: false
-  private _resources = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResourcesList(this, "resources", false);
-  public get resources() {
-    return this._resources;
-  }
-  public putResources(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesResources[] | cdktn.IResolvable) {
-    this._resources.internalValue = value;
-  }
-  public resetResources() {
-    this._resources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
-    return this._resources.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocks {
   /**
@@ -2543,198 +1409,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIa
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSet {
   /**
@@ -2844,7 +1524,7 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToT
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    iam_service_account: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToTerraform(struct!.iamServiceAccount),
+    iam_service_account: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct!.iamServiceAccount),
     tag_value_id_set: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToTerraform(struct!.tagValueIdSet),
   }
 }
@@ -2857,10 +1537,10 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToH
   }
   const attrs = {
     iam_service_account: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct!.iamServiceAccount),
+      value: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct!.iamServiceAccount),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalList",
     },
     tag_value_id_set: {
       value: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct!.tagValueIdSet),
@@ -2925,7 +1605,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesOutput
   }
 
   // iam_service_account - computed: false, optional: true, required: false
-  private _iamServiceAccount = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccountOutputReference(this, "iam_service_account");
+  private _iamServiceAccount = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference(this, "iam_service_account");
   public get iamServiceAccount() {
     return this._iamServiceAccount;
   }
@@ -2936,7 +1616,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesOutput
     this._iamServiceAccount.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get iamServiceAccountInput() {
+  public get iamServiceAccountInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesIamServiceAccount | undefined {
     return this._iamServiceAccount.internalValue;
   }
 
@@ -3185,7 +1865,7 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesFromToTerraform(struct?
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    not_sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesToTerraform, true)(struct!.notSources),
+    not_sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToTerraform, true)(struct!.notSources),
     sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToTerraform, true)(struct!.sources),
   }
 }
@@ -3198,10 +1878,10 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesFromToHclTerraform(stru
   }
   const attrs = {
     not_sources: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesToHclTerraform, true)(struct!.notSources),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToHclTerraform, true)(struct!.notSources),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesList",
     },
     sources: {
       value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesToHclTerraform, true)(struct!.sources),
@@ -3254,7 +1934,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromOutputReference extend
   }
 
   // not_sources - computed: false, optional: true, required: false
-  private _notSources = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSourcesList(this, "not_sources", false);
+  private _notSources = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesList(this, "not_sources", false);
   public get notSources() {
     return this._notSources;
   }
@@ -3265,7 +1945,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesFromOutputReference extend
     this._notSources.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notSourcesInput() {
+  public get notSourcesInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesFromNotSources[] | cdktn.IResolvable | undefined {
     return this._notSources.internalValue;
   }
 
@@ -3326,198 +2006,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderS
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders {
   /**
@@ -3535,142 +2029,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderS
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToTerraform(struct!.value),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value = new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet {
   /**
@@ -3681,82 +2044,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderS
   readonly headers?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders[] | cdktn.IResolvable;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    headers: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersToTerraform, true)(struct!.headers),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    headers: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersToHclTerraform, true)(struct!.headers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headers = this._headers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._headers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._headers.internalValue = value.headers;
-    }
-  }
-
-  // headers - computed: false, optional: true, required: false
-  private _headers = new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeadersList(this, "headers", false);
-  public get headers() {
-    return this._headers;
-  }
-  public putHeaders(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetHeaders[] | cdktn.IResolvable) {
-    this._headers.internalValue = value;
-  }
-  public resetHeaders() {
-    this._headers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headersInput() {
-    return this._headers.internalValue;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts {
   /**
@@ -3800,229 +2093,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts {
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths {
   /**
@@ -4066,229 +2141,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths {
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperations {
   /**
@@ -4324,9 +2181,9 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsToTerraf
   }
   return {
     methods: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.methods),
-    header_set: googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToTerraform(struct!.headerSet),
-    hosts: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsToTerraform, true)(struct!.hosts),
-    paths: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsToTerraform, true)(struct!.paths),
+    header_set: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetToTerraform(struct!.headerSet),
+    hosts: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.hosts),
+    paths: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.paths),
   }
 }
 
@@ -4344,22 +2201,22 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsToHclTer
       storageClassType: "stringList",
     },
     header_set: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetToHclTerraform(struct!.headerSet),
+      value: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetToHclTerraform(struct!.headerSet),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetList",
     },
     hosts: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsToHclTerraform, true)(struct!.hosts),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform, true)(struct!.hosts),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList",
     },
     paths: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsToHclTerraform, true)(struct!.paths),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform, true)(struct!.paths),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList",
     },
   };
 
@@ -4446,7 +2303,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsOutputRefer
   }
 
   // header_set - computed: false, optional: true, required: false
-  private _headerSet = new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSetOutputReference(this, "header_set");
+  private _headerSet = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetOutputReference(this, "header_set");
   public get headerSet() {
     return this._headerSet;
   }
@@ -4457,12 +2314,12 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsOutputRefer
     this._headerSet.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get headerSetInput() {
+  public get headerSetInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHeaderSet | undefined {
     return this._headerSet.internalValue;
   }
 
   // hosts - computed: false, optional: true, required: false
-  private _hosts = new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHostsList(this, "hosts", false);
+  private _hosts = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList(this, "hosts", false);
   public get hosts() {
     return this._hosts;
   }
@@ -4473,12 +2330,12 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsOutputRefer
     this._hosts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hostsInput() {
+  public get hostsInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsHosts[] | cdktn.IResolvable | undefined {
     return this._hosts.internalValue;
   }
 
   // paths - computed: false, optional: true, required: false
-  private _paths = new GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPathsList(this, "paths", false);
+  private _paths = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList(this, "paths", false);
   public get paths() {
     return this._paths;
   }
@@ -4489,7 +2346,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsOutputRefer
     this._paths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pathsInput() {
+  public get pathsInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToNotOperationsPaths[] | cdktn.IResolvable | undefined {
     return this._paths.internalValue;
   }
 }
@@ -4554,198 +2411,12 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetH
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeaders {
   /**
@@ -4769,7 +2440,7 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHe
   }
   return {
     name: cdktn.stringToTerraform(struct!.name),
-    value: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToTerraform(struct!.value),
+    value: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct!.value),
   }
 }
 
@@ -4787,10 +2458,10 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHe
       storageClassType: "string",
     },
     value: {
-      value: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueToHclTerraform(struct!.value),
+      value: googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct!.value),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalList",
     },
   };
 
@@ -4865,7 +2536,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeade
   }
 
   // value - computed: false, optional: true, required: false
-  private _value = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValueOutputReference(this, "value");
+  private _value = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference(this, "value");
   public get value() {
     return this._value;
   }
@@ -4876,7 +2547,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeade
     this._value.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get valueInput() {
+  public get valueInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetHeadersValue | undefined {
     return this._value.internalValue;
   }
 }
@@ -5286,229 +2957,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethods
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethods {
   /**
@@ -5536,7 +2989,7 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsT
   }
   return {
     name: cdktn.stringToTerraform(struct!.name),
-    params: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsToTerraform, true)(struct!.params),
+    params: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.params),
   }
 }
 
@@ -5554,10 +3007,10 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsT
       storageClassType: "string",
     },
     params: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsToHclTerraform, true)(struct!.params),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform, true)(struct!.params),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList",
     },
   };
 
@@ -5629,7 +3082,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsOutp
   }
 
   // params - computed: false, optional: true, required: false
-  private _params = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParamsList(this, "params", false);
+  private _params = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList(this, "params", false);
   public get params() {
     return this._params;
   }
@@ -5640,7 +3093,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsOutp
     this._params.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get paramsInput() {
+  public get paramsInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpMethodsParams[] | cdktn.IResolvable | undefined {
     return this._params.internalValue;
   }
 }
@@ -5827,229 +3280,11 @@ export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths {
 }
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyHttpRulesToOperations {
   /**
@@ -6094,7 +3329,7 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsToTerraform
     header_set: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHeaderSetToTerraform(struct!.headerSet),
     hosts: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.hosts),
     mcp: googleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpToTerraform(struct!.mcp),
-    paths: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsToTerraform, true)(struct!.paths),
+    paths: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.paths),
   }
 }
 
@@ -6130,10 +3365,10 @@ export function googleNetworkSecurityAuthzPolicyHttpRulesToOperationsToHclTerraf
       storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsMcpList",
     },
     paths: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsToHclTerraform, true)(struct!.paths),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform, true)(struct!.paths),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList",
     },
   };
 
@@ -6274,7 +3509,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsOutputReferenc
   }
 
   // paths - computed: false, optional: true, required: false
-  private _paths = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPathsList(this, "paths", false);
+  private _paths = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList(this, "paths", false);
   public get paths() {
     return this._paths;
   }
@@ -6285,7 +3520,7 @@ export class GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsOutputReferenc
     this._paths.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pathsInput() {
+  public get pathsInput(): GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsPaths[] | cdktn.IResolvable | undefined {
     return this._paths.internalValue;
   }
 }
@@ -6634,136 +3869,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlo
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    length: cdktn.numberToTerraform(struct!.length),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    length: {
-      value: cdktn.numberToHclTerraform(struct!.length),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._length !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.length = this._length;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._length = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._length = value.length;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // length - computed: false, optional: false, required: true
-  private _length?: number; 
-  public get length() {
-    return this.getNumberAttribute('length');
-  }
-  public set length(value: number) {
-    this._length = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lengthInput() {
-    return this._length;
-  }
-
-  // prefix - computed: false, optional: false, required: true
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal {
   /**
@@ -6782,111 +3892,12 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrinc
   readonly ignoreCase?: boolean | cdktn.IResolvable;
 }
 
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal): any {
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-    }
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal): any {
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals {
   /**
@@ -6904,142 +3915,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrinc
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    principal_selector: cdktn.stringToTerraform(struct!.principalSelector),
-    principal: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToTerraform(struct!.principal),
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    principal_selector: {
-      value: cdktn.stringToHclTerraform(struct!.principalSelector),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    principal: {
-      value: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalToHclTerraform(struct!.principal),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._principalSelector !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principalSelector = this._principalSelector;
-    }
-    if (this._principal?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principal = this._principal?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._principalSelector = undefined;
-      this._principal.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._principalSelector = value.principalSelector;
-      this._principal.internalValue = value.principal;
-    }
-  }
-
-  // principal_selector - computed: false, optional: true, required: false
-  private _principalSelector?: string; 
-  public get principalSelector() {
-    return this.getStringAttribute('principal_selector');
-  }
-  public set principalSelector(value: string) {
-    this._principalSelector = value;
-  }
-  public resetPrincipalSelector() {
-    this._principalSelector = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalSelectorInput() {
-    return this._principalSelector;
-  }
-
-  // principal - computed: false, optional: true, required: false
-  private _principal = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipalOutputReference(this, "principal");
-  public get principal() {
-    return this._principal;
-  }
-  public putPrincipal(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsPrincipal) {
-    this._principal.internalValue = value;
-  }
-  public resetPrincipal() {
-    this._principal.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalInput() {
-    return this._principal.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount {
   /**
@@ -7082,198 +3962,12 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResou
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet {
   /**
@@ -7285,82 +3979,12 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResou
   readonly ids?: string[];
 }
 
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ids),
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ids),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ids !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ids = this._ids;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ids = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ids = value.ids;
-    }
-  }
-
-  // ids - computed: false, optional: true, required: false
-  private _ids?: string[]; 
-  public get ids() {
-    return this.getListAttribute('ids');
-  }
-  public set ids(value: string[]) {
-    this._ids = value;
-  }
-  public resetIds() {
-    this._ids = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idsInput() {
-    return this._ids;
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources {
   /**
@@ -7378,142 +4002,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResou
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam_service_account: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToTerraform(struct!.iamServiceAccount),
-    tag_value_id_set: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToTerraform(struct!.tagValueIdSet),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam_service_account: {
-      value: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountToHclTerraform(struct!.iamServiceAccount),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountList",
-    },
-    tag_value_id_set: {
-      value: googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetToHclTerraform(struct!.tagValueIdSet),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iamServiceAccount?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamServiceAccount = this._iamServiceAccount?.internalValue;
-    }
-    if (this._tagValueIdSet?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValueIdSet = this._tagValueIdSet?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = undefined;
-      this._tagValueIdSet.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = value.iamServiceAccount;
-      this._tagValueIdSet.internalValue = value.tagValueIdSet;
-    }
-  }
-
-  // iam_service_account - computed: false, optional: true, required: false
-  private _iamServiceAccount = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccountOutputReference(this, "iam_service_account");
-  public get iamServiceAccount() {
-    return this._iamServiceAccount;
-  }
-  public putIamServiceAccount(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesIamServiceAccount) {
-    this._iamServiceAccount.internalValue = value;
-  }
-  public resetIamServiceAccount() {
-    this._iamServiceAccount.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamServiceAccountInput() {
-    return this._iamServiceAccount.internalValue;
-  }
-
-  // tag_value_id_set - computed: false, optional: true, required: false
-  private _tagValueIdSet = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSetOutputReference(this, "tag_value_id_set");
-  public get tagValueIdSet() {
-    return this._tagValueIdSet;
-  }
-  public putTagValueIdSet(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesTagValueIdSet) {
-    this._tagValueIdSet.internalValue = value;
-  }
-  public resetTagValueIdSet() {
-    this._tagValueIdSet.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueIdSetInput() {
-    return this._tagValueIdSet.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources {
   /**
@@ -7537,171 +4030,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources {
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_blocks: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksToTerraform, true)(struct!.ipBlocks),
-    principals: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsToTerraform, true)(struct!.principals),
-    resources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesToTerraform, true)(struct!.resources),
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_blocks: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksToHclTerraform, true)(struct!.ipBlocks),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksList",
-    },
-    principals: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsToHclTerraform, true)(struct!.principals),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsList",
-    },
-    resources: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesToHclTerraform, true)(struct!.resources),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipBlocks?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipBlocks = this._ipBlocks?.internalValue;
-    }
-    if (this._principals?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.principals = this._principals?.internalValue;
-    }
-    if (this._resources?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resources = this._resources?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipBlocks.internalValue = undefined;
-      this._principals.internalValue = undefined;
-      this._resources.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipBlocks.internalValue = value.ipBlocks;
-      this._principals.internalValue = value.principals;
-      this._resources.internalValue = value.resources;
-    }
-  }
-
-  // ip_blocks - computed: false, optional: true, required: false
-  private _ipBlocks = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocksList(this, "ip_blocks", false);
-  public get ipBlocks() {
-    return this._ipBlocks;
-  }
-  public putIpBlocks(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesIpBlocks[] | cdktn.IResolvable) {
-    this._ipBlocks.internalValue = value;
-  }
-  public resetIpBlocks() {
-    this._ipBlocks.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipBlocksInput() {
-    return this._ipBlocks.internalValue;
-  }
-
-  // principals - computed: false, optional: true, required: false
-  private _principals = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipalsList(this, "principals", false);
-  public get principals() {
-    return this._principals;
-  }
-  public putPrincipals(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesPrincipals[] | cdktn.IResolvable) {
-    this._principals.internalValue = value;
-  }
-  public resetPrincipals() {
-    this._principals.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get principalsInput() {
-    return this._principals.internalValue;
-  }
-
-  // resources - computed: false, optional: true, required: false
-  private _resources = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResourcesList(this, "resources", false);
-  public get resources() {
-    return this._resources;
-  }
-  public putResources(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesResources[] | cdktn.IResolvable) {
-    this._resources.internalValue = value;
-  }
-  public resetResources() {
-    this._resources.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
-    return this._resources.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks {
   /**
@@ -7719,136 +4052,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    length: cdktn.numberToTerraform(struct!.length),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    length: {
-      value: cdktn.numberToHclTerraform(struct!.length),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._length !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.length = this._length;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._length = undefined;
-      this._prefix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._length = value.length;
-      this._prefix = value.prefix;
-    }
-  }
-
-  // length - computed: false, optional: false, required: true
-  private _length?: number; 
-  public get length() {
-    return this.getNumberAttribute('length');
-  }
-  public set length(value: number) {
-    this._length = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lengthInput() {
-    return this._length;
-  }
-
-  // prefix - computed: false, optional: false, required: true
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsPrincipal {
   /**
@@ -8167,198 +4375,12 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResource
   readonly suffix?: string;
 }
 
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesPrincipalsPrincipalToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet {
   /**
@@ -8370,82 +4392,12 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResource
   readonly ids?: string[];
 }
 
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.ids),
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToTerraform(struct);
 }
 
-
-export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ids: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.ids),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ids !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ids = this._ids;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._ids = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._ids = value.ids;
-    }
-  }
-
-  // ids - computed: false, optional: true, required: false
-  private _ids?: string[]; 
-  public get ids() {
-    return this.getListAttribute('ids');
-  }
-  public set ids(value: string[]) {
-    this._ids = value;
-  }
-  public resetIds() {
-    this._ids = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idsInput() {
-    return this._ids;
-  }
+export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetOutputReference | GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet): any {
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources {
   /**
@@ -8463,142 +4415,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResource
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    iam_service_account: googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToTerraform(struct!.iamServiceAccount),
-    tag_value_id_set: googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToTerraform(struct!.tagValueIdSet),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    iam_service_account: {
-      value: googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountToHclTerraform(struct!.iamServiceAccount),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountList",
-    },
-    tag_value_id_set: {
-      value: googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetToHclTerraform(struct!.tagValueIdSet),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._iamServiceAccount?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.iamServiceAccount = this._iamServiceAccount?.internalValue;
-    }
-    if (this._tagValueIdSet?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tagValueIdSet = this._tagValueIdSet?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = undefined;
-      this._tagValueIdSet.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._iamServiceAccount.internalValue = value.iamServiceAccount;
-      this._tagValueIdSet.internalValue = value.tagValueIdSet;
-    }
-  }
-
-  // iam_service_account - computed: false, optional: true, required: false
-  private _iamServiceAccount = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccountOutputReference(this, "iam_service_account");
-  public get iamServiceAccount() {
-    return this._iamServiceAccount;
-  }
-  public putIamServiceAccount(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesIamServiceAccount) {
-    this._iamServiceAccount.internalValue = value;
-  }
-  public resetIamServiceAccount() {
-    this._iamServiceAccount.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get iamServiceAccountInput() {
-    return this._iamServiceAccount.internalValue;
-  }
-
-  // tag_value_id_set - computed: false, optional: true, required: false
-  private _tagValueIdSet = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSetOutputReference(this, "tag_value_id_set");
-  public get tagValueIdSet() {
-    return this._tagValueIdSet;
-  }
-  public putTagValueIdSet(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesTagValueIdSet) {
-    this._tagValueIdSet.internalValue = value;
-  }
-  public resetTagValueIdSet() {
-    this._tagValueIdSet.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagValueIdSetInput() {
-    return this._tagValueIdSet.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSources {
   /**
@@ -8627,9 +4448,9 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToTerrafo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    ip_blocks: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksToTerraform, true)(struct!.ipBlocks),
+    ip_blocks: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToTerraform, true)(struct!.ipBlocks),
     principals: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsToTerraform, true)(struct!.principals),
-    resources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesToTerraform, true)(struct!.resources),
+    resources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToTerraform, true)(struct!.resources),
   }
 }
 
@@ -8641,10 +4462,10 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToHclTerr
   }
   const attrs = {
     ip_blocks: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksToHclTerraform, true)(struct!.ipBlocks),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksToHclTerraform, true)(struct!.ipBlocks),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksList",
     },
     principals: {
       value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsToHclTerraform, true)(struct!.principals),
@@ -8653,10 +4474,10 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToHclTerr
       storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesPrincipalsList",
     },
     resources: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesToHclTerraform, true)(struct!.resources),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesToHclTerraform, true)(struct!.resources),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesList",
     },
   };
 
@@ -8721,7 +4542,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesOutputRefere
   }
 
   // ip_blocks - computed: false, optional: true, required: false
-  private _ipBlocks = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocksList(this, "ip_blocks", false);
+  private _ipBlocks = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesIpBlocksList(this, "ip_blocks", false);
   public get ipBlocks() {
     return this._ipBlocks;
   }
@@ -8732,7 +4553,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesOutputRefere
     this._ipBlocks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ipBlocksInput() {
+  public get ipBlocksInput(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesIpBlocks[] | cdktn.IResolvable | undefined {
     return this._ipBlocks.internalValue;
   }
 
@@ -8753,7 +4574,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesOutputRefere
   }
 
   // resources - computed: false, optional: true, required: false
-  private _resources = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResourcesList(this, "resources", false);
+  private _resources = new GoogleNetworkSecurityAuthzPolicyHttpRulesFromSourcesResourcesList(this, "resources", false);
   public get resources() {
     return this._resources;
   }
@@ -8764,7 +4585,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesOutputRefere
     this._resources.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get resourcesInput() {
+  public get resourcesInput(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesResources[] | cdktn.IResolvable | undefined {
     return this._resources.internalValue;
   }
 }
@@ -8809,7 +4630,7 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesFromToTerraform(stru
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    not_sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesToTerraform, true)(struct!.notSources),
+    not_sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToTerraform, true)(struct!.notSources),
     sources: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToTerraform, true)(struct!.sources),
   }
 }
@@ -8822,10 +4643,10 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesFromToHclTerraform(s
   }
   const attrs = {
     not_sources: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesToHclTerraform, true)(struct!.notSources),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToHclTerraform, true)(struct!.notSources),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesList",
     },
     sources: {
       value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesToHclTerraform, true)(struct!.sources),
@@ -8878,7 +4699,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromOutputReference ext
   }
 
   // not_sources - computed: false, optional: true, required: false
-  private _notSources = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSourcesList(this, "not_sources", false);
+  private _notSources = new GoogleNetworkSecurityAuthzPolicyNetworkRulesFromSourcesList(this, "not_sources", false);
   public get notSources() {
     return this._notSources;
   }
@@ -8889,7 +4710,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesFromOutputReference ext
     this._notSources.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notSourcesInput() {
+  public get notSourcesInput(): GoogleNetworkSecurityAuthzPolicyNetworkRulesFromNotSources[] | cdktn.IResolvable | undefined {
     return this._notSources.internalValue;
   }
 
@@ -8951,229 +4772,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations {
   /**
@@ -9185,113 +4788,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations {
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    snis: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisToTerraform, true)(struct!.snis),
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    snis: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisToHclTerraform, true)(struct!.snis),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._snis?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.snis = this._snis?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._snis.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._snis.internalValue = value.snis;
-    }
-  }
-
-  // snis - computed: false, optional: true, required: false
-  private _snis = new GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnisList(this, "snis", false);
-  public get snis() {
-    return this._snis;
-  }
-  public putSnis(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsSnis[] | cdktn.IResolvable) {
-    this._snis.internalValue = value;
-  }
-  public resetSnis() {
-    this._snis.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get snisInput() {
-    return this._snis.internalValue;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis {
   /**
@@ -9335,229 +4836,11 @@ export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis {
 }
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisToTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contains: cdktn.stringToTerraform(struct!.contains),
-    exact: cdktn.stringToTerraform(struct!.exact),
-    ignore_case: cdktn.booleanToTerraform(struct!.ignoreCase),
-    prefix: cdktn.stringToTerraform(struct!.prefix),
-    suffix: cdktn.stringToTerraform(struct!.suffix),
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform(struct);
 }
-
 
 export function googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisToHclTerraform(struct?: GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contains: {
-      value: cdktn.stringToHclTerraform(struct!.contains),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    exact: {
-      value: cdktn.stringToHclTerraform(struct!.exact),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ignore_case: {
-      value: cdktn.booleanToHclTerraform(struct!.ignoreCase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    prefix: {
-      value: cdktn.stringToHclTerraform(struct!.prefix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    suffix: {
-      value: cdktn.stringToHclTerraform(struct!.suffix),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contains !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contains = this._contains;
-    }
-    if (this._exact !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.exact = this._exact;
-    }
-    if (this._ignoreCase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ignoreCase = this._ignoreCase;
-    }
-    if (this._prefix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.prefix = this._prefix;
-    }
-    if (this._suffix !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.suffix = this._suffix;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contains = undefined;
-      this._exact = undefined;
-      this._ignoreCase = undefined;
-      this._prefix = undefined;
-      this._suffix = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contains = value.contains;
-      this._exact = value.exact;
-      this._ignoreCase = value.ignoreCase;
-      this._prefix = value.prefix;
-      this._suffix = value.suffix;
-    }
-  }
-
-  // contains - computed: false, optional: true, required: false
-  private _contains?: string; 
-  public get contains() {
-    return this.getStringAttribute('contains');
-  }
-  public set contains(value: string) {
-    this._contains = value;
-  }
-  public resetContains() {
-    this._contains = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containsInput() {
-    return this._contains;
-  }
-
-  // exact - computed: false, optional: true, required: false
-  private _exact?: string; 
-  public get exact() {
-    return this.getStringAttribute('exact');
-  }
-  public set exact(value: string) {
-    this._exact = value;
-  }
-  public resetExact() {
-    this._exact = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get exactInput() {
-    return this._exact;
-  }
-
-  // ignore_case - computed: false, optional: true, required: false
-  private _ignoreCase?: boolean | cdktn.IResolvable; 
-  public get ignoreCase() {
-    return this.getBooleanAttribute('ignore_case');
-  }
-  public set ignoreCase(value: boolean | cdktn.IResolvable) {
-    this._ignoreCase = value;
-  }
-  public resetIgnoreCase() {
-    this._ignoreCase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ignoreCaseInput() {
-    return this._ignoreCase;
-  }
-
-  // prefix - computed: false, optional: true, required: false
-  private _prefix?: string; 
-  public get prefix() {
-    return this.getStringAttribute('prefix');
-  }
-  public set prefix(value: string) {
-    this._prefix = value;
-  }
-  public resetPrefix() {
-    this._prefix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get prefixInput() {
-    return this._prefix;
-  }
-
-  // suffix - computed: false, optional: true, required: false
-  private _suffix?: string; 
-  public get suffix() {
-    return this.getStringAttribute('suffix');
-  }
-  public set suffix(value: string) {
-    this._suffix = value;
-  }
-  public resetSuffix() {
-    this._suffix = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get suffixInput() {
-    return this._suffix;
-  }
-}
-
-export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisList extends cdktn.ComplexList {
-  public internalValue? : GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisOutputReference {
-    return new GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform(struct);
 }
 export interface GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperations {
   /**
@@ -9574,7 +4857,7 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    snis: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisToTerraform, true)(struct!.snis),
+    snis: cdktn.listMapper(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToTerraform, true)(struct!.snis),
   }
 }
 
@@ -9586,10 +4869,10 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToHclTer
   }
   const attrs = {
     snis: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisToHclTerraform, true)(struct!.snis),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsToHclTerraform, true)(struct!.snis),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList",
     },
   };
 
@@ -9642,7 +4925,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsOutputRefer
   }
 
   // snis - computed: false, optional: true, required: false
-  private _snis = new GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnisList(this, "snis", false);
+  private _snis = new GoogleNetworkSecurityAuthzPolicyHttpRulesToOperationsHostsList(this, "snis", false);
   public get snis() {
     return this._snis;
   }
@@ -9653,7 +4936,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsOutputRefer
     this._snis.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get snisInput() {
+  public get snisInput(): GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsSnis[] | cdktn.IResolvable | undefined {
     return this._snis.internalValue;
   }
 }
@@ -9698,7 +4981,7 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesToToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    not_operations: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsToTerraform, true)(struct!.notOperations),
+    not_operations: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToTerraform, true)(struct!.notOperations),
     operations: cdktn.listMapper(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToTerraform, true)(struct!.operations),
   }
 }
@@ -9711,10 +4994,10 @@ export function googleNetworkSecurityAuthzPolicyNetworkRulesToToHclTerraform(str
   }
   const attrs = {
     not_operations: {
-      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsToHclTerraform, true)(struct!.notOperations),
+      value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToHclTerraform, true)(struct!.notOperations),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsList",
+      storageClassType: "GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsList",
     },
     operations: {
       value: cdktn.listMapperHcl(googleNetworkSecurityAuthzPolicyNetworkRulesToOperationsToHclTerraform, true)(struct!.operations),
@@ -9767,7 +5050,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOutputReference exten
   }
 
   // not_operations - computed: false, optional: true, required: false
-  private _notOperations = new GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperationsList(this, "not_operations", false);
+  private _notOperations = new GoogleNetworkSecurityAuthzPolicyNetworkRulesToOperationsList(this, "not_operations", false);
   public get notOperations() {
     return this._notOperations;
   }
@@ -9778,7 +5061,7 @@ export class GoogleNetworkSecurityAuthzPolicyNetworkRulesToOutputReference exten
     this._notOperations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notOperationsInput() {
+  public get notOperationsInput(): GoogleNetworkSecurityAuthzPolicyNetworkRulesToNotOperations[] | cdktn.IResolvable | undefined {
     return this._notOperations.internalValue;
   }
 

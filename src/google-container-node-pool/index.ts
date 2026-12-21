@@ -2838,82 +2838,12 @@ export interface GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsH
   readonly gcpSecretManagerSecretUri?: string;
 }
 
-export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    gcp_secret_manager_secret_uri: cdktn.stringToTerraform(struct!.gcpSecretManagerSecretUri),
-  }
+export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
+  return googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    gcp_secret_manager_secret_uri: {
-      value: cdktn.stringToHclTerraform(struct!.gcpSecretManagerSecretUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._gcpSecretManagerSecretUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcpSecretManagerSecretUri = this._gcpSecretManagerSecretUri;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._gcpSecretManagerSecretUri = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._gcpSecretManagerSecretUri = value.gcpSecretManagerSecretUri;
-    }
-  }
-
-  // gcp_secret_manager_secret_uri - computed: false, optional: true, required: false
-  private _gcpSecretManagerSecretUri?: string; 
-  public get gcpSecretManagerSecretUri() {
-    return this.getStringAttribute('gcp_secret_manager_secret_uri');
-  }
-  public set gcpSecretManagerSecretUri(value: string) {
-    this._gcpSecretManagerSecretUri = value;
-  }
-  public resetGcpSecretManagerSecretUri() {
-    this._gcpSecretManagerSecretUri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcpSecretManagerSecretUriInput() {
-    return this._gcpSecretManagerSecretUri;
-  }
+export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert): any {
+  return googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKey {
   /**
@@ -3022,7 +2952,7 @@ export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    cert: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToTerraform(struct!.cert),
+    cert: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct!.cert),
     key: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToTerraform(struct!.key),
   }
 }
@@ -3035,10 +2965,10 @@ export function googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHo
   }
   const attrs = {
     cert: {
-      value: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertToHclTerraform(struct!.cert),
+      value: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct!.cert),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyList",
     },
     key: {
       value: googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyToHclTerraform(struct!.key),
@@ -3103,7 +3033,7 @@ export class GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHosts
   }
 
   // cert - computed: false, optional: false, required: true
-  private _cert = new GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCertOutputReference(this, "cert");
+  private _cert = new GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientKeyOutputReference(this, "cert");
   public get cert() {
     return this._cert;
   }
@@ -3111,7 +3041,7 @@ export class GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHosts
     this._cert.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get certInput() {
+  public get certInput(): GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsHostsClientCert | undefined {
     return this._cert.internalValue;
   }
 
@@ -3782,79 +3712,12 @@ export interface GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroup
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups): any {
+  return googleContainerNodePoolNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups): any {
+  return googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigContainerdConfig {
   /**
@@ -3885,7 +3748,7 @@ export function googleContainerNodePoolNodeConfigContainerdConfigToTerraform(str
   return {
     private_registry_access_config: googleContainerNodePoolNodeConfigContainerdConfigPrivateRegistryAccessConfigToTerraform(struct!.privateRegistryAccessConfig),
     registry_hosts: cdktn.listMapper(googleContainerNodePoolNodeConfigContainerdConfigRegistryHostsToTerraform, true)(struct!.registryHosts),
-    writable_cgroups: googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToTerraform(struct!.writableCgroups),
+    writable_cgroups: googleContainerNodePoolNodeConfigGvnicToTerraform(struct!.writableCgroups),
   }
 }
 
@@ -3909,10 +3772,10 @@ export function googleContainerNodePoolNodeConfigContainerdConfigToHclTerraform(
       storageClassType: "GoogleContainerNodePoolNodeConfigContainerdConfigRegistryHostsList",
     },
     writable_cgroups: {
-      value: googleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsToHclTerraform(struct!.writableCgroups),
+      value: googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct!.writableCgroups),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigGvnicList",
     },
   };
 
@@ -3997,7 +3860,7 @@ export class GoogleContainerNodePoolNodeConfigContainerdConfigOutputReference ex
   }
 
   // writable_cgroups - computed: false, optional: true, required: false
-  private _writableCgroups = new GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroupsOutputReference(this, "writable_cgroups");
+  private _writableCgroups = new GoogleContainerNodePoolNodeConfigGvnicOutputReference(this, "writable_cgroups");
   public get writableCgroups() {
     return this._writableCgroups;
   }
@@ -4008,7 +3871,7 @@ export class GoogleContainerNodePoolNodeConfigContainerdConfigOutputReference ex
     this._writableCgroups.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get writableCgroupsInput() {
+  public get writableCgroupsInput(): GoogleContainerNodePoolNodeConfigContainerdConfigWritableCgroups | undefined {
     return this._writableCgroups.internalValue;
   }
 }
@@ -4222,79 +4085,12 @@ export interface GoogleContainerNodePoolNodeConfigFastSocket {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleContainerNodePoolNodeConfigFastSocketToTerraform(struct?: GoogleContainerNodePoolNodeConfigFastSocketOutputReference | GoogleContainerNodePoolNodeConfigFastSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleContainerNodePoolNodeConfigFastSocketToTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigFastSocket): any {
+  return googleContainerNodePoolNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigFastSocketToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigFastSocketOutputReference | GoogleContainerNodePoolNodeConfigFastSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigFastSocketOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigFastSocket | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigFastSocket | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleContainerNodePoolNodeConfigFastSocketToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigFastSocket): any {
+  return googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigGcfsConfig {
   /**
@@ -4305,79 +4101,12 @@ export interface GoogleContainerNodePoolNodeConfigGcfsConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleContainerNodePoolNodeConfigGcfsConfigToTerraform(struct?: GoogleContainerNodePoolNodeConfigGcfsConfigOutputReference | GoogleContainerNodePoolNodeConfigGcfsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleContainerNodePoolNodeConfigGcfsConfigToTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigGcfsConfig): any {
+  return googleContainerNodePoolNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigGcfsConfigToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigGcfsConfigOutputReference | GoogleContainerNodePoolNodeConfigGcfsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigGcfsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigGcfsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigGcfsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleContainerNodePoolNodeConfigGcfsConfigToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolNodeConfigGcfsConfig): any {
+  return googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigGuestAcceleratorGpuDriverInstallationConfig {
   /**
@@ -5302,227 +5031,12 @@ export interface GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumRe
   readonly pidAvailable?: string;
 }
 
-export function googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    imagefs_available: cdktn.stringToTerraform(struct!.imagefsAvailable),
-    imagefs_inodes_free: cdktn.stringToTerraform(struct!.imagefsInodesFree),
-    memory_available: cdktn.stringToTerraform(struct!.memoryAvailable),
-    nodefs_available: cdktn.stringToTerraform(struct!.nodefsAvailable),
-    nodefs_inodes_free: cdktn.stringToTerraform(struct!.nodefsInodesFree),
-    pid_available: cdktn.stringToTerraform(struct!.pidAvailable),
-  }
+export function googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim): any {
+  return googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    imagefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    imagefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_available: {
-      value: cdktn.stringToHclTerraform(struct!.memoryAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    pid_available: {
-      value: cdktn.stringToHclTerraform(struct!.pidAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._imagefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsAvailable = this._imagefsAvailable;
-    }
-    if (this._imagefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsInodesFree = this._imagefsInodesFree;
-    }
-    if (this._memoryAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryAvailable = this._memoryAvailable;
-    }
-    if (this._nodefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsAvailable = this._nodefsAvailable;
-    }
-    if (this._nodefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsInodesFree = this._nodefsInodesFree;
-    }
-    if (this._pidAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pidAvailable = this._pidAvailable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._imagefsAvailable = undefined;
-      this._imagefsInodesFree = undefined;
-      this._memoryAvailable = undefined;
-      this._nodefsAvailable = undefined;
-      this._nodefsInodesFree = undefined;
-      this._pidAvailable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._imagefsAvailable = value.imagefsAvailable;
-      this._imagefsInodesFree = value.imagefsInodesFree;
-      this._memoryAvailable = value.memoryAvailable;
-      this._nodefsAvailable = value.nodefsAvailable;
-      this._nodefsInodesFree = value.nodefsInodesFree;
-      this._pidAvailable = value.pidAvailable;
-    }
-  }
-
-  // imagefs_available - computed: false, optional: true, required: false
-  private _imagefsAvailable?: string; 
-  public get imagefsAvailable() {
-    return this.getStringAttribute('imagefs_available');
-  }
-  public set imagefsAvailable(value: string) {
-    this._imagefsAvailable = value;
-  }
-  public resetImagefsAvailable() {
-    this._imagefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsAvailableInput() {
-    return this._imagefsAvailable;
-  }
-
-  // imagefs_inodes_free - computed: false, optional: true, required: false
-  private _imagefsInodesFree?: string; 
-  public get imagefsInodesFree() {
-    return this.getStringAttribute('imagefs_inodes_free');
-  }
-  public set imagefsInodesFree(value: string) {
-    this._imagefsInodesFree = value;
-  }
-  public resetImagefsInodesFree() {
-    this._imagefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsInodesFreeInput() {
-    return this._imagefsInodesFree;
-  }
-
-  // memory_available - computed: false, optional: true, required: false
-  private _memoryAvailable?: string; 
-  public get memoryAvailable() {
-    return this.getStringAttribute('memory_available');
-  }
-  public set memoryAvailable(value: string) {
-    this._memoryAvailable = value;
-  }
-  public resetMemoryAvailable() {
-    this._memoryAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryAvailableInput() {
-    return this._memoryAvailable;
-  }
-
-  // nodefs_available - computed: false, optional: true, required: false
-  private _nodefsAvailable?: string; 
-  public get nodefsAvailable() {
-    return this.getStringAttribute('nodefs_available');
-  }
-  public set nodefsAvailable(value: string) {
-    this._nodefsAvailable = value;
-  }
-  public resetNodefsAvailable() {
-    this._nodefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsAvailableInput() {
-    return this._nodefsAvailable;
-  }
-
-  // nodefs_inodes_free - computed: false, optional: true, required: false
-  private _nodefsInodesFree?: string; 
-  public get nodefsInodesFree() {
-    return this.getStringAttribute('nodefs_inodes_free');
-  }
-  public set nodefsInodesFree(value: string) {
-    this._nodefsInodesFree = value;
-  }
-  public resetNodefsInodesFree() {
-    this._nodefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsInodesFreeInput() {
-    return this._nodefsInodesFree;
-  }
-
-  // pid_available - computed: false, optional: true, required: false
-  private _pidAvailable?: string; 
-  public get pidAvailable() {
-    return this.getStringAttribute('pid_available');
-  }
-  public set pidAvailable(value: string) {
-    this._pidAvailable = value;
-  }
-  public resetPidAvailable() {
-    this._pidAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pidAvailableInput() {
-    return this._pidAvailable;
-  }
+export function googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim): any {
+  return googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoft {
   /**
@@ -5824,227 +5338,12 @@ export interface GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGrace
   readonly pidAvailable?: string;
 }
 
-export function googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    imagefs_available: cdktn.stringToTerraform(struct!.imagefsAvailable),
-    imagefs_inodes_free: cdktn.stringToTerraform(struct!.imagefsInodesFree),
-    memory_available: cdktn.stringToTerraform(struct!.memoryAvailable),
-    nodefs_available: cdktn.stringToTerraform(struct!.nodefsAvailable),
-    nodefs_inodes_free: cdktn.stringToTerraform(struct!.nodefsInodesFree),
-    pid_available: cdktn.stringToTerraform(struct!.pidAvailable),
-  }
+export function googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
+  return googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    imagefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    imagefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.imagefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory_available: {
-      value: cdktn.stringToHclTerraform(struct!.memoryAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_available: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    nodefs_inodes_free: {
-      value: cdktn.stringToHclTerraform(struct!.nodefsInodesFree),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    pid_available: {
-      value: cdktn.stringToHclTerraform(struct!.pidAvailable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._imagefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsAvailable = this._imagefsAvailable;
-    }
-    if (this._imagefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.imagefsInodesFree = this._imagefsInodesFree;
-    }
-    if (this._memoryAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryAvailable = this._memoryAvailable;
-    }
-    if (this._nodefsAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsAvailable = this._nodefsAvailable;
-    }
-    if (this._nodefsInodesFree !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodefsInodesFree = this._nodefsInodesFree;
-    }
-    if (this._pidAvailable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pidAvailable = this._pidAvailable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._imagefsAvailable = undefined;
-      this._imagefsInodesFree = undefined;
-      this._memoryAvailable = undefined;
-      this._nodefsAvailable = undefined;
-      this._nodefsInodesFree = undefined;
-      this._pidAvailable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._imagefsAvailable = value.imagefsAvailable;
-      this._imagefsInodesFree = value.imagefsInodesFree;
-      this._memoryAvailable = value.memoryAvailable;
-      this._nodefsAvailable = value.nodefsAvailable;
-      this._nodefsInodesFree = value.nodefsInodesFree;
-      this._pidAvailable = value.pidAvailable;
-    }
-  }
-
-  // imagefs_available - computed: false, optional: true, required: false
-  private _imagefsAvailable?: string; 
-  public get imagefsAvailable() {
-    return this.getStringAttribute('imagefs_available');
-  }
-  public set imagefsAvailable(value: string) {
-    this._imagefsAvailable = value;
-  }
-  public resetImagefsAvailable() {
-    this._imagefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsAvailableInput() {
-    return this._imagefsAvailable;
-  }
-
-  // imagefs_inodes_free - computed: false, optional: true, required: false
-  private _imagefsInodesFree?: string; 
-  public get imagefsInodesFree() {
-    return this.getStringAttribute('imagefs_inodes_free');
-  }
-  public set imagefsInodesFree(value: string) {
-    this._imagefsInodesFree = value;
-  }
-  public resetImagefsInodesFree() {
-    this._imagefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imagefsInodesFreeInput() {
-    return this._imagefsInodesFree;
-  }
-
-  // memory_available - computed: false, optional: true, required: false
-  private _memoryAvailable?: string; 
-  public get memoryAvailable() {
-    return this.getStringAttribute('memory_available');
-  }
-  public set memoryAvailable(value: string) {
-    this._memoryAvailable = value;
-  }
-  public resetMemoryAvailable() {
-    this._memoryAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryAvailableInput() {
-    return this._memoryAvailable;
-  }
-
-  // nodefs_available - computed: false, optional: true, required: false
-  private _nodefsAvailable?: string; 
-  public get nodefsAvailable() {
-    return this.getStringAttribute('nodefs_available');
-  }
-  public set nodefsAvailable(value: string) {
-    this._nodefsAvailable = value;
-  }
-  public resetNodefsAvailable() {
-    this._nodefsAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsAvailableInput() {
-    return this._nodefsAvailable;
-  }
-
-  // nodefs_inodes_free - computed: false, optional: true, required: false
-  private _nodefsInodesFree?: string; 
-  public get nodefsInodesFree() {
-    return this.getStringAttribute('nodefs_inodes_free');
-  }
-  public set nodefsInodesFree(value: string) {
-    this._nodefsInodesFree = value;
-  }
-  public resetNodefsInodesFree() {
-    this._nodefsInodesFree = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodefsInodesFreeInput() {
-    return this._nodefsInodesFree;
-  }
-
-  // pid_available - computed: false, optional: true, required: false
-  private _pidAvailable?: string; 
-  public get pidAvailable() {
-    return this.getStringAttribute('pid_available');
-  }
-  public set pidAvailable(value: string) {
-    this._pidAvailable = value;
-  }
-  public resetPidAvailable() {
-    this._pidAvailable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pidAvailableInput() {
-    return this._pidAvailable;
-  }
+export function googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference | GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod): any {
+  return googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigKubeletConfigMemoryManager {
   /**
@@ -6418,9 +5717,9 @@ export function googleContainerNodePoolNodeConfigKubeletConfigToTerraform(struct
     shutdown_grace_period_seconds: cdktn.numberToTerraform(struct!.shutdownGracePeriodSeconds),
     single_process_oom_kill: cdktn.booleanToTerraform(struct!.singleProcessOomKill),
     crash_loop_back_off: googleContainerNodePoolNodeConfigKubeletConfigCrashLoopBackOffToTerraform(struct!.crashLoopBackOff),
-    eviction_minimum_reclaim: googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToTerraform(struct!.evictionMinimumReclaim),
+    eviction_minimum_reclaim: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionMinimumReclaim),
     eviction_soft: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionSoft),
-    eviction_soft_grace_period: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToTerraform(struct!.evictionSoftGracePeriod),
+    eviction_soft_grace_period: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToTerraform(struct!.evictionSoftGracePeriod),
     memory_manager: googleContainerNodePoolNodeConfigKubeletConfigMemoryManagerToTerraform(struct!.memoryManager),
     topology_manager: googleContainerNodePoolNodeConfigKubeletConfigTopologyManagerToTerraform(struct!.topologyManager),
   }
@@ -6542,10 +5841,10 @@ export function googleContainerNodePoolNodeConfigKubeletConfigToHclTerraform(str
       storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigCrashLoopBackOffList",
     },
     eviction_minimum_reclaim: {
-      value: googleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimToHclTerraform(struct!.evictionMinimumReclaim),
+      value: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionMinimumReclaim),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftList",
     },
     eviction_soft: {
       value: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionSoft),
@@ -6554,10 +5853,10 @@ export function googleContainerNodePoolNodeConfigKubeletConfigToHclTerraform(str
       storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftList",
     },
     eviction_soft_grace_period: {
-      value: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodToHclTerraform(struct!.evictionSoftGracePeriod),
+      value: googleContainerNodePoolNodeConfigKubeletConfigEvictionSoftToHclTerraform(struct!.evictionSoftGracePeriod),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftList",
     },
     memory_manager: {
       value: googleContainerNodePoolNodeConfigKubeletConfigMemoryManagerToHclTerraform(struct!.memoryManager),
@@ -7030,7 +6329,7 @@ export class GoogleContainerNodePoolNodeConfigKubeletConfigOutputReference exten
   }
 
   // eviction_minimum_reclaim - computed: false, optional: true, required: false
-  private _evictionMinimumReclaim = new GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaimOutputReference(this, "eviction_minimum_reclaim");
+  private _evictionMinimumReclaim = new GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference(this, "eviction_minimum_reclaim");
   public get evictionMinimumReclaim() {
     return this._evictionMinimumReclaim;
   }
@@ -7041,7 +6340,7 @@ export class GoogleContainerNodePoolNodeConfigKubeletConfigOutputReference exten
     this._evictionMinimumReclaim.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evictionMinimumReclaimInput() {
+  public get evictionMinimumReclaimInput(): GoogleContainerNodePoolNodeConfigKubeletConfigEvictionMinimumReclaim | undefined {
     return this._evictionMinimumReclaim.internalValue;
   }
 
@@ -7062,7 +6361,7 @@ export class GoogleContainerNodePoolNodeConfigKubeletConfigOutputReference exten
   }
 
   // eviction_soft_grace_period - computed: false, optional: true, required: false
-  private _evictionSoftGracePeriod = new GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriodOutputReference(this, "eviction_soft_grace_period");
+  private _evictionSoftGracePeriod = new GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftOutputReference(this, "eviction_soft_grace_period");
   public get evictionSoftGracePeriod() {
     return this._evictionSoftGracePeriod;
   }
@@ -7073,7 +6372,7 @@ export class GoogleContainerNodePoolNodeConfigKubeletConfigOutputReference exten
     this._evictionSoftGracePeriod.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get evictionSoftGracePeriodInput() {
+  public get evictionSoftGracePeriodInput(): GoogleContainerNodePoolNodeConfigKubeletConfigEvictionSoftGracePeriod | undefined {
     return this._evictionSoftGracePeriod.internalValue;
   }
 
@@ -7952,111 +7251,12 @@ export interface GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphem
   readonly swapSizePercent?: number;
 }
 
-export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct?: GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference | GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    swap_size_gib: cdktn.numberToTerraform(struct!.swapSizeGib),
-    swap_size_percent: cdktn.numberToTerraform(struct!.swapSizePercent),
-  }
+export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct?: GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference | GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
+  return googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference | GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    swap_size_gib: {
-      value: cdktn.numberToHclTerraform(struct!.swapSizeGib),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    swap_size_percent: {
-      value: cdktn.numberToHclTerraform(struct!.swapSizePercent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._swapSizeGib !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.swapSizeGib = this._swapSizeGib;
-    }
-    if (this._swapSizePercent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.swapSizePercent = this._swapSizePercent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._swapSizeGib = undefined;
-      this._swapSizePercent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._swapSizeGib = value.swapSizeGib;
-      this._swapSizePercent = value.swapSizePercent;
-    }
-  }
-
-  // swap_size_gib - computed: false, optional: true, required: false
-  private _swapSizeGib?: number; 
-  public get swapSizeGib() {
-    return this.getNumberAttribute('swap_size_gib');
-  }
-  public set swapSizeGib(value: number) {
-    this._swapSizeGib = value;
-  }
-  public resetSwapSizeGib() {
-    this._swapSizeGib = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get swapSizeGibInput() {
-    return this._swapSizeGib;
-  }
-
-  // swap_size_percent - computed: false, optional: true, required: false
-  private _swapSizePercent?: number; 
-  public get swapSizePercent() {
-    return this.getNumberAttribute('swap_size_percent');
-  }
-  public set swapSizePercent(value: number) {
-    this._swapSizePercent = value;
-  }
-  public resetSwapSizePercent() {
-    this._swapSizePercent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get swapSizePercentInput() {
-    return this._swapSizePercent;
-  }
+export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference | GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile): any {
+  return googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfig {
   /**
@@ -8101,7 +7301,7 @@ export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigToTerr
     boot_disk_profile: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct!.bootDiskProfile),
     dedicated_local_ssd_profile: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigDedicatedLocalSsdProfileToTerraform(struct!.dedicatedLocalSsdProfile),
     encryption_config: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEncryptionConfigToTerraform(struct!.encryptionConfig),
-    ephemeral_local_ssd_profile: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToTerraform(struct!.ephemeralLocalSsdProfile),
+    ephemeral_local_ssd_profile: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToTerraform(struct!.ephemeralLocalSsdProfile),
   }
 }
 
@@ -8137,10 +7337,10 @@ export function googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigToHclT
       storageClassType: "GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEncryptionConfigList",
     },
     ephemeral_local_ssd_profile: {
-      value: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileToHclTerraform(struct!.ephemeralLocalSsdProfile),
+      value: googleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileToHclTerraform(struct!.ephemeralLocalSsdProfile),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileList",
     },
   };
 
@@ -8269,7 +7469,7 @@ export class GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigOutputRef
   }
 
   // ephemeral_local_ssd_profile - computed: false, optional: true, required: false
-  private _ephemeralLocalSsdProfile = new GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfileOutputReference(this, "ephemeral_local_ssd_profile");
+  private _ephemeralLocalSsdProfile = new GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigBootDiskProfileOutputReference(this, "ephemeral_local_ssd_profile");
   public get ephemeralLocalSsdProfile() {
     return this._ephemeralLocalSsdProfile;
   }
@@ -8280,7 +7480,7 @@ export class GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigOutputRef
     this._ephemeralLocalSsdProfile.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ephemeralLocalSsdProfileInput() {
+  public get ephemeralLocalSsdProfileInput(): GoogleContainerNodePoolNodeConfigLinuxNodeConfigSwapConfigEphemeralLocalSsdProfile | undefined {
     return this._ephemeralLocalSsdProfile.internalValue;
   }
 }
@@ -8659,79 +7859,12 @@ export interface GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig {
   readonly localSsdCount: number;
 }
 
-export function googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToTerraform(struct?: GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigOutputReference | GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    local_ssd_count: cdktn.numberToTerraform(struct!.localSsdCount),
-  }
+export function googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToTerraform(struct?: GoogleContainerNodePoolNodeConfigEphemeralStorageConfigOutputReference | GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig): any {
+  return googleContainerNodePoolNodeConfigEphemeralStorageConfigToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigOutputReference | GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    local_ssd_count: {
-      value: cdktn.numberToHclTerraform(struct!.localSsdCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._localSsdCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdCount = this._localSsdCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._localSsdCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._localSsdCount = value.localSsdCount;
-    }
-  }
-
-  // local_ssd_count - computed: false, optional: false, required: true
-  private _localSsdCount?: number; 
-  public get localSsdCount() {
-    return this.getNumberAttribute('local_ssd_count');
-  }
-  public set localSsdCount(value: number) {
-    this._localSsdCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdCountInput() {
-    return this._localSsdCount;
-  }
+export function googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigEphemeralStorageConfigOutputReference | GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig): any {
+  return googleContainerNodePoolNodeConfigEphemeralStorageConfigToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolNodeConfigNodeImageConfig {
   /**
@@ -10486,14 +9619,14 @@ export function googleContainerNodePoolNodeConfigToTerraform(struct?: GoogleCont
     containerd_config: googleContainerNodePoolNodeConfigContainerdConfigToTerraform(struct!.containerdConfig),
     ephemeral_storage_config: googleContainerNodePoolNodeConfigEphemeralStorageConfigToTerraform(struct!.ephemeralStorageConfig),
     ephemeral_storage_local_ssd_config: googleContainerNodePoolNodeConfigEphemeralStorageLocalSsdConfigToTerraform(struct!.ephemeralStorageLocalSsdConfig),
-    fast_socket: googleContainerNodePoolNodeConfigFastSocketToTerraform(struct!.fastSocket),
-    gcfs_config: googleContainerNodePoolNodeConfigGcfsConfigToTerraform(struct!.gcfsConfig),
+    fast_socket: googleContainerNodePoolNodeConfigGvnicToTerraform(struct!.fastSocket),
+    gcfs_config: googleContainerNodePoolNodeConfigGvnicToTerraform(struct!.gcfsConfig),
     guest_accelerator: cdktn.listMapper(googleContainerNodePoolNodeConfigGuestAcceleratorToTerraform, true)(struct!.guestAccelerator),
     gvnic: googleContainerNodePoolNodeConfigGvnicToTerraform(struct!.gvnic),
     host_maintenance_policy: googleContainerNodePoolNodeConfigHostMaintenancePolicyToTerraform(struct!.hostMaintenancePolicy),
     kubelet_config: googleContainerNodePoolNodeConfigKubeletConfigToTerraform(struct!.kubeletConfig),
     linux_node_config: googleContainerNodePoolNodeConfigLinuxNodeConfigToTerraform(struct!.linuxNodeConfig),
-    local_nvme_ssd_block_config: googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToTerraform(struct!.localNvmeSsdBlockConfig),
+    local_nvme_ssd_block_config: googleContainerNodePoolNodeConfigEphemeralStorageConfigToTerraform(struct!.localNvmeSsdBlockConfig),
     node_image_config: cdktn.listMapper(googleContainerNodePoolNodeConfigNodeImageConfigToTerraform, true)(struct!.nodeImageConfig),
     reservation_affinity: googleContainerNodePoolNodeConfigReservationAffinityToTerraform(struct!.reservationAffinity),
     sandbox_config: googleContainerNodePoolNodeConfigSandboxConfigToTerraform(struct!.sandboxConfig),
@@ -10695,16 +9828,16 @@ export function googleContainerNodePoolNodeConfigToHclTerraform(struct?: GoogleC
       storageClassType: "GoogleContainerNodePoolNodeConfigEphemeralStorageLocalSsdConfigList",
     },
     fast_socket: {
-      value: googleContainerNodePoolNodeConfigFastSocketToHclTerraform(struct!.fastSocket),
+      value: googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct!.fastSocket),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigFastSocketList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigGvnicList",
     },
     gcfs_config: {
-      value: googleContainerNodePoolNodeConfigGcfsConfigToHclTerraform(struct!.gcfsConfig),
+      value: googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct!.gcfsConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigGcfsConfigList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigGvnicList",
     },
     guest_accelerator: {
       value: cdktn.listMapperHcl(googleContainerNodePoolNodeConfigGuestAcceleratorToHclTerraform, true)(struct!.guestAccelerator),
@@ -10737,10 +9870,10 @@ export function googleContainerNodePoolNodeConfigToHclTerraform(struct?: GoogleC
       storageClassType: "GoogleContainerNodePoolNodeConfigLinuxNodeConfigList",
     },
     local_nvme_ssd_block_config: {
-      value: googleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigToHclTerraform(struct!.localNvmeSsdBlockConfig),
+      value: googleContainerNodePoolNodeConfigEphemeralStorageConfigToHclTerraform(struct!.localNvmeSsdBlockConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigList",
+      storageClassType: "GoogleContainerNodePoolNodeConfigEphemeralStorageConfigList",
     },
     node_image_config: {
       value: cdktn.listMapperHcl(googleContainerNodePoolNodeConfigNodeImageConfigToHclTerraform, true)(struct!.nodeImageConfig),
@@ -11609,7 +10742,7 @@ export class GoogleContainerNodePoolNodeConfigOutputReference extends cdktn.Comp
   }
 
   // fast_socket - computed: false, optional: true, required: false
-  private _fastSocket = new GoogleContainerNodePoolNodeConfigFastSocketOutputReference(this, "fast_socket");
+  private _fastSocket = new GoogleContainerNodePoolNodeConfigGvnicOutputReference(this, "fast_socket");
   public get fastSocket() {
     return this._fastSocket;
   }
@@ -11620,12 +10753,12 @@ export class GoogleContainerNodePoolNodeConfigOutputReference extends cdktn.Comp
     this._fastSocket.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fastSocketInput() {
+  public get fastSocketInput(): GoogleContainerNodePoolNodeConfigFastSocket | undefined {
     return this._fastSocket.internalValue;
   }
 
   // gcfs_config - computed: false, optional: true, required: false
-  private _gcfsConfig = new GoogleContainerNodePoolNodeConfigGcfsConfigOutputReference(this, "gcfs_config");
+  private _gcfsConfig = new GoogleContainerNodePoolNodeConfigGvnicOutputReference(this, "gcfs_config");
   public get gcfsConfig() {
     return this._gcfsConfig;
   }
@@ -11636,7 +10769,7 @@ export class GoogleContainerNodePoolNodeConfigOutputReference extends cdktn.Comp
     this._gcfsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcfsConfigInput() {
+  public get gcfsConfigInput(): GoogleContainerNodePoolNodeConfigGcfsConfig | undefined {
     return this._gcfsConfig.internalValue;
   }
 
@@ -11721,7 +10854,7 @@ export class GoogleContainerNodePoolNodeConfigOutputReference extends cdktn.Comp
   }
 
   // local_nvme_ssd_block_config - computed: false, optional: true, required: false
-  private _localNvmeSsdBlockConfig = new GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfigOutputReference(this, "local_nvme_ssd_block_config");
+  private _localNvmeSsdBlockConfig = new GoogleContainerNodePoolNodeConfigEphemeralStorageConfigOutputReference(this, "local_nvme_ssd_block_config");
   public get localNvmeSsdBlockConfig() {
     return this._localNvmeSsdBlockConfig;
   }
@@ -11732,7 +10865,7 @@ export class GoogleContainerNodePoolNodeConfigOutputReference extends cdktn.Comp
     this._localNvmeSsdBlockConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get localNvmeSsdBlockConfigInput() {
+  public get localNvmeSsdBlockConfigInput(): GoogleContainerNodePoolNodeConfigLocalNvmeSsdBlockConfig | undefined {
     return this._localNvmeSsdBlockConfig.internalValue;
   }
 
@@ -12246,79 +11379,12 @@ export interface GoogleContainerNodePoolQueuedProvisioning {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleContainerNodePoolQueuedProvisioningToTerraform(struct?: GoogleContainerNodePoolQueuedProvisioningOutputReference | GoogleContainerNodePoolQueuedProvisioning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleContainerNodePoolQueuedProvisioningToTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolQueuedProvisioning): any {
+  return googleContainerNodePoolNodeConfigGvnicToTerraform(struct);
 }
 
-
-export function googleContainerNodePoolQueuedProvisioningToHclTerraform(struct?: GoogleContainerNodePoolQueuedProvisioningOutputReference | GoogleContainerNodePoolQueuedProvisioning): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleContainerNodePoolQueuedProvisioningOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleContainerNodePoolQueuedProvisioning | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleContainerNodePoolQueuedProvisioning | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleContainerNodePoolQueuedProvisioningToHclTerraform(struct?: GoogleContainerNodePoolNodeConfigGvnicOutputReference | GoogleContainerNodePoolQueuedProvisioning): any {
+  return googleContainerNodePoolNodeConfigGvnicToHclTerraform(struct);
 }
 export interface GoogleContainerNodePoolTimeouts {
   /**
@@ -13500,7 +12566,7 @@ export class GoogleContainerNodePool extends cdktn.TerraformResource {
   }
 
   // queued_provisioning - computed: false, optional: true, required: false
-  private _queuedProvisioning = new GoogleContainerNodePoolQueuedProvisioningOutputReference(this, "queued_provisioning");
+  private _queuedProvisioning = new GoogleContainerNodePoolNodeConfigGvnicOutputReference(this, "queued_provisioning");
   public get queuedProvisioning() {
     return this._queuedProvisioning;
   }
@@ -13511,7 +12577,7 @@ export class GoogleContainerNodePool extends cdktn.TerraformResource {
     this._queuedProvisioning.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get queuedProvisioningInput() {
+  public get queuedProvisioningInput(): GoogleContainerNodePoolQueuedProvisioning | undefined {
     return this._queuedProvisioning.internalValue;
   }
 
@@ -13574,7 +12640,7 @@ export class GoogleContainerNodePool extends cdktn.TerraformResource {
       node_config: googleContainerNodePoolNodeConfigToTerraform(this._nodeConfig.internalValue),
       node_drain_config: cdktn.listMapper(googleContainerNodePoolNodeDrainConfigToTerraform, true)(this._nodeDrainConfig.internalValue),
       placement_policy: googleContainerNodePoolPlacementPolicyToTerraform(this._placementPolicy.internalValue),
-      queued_provisioning: googleContainerNodePoolQueuedProvisioningToTerraform(this._queuedProvisioning.internalValue),
+      queued_provisioning: googleContainerNodePoolNodeConfigGvnicToTerraform(this._queuedProvisioning.internalValue),
       timeouts: googleContainerNodePoolTimeoutsToTerraform(this._timeouts.internalValue),
       upgrade_settings: googleContainerNodePoolUpgradeSettingsToTerraform(this._upgradeSettings.internalValue),
     };
@@ -13709,10 +12775,10 @@ export class GoogleContainerNodePool extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerNodePoolPlacementPolicyList",
       },
       queued_provisioning: {
-        value: googleContainerNodePoolQueuedProvisioningToHclTerraform(this._queuedProvisioning.internalValue),
+        value: googleContainerNodePoolNodeConfigGvnicToHclTerraform(this._queuedProvisioning.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerNodePoolQueuedProvisioningList",
+        storageClassType: "GoogleContainerNodePoolNodeConfigGvnicList",
       },
       timeouts: {
         value: googleContainerNodePoolTimeoutsToHclTerraform(this._timeouts.internalValue),

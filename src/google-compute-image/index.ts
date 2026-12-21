@@ -914,139 +914,11 @@ export interface GoogleComputeImageShieldedInstanceInitialStateDbxs {
 }
 
 export function googleComputeImageShieldedInstanceInitialStateDbxsToTerraform(struct?: GoogleComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    file_type: cdktn.stringToTerraform(struct!.fileType),
-  }
+  return googleComputeImageShieldedInstanceInitialStateDbsToTerraform(struct);
 }
-
 
 export function googleComputeImageShieldedInstanceInitialStateDbxsToHclTerraform(struct?: GoogleComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_type: {
-      value: cdktn.stringToHclTerraform(struct!.fileType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeImageShieldedInstanceInitialStateDbxsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._fileType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileType = this._fileType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeImageShieldedInstanceInitialStateDbxs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._fileType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._fileType = value.fileType;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // file_type - computed: false, optional: true, required: false
-  private _fileType?: string; 
-  public get fileType() {
-    return this.getStringAttribute('file_type');
-  }
-  public set fileType(value: string) {
-    this._fileType = value;
-  }
-  public resetFileType() {
-    this._fileType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTypeInput() {
-    return this._fileType;
-  }
-}
-
-export class GoogleComputeImageShieldedInstanceInitialStateDbxsList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeImageShieldedInstanceInitialStateDbxs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeImageShieldedInstanceInitialStateDbxsOutputReference {
-    return new GoogleComputeImageShieldedInstanceInitialStateDbxsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeImageShieldedInstanceInitialStateDbsToHclTerraform(struct);
 }
 export interface GoogleComputeImageShieldedInstanceInitialStateKeks {
   /**
@@ -1066,139 +938,11 @@ export interface GoogleComputeImageShieldedInstanceInitialStateKeks {
 }
 
 export function googleComputeImageShieldedInstanceInitialStateKeksToTerraform(struct?: GoogleComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    file_type: cdktn.stringToTerraform(struct!.fileType),
-  }
+  return googleComputeImageShieldedInstanceInitialStateDbsToTerraform(struct);
 }
-
 
 export function googleComputeImageShieldedInstanceInitialStateKeksToHclTerraform(struct?: GoogleComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    file_type: {
-      value: cdktn.stringToHclTerraform(struct!.fileType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeImageShieldedInstanceInitialStateKeksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._fileType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fileType = this._fileType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeImageShieldedInstanceInitialStateKeks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._content = undefined;
-      this._fileType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._content = value.content;
-      this._fileType = value.fileType;
-    }
-  }
-
-  // content - computed: false, optional: false, required: true
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // file_type - computed: false, optional: true, required: false
-  private _fileType?: string; 
-  public get fileType() {
-    return this.getStringAttribute('file_type');
-  }
-  public set fileType(value: string) {
-    this._fileType = value;
-  }
-  public resetFileType() {
-    this._fileType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fileTypeInput() {
-    return this._fileType;
-  }
-}
-
-export class GoogleComputeImageShieldedInstanceInitialStateKeksList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeImageShieldedInstanceInitialStateKeks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeImageShieldedInstanceInitialStateKeksOutputReference {
-    return new GoogleComputeImageShieldedInstanceInitialStateKeksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeImageShieldedInstanceInitialStateDbsToHclTerraform(struct);
 }
 export interface GoogleComputeImageShieldedInstanceInitialStatePk {
   /**
@@ -1354,8 +1098,8 @@ export function googleComputeImageShieldedInstanceInitialStateToTerraform(struct
   }
   return {
     dbs: cdktn.listMapper(googleComputeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.dbs),
-    dbxs: cdktn.listMapper(googleComputeImageShieldedInstanceInitialStateDbxsToTerraform, true)(struct!.dbxs),
-    keks: cdktn.listMapper(googleComputeImageShieldedInstanceInitialStateKeksToTerraform, true)(struct!.keks),
+    dbxs: cdktn.listMapper(googleComputeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.dbxs),
+    keks: cdktn.listMapper(googleComputeImageShieldedInstanceInitialStateDbsToTerraform, true)(struct!.keks),
     pk: googleComputeImageShieldedInstanceInitialStatePkToTerraform(struct!.pk),
   }
 }
@@ -1374,16 +1118,16 @@ export function googleComputeImageShieldedInstanceInitialStateToHclTerraform(str
       storageClassType: "GoogleComputeImageShieldedInstanceInitialStateDbsList",
     },
     dbxs: {
-      value: cdktn.listMapperHcl(googleComputeImageShieldedInstanceInitialStateDbxsToHclTerraform, true)(struct!.dbxs),
+      value: cdktn.listMapperHcl(googleComputeImageShieldedInstanceInitialStateDbsToHclTerraform, true)(struct!.dbxs),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeImageShieldedInstanceInitialStateDbxsList",
+      storageClassType: "GoogleComputeImageShieldedInstanceInitialStateDbsList",
     },
     keks: {
-      value: cdktn.listMapperHcl(googleComputeImageShieldedInstanceInitialStateKeksToHclTerraform, true)(struct!.keks),
+      value: cdktn.listMapperHcl(googleComputeImageShieldedInstanceInitialStateDbsToHclTerraform, true)(struct!.keks),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeImageShieldedInstanceInitialStateKeksList",
+      storageClassType: "GoogleComputeImageShieldedInstanceInitialStateDbsList",
     },
     pk: {
       value: googleComputeImageShieldedInstanceInitialStatePkToHclTerraform(struct!.pk),
@@ -1464,7 +1208,7 @@ export class GoogleComputeImageShieldedInstanceInitialStateOutputReference exten
   }
 
   // dbxs - computed: false, optional: true, required: false
-  private _dbxs = new GoogleComputeImageShieldedInstanceInitialStateDbxsList(this, "dbxs", false);
+  private _dbxs = new GoogleComputeImageShieldedInstanceInitialStateDbsList(this, "dbxs", false);
   public get dbxs() {
     return this._dbxs;
   }
@@ -1475,12 +1219,12 @@ export class GoogleComputeImageShieldedInstanceInitialStateOutputReference exten
     this._dbxs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dbxsInput() {
+  public get dbxsInput(): GoogleComputeImageShieldedInstanceInitialStateDbxs[] | cdktn.IResolvable | undefined {
     return this._dbxs.internalValue;
   }
 
   // keks - computed: false, optional: true, required: false
-  private _keks = new GoogleComputeImageShieldedInstanceInitialStateKeksList(this, "keks", false);
+  private _keks = new GoogleComputeImageShieldedInstanceInitialStateDbsList(this, "keks", false);
   public get keks() {
     return this._keks;
   }
@@ -1491,7 +1235,7 @@ export class GoogleComputeImageShieldedInstanceInitialStateOutputReference exten
     this._keks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get keksInput() {
+  public get keksInput(): GoogleComputeImageShieldedInstanceInitialStateKeks[] | cdktn.IResolvable | undefined {
     return this._keks.internalValue;
   }
 
@@ -1547,169 +1291,12 @@ export interface GoogleComputeImageSourceDiskEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function googleComputeImageSourceDiskEncryptionKeyToTerraform(struct?: GoogleComputeImageSourceDiskEncryptionKeyOutputReference | GoogleComputeImageSourceDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function googleComputeImageSourceDiskEncryptionKeyToTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceDiskEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function googleComputeImageSourceDiskEncryptionKeyToHclTerraform(struct?: GoogleComputeImageSourceDiskEncryptionKeyOutputReference | GoogleComputeImageSourceDiskEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeImageSourceDiskEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeImageSourceDiskEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeImageSourceDiskEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function googleComputeImageSourceDiskEncryptionKeyToHclTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceDiskEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface GoogleComputeImageSourceImageEncryptionKey {
   /**
@@ -1747,169 +1334,12 @@ export interface GoogleComputeImageSourceImageEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function googleComputeImageSourceImageEncryptionKeyToTerraform(struct?: GoogleComputeImageSourceImageEncryptionKeyOutputReference | GoogleComputeImageSourceImageEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function googleComputeImageSourceImageEncryptionKeyToTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceImageEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function googleComputeImageSourceImageEncryptionKeyToHclTerraform(struct?: GoogleComputeImageSourceImageEncryptionKeyOutputReference | GoogleComputeImageSourceImageEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeImageSourceImageEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeImageSourceImageEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeImageSourceImageEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function googleComputeImageSourceImageEncryptionKeyToHclTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceImageEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface GoogleComputeImageSourceSnapshotEncryptionKey {
   /**
@@ -1947,169 +1377,12 @@ export interface GoogleComputeImageSourceSnapshotEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function googleComputeImageSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeImageSourceSnapshotEncryptionKeyOutputReference | GoogleComputeImageSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function googleComputeImageSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceSnapshotEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function googleComputeImageSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeImageSourceSnapshotEncryptionKeyOutputReference | GoogleComputeImageSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeImageSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeImageSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeImageSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function googleComputeImageSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeImageImageEncryptionKeyOutputReference | GoogleComputeImageSourceSnapshotEncryptionKey): any {
+  return googleComputeImageImageEncryptionKeyToHclTerraform(struct);
 }
 export interface GoogleComputeImageTimeouts {
   /**
@@ -2669,7 +1942,7 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
   }
 
   // source_disk_encryption_key - computed: false, optional: true, required: false
-  private _sourceDiskEncryptionKey = new GoogleComputeImageSourceDiskEncryptionKeyOutputReference(this, "source_disk_encryption_key");
+  private _sourceDiskEncryptionKey = new GoogleComputeImageImageEncryptionKeyOutputReference(this, "source_disk_encryption_key");
   public get sourceDiskEncryptionKey() {
     return this._sourceDiskEncryptionKey;
   }
@@ -2680,12 +1953,12 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
     this._sourceDiskEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceDiskEncryptionKeyInput() {
+  public get sourceDiskEncryptionKeyInput(): GoogleComputeImageSourceDiskEncryptionKey | undefined {
     return this._sourceDiskEncryptionKey.internalValue;
   }
 
   // source_image_encryption_key - computed: false, optional: true, required: false
-  private _sourceImageEncryptionKey = new GoogleComputeImageSourceImageEncryptionKeyOutputReference(this, "source_image_encryption_key");
+  private _sourceImageEncryptionKey = new GoogleComputeImageImageEncryptionKeyOutputReference(this, "source_image_encryption_key");
   public get sourceImageEncryptionKey() {
     return this._sourceImageEncryptionKey;
   }
@@ -2696,12 +1969,12 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
     this._sourceImageEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceImageEncryptionKeyInput() {
+  public get sourceImageEncryptionKeyInput(): GoogleComputeImageSourceImageEncryptionKey | undefined {
     return this._sourceImageEncryptionKey.internalValue;
   }
 
   // source_snapshot_encryption_key - computed: false, optional: true, required: false
-  private _sourceSnapshotEncryptionKey = new GoogleComputeImageSourceSnapshotEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
+  private _sourceSnapshotEncryptionKey = new GoogleComputeImageImageEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -2712,7 +1985,7 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
     this._sourceSnapshotEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceSnapshotEncryptionKeyInput() {
+  public get sourceSnapshotEncryptionKeyInput(): GoogleComputeImageSourceSnapshotEncryptionKey | undefined {
     return this._sourceSnapshotEncryptionKey.internalValue;
   }
 
@@ -2756,9 +2029,9 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
       params: googleComputeImageParamsToTerraform(this._params.internalValue),
       raw_disk: googleComputeImageRawDiskToTerraform(this._rawDisk.internalValue),
       shielded_instance_initial_state: googleComputeImageShieldedInstanceInitialStateToTerraform(this._shieldedInstanceInitialState.internalValue),
-      source_disk_encryption_key: googleComputeImageSourceDiskEncryptionKeyToTerraform(this._sourceDiskEncryptionKey.internalValue),
-      source_image_encryption_key: googleComputeImageSourceImageEncryptionKeyToTerraform(this._sourceImageEncryptionKey.internalValue),
-      source_snapshot_encryption_key: googleComputeImageSourceSnapshotEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+      source_disk_encryption_key: googleComputeImageImageEncryptionKeyToTerraform(this._sourceDiskEncryptionKey.internalValue),
+      source_image_encryption_key: googleComputeImageImageEncryptionKeyToTerraform(this._sourceImageEncryptionKey.internalValue),
+      source_snapshot_encryption_key: googleComputeImageImageEncryptionKeyToTerraform(this._sourceSnapshotEncryptionKey.internalValue),
       timeouts: googleComputeImageTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2874,22 +2147,22 @@ export class GoogleComputeImage extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeImageShieldedInstanceInitialStateList",
       },
       source_disk_encryption_key: {
-        value: googleComputeImageSourceDiskEncryptionKeyToHclTerraform(this._sourceDiskEncryptionKey.internalValue),
+        value: googleComputeImageImageEncryptionKeyToHclTerraform(this._sourceDiskEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeImageSourceDiskEncryptionKeyList",
+        storageClassType: "GoogleComputeImageImageEncryptionKeyList",
       },
       source_image_encryption_key: {
-        value: googleComputeImageSourceImageEncryptionKeyToHclTerraform(this._sourceImageEncryptionKey.internalValue),
+        value: googleComputeImageImageEncryptionKeyToHclTerraform(this._sourceImageEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeImageSourceImageEncryptionKeyList",
+        storageClassType: "GoogleComputeImageImageEncryptionKeyList",
       },
       source_snapshot_encryption_key: {
-        value: googleComputeImageSourceSnapshotEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
+        value: googleComputeImageImageEncryptionKeyToHclTerraform(this._sourceSnapshotEncryptionKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeImageSourceSnapshotEncryptionKeyList",
+        storageClassType: "GoogleComputeImageImageEncryptionKeyList",
       },
       timeouts: {
         value: googleComputeImageTimeoutsToHclTerraform(this._timeouts.internalValue),

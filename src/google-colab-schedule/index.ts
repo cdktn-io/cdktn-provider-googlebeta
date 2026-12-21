@@ -1203,79 +1203,12 @@ export interface GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExe
   readonly kmsKeyName: string;
 }
 
-export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToTerraform(struct?: GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecOutputReference | GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToTerraform(struct?: GoogleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecOutputReference | GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec): any {
+  return googleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecToTerraform(struct);
 }
 
-
-export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToHclTerraform(struct?: GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecOutputReference | GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: false, required: true
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
+export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToHclTerraform(struct?: GoogleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecOutputReference | GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec): any {
+  return googleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecToHclTerraform(struct);
 }
 export interface GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobGcsNotebookSource {
   /**
@@ -1541,7 +1474,7 @@ export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExec
     service_account: cdktn.stringToTerraform(struct!.serviceAccount),
     custom_environment_spec: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobCustomEnvironmentSpecToTerraform(struct!.customEnvironmentSpec),
     dataform_repository_source: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobDataformRepositorySourceToTerraform(struct!.dataformRepositorySource),
-    encryption_spec: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToTerraform(struct!.encryptionSpec),
+    encryption_spec: googleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecToTerraform(struct!.encryptionSpec),
     gcs_notebook_source: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobGcsNotebookSourceToTerraform(struct!.gcsNotebookSource),
     workbench_runtime: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobWorkbenchRuntimeToTerraform(struct!.workbenchRuntime),
   }
@@ -1615,10 +1548,10 @@ export function googleColabScheduleCreateNotebookExecutionJobRequestNotebookExec
       storageClassType: "GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobDataformRepositorySourceList",
     },
     encryption_spec: {
-      value: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecToHclTerraform(struct!.encryptionSpec),
+      value: googleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecToHclTerraform(struct!.encryptionSpec),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecList",
+      storageClassType: "GoogleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecList",
     },
     gcs_notebook_source: {
       value: googleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobGcsNotebookSourceToHclTerraform(struct!.gcsNotebookSource),
@@ -1922,7 +1855,7 @@ export class GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecuti
   }
 
   // encryption_spec - computed: false, optional: true, required: false
-  private _encryptionSpec = new GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpecOutputReference(this, "encryption_spec");
+  private _encryptionSpec = new GoogleColabScheduleCreatePipelineJobRequestPipelineJobEncryptionSpecOutputReference(this, "encryption_spec");
   public get encryptionSpec() {
     return this._encryptionSpec;
   }
@@ -1933,7 +1866,7 @@ export class GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecuti
     this._encryptionSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionSpecInput() {
+  public get encryptionSpecInput(): GoogleColabScheduleCreateNotebookExecutionJobRequestNotebookExecutionJobEncryptionSpec | undefined {
     return this._encryptionSpec.internalValue;
   }
 

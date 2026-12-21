@@ -348,81 +348,11 @@ export interface GoogleAlloydbClusterContinuousBackupInfoEncryptionInfo {
 }
 
 export function googleAlloydbClusterContinuousBackupInfoEncryptionInfoToTerraform(struct?: GoogleAlloydbClusterContinuousBackupInfoEncryptionInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleAlloydbClusterEncryptionInfoToTerraform(struct);
 }
-
 
 export function googleAlloydbClusterContinuousBackupInfoEncryptionInfoToHclTerraform(struct?: GoogleAlloydbClusterContinuousBackupInfoEncryptionInfo): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleAlloydbClusterContinuousBackupInfoEncryptionInfoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleAlloydbClusterContinuousBackupInfoEncryptionInfo | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleAlloydbClusterContinuousBackupInfoEncryptionInfo | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // encryption_type - computed: true, optional: false, required: false
-  public get encryptionType() {
-    return this.getStringAttribute('encryption_type');
-  }
-
-  // kms_key_versions - computed: true, optional: false, required: false
-  public get kmsKeyVersions() {
-    return this.getListAttribute('kms_key_versions');
-  }
-}
-
-export class GoogleAlloydbClusterContinuousBackupInfoEncryptionInfoList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleAlloydbClusterContinuousBackupInfoEncryptionInfoOutputReference {
-    return new GoogleAlloydbClusterContinuousBackupInfoEncryptionInfoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleAlloydbClusterEncryptionInfoToHclTerraform(struct);
 }
 export interface GoogleAlloydbClusterContinuousBackupInfo {
 }
@@ -486,7 +416,7 @@ export class GoogleAlloydbClusterContinuousBackupInfoOutputReference extends cdk
   }
 
   // encryption_info - computed: true, optional: false, required: false
-  private _encryptionInfo = new GoogleAlloydbClusterContinuousBackupInfoEncryptionInfoList(this, "encryption_info", false);
+  private _encryptionInfo = new GoogleAlloydbClusterEncryptionInfoList(this, "encryption_info", false);
   public get encryptionInfo() {
     return this._encryptionInfo;
   }
@@ -779,82 +709,12 @@ export interface GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig {
   readonly kmsKeyName?: string;
 }
 
-export function googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToTerraform(struct?: GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfigOutputReference | GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToTerraform(struct?: GoogleAlloydbClusterEncryptionConfigOutputReference | GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig): any {
+  return googleAlloydbClusterEncryptionConfigToTerraform(struct);
 }
 
-
-export function googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToHclTerraform(struct?: GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfigOutputReference | GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
+export function googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToHclTerraform(struct?: GoogleAlloydbClusterEncryptionConfigOutputReference | GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig): any {
+  return googleAlloydbClusterEncryptionConfigToHclTerraform(struct);
 }
 export interface GoogleAlloydbClusterAutomatedBackupPolicyQuantityBasedRetention {
   /**
@@ -1435,7 +1295,7 @@ export function googleAlloydbClusterAutomatedBackupPolicyToTerraform(struct?: Go
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     location: cdktn.stringToTerraform(struct!.location),
-    encryption_config: googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToTerraform(struct!.encryptionConfig),
+    encryption_config: googleAlloydbClusterEncryptionConfigToTerraform(struct!.encryptionConfig),
     quantity_based_retention: googleAlloydbClusterAutomatedBackupPolicyQuantityBasedRetentionToTerraform(struct!.quantityBasedRetention),
     time_based_retention: googleAlloydbClusterAutomatedBackupPolicyTimeBasedRetentionToTerraform(struct!.timeBasedRetention),
     weekly_schedule: googleAlloydbClusterAutomatedBackupPolicyWeeklyScheduleToTerraform(struct!.weeklySchedule),
@@ -1474,10 +1334,10 @@ export function googleAlloydbClusterAutomatedBackupPolicyToHclTerraform(struct?:
       storageClassType: "string",
     },
     encryption_config: {
-      value: googleAlloydbClusterAutomatedBackupPolicyEncryptionConfigToHclTerraform(struct!.encryptionConfig),
+      value: googleAlloydbClusterEncryptionConfigToHclTerraform(struct!.encryptionConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfigList",
+      storageClassType: "GoogleAlloydbClusterEncryptionConfigList",
     },
     quantity_based_retention: {
       value: googleAlloydbClusterAutomatedBackupPolicyQuantityBasedRetentionToHclTerraform(struct!.quantityBasedRetention),
@@ -1642,7 +1502,7 @@ export class GoogleAlloydbClusterAutomatedBackupPolicyOutputReference extends cd
   }
 
   // encryption_config - computed: false, optional: true, required: false
-  private _encryptionConfig = new GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfigOutputReference(this, "encryption_config");
+  private _encryptionConfig = new GoogleAlloydbClusterEncryptionConfigOutputReference(this, "encryption_config");
   public get encryptionConfig() {
     return this._encryptionConfig;
   }
@@ -1653,7 +1513,7 @@ export class GoogleAlloydbClusterAutomatedBackupPolicyOutputReference extends cd
     this._encryptionConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigInput() {
+  public get encryptionConfigInput(): GoogleAlloydbClusterAutomatedBackupPolicyEncryptionConfig | undefined {
     return this._encryptionConfig.internalValue;
   }
 
@@ -1714,82 +1574,12 @@ export interface GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig {
   readonly kmsKeyName?: string;
 }
 
-export function googleAlloydbClusterContinuousBackupConfigEncryptionConfigToTerraform(struct?: GoogleAlloydbClusterContinuousBackupConfigEncryptionConfigOutputReference | GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function googleAlloydbClusterContinuousBackupConfigEncryptionConfigToTerraform(struct?: GoogleAlloydbClusterEncryptionConfigOutputReference | GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig): any {
+  return googleAlloydbClusterEncryptionConfigToTerraform(struct);
 }
 
-
-export function googleAlloydbClusterContinuousBackupConfigEncryptionConfigToHclTerraform(struct?: GoogleAlloydbClusterContinuousBackupConfigEncryptionConfigOutputReference | GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleAlloydbClusterContinuousBackupConfigEncryptionConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
+export function googleAlloydbClusterContinuousBackupConfigEncryptionConfigToHclTerraform(struct?: GoogleAlloydbClusterEncryptionConfigOutputReference | GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig): any {
+  return googleAlloydbClusterEncryptionConfigToHclTerraform(struct);
 }
 export interface GoogleAlloydbClusterContinuousBackupConfig {
   /**
@@ -1822,7 +1612,7 @@ export function googleAlloydbClusterContinuousBackupConfigToTerraform(struct?: G
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
     recovery_window_days: cdktn.numberToTerraform(struct!.recoveryWindowDays),
-    encryption_config: googleAlloydbClusterContinuousBackupConfigEncryptionConfigToTerraform(struct!.encryptionConfig),
+    encryption_config: googleAlloydbClusterEncryptionConfigToTerraform(struct!.encryptionConfig),
   }
 }
 
@@ -1846,10 +1636,10 @@ export function googleAlloydbClusterContinuousBackupConfigToHclTerraform(struct?
       storageClassType: "number",
     },
     encryption_config: {
-      value: googleAlloydbClusterContinuousBackupConfigEncryptionConfigToHclTerraform(struct!.encryptionConfig),
+      value: googleAlloydbClusterEncryptionConfigToHclTerraform(struct!.encryptionConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleAlloydbClusterContinuousBackupConfigEncryptionConfigList",
+      storageClassType: "GoogleAlloydbClusterEncryptionConfigList",
     },
   };
 
@@ -1934,7 +1724,7 @@ export class GoogleAlloydbClusterContinuousBackupConfigOutputReference extends c
   }
 
   // encryption_config - computed: false, optional: true, required: false
-  private _encryptionConfig = new GoogleAlloydbClusterContinuousBackupConfigEncryptionConfigOutputReference(this, "encryption_config");
+  private _encryptionConfig = new GoogleAlloydbClusterEncryptionConfigOutputReference(this, "encryption_config");
   public get encryptionConfig() {
     return this._encryptionConfig;
   }
@@ -1945,7 +1735,7 @@ export class GoogleAlloydbClusterContinuousBackupConfigOutputReference extends c
     this._encryptionConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get encryptionConfigInput() {
+  public get encryptionConfigInput(): GoogleAlloydbClusterContinuousBackupConfigEncryptionConfig | undefined {
     return this._encryptionConfig.internalValue;
   }
 }

@@ -882,131 +882,22 @@ export interface GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro {
   readonly schemaDefinition?: string;
 }
 
-export function googleEventarcPipelineDestinationsOutputPayloadFormatAvroToTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schema_definition: cdktn.stringToTerraform(struct!.schemaDefinition),
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatAvroToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToTerraform(struct);
 }
 
-
-export function googleEventarcPipelineDestinationsOutputPayloadFormatAvroToHclTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schema_definition: {
-      value: cdktn.stringToHclTerraform(struct!.schemaDefinition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleEventarcPipelineDestinationsOutputPayloadFormatAvroOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schemaDefinition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaDefinition = this._schemaDefinition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._schemaDefinition = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._schemaDefinition = value.schemaDefinition;
-    }
-  }
-
-  // schema_definition - computed: false, optional: true, required: false
-  private _schemaDefinition?: string; 
-  public get schemaDefinition() {
-    return this.getStringAttribute('schema_definition');
-  }
-  public set schemaDefinition(value: string) {
-    this._schemaDefinition = value;
-  }
-  public resetSchemaDefinition() {
-    this._schemaDefinition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaDefinitionInput() {
-    return this._schemaDefinition;
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatAvroToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToHclTerraform(struct);
 }
 export interface GoogleEventarcPipelineDestinationsOutputPayloadFormatJson {
 }
 
-export function googleEventarcPipelineDestinationsOutputPayloadFormatJsonToTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatJsonOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatJson): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatJsonToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatJsonOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatJson): any {
+  return googleEventarcPipelineInputPayloadFormatJsonToTerraform(struct);
 }
 
-
-export function googleEventarcPipelineDestinationsOutputPayloadFormatJsonToHclTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatJsonOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatJson): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleEventarcPipelineDestinationsOutputPayloadFormatJsonOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEventarcPipelineDestinationsOutputPayloadFormatJson | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatJson | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatJsonToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatJsonOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatJson): any {
+  return googleEventarcPipelineInputPayloadFormatJsonToHclTerraform(struct);
 }
 export interface GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf {
   /**
@@ -1017,82 +908,12 @@ export interface GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf {
   readonly schemaDefinition?: string;
 }
 
-export function googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobufOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schema_definition: cdktn.stringToTerraform(struct!.schemaDefinition),
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToTerraform(struct);
 }
 
-
-export function googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToHclTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobufOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schema_definition: {
-      value: cdktn.stringToHclTerraform(struct!.schemaDefinition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobufOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schemaDefinition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaDefinition = this._schemaDefinition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._schemaDefinition = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._schemaDefinition = value.schemaDefinition;
-    }
-  }
-
-  // schema_definition - computed: false, optional: true, required: false
-  private _schemaDefinition?: string; 
-  public get schemaDefinition() {
-    return this.getStringAttribute('schema_definition');
-  }
-  public set schemaDefinition(value: string) {
-    this._schemaDefinition = value;
-  }
-  public resetSchemaDefinition() {
-    this._schemaDefinition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaDefinitionInput() {
-    return this._schemaDefinition;
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToHclTerraform(struct);
 }
 export interface GoogleEventarcPipelineDestinationsOutputPayloadFormat {
   /**
@@ -1115,140 +936,12 @@ export interface GoogleEventarcPipelineDestinationsOutputPayloadFormat {
   readonly protobuf?: GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf;
 }
 
-export function googleEventarcPipelineDestinationsOutputPayloadFormatToTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    avro: googleEventarcPipelineDestinationsOutputPayloadFormatAvroToTerraform(struct!.avro),
-    json: googleEventarcPipelineDestinationsOutputPayloadFormatJsonToTerraform(struct!.json),
-    protobuf: googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToTerraform(struct!.protobuf),
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormat): any {
+  return googleEventarcPipelineInputPayloadFormatToTerraform(struct);
 }
 
-
-export function googleEventarcPipelineDestinationsOutputPayloadFormatToHclTerraform(struct?: GoogleEventarcPipelineDestinationsOutputPayloadFormatOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    avro: {
-      value: googleEventarcPipelineDestinationsOutputPayloadFormatAvroToHclTerraform(struct!.avro),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleEventarcPipelineDestinationsOutputPayloadFormatAvroList",
-    },
-    json: {
-      value: googleEventarcPipelineDestinationsOutputPayloadFormatJsonToHclTerraform(struct!.json),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleEventarcPipelineDestinationsOutputPayloadFormatJsonList",
-    },
-    protobuf: {
-      value: googleEventarcPipelineDestinationsOutputPayloadFormatProtobufToHclTerraform(struct!.protobuf),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobufList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleEventarcPipelineDestinationsOutputPayloadFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEventarcPipelineDestinationsOutputPayloadFormat | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._avro?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.avro = this._avro?.internalValue;
-    }
-    if (this._json?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.json = this._json?.internalValue;
-    }
-    if (this._protobuf?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.protobuf = this._protobuf?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEventarcPipelineDestinationsOutputPayloadFormat | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._avro.internalValue = undefined;
-      this._json.internalValue = undefined;
-      this._protobuf.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._avro.internalValue = value.avro;
-      this._json.internalValue = value.json;
-      this._protobuf.internalValue = value.protobuf;
-    }
-  }
-
-  // avro - computed: false, optional: true, required: false
-  private _avro = new GoogleEventarcPipelineDestinationsOutputPayloadFormatAvroOutputReference(this, "avro");
-  public get avro() {
-    return this._avro;
-  }
-  public putAvro(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatAvro) {
-    this._avro.internalValue = value;
-  }
-  public resetAvro() {
-    this._avro.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get avroInput() {
-    return this._avro.internalValue;
-  }
-
-  // json - computed: false, optional: true, required: false
-  private _json = new GoogleEventarcPipelineDestinationsOutputPayloadFormatJsonOutputReference(this, "json");
-  public get json() {
-    return this._json;
-  }
-  public putJson(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatJson) {
-    this._json.internalValue = value;
-  }
-  public resetJson() {
-    this._json.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get jsonInput() {
-    return this._json.internalValue;
-  }
-
-  // protobuf - computed: false, optional: true, required: false
-  private _protobuf = new GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobufOutputReference(this, "protobuf");
-  public get protobuf() {
-    return this._protobuf;
-  }
-  public putProtobuf(value: GoogleEventarcPipelineDestinationsOutputPayloadFormatProtobuf) {
-    this._protobuf.internalValue = value;
-  }
-  public resetProtobuf() {
-    this._protobuf.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get protobufInput() {
-    return this._protobuf.internalValue;
-  }
+export function googleEventarcPipelineDestinationsOutputPayloadFormatToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatOutputReference | GoogleEventarcPipelineDestinationsOutputPayloadFormat): any {
+  return googleEventarcPipelineInputPayloadFormatToHclTerraform(struct);
 }
 export interface GoogleEventarcPipelineDestinations {
   /**
@@ -1315,7 +1008,7 @@ export function googleEventarcPipelineDestinationsToTerraform(struct?: GoogleEve
     authentication_config: googleEventarcPipelineDestinationsAuthenticationConfigToTerraform(struct!.authenticationConfig),
     http_endpoint: googleEventarcPipelineDestinationsHttpEndpointToTerraform(struct!.httpEndpoint),
     network_config: googleEventarcPipelineDestinationsNetworkConfigToTerraform(struct!.networkConfig),
-    output_payload_format: googleEventarcPipelineDestinationsOutputPayloadFormatToTerraform(struct!.outputPayloadFormat),
+    output_payload_format: googleEventarcPipelineInputPayloadFormatToTerraform(struct!.outputPayloadFormat),
   }
 }
 
@@ -1363,10 +1056,10 @@ export function googleEventarcPipelineDestinationsToHclTerraform(struct?: Google
       storageClassType: "GoogleEventarcPipelineDestinationsNetworkConfigList",
     },
     output_payload_format: {
-      value: googleEventarcPipelineDestinationsOutputPayloadFormatToHclTerraform(struct!.outputPayloadFormat),
+      value: googleEventarcPipelineInputPayloadFormatToHclTerraform(struct!.outputPayloadFormat),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleEventarcPipelineDestinationsOutputPayloadFormatList",
+      storageClassType: "GoogleEventarcPipelineInputPayloadFormatList",
     },
   };
 
@@ -1551,7 +1244,7 @@ export class GoogleEventarcPipelineDestinationsOutputReference extends cdktn.Com
   }
 
   // output_payload_format - computed: false, optional: true, required: false
-  private _outputPayloadFormat = new GoogleEventarcPipelineDestinationsOutputPayloadFormatOutputReference(this, "output_payload_format");
+  private _outputPayloadFormat = new GoogleEventarcPipelineInputPayloadFormatOutputReference(this, "output_payload_format");
   public get outputPayloadFormat() {
     return this._outputPayloadFormat;
   }
@@ -1562,7 +1255,7 @@ export class GoogleEventarcPipelineDestinationsOutputReference extends cdktn.Com
     this._outputPayloadFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get outputPayloadFormatInput() {
+  public get outputPayloadFormatInput(): GoogleEventarcPipelineDestinationsOutputPayloadFormat | undefined {
     return this._outputPayloadFormat.internalValue;
   }
 }
@@ -1730,82 +1423,12 @@ export interface GoogleEventarcPipelineInputPayloadFormatProtobuf {
   readonly schemaDefinition?: string;
 }
 
-export function googleEventarcPipelineInputPayloadFormatProtobufToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatProtobufOutputReference | GoogleEventarcPipelineInputPayloadFormatProtobuf): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schema_definition: cdktn.stringToTerraform(struct!.schemaDefinition),
-  }
+export function googleEventarcPipelineInputPayloadFormatProtobufToTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineInputPayloadFormatProtobuf): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToTerraform(struct);
 }
 
-
-export function googleEventarcPipelineInputPayloadFormatProtobufToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatProtobufOutputReference | GoogleEventarcPipelineInputPayloadFormatProtobuf): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schema_definition: {
-      value: cdktn.stringToHclTerraform(struct!.schemaDefinition),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleEventarcPipelineInputPayloadFormatProtobufOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleEventarcPipelineInputPayloadFormatProtobuf | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schemaDefinition !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schemaDefinition = this._schemaDefinition;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleEventarcPipelineInputPayloadFormatProtobuf | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._schemaDefinition = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._schemaDefinition = value.schemaDefinition;
-    }
-  }
-
-  // schema_definition - computed: false, optional: true, required: false
-  private _schemaDefinition?: string; 
-  public get schemaDefinition() {
-    return this.getStringAttribute('schema_definition');
-  }
-  public set schemaDefinition(value: string) {
-    this._schemaDefinition = value;
-  }
-  public resetSchemaDefinition() {
-    this._schemaDefinition = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get schemaDefinitionInput() {
-    return this._schemaDefinition;
-  }
+export function googleEventarcPipelineInputPayloadFormatProtobufToHclTerraform(struct?: GoogleEventarcPipelineInputPayloadFormatAvroOutputReference | GoogleEventarcPipelineInputPayloadFormatProtobuf): any {
+  return googleEventarcPipelineInputPayloadFormatAvroToHclTerraform(struct);
 }
 export interface GoogleEventarcPipelineInputPayloadFormat {
   /**
@@ -1836,7 +1459,7 @@ export function googleEventarcPipelineInputPayloadFormatToTerraform(struct?: Goo
   return {
     avro: googleEventarcPipelineInputPayloadFormatAvroToTerraform(struct!.avro),
     json: googleEventarcPipelineInputPayloadFormatJsonToTerraform(struct!.json),
-    protobuf: googleEventarcPipelineInputPayloadFormatProtobufToTerraform(struct!.protobuf),
+    protobuf: googleEventarcPipelineInputPayloadFormatAvroToTerraform(struct!.protobuf),
   }
 }
 
@@ -1860,10 +1483,10 @@ export function googleEventarcPipelineInputPayloadFormatToHclTerraform(struct?: 
       storageClassType: "GoogleEventarcPipelineInputPayloadFormatJsonList",
     },
     protobuf: {
-      value: googleEventarcPipelineInputPayloadFormatProtobufToHclTerraform(struct!.protobuf),
+      value: googleEventarcPipelineInputPayloadFormatAvroToHclTerraform(struct!.protobuf),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleEventarcPipelineInputPayloadFormatProtobufList",
+      storageClassType: "GoogleEventarcPipelineInputPayloadFormatAvroList",
     },
   };
 
@@ -1948,7 +1571,7 @@ export class GoogleEventarcPipelineInputPayloadFormatOutputReference extends cdk
   }
 
   // protobuf - computed: false, optional: true, required: false
-  private _protobuf = new GoogleEventarcPipelineInputPayloadFormatProtobufOutputReference(this, "protobuf");
+  private _protobuf = new GoogleEventarcPipelineInputPayloadFormatAvroOutputReference(this, "protobuf");
   public get protobuf() {
     return this._protobuf;
   }
@@ -1959,7 +1582,7 @@ export class GoogleEventarcPipelineInputPayloadFormatOutputReference extends cdk
     this._protobuf.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get protobufInput() {
+  public get protobufInput(): GoogleEventarcPipelineInputPayloadFormatProtobuf | undefined {
     return this._protobuf.internalValue;
   }
 }

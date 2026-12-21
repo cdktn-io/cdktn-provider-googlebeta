@@ -572,108 +572,12 @@ export interface GoogleStorageTransferJobReplicationSpecGcsDataSink {
   readonly path?: string;
 }
 
-export function googleStorageTransferJobReplicationSpecGcsDataSinkToTerraform(struct?: GoogleStorageTransferJobReplicationSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function googleStorageTransferJobReplicationSpecGcsDataSinkToTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSink): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct?: GoogleStorageTransferJobReplicationSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSink): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobReplicationSpecGcsDataSinkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobReplicationSpecGcsDataSink | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobReplicationSpecGcsDataSink | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function googleStorageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSink): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobReplicationSpecGcsDataSource {
   /**
@@ -690,108 +594,12 @@ export interface GoogleStorageTransferJobReplicationSpecGcsDataSource {
   readonly path?: string;
 }
 
-export function googleStorageTransferJobReplicationSpecGcsDataSourceToTerraform(struct?: GoogleStorageTransferJobReplicationSpecGcsDataSourceOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function googleStorageTransferJobReplicationSpecGcsDataSourceToTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSource): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct?: GoogleStorageTransferJobReplicationSpecGcsDataSourceOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobReplicationSpecGcsDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobReplicationSpecGcsDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobReplicationSpecGcsDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function googleStorageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobReplicationSpecGcsDataSource): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobReplicationSpecObjectConditions {
   /**
@@ -832,227 +640,12 @@ export interface GoogleStorageTransferJobReplicationSpecObjectConditions {
   readonly minTimeElapsedSinceLastModification?: string;
 }
 
-export function googleStorageTransferJobReplicationSpecObjectConditionsToTerraform(struct?: GoogleStorageTransferJobReplicationSpecObjectConditionsOutputReference | GoogleStorageTransferJobReplicationSpecObjectConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    exclude_prefixes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.excludePrefixes),
-    include_prefixes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.includePrefixes),
-    last_modified_before: cdktn.stringToTerraform(struct!.lastModifiedBefore),
-    last_modified_since: cdktn.stringToTerraform(struct!.lastModifiedSince),
-    max_time_elapsed_since_last_modification: cdktn.stringToTerraform(struct!.maxTimeElapsedSinceLastModification),
-    min_time_elapsed_since_last_modification: cdktn.stringToTerraform(struct!.minTimeElapsedSinceLastModification),
-  }
+export function googleStorageTransferJobReplicationSpecObjectConditionsToTerraform(struct?: GoogleStorageTransferJobTransferSpecObjectConditionsOutputReference | GoogleStorageTransferJobReplicationSpecObjectConditions): any {
+  return googleStorageTransferJobTransferSpecObjectConditionsToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct?: GoogleStorageTransferJobReplicationSpecObjectConditionsOutputReference | GoogleStorageTransferJobReplicationSpecObjectConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    exclude_prefixes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.excludePrefixes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    include_prefixes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.includePrefixes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    last_modified_before: {
-      value: cdktn.stringToHclTerraform(struct!.lastModifiedBefore),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    last_modified_since: {
-      value: cdktn.stringToHclTerraform(struct!.lastModifiedSince),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    max_time_elapsed_since_last_modification: {
-      value: cdktn.stringToHclTerraform(struct!.maxTimeElapsedSinceLastModification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min_time_elapsed_since_last_modification: {
-      value: cdktn.stringToHclTerraform(struct!.minTimeElapsedSinceLastModification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobReplicationSpecObjectConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobReplicationSpecObjectConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._excludePrefixes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.excludePrefixes = this._excludePrefixes;
-    }
-    if (this._includePrefixes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.includePrefixes = this._includePrefixes;
-    }
-    if (this._lastModifiedBefore !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastModifiedBefore = this._lastModifiedBefore;
-    }
-    if (this._lastModifiedSince !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.lastModifiedSince = this._lastModifiedSince;
-    }
-    if (this._maxTimeElapsedSinceLastModification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.maxTimeElapsedSinceLastModification = this._maxTimeElapsedSinceLastModification;
-    }
-    if (this._minTimeElapsedSinceLastModification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minTimeElapsedSinceLastModification = this._minTimeElapsedSinceLastModification;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobReplicationSpecObjectConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._excludePrefixes = undefined;
-      this._includePrefixes = undefined;
-      this._lastModifiedBefore = undefined;
-      this._lastModifiedSince = undefined;
-      this._maxTimeElapsedSinceLastModification = undefined;
-      this._minTimeElapsedSinceLastModification = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._excludePrefixes = value.excludePrefixes;
-      this._includePrefixes = value.includePrefixes;
-      this._lastModifiedBefore = value.lastModifiedBefore;
-      this._lastModifiedSince = value.lastModifiedSince;
-      this._maxTimeElapsedSinceLastModification = value.maxTimeElapsedSinceLastModification;
-      this._minTimeElapsedSinceLastModification = value.minTimeElapsedSinceLastModification;
-    }
-  }
-
-  // exclude_prefixes - computed: false, optional: true, required: false
-  private _excludePrefixes?: string[]; 
-  public get excludePrefixes() {
-    return this.getListAttribute('exclude_prefixes');
-  }
-  public set excludePrefixes(value: string[]) {
-    this._excludePrefixes = value;
-  }
-  public resetExcludePrefixes() {
-    this._excludePrefixes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get excludePrefixesInput() {
-    return this._excludePrefixes;
-  }
-
-  // include_prefixes - computed: false, optional: true, required: false
-  private _includePrefixes?: string[]; 
-  public get includePrefixes() {
-    return this.getListAttribute('include_prefixes');
-  }
-  public set includePrefixes(value: string[]) {
-    this._includePrefixes = value;
-  }
-  public resetIncludePrefixes() {
-    this._includePrefixes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get includePrefixesInput() {
-    return this._includePrefixes;
-  }
-
-  // last_modified_before - computed: false, optional: true, required: false
-  private _lastModifiedBefore?: string; 
-  public get lastModifiedBefore() {
-    return this.getStringAttribute('last_modified_before');
-  }
-  public set lastModifiedBefore(value: string) {
-    this._lastModifiedBefore = value;
-  }
-  public resetLastModifiedBefore() {
-    this._lastModifiedBefore = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastModifiedBeforeInput() {
-    return this._lastModifiedBefore;
-  }
-
-  // last_modified_since - computed: false, optional: true, required: false
-  private _lastModifiedSince?: string; 
-  public get lastModifiedSince() {
-    return this.getStringAttribute('last_modified_since');
-  }
-  public set lastModifiedSince(value: string) {
-    this._lastModifiedSince = value;
-  }
-  public resetLastModifiedSince() {
-    this._lastModifiedSince = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get lastModifiedSinceInput() {
-    return this._lastModifiedSince;
-  }
-
-  // max_time_elapsed_since_last_modification - computed: false, optional: true, required: false
-  private _maxTimeElapsedSinceLastModification?: string; 
-  public get maxTimeElapsedSinceLastModification() {
-    return this.getStringAttribute('max_time_elapsed_since_last_modification');
-  }
-  public set maxTimeElapsedSinceLastModification(value: string) {
-    this._maxTimeElapsedSinceLastModification = value;
-  }
-  public resetMaxTimeElapsedSinceLastModification() {
-    this._maxTimeElapsedSinceLastModification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxTimeElapsedSinceLastModificationInput() {
-    return this._maxTimeElapsedSinceLastModification;
-  }
-
-  // min_time_elapsed_since_last_modification - computed: false, optional: true, required: false
-  private _minTimeElapsedSinceLastModification?: string; 
-  public get minTimeElapsedSinceLastModification() {
-    return this.getStringAttribute('min_time_elapsed_since_last_modification');
-  }
-  public set minTimeElapsedSinceLastModification(value: string) {
-    this._minTimeElapsedSinceLastModification = value;
-  }
-  public resetMinTimeElapsedSinceLastModification() {
-    this._minTimeElapsedSinceLastModification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minTimeElapsedSinceLastModificationInput() {
-    return this._minTimeElapsedSinceLastModification;
-  }
+export function googleStorageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecObjectConditionsOutputReference | GoogleStorageTransferJobReplicationSpecObjectConditions): any {
+  return googleStorageTransferJobTransferSpecObjectConditionsToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions {
   /**
@@ -1111,314 +704,12 @@ export interface GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataO
   readonly uid?: string;
 }
 
-export function googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct?: GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    acl: cdktn.stringToTerraform(struct!.acl),
-    gid: cdktn.stringToTerraform(struct!.gid),
-    kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-    mode: cdktn.stringToTerraform(struct!.mode),
-    storage_class: cdktn.stringToTerraform(struct!.storageClass),
-    symlink: cdktn.stringToTerraform(struct!.symlink),
-    temporary_hold: cdktn.stringToTerraform(struct!.temporaryHold),
-    time_created: cdktn.stringToTerraform(struct!.timeCreated),
-    uid: cdktn.stringToTerraform(struct!.uid),
-  }
+export function googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct?: GoogleStorageTransferJobTransferSpecTransferOptionsMetadataOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
+  return googleStorageTransferJobTransferSpecTransferOptionsMetadataOptionsToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct?: GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    acl: {
-      value: cdktn.stringToHclTerraform(struct!.acl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gid: {
-      value: cdktn.stringToHclTerraform(struct!.gid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mode: {
-      value: cdktn.stringToHclTerraform(struct!.mode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    storage_class: {
-      value: cdktn.stringToHclTerraform(struct!.storageClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    symlink: {
-      value: cdktn.stringToHclTerraform(struct!.symlink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    temporary_hold: {
-      value: cdktn.stringToHclTerraform(struct!.temporaryHold),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_created: {
-      value: cdktn.stringToHclTerraform(struct!.timeCreated),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uid: {
-      value: cdktn.stringToHclTerraform(struct!.uid),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acl = this._acl;
-    }
-    if (this._gid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gid = this._gid;
-    }
-    if (this._kmsKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKey = this._kmsKey;
-    }
-    if (this._mode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mode = this._mode;
-    }
-    if (this._storageClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.storageClass = this._storageClass;
-    }
-    if (this._symlink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.symlink = this._symlink;
-    }
-    if (this._temporaryHold !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.temporaryHold = this._temporaryHold;
-    }
-    if (this._timeCreated !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeCreated = this._timeCreated;
-    }
-    if (this._uid !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uid = this._uid;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._acl = undefined;
-      this._gid = undefined;
-      this._kmsKey = undefined;
-      this._mode = undefined;
-      this._storageClass = undefined;
-      this._symlink = undefined;
-      this._temporaryHold = undefined;
-      this._timeCreated = undefined;
-      this._uid = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._acl = value.acl;
-      this._gid = value.gid;
-      this._kmsKey = value.kmsKey;
-      this._mode = value.mode;
-      this._storageClass = value.storageClass;
-      this._symlink = value.symlink;
-      this._temporaryHold = value.temporaryHold;
-      this._timeCreated = value.timeCreated;
-      this._uid = value.uid;
-    }
-  }
-
-  // acl - computed: false, optional: true, required: false
-  private _acl?: string; 
-  public get acl() {
-    return this.getStringAttribute('acl');
-  }
-  public set acl(value: string) {
-    this._acl = value;
-  }
-  public resetAcl() {
-    this._acl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get aclInput() {
-    return this._acl;
-  }
-
-  // gid - computed: false, optional: true, required: false
-  private _gid?: string; 
-  public get gid() {
-    return this.getStringAttribute('gid');
-  }
-  public set gid(value: string) {
-    this._gid = value;
-  }
-  public resetGid() {
-    this._gid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gidInput() {
-    return this._gid;
-  }
-
-  // kms_key - computed: false, optional: true, required: false
-  private _kmsKey?: string; 
-  public get kmsKey() {
-    return this.getStringAttribute('kms_key');
-  }
-  public set kmsKey(value: string) {
-    this._kmsKey = value;
-  }
-  public resetKmsKey() {
-    this._kmsKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyInput() {
-    return this._kmsKey;
-  }
-
-  // mode - computed: false, optional: true, required: false
-  private _mode?: string; 
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
-  public set mode(value: string) {
-    this._mode = value;
-  }
-  public resetMode() {
-    this._mode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modeInput() {
-    return this._mode;
-  }
-
-  // storage_class - computed: false, optional: true, required: false
-  private _storageClass?: string; 
-  public get storageClass() {
-    return this.getStringAttribute('storage_class');
-  }
-  public set storageClass(value: string) {
-    this._storageClass = value;
-  }
-  public resetStorageClass() {
-    this._storageClass = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get storageClassInput() {
-    return this._storageClass;
-  }
-
-  // symlink - computed: false, optional: true, required: false
-  private _symlink?: string; 
-  public get symlink() {
-    return this.getStringAttribute('symlink');
-  }
-  public set symlink(value: string) {
-    this._symlink = value;
-  }
-  public resetSymlink() {
-    this._symlink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get symlinkInput() {
-    return this._symlink;
-  }
-
-  // temporary_hold - computed: false, optional: true, required: false
-  private _temporaryHold?: string; 
-  public get temporaryHold() {
-    return this.getStringAttribute('temporary_hold');
-  }
-  public set temporaryHold(value: string) {
-    this._temporaryHold = value;
-  }
-  public resetTemporaryHold() {
-    this._temporaryHold = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get temporaryHoldInput() {
-    return this._temporaryHold;
-  }
-
-  // time_created - computed: false, optional: true, required: false
-  private _timeCreated?: string; 
-  public get timeCreated() {
-    return this.getStringAttribute('time_created');
-  }
-  public set timeCreated(value: string) {
-    this._timeCreated = value;
-  }
-  public resetTimeCreated() {
-    this._timeCreated = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeCreatedInput() {
-    return this._timeCreated;
-  }
-
-  // uid - computed: false, optional: true, required: false
-  private _uid?: string; 
-  public get uid() {
-    return this.getStringAttribute('uid');
-  }
-  public set uid(value: string) {
-    this._uid = value;
-  }
-  public resetUid() {
-    this._uid = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uidInput() {
-    return this._uid;
-  }
+export function googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecTransferOptionsMetadataOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions): any {
+  return googleStorageTransferJobTransferSpecTransferOptionsMetadataOptionsToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobReplicationSpecTransferOptions {
   /**
@@ -1453,198 +744,12 @@ export interface GoogleStorageTransferJobReplicationSpecTransferOptions {
   readonly metadataOptions?: GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions;
 }
 
-export function googleStorageTransferJobReplicationSpecTransferOptionsToTerraform(struct?: GoogleStorageTransferJobReplicationSpecTransferOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    delete_objects_from_source_after_transfer: cdktn.booleanToTerraform(struct!.deleteObjectsFromSourceAfterTransfer),
-    delete_objects_unique_in_sink: cdktn.booleanToTerraform(struct!.deleteObjectsUniqueInSink),
-    overwrite_objects_already_existing_in_sink: cdktn.booleanToTerraform(struct!.overwriteObjectsAlreadyExistingInSink),
-    overwrite_when: cdktn.stringToTerraform(struct!.overwriteWhen),
-    metadata_options: googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToTerraform(struct!.metadataOptions),
-  }
+export function googleStorageTransferJobReplicationSpecTransferOptionsToTerraform(struct?: GoogleStorageTransferJobTransferSpecTransferOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptions): any {
+  return googleStorageTransferJobTransferSpecTransferOptionsToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct?: GoogleStorageTransferJobReplicationSpecTransferOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    delete_objects_from_source_after_transfer: {
-      value: cdktn.booleanToHclTerraform(struct!.deleteObjectsFromSourceAfterTransfer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    delete_objects_unique_in_sink: {
-      value: cdktn.booleanToHclTerraform(struct!.deleteObjectsUniqueInSink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    overwrite_objects_already_existing_in_sink: {
-      value: cdktn.booleanToHclTerraform(struct!.overwriteObjectsAlreadyExistingInSink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    overwrite_when: {
-      value: cdktn.stringToHclTerraform(struct!.overwriteWhen),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    metadata_options: {
-      value: googleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsToHclTerraform(struct!.metadataOptions),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobReplicationSpecTransferOptionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobReplicationSpecTransferOptions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._deleteObjectsFromSourceAfterTransfer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteObjectsFromSourceAfterTransfer = this._deleteObjectsFromSourceAfterTransfer;
-    }
-    if (this._deleteObjectsUniqueInSink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.deleteObjectsUniqueInSink = this._deleteObjectsUniqueInSink;
-    }
-    if (this._overwriteObjectsAlreadyExistingInSink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwriteObjectsAlreadyExistingInSink = this._overwriteObjectsAlreadyExistingInSink;
-    }
-    if (this._overwriteWhen !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwriteWhen = this._overwriteWhen;
-    }
-    if (this._metadataOptions?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.metadataOptions = this._metadataOptions?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobReplicationSpecTransferOptions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._deleteObjectsFromSourceAfterTransfer = undefined;
-      this._deleteObjectsUniqueInSink = undefined;
-      this._overwriteObjectsAlreadyExistingInSink = undefined;
-      this._overwriteWhen = undefined;
-      this._metadataOptions.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._deleteObjectsFromSourceAfterTransfer = value.deleteObjectsFromSourceAfterTransfer;
-      this._deleteObjectsUniqueInSink = value.deleteObjectsUniqueInSink;
-      this._overwriteObjectsAlreadyExistingInSink = value.overwriteObjectsAlreadyExistingInSink;
-      this._overwriteWhen = value.overwriteWhen;
-      this._metadataOptions.internalValue = value.metadataOptions;
-    }
-  }
-
-  // delete_objects_from_source_after_transfer - computed: false, optional: true, required: false
-  private _deleteObjectsFromSourceAfterTransfer?: boolean | cdktn.IResolvable; 
-  public get deleteObjectsFromSourceAfterTransfer() {
-    return this.getBooleanAttribute('delete_objects_from_source_after_transfer');
-  }
-  public set deleteObjectsFromSourceAfterTransfer(value: boolean | cdktn.IResolvable) {
-    this._deleteObjectsFromSourceAfterTransfer = value;
-  }
-  public resetDeleteObjectsFromSourceAfterTransfer() {
-    this._deleteObjectsFromSourceAfterTransfer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteObjectsFromSourceAfterTransferInput() {
-    return this._deleteObjectsFromSourceAfterTransfer;
-  }
-
-  // delete_objects_unique_in_sink - computed: false, optional: true, required: false
-  private _deleteObjectsUniqueInSink?: boolean | cdktn.IResolvable; 
-  public get deleteObjectsUniqueInSink() {
-    return this.getBooleanAttribute('delete_objects_unique_in_sink');
-  }
-  public set deleteObjectsUniqueInSink(value: boolean | cdktn.IResolvable) {
-    this._deleteObjectsUniqueInSink = value;
-  }
-  public resetDeleteObjectsUniqueInSink() {
-    this._deleteObjectsUniqueInSink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get deleteObjectsUniqueInSinkInput() {
-    return this._deleteObjectsUniqueInSink;
-  }
-
-  // overwrite_objects_already_existing_in_sink - computed: false, optional: true, required: false
-  private _overwriteObjectsAlreadyExistingInSink?: boolean | cdktn.IResolvable; 
-  public get overwriteObjectsAlreadyExistingInSink() {
-    return this.getBooleanAttribute('overwrite_objects_already_existing_in_sink');
-  }
-  public set overwriteObjectsAlreadyExistingInSink(value: boolean | cdktn.IResolvable) {
-    this._overwriteObjectsAlreadyExistingInSink = value;
-  }
-  public resetOverwriteObjectsAlreadyExistingInSink() {
-    this._overwriteObjectsAlreadyExistingInSink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteObjectsAlreadyExistingInSinkInput() {
-    return this._overwriteObjectsAlreadyExistingInSink;
-  }
-
-  // overwrite_when - computed: false, optional: true, required: false
-  private _overwriteWhen?: string; 
-  public get overwriteWhen() {
-    return this.getStringAttribute('overwrite_when');
-  }
-  public set overwriteWhen(value: string) {
-    this._overwriteWhen = value;
-  }
-  public resetOverwriteWhen() {
-    this._overwriteWhen = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteWhenInput() {
-    return this._overwriteWhen;
-  }
-
-  // metadata_options - computed: false, optional: true, required: false
-  private _metadataOptions = new GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptionsOutputReference(this, "metadata_options");
-  public get metadataOptions() {
-    return this._metadataOptions;
-  }
-  public putMetadataOptions(value: GoogleStorageTransferJobReplicationSpecTransferOptionsMetadataOptions) {
-    this._metadataOptions.internalValue = value;
-  }
-  public resetMetadataOptions() {
-    this._metadataOptions.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get metadataOptionsInput() {
-    return this._metadataOptions.internalValue;
-  }
+export function googleStorageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecTransferOptionsOutputReference | GoogleStorageTransferJobReplicationSpecTransferOptions): any {
+  return googleStorageTransferJobTransferSpecTransferOptionsToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobReplicationSpec {
   /**
@@ -1679,10 +784,10 @@ export function googleStorageTransferJobReplicationSpecToTerraform(struct?: Goog
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    gcs_data_sink: googleStorageTransferJobReplicationSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
-    gcs_data_source: googleStorageTransferJobReplicationSpecGcsDataSourceToTerraform(struct!.gcsDataSource),
-    object_conditions: googleStorageTransferJobReplicationSpecObjectConditionsToTerraform(struct!.objectConditions),
-    transfer_options: googleStorageTransferJobReplicationSpecTransferOptionsToTerraform(struct!.transferOptions),
+    gcs_data_sink: googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
+    gcs_data_source: googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSource),
+    object_conditions: googleStorageTransferJobTransferSpecObjectConditionsToTerraform(struct!.objectConditions),
+    transfer_options: googleStorageTransferJobTransferSpecTransferOptionsToTerraform(struct!.transferOptions),
   }
 }
 
@@ -1694,28 +799,28 @@ export function googleStorageTransferJobReplicationSpecToHclTerraform(struct?: G
   }
   const attrs = {
     gcs_data_sink: {
-      value: googleStorageTransferJobReplicationSpecGcsDataSinkToHclTerraform(struct!.gcsDataSink),
+      value: googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSink),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobReplicationSpecGcsDataSinkList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecGcsDataSinkList",
     },
     gcs_data_source: {
-      value: googleStorageTransferJobReplicationSpecGcsDataSourceToHclTerraform(struct!.gcsDataSource),
+      value: googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobReplicationSpecGcsDataSourceList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecGcsDataSinkList",
     },
     object_conditions: {
-      value: googleStorageTransferJobReplicationSpecObjectConditionsToHclTerraform(struct!.objectConditions),
+      value: googleStorageTransferJobTransferSpecObjectConditionsToHclTerraform(struct!.objectConditions),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobReplicationSpecObjectConditionsList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecObjectConditionsList",
     },
     transfer_options: {
-      value: googleStorageTransferJobReplicationSpecTransferOptionsToHclTerraform(struct!.transferOptions),
+      value: googleStorageTransferJobTransferSpecTransferOptionsToHclTerraform(struct!.transferOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobReplicationSpecTransferOptionsList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecTransferOptionsList",
     },
   };
 
@@ -1774,7 +879,7 @@ export class GoogleStorageTransferJobReplicationSpecOutputReference extends cdkt
   }
 
   // gcs_data_sink - computed: false, optional: true, required: false
-  private _gcsDataSink = new GoogleStorageTransferJobReplicationSpecGcsDataSinkOutputReference(this, "gcs_data_sink");
+  private _gcsDataSink = new GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_sink");
   public get gcsDataSink() {
     return this._gcsDataSink;
   }
@@ -1785,12 +890,12 @@ export class GoogleStorageTransferJobReplicationSpecOutputReference extends cdkt
     this._gcsDataSink.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSinkInput() {
+  public get gcsDataSinkInput(): GoogleStorageTransferJobReplicationSpecGcsDataSink | undefined {
     return this._gcsDataSink.internalValue;
   }
 
   // gcs_data_source - computed: false, optional: true, required: false
-  private _gcsDataSource = new GoogleStorageTransferJobReplicationSpecGcsDataSourceOutputReference(this, "gcs_data_source");
+  private _gcsDataSource = new GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_source");
   public get gcsDataSource() {
     return this._gcsDataSource;
   }
@@ -1801,12 +906,12 @@ export class GoogleStorageTransferJobReplicationSpecOutputReference extends cdkt
     this._gcsDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSourceInput() {
+  public get gcsDataSourceInput(): GoogleStorageTransferJobReplicationSpecGcsDataSource | undefined {
     return this._gcsDataSource.internalValue;
   }
 
   // object_conditions - computed: false, optional: true, required: false
-  private _objectConditions = new GoogleStorageTransferJobReplicationSpecObjectConditionsOutputReference(this, "object_conditions");
+  private _objectConditions = new GoogleStorageTransferJobTransferSpecObjectConditionsOutputReference(this, "object_conditions");
   public get objectConditions() {
     return this._objectConditions;
   }
@@ -1817,12 +922,12 @@ export class GoogleStorageTransferJobReplicationSpecOutputReference extends cdkt
     this._objectConditions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get objectConditionsInput() {
+  public get objectConditionsInput(): GoogleStorageTransferJobReplicationSpecObjectConditions | undefined {
     return this._objectConditions.internalValue;
   }
 
   // transfer_options - computed: false, optional: true, required: false
-  private _transferOptions = new GoogleStorageTransferJobReplicationSpecTransferOptionsOutputReference(this, "transfer_options");
+  private _transferOptions = new GoogleStorageTransferJobTransferSpecTransferOptionsOutputReference(this, "transfer_options");
   public get transferOptions() {
     return this._transferOptions;
   }
@@ -1833,7 +938,7 @@ export class GoogleStorageTransferJobReplicationSpecOutputReference extends cdkt
     this._transferOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get transferOptionsInput() {
+  public get transferOptionsInput(): GoogleStorageTransferJobReplicationSpecTransferOptions | undefined {
     return this._transferOptions.internalValue;
   }
 }
@@ -2005,131 +1110,12 @@ export interface GoogleStorageTransferJobScheduleScheduleStartDate {
   readonly year: number;
 }
 
-export function googleStorageTransferJobScheduleScheduleStartDateToTerraform(struct?: GoogleStorageTransferJobScheduleScheduleStartDateOutputReference | GoogleStorageTransferJobScheduleScheduleStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function googleStorageTransferJobScheduleScheduleStartDateToTerraform(struct?: GoogleStorageTransferJobScheduleScheduleEndDateOutputReference | GoogleStorageTransferJobScheduleScheduleStartDate): any {
+  return googleStorageTransferJobScheduleScheduleEndDateToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobScheduleScheduleStartDateToHclTerraform(struct?: GoogleStorageTransferJobScheduleScheduleStartDateOutputReference | GoogleStorageTransferJobScheduleScheduleStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobScheduleScheduleStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobScheduleScheduleStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobScheduleScheduleStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: false, required: true
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: false, required: true
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: false, required: true
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function googleStorageTransferJobScheduleScheduleStartDateToHclTerraform(struct?: GoogleStorageTransferJobScheduleScheduleEndDateOutputReference | GoogleStorageTransferJobScheduleScheduleStartDate): any {
+  return googleStorageTransferJobScheduleScheduleEndDateToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobScheduleStartTimeOfDay {
   /**
@@ -2345,7 +1331,7 @@ export function googleStorageTransferJobScheduleToTerraform(struct?: GoogleStora
   return {
     repeat_interval: cdktn.stringToTerraform(struct!.repeatInterval),
     schedule_end_date: googleStorageTransferJobScheduleScheduleEndDateToTerraform(struct!.scheduleEndDate),
-    schedule_start_date: googleStorageTransferJobScheduleScheduleStartDateToTerraform(struct!.scheduleStartDate),
+    schedule_start_date: googleStorageTransferJobScheduleScheduleEndDateToTerraform(struct!.scheduleStartDate),
     start_time_of_day: googleStorageTransferJobScheduleStartTimeOfDayToTerraform(struct!.startTimeOfDay),
   }
 }
@@ -2370,10 +1356,10 @@ export function googleStorageTransferJobScheduleToHclTerraform(struct?: GoogleSt
       storageClassType: "GoogleStorageTransferJobScheduleScheduleEndDateList",
     },
     schedule_start_date: {
-      value: googleStorageTransferJobScheduleScheduleStartDateToHclTerraform(struct!.scheduleStartDate),
+      value: googleStorageTransferJobScheduleScheduleEndDateToHclTerraform(struct!.scheduleStartDate),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobScheduleScheduleStartDateList",
+      storageClassType: "GoogleStorageTransferJobScheduleScheduleEndDateList",
     },
     start_time_of_day: {
       value: googleStorageTransferJobScheduleStartTimeOfDayToHclTerraform(struct!.startTimeOfDay),
@@ -2470,7 +1456,7 @@ export class GoogleStorageTransferJobScheduleOutputReference extends cdktn.Compl
   }
 
   // schedule_start_date - computed: false, optional: false, required: true
-  private _scheduleStartDate = new GoogleStorageTransferJobScheduleScheduleStartDateOutputReference(this, "schedule_start_date");
+  private _scheduleStartDate = new GoogleStorageTransferJobScheduleScheduleEndDateOutputReference(this, "schedule_start_date");
   public get scheduleStartDate() {
     return this._scheduleStartDate;
   }
@@ -2478,7 +1464,7 @@ export class GoogleStorageTransferJobScheduleOutputReference extends cdktn.Compl
     this._scheduleStartDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get scheduleStartDateInput() {
+  public get scheduleStartDateInput(): GoogleStorageTransferJobScheduleScheduleStartDate | undefined {
     return this._scheduleStartDate.internalValue;
   }
 
@@ -3938,108 +2924,12 @@ export interface GoogleStorageTransferJobTransferSpecGcsDataSource {
   readonly path?: string;
 }
 
-export function googleStorageTransferJobTransferSpecGcsDataSourceToTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSourceOutputReference | GoogleStorageTransferJobTransferSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_name: cdktn.stringToTerraform(struct!.bucketName),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function googleStorageTransferJobTransferSpecGcsDataSourceToTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobTransferSpecGcsDataSource): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSourceOutputReference | GoogleStorageTransferJobTransferSpecGcsDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_name: {
-      value: cdktn.stringToHclTerraform(struct!.bucketName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobTransferSpecGcsDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobTransferSpecGcsDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketName = this._bucketName;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobTransferSpecGcsDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketName = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketName = value.bucketName;
-      this._path = value.path;
-    }
-  }
-
-  // bucket_name - computed: false, optional: false, required: true
-  private _bucketName?: string; 
-  public get bucketName() {
-    return this.getStringAttribute('bucket_name');
-  }
-  public set bucketName(value: string) {
-    this._bucketName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketNameInput() {
-    return this._bucketName;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function googleStorageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference | GoogleStorageTransferJobTransferSpecGcsDataSource): any {
+  return googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobTransferSpecHdfsDataSource {
   /**
@@ -4560,79 +3450,12 @@ export interface GoogleStorageTransferJobTransferSpecPosixDataSource {
   readonly rootDirectory: string;
 }
 
-export function googleStorageTransferJobTransferSpecPosixDataSourceToTerraform(struct?: GoogleStorageTransferJobTransferSpecPosixDataSourceOutputReference | GoogleStorageTransferJobTransferSpecPosixDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    root_directory: cdktn.stringToTerraform(struct!.rootDirectory),
-  }
+export function googleStorageTransferJobTransferSpecPosixDataSourceToTerraform(struct?: GoogleStorageTransferJobTransferSpecPosixDataSinkOutputReference | GoogleStorageTransferJobTransferSpecPosixDataSource): any {
+  return googleStorageTransferJobTransferSpecPosixDataSinkToTerraform(struct);
 }
 
-
-export function googleStorageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecPosixDataSourceOutputReference | GoogleStorageTransferJobTransferSpecPosixDataSource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    root_directory: {
-      value: cdktn.stringToHclTerraform(struct!.rootDirectory),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageTransferJobTransferSpecPosixDataSourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageTransferJobTransferSpecPosixDataSource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._rootDirectory !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rootDirectory = this._rootDirectory;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageTransferJobTransferSpecPosixDataSource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._rootDirectory = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._rootDirectory = value.rootDirectory;
-    }
-  }
-
-  // root_directory - computed: false, optional: false, required: true
-  private _rootDirectory?: string; 
-  public get rootDirectory() {
-    return this.getStringAttribute('root_directory');
-  }
-  public set rootDirectory(value: string) {
-    this._rootDirectory = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rootDirectoryInput() {
-    return this._rootDirectory;
-  }
+export function googleStorageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct?: GoogleStorageTransferJobTransferSpecPosixDataSinkOutputReference | GoogleStorageTransferJobTransferSpecPosixDataSource): any {
+  return googleStorageTransferJobTransferSpecPosixDataSinkToHclTerraform(struct);
 }
 export interface GoogleStorageTransferJobTransferSpecTransferManifest {
   /**
@@ -5408,12 +4231,12 @@ export function googleStorageTransferJobTransferSpecToTerraform(struct?: GoogleS
     aws_s3_data_source: googleStorageTransferJobTransferSpecAwsS3DataSourceToTerraform(struct!.awsS3DataSource),
     azure_blob_storage_data_source: googleStorageTransferJobTransferSpecAzureBlobStorageDataSourceToTerraform(struct!.azureBlobStorageDataSource),
     gcs_data_sink: googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSink),
-    gcs_data_source: googleStorageTransferJobTransferSpecGcsDataSourceToTerraform(struct!.gcsDataSource),
+    gcs_data_source: googleStorageTransferJobTransferSpecGcsDataSinkToTerraform(struct!.gcsDataSource),
     hdfs_data_source: googleStorageTransferJobTransferSpecHdfsDataSourceToTerraform(struct!.hdfsDataSource),
     http_data_source: googleStorageTransferJobTransferSpecHttpDataSourceToTerraform(struct!.httpDataSource),
     object_conditions: googleStorageTransferJobTransferSpecObjectConditionsToTerraform(struct!.objectConditions),
     posix_data_sink: googleStorageTransferJobTransferSpecPosixDataSinkToTerraform(struct!.posixDataSink),
-    posix_data_source: googleStorageTransferJobTransferSpecPosixDataSourceToTerraform(struct!.posixDataSource),
+    posix_data_source: googleStorageTransferJobTransferSpecPosixDataSinkToTerraform(struct!.posixDataSource),
     transfer_manifest: googleStorageTransferJobTransferSpecTransferManifestToTerraform(struct!.transferManifest),
     transfer_options: googleStorageTransferJobTransferSpecTransferOptionsToTerraform(struct!.transferOptions),
   }
@@ -5463,10 +4286,10 @@ export function googleStorageTransferJobTransferSpecToHclTerraform(struct?: Goog
       storageClassType: "GoogleStorageTransferJobTransferSpecGcsDataSinkList",
     },
     gcs_data_source: {
-      value: googleStorageTransferJobTransferSpecGcsDataSourceToHclTerraform(struct!.gcsDataSource),
+      value: googleStorageTransferJobTransferSpecGcsDataSinkToHclTerraform(struct!.gcsDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobTransferSpecGcsDataSourceList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecGcsDataSinkList",
     },
     hdfs_data_source: {
       value: googleStorageTransferJobTransferSpecHdfsDataSourceToHclTerraform(struct!.hdfsDataSource),
@@ -5493,10 +4316,10 @@ export function googleStorageTransferJobTransferSpecToHclTerraform(struct?: Goog
       storageClassType: "GoogleStorageTransferJobTransferSpecPosixDataSinkList",
     },
     posix_data_source: {
-      value: googleStorageTransferJobTransferSpecPosixDataSourceToHclTerraform(struct!.posixDataSource),
+      value: googleStorageTransferJobTransferSpecPosixDataSinkToHclTerraform(struct!.posixDataSource),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageTransferJobTransferSpecPosixDataSourceList",
+      storageClassType: "GoogleStorageTransferJobTransferSpecPosixDataSinkList",
     },
     transfer_manifest: {
       value: googleStorageTransferJobTransferSpecTransferManifestToHclTerraform(struct!.transferManifest),
@@ -5723,7 +4546,7 @@ export class GoogleStorageTransferJobTransferSpecOutputReference extends cdktn.C
   }
 
   // gcs_data_source - computed: false, optional: true, required: false
-  private _gcsDataSource = new GoogleStorageTransferJobTransferSpecGcsDataSourceOutputReference(this, "gcs_data_source");
+  private _gcsDataSource = new GoogleStorageTransferJobTransferSpecGcsDataSinkOutputReference(this, "gcs_data_source");
   public get gcsDataSource() {
     return this._gcsDataSource;
   }
@@ -5734,7 +4557,7 @@ export class GoogleStorageTransferJobTransferSpecOutputReference extends cdktn.C
     this._gcsDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gcsDataSourceInput() {
+  public get gcsDataSourceInput(): GoogleStorageTransferJobTransferSpecGcsDataSource | undefined {
     return this._gcsDataSource.internalValue;
   }
 
@@ -5803,7 +4626,7 @@ export class GoogleStorageTransferJobTransferSpecOutputReference extends cdktn.C
   }
 
   // posix_data_source - computed: false, optional: true, required: false
-  private _posixDataSource = new GoogleStorageTransferJobTransferSpecPosixDataSourceOutputReference(this, "posix_data_source");
+  private _posixDataSource = new GoogleStorageTransferJobTransferSpecPosixDataSinkOutputReference(this, "posix_data_source");
   public get posixDataSource() {
     return this._posixDataSource;
   }
@@ -5814,7 +4637,7 @@ export class GoogleStorageTransferJobTransferSpecOutputReference extends cdktn.C
     this._posixDataSource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get posixDataSourceInput() {
+  public get posixDataSourceInput(): GoogleStorageTransferJobTransferSpecPosixDataSource | undefined {
     return this._posixDataSource.internalValue;
   }
 

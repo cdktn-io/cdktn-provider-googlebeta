@@ -2636,131 +2636,12 @@ export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig {
   readonly requestLocation: string;
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key_secret_version: cdktn.stringToTerraform(struct!.apiKeySecretVersion),
-    key_name: cdktn.stringToTerraform(struct!.keyName),
-    request_location: cdktn.stringToTerraform(struct!.requestLocation),
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationApiKeyConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationApiKeyConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.apiKeySecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key_name: {
-      value: cdktn.stringToHclTerraform(struct!.keyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_location: {
-      value: cdktn.stringToHclTerraform(struct!.requestLocation),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKeySecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKeySecretVersion = this._apiKeySecretVersion;
-    }
-    if (this._keyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.keyName = this._keyName;
-    }
-    if (this._requestLocation !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestLocation = this._requestLocation;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._apiKeySecretVersion = undefined;
-      this._keyName = undefined;
-      this._requestLocation = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._apiKeySecretVersion = value.apiKeySecretVersion;
-      this._keyName = value.keyName;
-      this._requestLocation = value.requestLocation;
-    }
-  }
-
-  // api_key_secret_version - computed: false, optional: false, required: true
-  private _apiKeySecretVersion?: string; 
-  public get apiKeySecretVersion() {
-    return this.getStringAttribute('api_key_secret_version');
-  }
-  public set apiKeySecretVersion(value: string) {
-    this._apiKeySecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeySecretVersionInput() {
-    return this._apiKeySecretVersion;
-  }
-
-  // key_name - computed: false, optional: false, required: true
-  private _keyName?: string; 
-  public get keyName() {
-    return this.getStringAttribute('key_name');
-  }
-  public set keyName(value: string) {
-    this._keyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyNameInput() {
-    return this._keyName;
-  }
-
-  // request_location - computed: false, optional: false, required: true
-  private _requestLocation?: string; 
-  public get requestLocation() {
-    return this.getStringAttribute('request_location');
-  }
-  public set requestLocation(value: string) {
-    this._requestLocation = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestLocationInput() {
-    return this._requestLocation;
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationApiKeyConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationApiKeyConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig {
   /**
@@ -2769,82 +2650,12 @@ export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfi
   readonly token?: string;
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token: cdktn.stringToTerraform(struct!.token),
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationBearerTokenConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationBearerTokenConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token: {
-      value: cdktn.stringToHclTerraform(struct!.token),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._token !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.token = this._token;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._token = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._token = value.token;
-    }
-  }
-
-  // token - computed: false, optional: true, required: false
-  private _token?: string; 
-  public get token() {
-    return this.getStringAttribute('token');
-  }
-  public set token(value: string) {
-    this._token = value;
-  }
-  public resetToken() {
-    this._token = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenInput() {
-    return this._token;
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationBearerTokenConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationBearerTokenConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig {
   /**
@@ -2887,186 +2698,12 @@ export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig {
   readonly tokenEndpoint: string;
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret_version: cdktn.stringToTerraform(struct!.clientSecretVersion),
-    oauth_grant_type: cdktn.stringToTerraform(struct!.oauthGrantType),
-    scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopes),
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationOauthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationOauthConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oauth_grant_type: {
-      value: cdktn.stringToHclTerraform(struct!.oauthGrantType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scopes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecretVersion = this._clientSecretVersion;
-    }
-    if (this._oauthGrantType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthGrantType = this._oauthGrantType;
-    }
-    if (this._scopes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopes = this._scopes;
-    }
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecretVersion = undefined;
-      this._oauthGrantType = undefined;
-      this._scopes = undefined;
-      this._tokenEndpoint = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecretVersion = value.clientSecretVersion;
-      this._oauthGrantType = value.oauthGrantType;
-      this._scopes = value.scopes;
-      this._tokenEndpoint = value.tokenEndpoint;
-    }
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret_version - computed: false, optional: false, required: true
-  private _clientSecretVersion?: string; 
-  public get clientSecretVersion() {
-    return this.getStringAttribute('client_secret_version');
-  }
-  public set clientSecretVersion(value: string) {
-    this._clientSecretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretVersionInput() {
-    return this._clientSecretVersion;
-  }
-
-  // oauth_grant_type - computed: false, optional: false, required: true
-  private _oauthGrantType?: string; 
-  public get oauthGrantType() {
-    return this.getStringAttribute('oauth_grant_type');
-  }
-  public set oauthGrantType(value: string) {
-    this._oauthGrantType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthGrantTypeInput() {
-    return this._oauthGrantType;
-  }
-
-  // scopes - computed: false, optional: true, required: false
-  private _scopes?: string[]; 
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-  public set scopes(value: string[]) {
-    this._scopes = value;
-  }
-  public resetScopes() {
-    this._scopes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopesInput() {
-    return this._scopes;
-  }
-
-  // token_endpoint - computed: false, optional: false, required: true
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationOauthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationOauthConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig {
   /**
@@ -3091,157 +2728,22 @@ export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAu
   readonly serviceAccount: string;
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopes),
-    service_account: cdktn.stringToTerraform(struct!.serviceAccount),
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationServiceAccountAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationServiceAccountAuthConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scopes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.scopes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    service_account: {
-      value: cdktn.stringToHclTerraform(struct!.serviceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scopes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scopes = this._scopes;
-    }
-    if (this._serviceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAccount = this._serviceAccount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._scopes = undefined;
-      this._serviceAccount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._scopes = value.scopes;
-      this._serviceAccount = value.serviceAccount;
-    }
-  }
-
-  // scopes - computed: false, optional: true, required: false
-  private _scopes?: string[]; 
-  public get scopes() {
-    return this.getListAttribute('scopes');
-  }
-  public set scopes(value: string[]) {
-    this._scopes = value;
-  }
-  public resetScopes() {
-    this._scopes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopesInput() {
-    return this._scopes;
-  }
-
-  // service_account - computed: false, optional: false, required: true
-  private _serviceAccount?: string; 
-  public get serviceAccount() {
-    return this.getStringAttribute('service_account');
-  }
-  public set serviceAccount(value: string) {
-    this._serviceAccount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAccountInput() {
-    return this._serviceAccount;
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationServiceAccountAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig {
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetApiAuthentication {
   /**
@@ -3276,198 +2778,12 @@ export interface GoogleCesToolsetOpenApiToolsetApiAuthentication {
   readonly serviceAgentIdTokenAuthConfig?: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig;
 }
 
-export function googleCesToolsetOpenApiToolsetApiAuthenticationToTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_key_config: googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToTerraform(struct!.apiKeyConfig),
-    bearer_token_config: googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToTerraform(struct!.bearerTokenConfig),
-    oauth_config: googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToTerraform(struct!.oauthConfig),
-    service_account_auth_config: googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToTerraform(struct!.serviceAccountAuthConfig),
-    service_agent_id_token_auth_config: googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToTerraform(struct!.serviceAgentIdTokenAuthConfig),
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationToTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthentication): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetApiAuthenticationToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetApiAuthenticationOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_key_config: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigToHclTerraform(struct!.apiKeyConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigList",
-    },
-    bearer_token_config: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigToHclTerraform(struct!.bearerTokenConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigList",
-    },
-    oauth_config: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigToHclTerraform(struct!.oauthConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigList",
-    },
-    service_account_auth_config: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigToHclTerraform(struct!.serviceAccountAuthConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigList",
-    },
-    service_agent_id_token_auth_config: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigToHclTerraform(struct!.serviceAgentIdTokenAuthConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetApiAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetApiAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiKeyConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiKeyConfig = this._apiKeyConfig?.internalValue;
-    }
-    if (this._bearerTokenConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bearerTokenConfig = this._bearerTokenConfig?.internalValue;
-    }
-    if (this._oauthConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthConfig = this._oauthConfig?.internalValue;
-    }
-    if (this._serviceAccountAuthConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAccountAuthConfig = this._serviceAccountAuthConfig?.internalValue;
-    }
-    if (this._serviceAgentIdTokenAuthConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAgentIdTokenAuthConfig = this._serviceAgentIdTokenAuthConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetApiAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._apiKeyConfig.internalValue = undefined;
-      this._bearerTokenConfig.internalValue = undefined;
-      this._oauthConfig.internalValue = undefined;
-      this._serviceAccountAuthConfig.internalValue = undefined;
-      this._serviceAgentIdTokenAuthConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._apiKeyConfig.internalValue = value.apiKeyConfig;
-      this._bearerTokenConfig.internalValue = value.bearerTokenConfig;
-      this._oauthConfig.internalValue = value.oauthConfig;
-      this._serviceAccountAuthConfig.internalValue = value.serviceAccountAuthConfig;
-      this._serviceAgentIdTokenAuthConfig.internalValue = value.serviceAgentIdTokenAuthConfig;
-    }
-  }
-
-  // api_key_config - computed: false, optional: true, required: false
-  private _apiKeyConfig = new GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfigOutputReference(this, "api_key_config");
-  public get apiKeyConfig() {
-    return this._apiKeyConfig;
-  }
-  public putApiKeyConfig(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationApiKeyConfig) {
-    this._apiKeyConfig.internalValue = value;
-  }
-  public resetApiKeyConfig() {
-    this._apiKeyConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiKeyConfigInput() {
-    return this._apiKeyConfig.internalValue;
-  }
-
-  // bearer_token_config - computed: false, optional: true, required: false
-  private _bearerTokenConfig = new GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference(this, "bearer_token_config");
-  public get bearerTokenConfig() {
-    return this._bearerTokenConfig;
-  }
-  public putBearerTokenConfig(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationBearerTokenConfig) {
-    this._bearerTokenConfig.internalValue = value;
-  }
-  public resetBearerTokenConfig() {
-    this._bearerTokenConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bearerTokenConfigInput() {
-    return this._bearerTokenConfig.internalValue;
-  }
-
-  // oauth_config - computed: false, optional: true, required: false
-  private _oauthConfig = new GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfigOutputReference(this, "oauth_config");
-  public get oauthConfig() {
-    return this._oauthConfig;
-  }
-  public putOauthConfig(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationOauthConfig) {
-    this._oauthConfig.internalValue = value;
-  }
-  public resetOauthConfig() {
-    this._oauthConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthConfigInput() {
-    return this._oauthConfig.internalValue;
-  }
-
-  // service_account_auth_config - computed: false, optional: true, required: false
-  private _serviceAccountAuthConfig = new GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfigOutputReference(this, "service_account_auth_config");
-  public get serviceAccountAuthConfig() {
-    return this._serviceAccountAuthConfig;
-  }
-  public putServiceAccountAuthConfig(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAccountAuthConfig) {
-    this._serviceAccountAuthConfig.internalValue = value;
-  }
-  public resetServiceAccountAuthConfig() {
-    this._serviceAccountAuthConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAccountAuthConfigInput() {
-    return this._serviceAccountAuthConfig.internalValue;
-  }
-
-  // service_agent_id_token_auth_config - computed: false, optional: true, required: false
-  private _serviceAgentIdTokenAuthConfig = new GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfigOutputReference(this, "service_agent_id_token_auth_config");
-  public get serviceAgentIdTokenAuthConfig() {
-    return this._serviceAgentIdTokenAuthConfig;
-  }
-  public putServiceAgentIdTokenAuthConfig(value: GoogleCesToolsetOpenApiToolsetApiAuthenticationServiceAgentIdTokenAuthConfig) {
-    this._serviceAgentIdTokenAuthConfig.internalValue = value;
-  }
-  public resetServiceAgentIdTokenAuthConfig() {
-    this._serviceAgentIdTokenAuthConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAgentIdTokenAuthConfigInput() {
-    return this._serviceAgentIdTokenAuthConfig.internalValue;
-  }
+export function googleCesToolsetOpenApiToolsetApiAuthenticationToHclTerraform(struct?: GoogleCesToolsetMcpToolsetApiAuthenticationOutputReference | GoogleCesToolsetOpenApiToolsetApiAuthentication): any {
+  return googleCesToolsetMcpToolsetApiAuthenticationToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig {
   /**
@@ -3483,79 +2799,12 @@ export interface GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig {
   readonly service: string;
 }
 
-export function googleCesToolsetOpenApiToolsetServiceDirectoryConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetServiceDirectoryConfigOutputReference | GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+export function googleCesToolsetOpenApiToolsetServiceDirectoryConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetServiceDirectoryConfigOutputReference | GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig): any {
+  return googleCesToolsetMcpToolsetServiceDirectoryConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetServiceDirectoryConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetServiceDirectoryConfigOutputReference | GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetServiceDirectoryConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._service = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._service = value.service;
-    }
-  }
-
-  // service - computed: false, optional: false, required: true
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+export function googleCesToolsetOpenApiToolsetServiceDirectoryConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetServiceDirectoryConfigOutputReference | GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig): any {
+  return googleCesToolsetMcpToolsetServiceDirectoryConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts {
   /**
@@ -3583,136 +2832,11 @@ export interface GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts {
 }
 
 export function googleCesToolsetOpenApiToolsetTlsConfigCaCertsToTerraform(struct?: GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cert: cdktn.stringToTerraform(struct!.cert),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-  }
+  return googleCesToolsetMcpToolsetTlsConfigCaCertsToTerraform(struct);
 }
-
 
 export function googleCesToolsetOpenApiToolsetTlsConfigCaCertsToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cert: {
-      value: cdktn.stringToHclTerraform(struct!.cert),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cert !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cert = this._cert;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._cert = undefined;
-      this._displayName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._cert = value.cert;
-      this._displayName = value.displayName;
-    }
-  }
-
-  // cert - computed: false, optional: false, required: true
-  private _cert?: string; 
-  public get cert() {
-    return this.getStringAttribute('cert');
-  }
-  public set cert(value: string) {
-    this._cert = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get certInput() {
-    return this._cert;
-  }
-
-  // display_name - computed: false, optional: false, required: true
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-}
-
-export class GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsOutputReference {
-    return new GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesToolsetMcpToolsetTlsConfigCaCertsToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolsetTlsConfig {
   /**
@@ -3723,79 +2847,12 @@ export interface GoogleCesToolsetOpenApiToolsetTlsConfig {
   readonly caCerts: GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts[] | cdktn.IResolvable;
 }
 
-export function googleCesToolsetOpenApiToolsetTlsConfigToTerraform(struct?: GoogleCesToolsetOpenApiToolsetTlsConfigOutputReference | GoogleCesToolsetOpenApiToolsetTlsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ca_certs: cdktn.listMapper(googleCesToolsetOpenApiToolsetTlsConfigCaCertsToTerraform, true)(struct!.caCerts),
-  }
+export function googleCesToolsetOpenApiToolsetTlsConfigToTerraform(struct?: GoogleCesToolsetMcpToolsetTlsConfigOutputReference | GoogleCesToolsetOpenApiToolsetTlsConfig): any {
+  return googleCesToolsetMcpToolsetTlsConfigToTerraform(struct);
 }
 
-
-export function googleCesToolsetOpenApiToolsetTlsConfigToHclTerraform(struct?: GoogleCesToolsetOpenApiToolsetTlsConfigOutputReference | GoogleCesToolsetOpenApiToolsetTlsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ca_certs: {
-      value: cdktn.listMapperHcl(googleCesToolsetOpenApiToolsetTlsConfigCaCertsToHclTerraform, true)(struct!.caCerts),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesToolsetOpenApiToolsetTlsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesToolsetOpenApiToolsetTlsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._caCerts?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.caCerts = this._caCerts?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesToolsetOpenApiToolsetTlsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._caCerts.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._caCerts.internalValue = value.caCerts;
-    }
-  }
-
-  // ca_certs - computed: false, optional: false, required: true
-  private _caCerts = new GoogleCesToolsetOpenApiToolsetTlsConfigCaCertsList(this, "ca_certs", false);
-  public get caCerts() {
-    return this._caCerts;
-  }
-  public putCaCerts(value: GoogleCesToolsetOpenApiToolsetTlsConfigCaCerts[] | cdktn.IResolvable) {
-    this._caCerts.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get caCertsInput() {
-    return this._caCerts.internalValue;
-  }
+export function googleCesToolsetOpenApiToolsetTlsConfigToHclTerraform(struct?: GoogleCesToolsetMcpToolsetTlsConfigOutputReference | GoogleCesToolsetOpenApiToolsetTlsConfig): any {
+  return googleCesToolsetMcpToolsetTlsConfigToHclTerraform(struct);
 }
 export interface GoogleCesToolsetOpenApiToolset {
   /**
@@ -3839,9 +2896,9 @@ export function googleCesToolsetOpenApiToolsetToTerraform(struct?: GoogleCesTool
   return {
     ignore_unknown_fields: cdktn.booleanToTerraform(struct!.ignoreUnknownFields),
     open_api_schema: cdktn.stringToTerraform(struct!.openApiSchema),
-    api_authentication: googleCesToolsetOpenApiToolsetApiAuthenticationToTerraform(struct!.apiAuthentication),
-    service_directory_config: googleCesToolsetOpenApiToolsetServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
-    tls_config: googleCesToolsetOpenApiToolsetTlsConfigToTerraform(struct!.tlsConfig),
+    api_authentication: googleCesToolsetMcpToolsetApiAuthenticationToTerraform(struct!.apiAuthentication),
+    service_directory_config: googleCesToolsetMcpToolsetServiceDirectoryConfigToTerraform(struct!.serviceDirectoryConfig),
+    tls_config: googleCesToolsetMcpToolsetTlsConfigToTerraform(struct!.tlsConfig),
   }
 }
 
@@ -3865,22 +2922,22 @@ export function googleCesToolsetOpenApiToolsetToHclTerraform(struct?: GoogleCesT
       storageClassType: "string",
     },
     api_authentication: {
-      value: googleCesToolsetOpenApiToolsetApiAuthenticationToHclTerraform(struct!.apiAuthentication),
+      value: googleCesToolsetMcpToolsetApiAuthenticationToHclTerraform(struct!.apiAuthentication),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetApiAuthenticationList",
+      storageClassType: "GoogleCesToolsetMcpToolsetApiAuthenticationList",
     },
     service_directory_config: {
-      value: googleCesToolsetOpenApiToolsetServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
+      value: googleCesToolsetMcpToolsetServiceDirectoryConfigToHclTerraform(struct!.serviceDirectoryConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetServiceDirectoryConfigList",
+      storageClassType: "GoogleCesToolsetMcpToolsetServiceDirectoryConfigList",
     },
     tls_config: {
-      value: googleCesToolsetOpenApiToolsetTlsConfigToHclTerraform(struct!.tlsConfig),
+      value: googleCesToolsetMcpToolsetTlsConfigToHclTerraform(struct!.tlsConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesToolsetOpenApiToolsetTlsConfigList",
+      storageClassType: "GoogleCesToolsetMcpToolsetTlsConfigList",
     },
   };
 
@@ -3979,7 +3036,7 @@ export class GoogleCesToolsetOpenApiToolsetOutputReference extends cdktn.Complex
   }
 
   // api_authentication - computed: false, optional: true, required: false
-  private _apiAuthentication = new GoogleCesToolsetOpenApiToolsetApiAuthenticationOutputReference(this, "api_authentication");
+  private _apiAuthentication = new GoogleCesToolsetMcpToolsetApiAuthenticationOutputReference(this, "api_authentication");
   public get apiAuthentication() {
     return this._apiAuthentication;
   }
@@ -3990,12 +3047,12 @@ export class GoogleCesToolsetOpenApiToolsetOutputReference extends cdktn.Complex
     this._apiAuthentication.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get apiAuthenticationInput() {
+  public get apiAuthenticationInput(): GoogleCesToolsetOpenApiToolsetApiAuthentication | undefined {
     return this._apiAuthentication.internalValue;
   }
 
   // service_directory_config - computed: false, optional: true, required: false
-  private _serviceDirectoryConfig = new GoogleCesToolsetOpenApiToolsetServiceDirectoryConfigOutputReference(this, "service_directory_config");
+  private _serviceDirectoryConfig = new GoogleCesToolsetMcpToolsetServiceDirectoryConfigOutputReference(this, "service_directory_config");
   public get serviceDirectoryConfig() {
     return this._serviceDirectoryConfig;
   }
@@ -4006,12 +3063,12 @@ export class GoogleCesToolsetOpenApiToolsetOutputReference extends cdktn.Complex
     this._serviceDirectoryConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceDirectoryConfigInput() {
+  public get serviceDirectoryConfigInput(): GoogleCesToolsetOpenApiToolsetServiceDirectoryConfig | undefined {
     return this._serviceDirectoryConfig.internalValue;
   }
 
   // tls_config - computed: false, optional: true, required: false
-  private _tlsConfig = new GoogleCesToolsetOpenApiToolsetTlsConfigOutputReference(this, "tls_config");
+  private _tlsConfig = new GoogleCesToolsetMcpToolsetTlsConfigOutputReference(this, "tls_config");
   public get tlsConfig() {
     return this._tlsConfig;
   }
@@ -4022,7 +3079,7 @@ export class GoogleCesToolsetOpenApiToolsetOutputReference extends cdktn.Complex
     this._tlsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tlsConfigInput() {
+  public get tlsConfigInput(): GoogleCesToolsetOpenApiToolsetTlsConfig | undefined {
     return this._tlsConfig.internalValue;
   }
 }

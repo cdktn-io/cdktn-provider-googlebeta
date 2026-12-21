@@ -321,142 +321,11 @@ export interface GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttr
 }
 
 export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesToTerraform(struct?: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleApigeeApiProductAttributesToTerraform(struct);
 }
-
 
 export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesToHclTerraform(struct?: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesOutputReference {
-    return new GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleApigeeApiProductAttributesToHclTerraform(struct);
 }
 export interface GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOperations {
   /**
@@ -633,140 +502,12 @@ export interface GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuot
   readonly timeUnit?: string;
 }
 
-export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToTerraform(struct?: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval: cdktn.stringToTerraform(struct!.interval),
-    limit: cdktn.stringToTerraform(struct!.limit),
-    time_unit: cdktn.stringToTerraform(struct!.timeUnit),
-  }
+export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota): any {
+  return googleApigeeApiProductOperationGroupOperationConfigsQuotaToTerraform(struct);
 }
 
-
-export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToHclTerraform(struct?: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval: {
-      value: cdktn.stringToHclTerraform(struct!.interval),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    limit: {
-      value: cdktn.stringToHclTerraform(struct!.limit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_unit: {
-      value: cdktn.stringToHclTerraform(struct!.timeUnit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._interval !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interval = this._interval;
-    }
-    if (this._limit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.limit = this._limit;
-    }
-    if (this._timeUnit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeUnit = this._timeUnit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._interval = undefined;
-      this._limit = undefined;
-      this._timeUnit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._interval = value.interval;
-      this._limit = value.limit;
-      this._timeUnit = value.timeUnit;
-    }
-  }
-
-  // interval - computed: false, optional: true, required: false
-  private _interval?: string; 
-  public get interval() {
-    return this.getStringAttribute('interval');
-  }
-  public set interval(value: string) {
-    this._interval = value;
-  }
-  public resetInterval() {
-    this._interval = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInput() {
-    return this._interval;
-  }
-
-  // limit - computed: false, optional: true, required: false
-  private _limit?: string; 
-  public get limit() {
-    return this.getStringAttribute('limit');
-  }
-  public set limit(value: string) {
-    this._limit = value;
-  }
-  public resetLimit() {
-    this._limit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get limitInput() {
-    return this._limit;
-  }
-
-  // time_unit - computed: false, optional: true, required: false
-  private _timeUnit?: string; 
-  public get timeUnit() {
-    return this.getStringAttribute('time_unit');
-  }
-  public set timeUnit(value: string) {
-    this._timeUnit = value;
-  }
-  public resetTimeUnit() {
-    this._timeUnit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeUnitInput() {
-    return this._timeUnit;
-  }
+export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToHclTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota): any {
+  return googleApigeeApiProductOperationGroupOperationConfigsQuotaToHclTerraform(struct);
 }
 export interface GoogleApigeeApiProductGraphqlOperationGroupOperationConfigs {
   /**
@@ -802,9 +543,9 @@ export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsToTer
   }
   return {
     api_source: cdktn.stringToTerraform(struct!.apiSource),
-    attributes: cdktn.listMapper(googleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesToTerraform, true)(struct!.attributes),
+    attributes: cdktn.listMapper(googleApigeeApiProductAttributesToTerraform, true)(struct!.attributes),
     operations: cdktn.listMapper(googleApigeeApiProductGraphqlOperationGroupOperationConfigsOperationsToTerraform, true)(struct!.operations),
-    quota: googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToTerraform(struct!.quota),
+    quota: googleApigeeApiProductOperationGroupOperationConfigsQuotaToTerraform(struct!.quota),
   }
 }
 
@@ -822,10 +563,10 @@ export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsToHcl
       storageClassType: "string",
     },
     attributes: {
-      value: cdktn.listMapperHcl(googleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesToHclTerraform, true)(struct!.attributes),
+      value: cdktn.listMapperHcl(googleApigeeApiProductAttributesToHclTerraform, true)(struct!.attributes),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesList",
+      storageClassType: "GoogleApigeeApiProductAttributesList",
     },
     operations: {
       value: cdktn.listMapperHcl(googleApigeeApiProductGraphqlOperationGroupOperationConfigsOperationsToHclTerraform, true)(struct!.operations),
@@ -834,10 +575,10 @@ export function googleApigeeApiProductGraphqlOperationGroupOperationConfigsToHcl
       storageClassType: "GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOperationsList",
     },
     quota: {
-      value: googleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaToHclTerraform(struct!.quota),
+      value: googleApigeeApiProductOperationGroupOperationConfigsQuotaToHclTerraform(struct!.quota),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaList",
+      storageClassType: "GoogleApigeeApiProductOperationGroupOperationConfigsQuotaList",
     },
   };
 
@@ -924,7 +665,7 @@ export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOutputRe
   }
 
   // attributes - computed: false, optional: true, required: false
-  private _attributes = new GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributesList(this, "attributes", true);
+  private _attributes = new GoogleApigeeApiProductAttributesList(this, "attributes", true);
   public get attributes() {
     return this._attributes;
   }
@@ -935,7 +676,7 @@ export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOutputRe
     this._attributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
+  public get attributesInput(): GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable | undefined {
     return this._attributes.internalValue;
   }
 
@@ -956,7 +697,7 @@ export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOutputRe
   }
 
   // quota - computed: false, optional: true, required: false
-  private _quota = new GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuotaOutputReference(this, "quota");
+  private _quota = new GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference(this, "quota");
   public get quota() {
     return this._quota;
   }
@@ -967,7 +708,7 @@ export class GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsOutputRe
     this._quota.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get quotaInput() {
+  public get quotaInput(): GoogleApigeeApiProductGraphqlOperationGroupOperationConfigsQuota | undefined {
     return this._quota.internalValue;
   }
 }
@@ -1128,142 +869,11 @@ export interface GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttribu
 }
 
 export function googleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesToTerraform(struct?: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleApigeeApiProductAttributesToTerraform(struct);
 }
-
 
 export function googleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesToHclTerraform(struct?: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesOutputReference {
-    return new GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleApigeeApiProductAttributesToHclTerraform(struct);
 }
 export interface GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota {
   /**
@@ -1286,140 +896,12 @@ export interface GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota {
   readonly timeUnit?: string;
 }
 
-export function googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToTerraform(struct?: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    interval: cdktn.stringToTerraform(struct!.interval),
-    limit: cdktn.stringToTerraform(struct!.limit),
-    time_unit: cdktn.stringToTerraform(struct!.timeUnit),
-  }
+export function googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota): any {
+  return googleApigeeApiProductOperationGroupOperationConfigsQuotaToTerraform(struct);
 }
 
-
-export function googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToHclTerraform(struct?: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    interval: {
-      value: cdktn.stringToHclTerraform(struct!.interval),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    limit: {
-      value: cdktn.stringToHclTerraform(struct!.limit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    time_unit: {
-      value: cdktn.stringToHclTerraform(struct!.timeUnit),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._interval !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interval = this._interval;
-    }
-    if (this._limit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.limit = this._limit;
-    }
-    if (this._timeUnit !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeUnit = this._timeUnit;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._interval = undefined;
-      this._limit = undefined;
-      this._timeUnit = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._interval = value.interval;
-      this._limit = value.limit;
-      this._timeUnit = value.timeUnit;
-    }
-  }
-
-  // interval - computed: false, optional: true, required: false
-  private _interval?: string; 
-  public get interval() {
-    return this.getStringAttribute('interval');
-  }
-  public set interval(value: string) {
-    this._interval = value;
-  }
-  public resetInterval() {
-    this._interval = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalInput() {
-    return this._interval;
-  }
-
-  // limit - computed: false, optional: true, required: false
-  private _limit?: string; 
-  public get limit() {
-    return this.getStringAttribute('limit');
-  }
-  public set limit(value: string) {
-    this._limit = value;
-  }
-  public resetLimit() {
-    this._limit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get limitInput() {
-    return this._limit;
-  }
-
-  // time_unit - computed: false, optional: true, required: false
-  private _timeUnit?: string; 
-  public get timeUnit() {
-    return this.getStringAttribute('time_unit');
-  }
-  public set timeUnit(value: string) {
-    this._timeUnit = value;
-  }
-  public resetTimeUnit() {
-    this._timeUnit = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeUnitInput() {
-    return this._timeUnit;
-  }
+export function googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToHclTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference | GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota): any {
+  return googleApigeeApiProductOperationGroupOperationConfigsQuotaToHclTerraform(struct);
 }
 export interface GoogleApigeeApiProductGrpcOperationGroupOperationConfigs {
   /**
@@ -1467,8 +949,8 @@ export function googleApigeeApiProductGrpcOperationGroupOperationConfigsToTerraf
     api_source: cdktn.stringToTerraform(struct!.apiSource),
     methods: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.methods),
     service: cdktn.stringToTerraform(struct!.service),
-    attributes: cdktn.listMapper(googleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesToTerraform, true)(struct!.attributes),
-    quota: googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToTerraform(struct!.quota),
+    attributes: cdktn.listMapper(googleApigeeApiProductAttributesToTerraform, true)(struct!.attributes),
+    quota: googleApigeeApiProductOperationGroupOperationConfigsQuotaToTerraform(struct!.quota),
   }
 }
 
@@ -1498,16 +980,16 @@ export function googleApigeeApiProductGrpcOperationGroupOperationConfigsToHclTer
       storageClassType: "string",
     },
     attributes: {
-      value: cdktn.listMapperHcl(googleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesToHclTerraform, true)(struct!.attributes),
+      value: cdktn.listMapperHcl(googleApigeeApiProductAttributesToHclTerraform, true)(struct!.attributes),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesList",
+      storageClassType: "GoogleApigeeApiProductAttributesList",
     },
     quota: {
-      value: googleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaToHclTerraform(struct!.quota),
+      value: googleApigeeApiProductOperationGroupOperationConfigsQuotaToHclTerraform(struct!.quota),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaList",
+      storageClassType: "GoogleApigeeApiProductOperationGroupOperationConfigsQuotaList",
     },
   };
 
@@ -1632,7 +1114,7 @@ export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsOutputRefer
   }
 
   // attributes - computed: false, optional: true, required: false
-  private _attributes = new GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributesList(this, "attributes", true);
+  private _attributes = new GoogleApigeeApiProductAttributesList(this, "attributes", true);
   public get attributes() {
     return this._attributes;
   }
@@ -1643,12 +1125,12 @@ export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsOutputRefer
     this._attributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
+  public get attributesInput(): GoogleApigeeApiProductGrpcOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable | undefined {
     return this._attributes.internalValue;
   }
 
   // quota - computed: false, optional: true, required: false
-  private _quota = new GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuotaOutputReference(this, "quota");
+  private _quota = new GoogleApigeeApiProductOperationGroupOperationConfigsQuotaOutputReference(this, "quota");
   public get quota() {
     return this._quota;
   }
@@ -1659,7 +1141,7 @@ export class GoogleApigeeApiProductGrpcOperationGroupOperationConfigsOutputRefer
     this._quota.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get quotaInput() {
+  public get quotaInput(): GoogleApigeeApiProductGrpcOperationGroupOperationConfigsQuota | undefined {
     return this._quota.internalValue;
   }
 }
@@ -1785,142 +1267,11 @@ export interface GoogleApigeeApiProductOperationGroupOperationConfigsAttributes 
 }
 
 export function googleApigeeApiProductOperationGroupOperationConfigsAttributesToTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleApigeeApiProductAttributesToTerraform(struct);
 }
-
 
 export function googleApigeeApiProductOperationGroupOperationConfigsAttributesToHclTerraform(struct?: GoogleApigeeApiProductOperationGroupOperationConfigsAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApigeeApiProductOperationGroupOperationConfigsAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleApigeeApiProductOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApigeeApiProductOperationGroupOperationConfigsAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleApigeeApiProductOperationGroupOperationConfigsAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleApigeeApiProductOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleApigeeApiProductOperationGroupOperationConfigsAttributesOutputReference {
-    return new GoogleApigeeApiProductOperationGroupOperationConfigsAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleApigeeApiProductAttributesToHclTerraform(struct);
 }
 export interface GoogleApigeeApiProductOperationGroupOperationConfigsOperations {
   /**
@@ -2265,7 +1616,7 @@ export function googleApigeeApiProductOperationGroupOperationConfigsToTerraform(
   }
   return {
     api_source: cdktn.stringToTerraform(struct!.apiSource),
-    attributes: cdktn.listMapper(googleApigeeApiProductOperationGroupOperationConfigsAttributesToTerraform, true)(struct!.attributes),
+    attributes: cdktn.listMapper(googleApigeeApiProductAttributesToTerraform, true)(struct!.attributes),
     operations: cdktn.listMapper(googleApigeeApiProductOperationGroupOperationConfigsOperationsToTerraform, true)(struct!.operations),
     quota: googleApigeeApiProductOperationGroupOperationConfigsQuotaToTerraform(struct!.quota),
   }
@@ -2285,10 +1636,10 @@ export function googleApigeeApiProductOperationGroupOperationConfigsToHclTerrafo
       storageClassType: "string",
     },
     attributes: {
-      value: cdktn.listMapperHcl(googleApigeeApiProductOperationGroupOperationConfigsAttributesToHclTerraform, true)(struct!.attributes),
+      value: cdktn.listMapperHcl(googleApigeeApiProductAttributesToHclTerraform, true)(struct!.attributes),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleApigeeApiProductOperationGroupOperationConfigsAttributesList",
+      storageClassType: "GoogleApigeeApiProductAttributesList",
     },
     operations: {
       value: cdktn.listMapperHcl(googleApigeeApiProductOperationGroupOperationConfigsOperationsToHclTerraform, true)(struct!.operations),
@@ -2387,7 +1738,7 @@ export class GoogleApigeeApiProductOperationGroupOperationConfigsOutputReference
   }
 
   // attributes - computed: false, optional: true, required: false
-  private _attributes = new GoogleApigeeApiProductOperationGroupOperationConfigsAttributesList(this, "attributes", true);
+  private _attributes = new GoogleApigeeApiProductAttributesList(this, "attributes", true);
   public get attributes() {
     return this._attributes;
   }
@@ -2398,7 +1749,7 @@ export class GoogleApigeeApiProductOperationGroupOperationConfigsOutputReference
     this._attributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attributesInput() {
+  public get attributesInput(): GoogleApigeeApiProductOperationGroupOperationConfigsAttributes[] | cdktn.IResolvable | undefined {
     return this._attributes.internalValue;
   }
 

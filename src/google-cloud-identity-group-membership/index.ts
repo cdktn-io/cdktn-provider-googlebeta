@@ -237,108 +237,12 @@ export interface GoogleCloudIdentityGroupMembershipPreferredMemberKey {
   readonly namespace?: string;
 }
 
-export function googleCloudIdentityGroupMembershipPreferredMemberKeyToTerraform(struct?: GoogleCloudIdentityGroupMembershipPreferredMemberKeyOutputReference | GoogleCloudIdentityGroupMembershipPreferredMemberKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-  }
+export function googleCloudIdentityGroupMembershipPreferredMemberKeyToTerraform(struct?: GoogleCloudIdentityGroupMembershipMemberKeyOutputReference | GoogleCloudIdentityGroupMembershipPreferredMemberKey): any {
+  return googleCloudIdentityGroupMembershipMemberKeyToTerraform(struct);
 }
 
-
-export function googleCloudIdentityGroupMembershipPreferredMemberKeyToHclTerraform(struct?: GoogleCloudIdentityGroupMembershipPreferredMemberKeyOutputReference | GoogleCloudIdentityGroupMembershipPreferredMemberKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudIdentityGroupMembershipPreferredMemberKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudIdentityGroupMembershipPreferredMemberKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudIdentityGroupMembershipPreferredMemberKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._namespace = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._namespace = value.namespace;
-    }
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // namespace - computed: false, optional: true, required: false
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  public resetNamespace() {
-    this._namespace = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
+export function googleCloudIdentityGroupMembershipPreferredMemberKeyToHclTerraform(struct?: GoogleCloudIdentityGroupMembershipMemberKeyOutputReference | GoogleCloudIdentityGroupMembershipPreferredMemberKey): any {
+  return googleCloudIdentityGroupMembershipMemberKeyToHclTerraform(struct);
 }
 export interface GoogleCloudIdentityGroupMembershipRolesExpiryDetail {
   /**
@@ -902,7 +806,7 @@ export class GoogleCloudIdentityGroupMembership extends cdktn.TerraformResource 
   }
 
   // preferred_member_key - computed: false, optional: true, required: false
-  private _preferredMemberKey = new GoogleCloudIdentityGroupMembershipPreferredMemberKeyOutputReference(this, "preferred_member_key");
+  private _preferredMemberKey = new GoogleCloudIdentityGroupMembershipMemberKeyOutputReference(this, "preferred_member_key");
   public get preferredMemberKey() {
     return this._preferredMemberKey;
   }
@@ -913,7 +817,7 @@ export class GoogleCloudIdentityGroupMembership extends cdktn.TerraformResource 
     this._preferredMemberKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get preferredMemberKeyInput() {
+  public get preferredMemberKeyInput(): GoogleCloudIdentityGroupMembershipPreferredMemberKey | undefined {
     return this._preferredMemberKey.internalValue;
   }
 
@@ -957,7 +861,7 @@ export class GoogleCloudIdentityGroupMembership extends cdktn.TerraformResource 
       group: cdktn.stringToTerraform(this._group),
       id: cdktn.stringToTerraform(this._id),
       member_key: googleCloudIdentityGroupMembershipMemberKeyToTerraform(this._memberKey.internalValue),
-      preferred_member_key: googleCloudIdentityGroupMembershipPreferredMemberKeyToTerraform(this._preferredMemberKey.internalValue),
+      preferred_member_key: googleCloudIdentityGroupMembershipMemberKeyToTerraform(this._preferredMemberKey.internalValue),
       roles: cdktn.listMapper(googleCloudIdentityGroupMembershipRolesToTerraform, true)(this._roles.internalValue),
       timeouts: googleCloudIdentityGroupMembershipTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -996,10 +900,10 @@ export class GoogleCloudIdentityGroupMembership extends cdktn.TerraformResource 
         storageClassType: "GoogleCloudIdentityGroupMembershipMemberKeyList",
       },
       preferred_member_key: {
-        value: googleCloudIdentityGroupMembershipPreferredMemberKeyToHclTerraform(this._preferredMemberKey.internalValue),
+        value: googleCloudIdentityGroupMembershipMemberKeyToHclTerraform(this._preferredMemberKey.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCloudIdentityGroupMembershipPreferredMemberKeyList",
+        storageClassType: "GoogleCloudIdentityGroupMembershipMemberKeyList",
       },
       roles: {
         value: cdktn.listMapperHcl(googleCloudIdentityGroupMembershipRolesToHclTerraform, true)(this._roles.internalValue),

@@ -617,82 +617,12 @@ export interface GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpA
   readonly address?: string;
 }
 
-export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressOutputReference | GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address: cdktn.stringToTerraform(struct!.address),
-  }
+export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateExternalIpIpAddressOutputReference | GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress): any {
+  return googleComputeRegionPerInstanceConfigPreservedStateExternalIpIpAddressToTerraform(struct);
 }
 
-
-export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressOutputReference | GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address: {
-      value: cdktn.stringToHclTerraform(struct!.address),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._address !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.address = this._address;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._address = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._address = value.address;
-    }
-  }
-
-  // address - computed: false, optional: true, required: false
-  private _address?: string; 
-  public get address() {
-    return this.getStringAttribute('address');
-  }
-  public set address(value: string) {
-    this._address = value;
-  }
-  public resetAddress() {
-    this._address = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressInput() {
-    return this._address;
-  }
+export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateExternalIpIpAddressOutputReference | GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress): any {
+  return googleComputeRegionPerInstanceConfigPreservedStateExternalIpIpAddressToHclTerraform(struct);
 }
 export interface GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp {
   /**
@@ -714,168 +644,11 @@ export interface GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp {
 }
 
 export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpToTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    auto_delete: cdktn.stringToTerraform(struct!.autoDelete),
-    interface_name: cdktn.stringToTerraform(struct!.interfaceName),
-    ip_address: googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToTerraform(struct!.ipAddress),
-  }
+  return googleComputeRegionPerInstanceConfigPreservedStateExternalIpToTerraform(struct);
 }
-
 
 export function googleComputeRegionPerInstanceConfigPreservedStateInternalIpToHclTerraform(struct?: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    auto_delete: {
-      value: cdktn.stringToHclTerraform(struct!.autoDelete),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    interface_name: {
-      value: cdktn.stringToHclTerraform(struct!.interfaceName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_address: {
-      value: googleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressToHclTerraform(struct!.ipAddress),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._autoDelete !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.autoDelete = this._autoDelete;
-    }
-    if (this._interfaceName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interfaceName = this._interfaceName;
-    }
-    if (this._ipAddress?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._autoDelete = undefined;
-      this._interfaceName = undefined;
-      this._ipAddress.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._autoDelete = value.autoDelete;
-      this._interfaceName = value.interfaceName;
-      this._ipAddress.internalValue = value.ipAddress;
-    }
-  }
-
-  // auto_delete - computed: false, optional: true, required: false
-  private _autoDelete?: string; 
-  public get autoDelete() {
-    return this.getStringAttribute('auto_delete');
-  }
-  public set autoDelete(value: string) {
-    this._autoDelete = value;
-  }
-  public resetAutoDelete() {
-    this._autoDelete = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get autoDeleteInput() {
-    return this._autoDelete;
-  }
-
-  // interface_name - computed: false, optional: false, required: true
-  private _interfaceName?: string; 
-  public get interfaceName() {
-    return this.getStringAttribute('interface_name');
-  }
-  public set interfaceName(value: string) {
-    this._interfaceName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interfaceNameInput() {
-    return this._interfaceName;
-  }
-
-  // ip_address - computed: false, optional: true, required: false
-  private _ipAddress = new GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddressOutputReference(this, "ip_address");
-  public get ipAddress() {
-    return this._ipAddress;
-  }
-  public putIpAddress(value: GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpIpAddress) {
-    this._ipAddress.internalValue = value;
-  }
-  public resetIpAddress() {
-    this._ipAddress.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress.internalValue;
-  }
-}
-
-export class GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpOutputReference {
-    return new GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeRegionPerInstanceConfigPreservedStateExternalIpToHclTerraform(struct);
 }
 export interface GoogleComputeRegionPerInstanceConfigPreservedState {
   /**
@@ -913,7 +686,7 @@ export function googleComputeRegionPerInstanceConfigPreservedStateToTerraform(st
     metadata: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.metadata),
     disk: cdktn.listMapper(googleComputeRegionPerInstanceConfigPreservedStateDiskToTerraform, true)(struct!.disk),
     external_ip: cdktn.listMapper(googleComputeRegionPerInstanceConfigPreservedStateExternalIpToTerraform, true)(struct!.externalIp),
-    internal_ip: cdktn.listMapper(googleComputeRegionPerInstanceConfigPreservedStateInternalIpToTerraform, true)(struct!.internalIp),
+    internal_ip: cdktn.listMapper(googleComputeRegionPerInstanceConfigPreservedStateExternalIpToTerraform, true)(struct!.internalIp),
   }
 }
 
@@ -943,10 +716,10 @@ export function googleComputeRegionPerInstanceConfigPreservedStateToHclTerraform
       storageClassType: "GoogleComputeRegionPerInstanceConfigPreservedStateExternalIpList",
     },
     internal_ip: {
-      value: cdktn.listMapperHcl(googleComputeRegionPerInstanceConfigPreservedStateInternalIpToHclTerraform, true)(struct!.internalIp),
+      value: cdktn.listMapperHcl(googleComputeRegionPerInstanceConfigPreservedStateExternalIpToHclTerraform, true)(struct!.internalIp),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpList",
+      storageClassType: "GoogleComputeRegionPerInstanceConfigPreservedStateExternalIpList",
     },
   };
 
@@ -1053,7 +826,7 @@ export class GoogleComputeRegionPerInstanceConfigPreservedStateOutputReference e
   }
 
   // internal_ip - computed: false, optional: true, required: false
-  private _internalIp = new GoogleComputeRegionPerInstanceConfigPreservedStateInternalIpList(this, "internal_ip", true);
+  private _internalIp = new GoogleComputeRegionPerInstanceConfigPreservedStateExternalIpList(this, "internal_ip", true);
   public get internalIp() {
     return this._internalIp;
   }
@@ -1064,7 +837,7 @@ export class GoogleComputeRegionPerInstanceConfigPreservedStateOutputReference e
     this._internalIp.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get internalIpInput() {
+  public get internalIpInput(): GoogleComputeRegionPerInstanceConfigPreservedStateInternalIp[] | cdktn.IResolvable | undefined {
     return this._internalIp.internalValue;
   }
 }

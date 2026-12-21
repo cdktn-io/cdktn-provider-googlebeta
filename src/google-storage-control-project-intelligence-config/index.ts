@@ -374,79 +374,12 @@ export interface GoogleStorageControlProjectIntelligenceConfigFilterIncludedClou
   readonly bucketIdRegexes: string[];
 }
 
-export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket_id_regexes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.bucketIdRegexes),
-  }
+export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets): any {
+  return googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsToTerraform(struct);
 }
 
-
-export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToHclTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket_id_regexes: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.bucketIdRegexes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucketIdRegexes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucketIdRegexes = this._bucketIdRegexes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucketIdRegexes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucketIdRegexes = value.bucketIdRegexes;
-    }
-  }
-
-  // bucket_id_regexes - computed: false, optional: false, required: true
-  private _bucketIdRegexes?: string[]; 
-  public get bucketIdRegexes() {
-    return this.getListAttribute('bucket_id_regexes');
-  }
-  public set bucketIdRegexes(value: string[]) {
-    this._bucketIdRegexes = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketIdRegexesInput() {
-    return this._bucketIdRegexes;
-  }
+export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToHclTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets): any {
+  return googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsToHclTerraform(struct);
 }
 export interface GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations {
   /**
@@ -457,79 +390,12 @@ export interface GoogleStorageControlProjectIntelligenceConfigFilterIncludedClou
   readonly locations: string[];
 }
 
-export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    locations: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.locations),
-  }
+export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations): any {
+  return googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsToTerraform(struct);
 }
 
-
-export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToHclTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    locations: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.locations),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._locations !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.locations = this._locations;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._locations = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._locations = value.locations;
-    }
-  }
-
-  // locations - computed: false, optional: false, required: true
-  private _locations?: string[]; 
-  public get locations() {
-    return this.getListAttribute('locations');
-  }
-  public set locations(value: string[]) {
-    this._locations = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationsInput() {
-    return this._locations;
-  }
+export function googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToHclTerraform(struct?: GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsOutputReference | GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations): any {
+  return googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsToHclTerraform(struct);
 }
 export interface GoogleStorageControlProjectIntelligenceConfigFilter {
   /**
@@ -566,8 +432,8 @@ export function googleStorageControlProjectIntelligenceConfigFilterToTerraform(s
   return {
     excluded_cloud_storage_buckets: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsToTerraform(struct!.excludedCloudStorageBuckets),
     excluded_cloud_storage_locations: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsToTerraform(struct!.excludedCloudStorageLocations),
-    included_cloud_storage_buckets: googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToTerraform(struct!.includedCloudStorageBuckets),
-    included_cloud_storage_locations: googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToTerraform(struct!.includedCloudStorageLocations),
+    included_cloud_storage_buckets: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsToTerraform(struct!.includedCloudStorageBuckets),
+    included_cloud_storage_locations: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsToTerraform(struct!.includedCloudStorageLocations),
   }
 }
 
@@ -591,16 +457,16 @@ export function googleStorageControlProjectIntelligenceConfigFilterToHclTerrafor
       storageClassType: "GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsList",
     },
     included_cloud_storage_buckets: {
-      value: googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsToHclTerraform(struct!.includedCloudStorageBuckets),
+      value: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsToHclTerraform(struct!.includedCloudStorageBuckets),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsList",
+      storageClassType: "GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsList",
     },
     included_cloud_storage_locations: {
-      value: googleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsToHclTerraform(struct!.includedCloudStorageLocations),
+      value: googleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsToHclTerraform(struct!.includedCloudStorageLocations),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsList",
+      storageClassType: "GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsList",
     },
   };
 
@@ -691,7 +557,7 @@ export class GoogleStorageControlProjectIntelligenceConfigFilterOutputReference 
   }
 
   // included_cloud_storage_buckets - computed: false, optional: true, required: false
-  private _includedCloudStorageBuckets = new GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBucketsOutputReference(this, "included_cloud_storage_buckets");
+  private _includedCloudStorageBuckets = new GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageBucketsOutputReference(this, "included_cloud_storage_buckets");
   public get includedCloudStorageBuckets() {
     return this._includedCloudStorageBuckets;
   }
@@ -702,12 +568,12 @@ export class GoogleStorageControlProjectIntelligenceConfigFilterOutputReference 
     this._includedCloudStorageBuckets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includedCloudStorageBucketsInput() {
+  public get includedCloudStorageBucketsInput(): GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageBuckets | undefined {
     return this._includedCloudStorageBuckets.internalValue;
   }
 
   // included_cloud_storage_locations - computed: false, optional: true, required: false
-  private _includedCloudStorageLocations = new GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocationsOutputReference(this, "included_cloud_storage_locations");
+  private _includedCloudStorageLocations = new GoogleStorageControlProjectIntelligenceConfigFilterExcludedCloudStorageLocationsOutputReference(this, "included_cloud_storage_locations");
   public get includedCloudStorageLocations() {
     return this._includedCloudStorageLocations;
   }
@@ -718,7 +584,7 @@ export class GoogleStorageControlProjectIntelligenceConfigFilterOutputReference 
     this._includedCloudStorageLocations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includedCloudStorageLocationsInput() {
+  public get includedCloudStorageLocationsInput(): GoogleStorageControlProjectIntelligenceConfigFilterIncludedCloudStorageLocations | undefined {
     return this._includedCloudStorageLocations.internalValue;
   }
 }

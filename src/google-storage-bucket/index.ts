@@ -615,84 +615,12 @@ export interface GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforceme
   readonly restrictionMode: string;
 }
 
-export function googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToTerraform(struct?: GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    restriction_mode: cdktn.stringToTerraform(struct!.restrictionMode),
-  }
+export function googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToTerraform(struct?: GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
+  return googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct);
 }
 
-
-export function googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToHclTerraform(struct?: GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    restriction_mode: {
-      value: cdktn.stringToHclTerraform(struct!.restrictionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._restrictionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictionMode = this._restrictionMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._restrictionMode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._restrictionMode = value.restrictionMode;
-    }
-  }
-
-  // effective_time - computed: true, optional: false, required: false
-  public get effectiveTime() {
-    return this.getStringAttribute('effective_time');
-  }
-
-  // restriction_mode - computed: false, optional: false, required: true
-  private _restrictionMode?: string; 
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-  public set restrictionMode(value: string) {
-    this._restrictionMode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictionModeInput() {
-    return this._restrictionMode;
-  }
+export function googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToHclTerraform(struct?: GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig): any {
+  return googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct);
 }
 export interface GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig {
   /**
@@ -703,84 +631,12 @@ export interface GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcem
   readonly restrictionMode: string;
 }
 
-export function googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToTerraform(struct?: GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    restriction_mode: cdktn.stringToTerraform(struct!.restrictionMode),
-  }
+export function googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToTerraform(struct?: GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
+  return googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct);
 }
 
-
-export function googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToHclTerraform(struct?: GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    restriction_mode: {
-      value: cdktn.stringToHclTerraform(struct!.restrictionMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._restrictionMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.restrictionMode = this._restrictionMode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._restrictionMode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._restrictionMode = value.restrictionMode;
-    }
-  }
-
-  // effective_time - computed: true, optional: false, required: false
-  public get effectiveTime() {
-    return this.getStringAttribute('effective_time');
-  }
-
-  // restriction_mode - computed: false, optional: false, required: true
-  private _restrictionMode?: string; 
-  public get restrictionMode() {
-    return this.getStringAttribute('restriction_mode');
-  }
-  public set restrictionMode(value: string) {
-    this._restrictionMode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get restrictionModeInput() {
-    return this._restrictionMode;
-  }
+export function googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToHclTerraform(struct?: GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference | GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig): any {
+  return googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct);
 }
 export interface GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfig {
   /**
@@ -904,8 +760,8 @@ export function googleStorageBucketEncryptionToTerraform(struct?: GoogleStorageB
   }
   return {
     default_kms_key_name: cdktn.stringToTerraform(struct!.defaultKmsKeyName),
-    customer_managed_encryption_enforcement_config: googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToTerraform(struct!.customerManagedEncryptionEnforcementConfig),
-    customer_supplied_encryption_enforcement_config: googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToTerraform(struct!.customerSuppliedEncryptionEnforcementConfig),
+    customer_managed_encryption_enforcement_config: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct!.customerManagedEncryptionEnforcementConfig),
+    customer_supplied_encryption_enforcement_config: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct!.customerSuppliedEncryptionEnforcementConfig),
     google_managed_encryption_enforcement_config: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToTerraform(struct!.googleManagedEncryptionEnforcementConfig),
   }
 }
@@ -924,16 +780,16 @@ export function googleStorageBucketEncryptionToHclTerraform(struct?: GoogleStora
       storageClassType: "string",
     },
     customer_managed_encryption_enforcement_config: {
-      value: googleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigToHclTerraform(struct!.customerManagedEncryptionEnforcementConfig),
+      value: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct!.customerManagedEncryptionEnforcementConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigList",
+      storageClassType: "GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigList",
     },
     customer_supplied_encryption_enforcement_config: {
-      value: googleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigToHclTerraform(struct!.customerSuppliedEncryptionEnforcementConfig),
+      value: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct!.customerSuppliedEncryptionEnforcementConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigList",
+      storageClassType: "GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigList",
     },
     google_managed_encryption_enforcement_config: {
       value: googleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigToHclTerraform(struct!.googleManagedEncryptionEnforcementConfig),
@@ -1014,7 +870,7 @@ export class GoogleStorageBucketEncryptionOutputReference extends cdktn.ComplexO
   }
 
   // customer_managed_encryption_enforcement_config - computed: false, optional: true, required: false
-  private _customerManagedEncryptionEnforcementConfig = new GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfigOutputReference(this, "customer_managed_encryption_enforcement_config");
+  private _customerManagedEncryptionEnforcementConfig = new GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference(this, "customer_managed_encryption_enforcement_config");
   public get customerManagedEncryptionEnforcementConfig() {
     return this._customerManagedEncryptionEnforcementConfig;
   }
@@ -1025,12 +881,12 @@ export class GoogleStorageBucketEncryptionOutputReference extends cdktn.ComplexO
     this._customerManagedEncryptionEnforcementConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customerManagedEncryptionEnforcementConfigInput() {
+  public get customerManagedEncryptionEnforcementConfigInput(): GoogleStorageBucketEncryptionCustomerManagedEncryptionEnforcementConfig | undefined {
     return this._customerManagedEncryptionEnforcementConfig.internalValue;
   }
 
   // customer_supplied_encryption_enforcement_config - computed: false, optional: true, required: false
-  private _customerSuppliedEncryptionEnforcementConfig = new GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfigOutputReference(this, "customer_supplied_encryption_enforcement_config");
+  private _customerSuppliedEncryptionEnforcementConfig = new GoogleStorageBucketEncryptionGoogleManagedEncryptionEnforcementConfigOutputReference(this, "customer_supplied_encryption_enforcement_config");
   public get customerSuppliedEncryptionEnforcementConfig() {
     return this._customerSuppliedEncryptionEnforcementConfig;
   }
@@ -1041,7 +897,7 @@ export class GoogleStorageBucketEncryptionOutputReference extends cdktn.ComplexO
     this._customerSuppliedEncryptionEnforcementConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get customerSuppliedEncryptionEnforcementConfigInput() {
+  public get customerSuppliedEncryptionEnforcementConfigInput(): GoogleStorageBucketEncryptionCustomerSuppliedEncryptionEnforcementConfig | undefined {
     return this._customerSuppliedEncryptionEnforcementConfig.internalValue;
   }
 
@@ -1070,79 +926,12 @@ export interface GoogleStorageBucketHierarchicalNamespace {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleStorageBucketHierarchicalNamespaceToTerraform(struct?: GoogleStorageBucketHierarchicalNamespaceOutputReference | GoogleStorageBucketHierarchicalNamespace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleStorageBucketHierarchicalNamespaceToTerraform(struct?: GoogleStorageBucketVersioningOutputReference | GoogleStorageBucketHierarchicalNamespace): any {
+  return googleStorageBucketVersioningToTerraform(struct);
 }
 
-
-export function googleStorageBucketHierarchicalNamespaceToHclTerraform(struct?: GoogleStorageBucketHierarchicalNamespaceOutputReference | GoogleStorageBucketHierarchicalNamespace): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleStorageBucketHierarchicalNamespaceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleStorageBucketHierarchicalNamespace | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleStorageBucketHierarchicalNamespace | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleStorageBucketHierarchicalNamespaceToHclTerraform(struct?: GoogleStorageBucketVersioningOutputReference | GoogleStorageBucketHierarchicalNamespace): any {
+  return googleStorageBucketVersioningToHclTerraform(struct);
 }
 export interface GoogleStorageBucketIpFilterPublicNetworkSource {
   /**
@@ -3605,7 +3394,7 @@ export class GoogleStorageBucket extends cdktn.TerraformResource {
   }
 
   // hierarchical_namespace - computed: false, optional: true, required: false
-  private _hierarchicalNamespace = new GoogleStorageBucketHierarchicalNamespaceOutputReference(this, "hierarchical_namespace");
+  private _hierarchicalNamespace = new GoogleStorageBucketVersioningOutputReference(this, "hierarchical_namespace");
   public get hierarchicalNamespace() {
     return this._hierarchicalNamespace;
   }
@@ -3616,7 +3405,7 @@ export class GoogleStorageBucket extends cdktn.TerraformResource {
     this._hierarchicalNamespace.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get hierarchicalNamespaceInput() {
+  public get hierarchicalNamespaceInput(): GoogleStorageBucketHierarchicalNamespace | undefined {
     return this._hierarchicalNamespace.internalValue;
   }
 
@@ -3772,7 +3561,7 @@ export class GoogleStorageBucket extends cdktn.TerraformResource {
       cors: cdktn.listMapper(googleStorageBucketCorsToTerraform, true)(this._cors.internalValue),
       custom_placement_config: googleStorageBucketCustomPlacementConfigToTerraform(this._customPlacementConfig.internalValue),
       encryption: googleStorageBucketEncryptionToTerraform(this._encryption.internalValue),
-      hierarchical_namespace: googleStorageBucketHierarchicalNamespaceToTerraform(this._hierarchicalNamespace.internalValue),
+      hierarchical_namespace: googleStorageBucketVersioningToTerraform(this._hierarchicalNamespace.internalValue),
       ip_filter: googleStorageBucketIpFilterToTerraform(this._ipFilter.internalValue),
       lifecycle_rule: cdktn.listMapper(googleStorageBucketLifecycleRuleToTerraform, true)(this._lifecycleRule.internalValue),
       logging: googleStorageBucketLoggingToTerraform(this._logging.internalValue),
@@ -3895,10 +3684,10 @@ export class GoogleStorageBucket extends cdktn.TerraformResource {
         storageClassType: "GoogleStorageBucketEncryptionList",
       },
       hierarchical_namespace: {
-        value: googleStorageBucketHierarchicalNamespaceToHclTerraform(this._hierarchicalNamespace.internalValue),
+        value: googleStorageBucketVersioningToHclTerraform(this._hierarchicalNamespace.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleStorageBucketHierarchicalNamespaceList",
+        storageClassType: "GoogleStorageBucketVersioningList",
       },
       ip_filter: {
         value: googleStorageBucketIpFilterToHclTerraform(this._ipFilter.internalValue),

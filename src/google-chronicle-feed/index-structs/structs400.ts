@@ -4,18 +4,14 @@
  */
 
 import * as cdktn from 'cdktn';
-import { GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentials,
-googleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsToTerraform,
-googleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsToHclTerraform,
-GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsOutputReference,
-GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuth,
-googleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthToTerraform,
-googleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthToHclTerraform,
-GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference,
+import { GoogleChronicleFeedDetailsWorkdaySettingsAuthentication,
+googleChronicleFeedDetailsWorkdaySettingsAuthenticationToTerraform,
+googleChronicleFeedDetailsWorkdaySettingsAuthenticationToHclTerraform,
+GoogleChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference,
 GoogleChronicleFeedDetailsAmazonKinesisFirehoseSettings,
-googleChronicleFeedDetailsAmazonKinesisFirehoseSettingsToTerraform,
-googleChronicleFeedDetailsAmazonKinesisFirehoseSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAmazonKinesisFirehoseSettingsOutputReference,
+googleChronicleFeedDetailsWebhookSettingsToTerraform,
+googleChronicleFeedDetailsWebhookSettingsToHclTerraform,
+GoogleChronicleFeedDetailsWebhookSettingsOutputReference,
 GoogleChronicleFeedDetailsAmazonS3Settings,
 googleChronicleFeedDetailsAmazonS3SettingsToTerraform,
 googleChronicleFeedDetailsAmazonS3SettingsToHclTerraform,
@@ -37,33 +33,21 @@ googleChronicleFeedDetailsAnomaliSettingsToTerraform,
 googleChronicleFeedDetailsAnomaliSettingsToHclTerraform,
 GoogleChronicleFeedDetailsAnomaliSettingsOutputReference,
 GoogleChronicleFeedDetailsAwsEc2HostsSettings,
-googleChronicleFeedDetailsAwsEc2HostsSettingsToTerraform,
-googleChronicleFeedDetailsAwsEc2HostsSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAwsEc2HostsSettingsOutputReference,
 GoogleChronicleFeedDetailsAwsEc2InstancesSettings,
-googleChronicleFeedDetailsAwsEc2InstancesSettingsToTerraform,
-googleChronicleFeedDetailsAwsEc2InstancesSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAwsEc2InstancesSettingsOutputReference,
 GoogleChronicleFeedDetailsAwsEc2VpcsSettings,
-googleChronicleFeedDetailsAwsEc2VpcsSettingsToTerraform,
-googleChronicleFeedDetailsAwsEc2VpcsSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAwsEc2VpcsSettingsOutputReference,
 GoogleChronicleFeedDetailsAwsIamSettings,
 googleChronicleFeedDetailsAwsIamSettingsToTerraform,
 googleChronicleFeedDetailsAwsIamSettingsToHclTerraform,
 GoogleChronicleFeedDetailsAwsIamSettingsOutputReference,
 GoogleChronicleFeedDetailsAzureAdAuditSettings,
-googleChronicleFeedDetailsAzureAdAuditSettingsToTerraform,
-googleChronicleFeedDetailsAzureAdAuditSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAzureAdAuditSettingsOutputReference,
+googleChronicleFeedDetailsAzureAdSettingsToTerraform,
+googleChronicleFeedDetailsAzureAdSettingsToHclTerraform,
+GoogleChronicleFeedDetailsAzureAdSettingsOutputReference,
 GoogleChronicleFeedDetailsAzureAdContextSettings,
 googleChronicleFeedDetailsAzureAdContextSettingsToTerraform,
 googleChronicleFeedDetailsAzureAdContextSettingsToHclTerraform,
 GoogleChronicleFeedDetailsAzureAdContextSettingsOutputReference,
 GoogleChronicleFeedDetailsAzureAdSettings,
-googleChronicleFeedDetailsAzureAdSettingsToTerraform,
-googleChronicleFeedDetailsAzureAdSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAzureAdSettingsOutputReference,
 GoogleChronicleFeedDetailsAzureBlobStoreSettings,
 googleChronicleFeedDetailsAzureBlobStoreSettingsToTerraform,
 googleChronicleFeedDetailsAzureBlobStoreSettingsToHclTerraform,
@@ -77,9 +61,6 @@ googleChronicleFeedDetailsAzureEventHubSettingsToTerraform,
 googleChronicleFeedDetailsAzureEventHubSettingsToHclTerraform,
 GoogleChronicleFeedDetailsAzureEventHubSettingsOutputReference,
 GoogleChronicleFeedDetailsAzureMdmIntuneSettings,
-googleChronicleFeedDetailsAzureMdmIntuneSettingsToTerraform,
-googleChronicleFeedDetailsAzureMdmIntuneSettingsToHclTerraform,
-GoogleChronicleFeedDetailsAzureMdmIntuneSettingsOutputReference,
 GoogleChronicleFeedDetailsCloudPassageSettings,
 googleChronicleFeedDetailsCloudPassageSettingsToTerraform,
 googleChronicleFeedDetailsCloudPassageSettingsToHclTerraform,
@@ -105,9 +86,6 @@ googleChronicleFeedDetailsDuoAuthSettingsToTerraform,
 googleChronicleFeedDetailsDuoAuthSettingsToHclTerraform,
 GoogleChronicleFeedDetailsDuoAuthSettingsOutputReference,
 GoogleChronicleFeedDetailsDuoUserContextSettings,
-googleChronicleFeedDetailsDuoUserContextSettingsToTerraform,
-googleChronicleFeedDetailsDuoUserContextSettingsToHclTerraform,
-GoogleChronicleFeedDetailsDuoUserContextSettingsOutputReference,
 GoogleChronicleFeedDetailsFoxItStixSettings,
 googleChronicleFeedDetailsFoxItStixSettingsToTerraform,
 googleChronicleFeedDetailsFoxItStixSettingsToHclTerraform,
@@ -137,17 +115,11 @@ googleChronicleFeedDetailsHttpSettingsToTerraform,
 googleChronicleFeedDetailsHttpSettingsToHclTerraform,
 GoogleChronicleFeedDetailsHttpSettingsOutputReference,
 GoogleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettings,
-googleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsToTerraform,
-googleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsToHclTerraform,
-GoogleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsOutputReference,
-GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettings,
-googleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsToTerraform,
-googleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsToHclTerraform,
-GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsOutputReference,
-GoogleChronicleFeedDetailsHttpsPushWebhookSettings,
 googleChronicleFeedDetailsHttpsPushWebhookSettingsToTerraform,
 googleChronicleFeedDetailsHttpsPushWebhookSettingsToHclTerraform,
 GoogleChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference,
+GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettings,
+GoogleChronicleFeedDetailsHttpsPushWebhookSettings,
 GoogleChronicleFeedDetailsImpervaWafSettings,
 googleChronicleFeedDetailsImpervaWafSettingsToTerraform,
 googleChronicleFeedDetailsImpervaWafSettingsToHclTerraform,
@@ -157,17 +129,14 @@ googleChronicleFeedDetailsMandiantIocSettingsToTerraform,
 googleChronicleFeedDetailsMandiantIocSettingsToHclTerraform,
 GoogleChronicleFeedDetailsMandiantIocSettingsOutputReference,
 GoogleChronicleFeedDetailsMicrosoftGraphAlertSettings,
-googleChronicleFeedDetailsMicrosoftGraphAlertSettingsToTerraform,
-googleChronicleFeedDetailsMicrosoftGraphAlertSettingsToHclTerraform,
-GoogleChronicleFeedDetailsMicrosoftGraphAlertSettingsOutputReference,
 GoogleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettings,
 googleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsToTerraform,
 googleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsToHclTerraform,
 GoogleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsOutputReference,
 GoogleChronicleFeedDetailsMimecastMailSettings,
-googleChronicleFeedDetailsMimecastMailSettingsToTerraform,
-googleChronicleFeedDetailsMimecastMailSettingsToHclTerraform,
-GoogleChronicleFeedDetailsMimecastMailSettingsOutputReference,
+googleChronicleFeedDetailsOktaSettingsToTerraform,
+googleChronicleFeedDetailsOktaSettingsToHclTerraform,
+GoogleChronicleFeedDetailsOktaSettingsOutputReference,
 GoogleChronicleFeedDetailsMimecastMailV2Settings,
 googleChronicleFeedDetailsMimecastMailV2SettingsToTerraform,
 googleChronicleFeedDetailsMimecastMailV2SettingsToHclTerraform,
@@ -185,9 +154,6 @@ googleChronicleFeedDetailsOffice365SettingsToTerraform,
 googleChronicleFeedDetailsOffice365SettingsToHclTerraform,
 GoogleChronicleFeedDetailsOffice365SettingsOutputReference,
 GoogleChronicleFeedDetailsOktaSettings,
-googleChronicleFeedDetailsOktaSettingsToTerraform,
-googleChronicleFeedDetailsOktaSettingsToHclTerraform,
-GoogleChronicleFeedDetailsOktaSettingsOutputReference,
 GoogleChronicleFeedDetailsOktaUserContextSettings,
 googleChronicleFeedDetailsOktaUserContextSettingsToTerraform,
 googleChronicleFeedDetailsOktaUserContextSettingsToHclTerraform,
@@ -201,9 +167,6 @@ googleChronicleFeedDetailsPanPrismaCloudSettingsToTerraform,
 googleChronicleFeedDetailsPanPrismaCloudSettingsToHclTerraform,
 GoogleChronicleFeedDetailsPanPrismaCloudSettingsOutputReference,
 GoogleChronicleFeedDetailsProofpointMailSettings,
-googleChronicleFeedDetailsProofpointMailSettingsToTerraform,
-googleChronicleFeedDetailsProofpointMailSettingsToHclTerraform,
-GoogleChronicleFeedDetailsProofpointMailSettingsOutputReference,
 GoogleChronicleFeedDetailsProofpointOnDemandSettings,
 googleChronicleFeedDetailsProofpointOnDemandSettingsToTerraform,
 googleChronicleFeedDetailsProofpointOnDemandSettingsToHclTerraform,
@@ -217,4588 +180,51 @@ googleChronicleFeedDetailsQualysScanSettingsToTerraform,
 googleChronicleFeedDetailsQualysScanSettingsToHclTerraform,
 GoogleChronicleFeedDetailsQualysScanSettingsOutputReference,
 GoogleChronicleFeedDetailsQualysVmSettings,
-googleChronicleFeedDetailsQualysVmSettingsToTerraform,
-googleChronicleFeedDetailsQualysVmSettingsToHclTerraform,
-GoogleChronicleFeedDetailsQualysVmSettingsOutputReference,
 GoogleChronicleFeedDetailsRapid7InsightSettings,
-googleChronicleFeedDetailsRapid7InsightSettingsToTerraform,
-googleChronicleFeedDetailsRapid7InsightSettingsToHclTerraform,
-GoogleChronicleFeedDetailsRapid7InsightSettingsOutputReference,
 GoogleChronicleFeedDetailsRecordedFutureIocSettings,
-googleChronicleFeedDetailsRecordedFutureIocSettingsToTerraform,
-googleChronicleFeedDetailsRecordedFutureIocSettingsToHclTerraform,
-GoogleChronicleFeedDetailsRecordedFutureIocSettingsOutputReference,
 GoogleChronicleFeedDetailsRhIsacIocSettings,
 googleChronicleFeedDetailsRhIsacIocSettingsToTerraform,
 googleChronicleFeedDetailsRhIsacIocSettingsToHclTerraform,
-GoogleChronicleFeedDetailsRhIsacIocSettingsOutputReference } from './structs0';
-export interface GoogleChronicleFeedDetailsSalesforceSettings {
-  /**
-  * API hostname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * oauth_jwt_credentials block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#oauth_jwt_credentials GoogleChronicleFeed#oauth_jwt_credentials}
-  */
-  readonly oauthJwtCredentials?: GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentials;
-  /**
-  * oauth_password_grant_auth block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#oauth_password_grant_auth GoogleChronicleFeed#oauth_password_grant_auth}
-  */
-  readonly oauthPasswordGrantAuth?: GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuth;
-}
-
-export function googleChronicleFeedDetailsSalesforceSettingsToTerraform(struct?: GoogleChronicleFeedDetailsSalesforceSettingsOutputReference | GoogleChronicleFeedDetailsSalesforceSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    oauth_jwt_credentials: googleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsToTerraform(struct!.oauthJwtCredentials),
-    oauth_password_grant_auth: googleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthToTerraform(struct!.oauthPasswordGrantAuth),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSalesforceSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsSalesforceSettingsOutputReference | GoogleChronicleFeedDetailsSalesforceSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oauth_jwt_credentials: {
-      value: googleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsToHclTerraform(struct!.oauthJwtCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsList",
-    },
-    oauth_password_grant_auth: {
-      value: googleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthToHclTerraform(struct!.oauthPasswordGrantAuth),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSalesforceSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSalesforceSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._oauthJwtCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthJwtCredentials = this._oauthJwtCredentials?.internalValue;
-    }
-    if (this._oauthPasswordGrantAuth?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oauthPasswordGrantAuth = this._oauthPasswordGrantAuth?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSalesforceSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostname = undefined;
-      this._oauthJwtCredentials.internalValue = undefined;
-      this._oauthPasswordGrantAuth.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostname = value.hostname;
-      this._oauthJwtCredentials.internalValue = value.oauthJwtCredentials;
-      this._oauthPasswordGrantAuth.internalValue = value.oauthPasswordGrantAuth;
-    }
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // oauth_jwt_credentials - computed: false, optional: true, required: false
-  private _oauthJwtCredentials = new GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentialsOutputReference(this, "oauth_jwt_credentials");
-  public get oauthJwtCredentials() {
-    return this._oauthJwtCredentials;
-  }
-  public putOauthJwtCredentials(value: GoogleChronicleFeedDetailsSalesforceSettingsOauthJwtCredentials) {
-    this._oauthJwtCredentials.internalValue = value;
-  }
-  public resetOauthJwtCredentials() {
-    this._oauthJwtCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthJwtCredentialsInput() {
-    return this._oauthJwtCredentials.internalValue;
-  }
-
-  // oauth_password_grant_auth - computed: false, optional: true, required: false
-  private _oauthPasswordGrantAuth = new GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuthOutputReference(this, "oauth_password_grant_auth");
-  public get oauthPasswordGrantAuth() {
-    return this._oauthPasswordGrantAuth;
-  }
-  public putOauthPasswordGrantAuth(value: GoogleChronicleFeedDetailsSalesforceSettingsOauthPasswordGrantAuth) {
-    this._oauthPasswordGrantAuth.internalValue = value;
-  }
-  public resetOauthPasswordGrantAuth() {
-    this._oauthPasswordGrantAuth.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oauthPasswordGrantAuthInput() {
-    return this._oauthPasswordGrantAuth.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues {
-  /**
-  * Key.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#key GoogleChronicleFeed#key}
-  */
-  readonly key?: string;
-  /**
-  * Value.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#value GoogleChronicleFeed#value}
-  */
-  readonly value?: string;
-}
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesToTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesToHclTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesList extends cdktn.ComplexList {
-  public internalValue? : GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesOutputReference {
-    return new GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication {
-  /**
-  * header_key_values block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#header_key_values GoogleChronicleFeed#header_key_values}
-  */
-  readonly headerKeyValues?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable;
-}
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_key_values: cdktn.listMapper(googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesToTerraform, true)(struct!.headerKeyValues),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_key_values: {
-      value: cdktn.listMapperHcl(googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesToHclTerraform, true)(struct!.headerKeyValues),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerKeyValues?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKeyValues = this._headerKeyValues?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._headerKeyValues.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._headerKeyValues.internalValue = value.headerKeyValues;
-    }
-  }
-
-  // header_key_values - computed: false, optional: true, required: false
-  private _headerKeyValues = new GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValuesList(this, "header_key_values", false);
-  public get headerKeyValues() {
-    return this._headerKeyValues;
-  }
-  public putHeaderKeyValues(value: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable) {
-    this._headerKeyValues.internalValue = value;
-  }
-  public resetHeaderKeyValues() {
-    this._headerKeyValues.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyValuesInput() {
-    return this._headerKeyValues.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsSentineloneAlertSettings {
-  /**
-  * Hostname of SentinelOne alert settings.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * initialStartTime from when to fetch the alerts
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#initial_start_time GoogleChronicleFeed#initial_start_time}
-  */
-  readonly initialStartTime?: string;
-  /**
-  * Is the customer subscribed to Alerts Api
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#is_alert_api_subscribed GoogleChronicleFeed#is_alert_api_subscribed}
-  */
-  readonly isAlertApiSubscribed?: boolean | cdktn.IResolvable;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsToTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsOutputReference | GoogleChronicleFeedDetailsSentineloneAlertSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    initial_start_time: cdktn.stringToTerraform(struct!.initialStartTime),
-    is_alert_api_subscribed: cdktn.booleanToTerraform(struct!.isAlertApiSubscribed),
-    authentication: googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSentineloneAlertSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsSentineloneAlertSettingsOutputReference | GoogleChronicleFeedDetailsSentineloneAlertSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    initial_start_time: {
-      value: cdktn.stringToHclTerraform(struct!.initialStartTime),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    is_alert_api_subscribed: {
-      value: cdktn.booleanToHclTerraform(struct!.isAlertApiSubscribed),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSentineloneAlertSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSentineloneAlertSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._initialStartTime !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.initialStartTime = this._initialStartTime;
-    }
-    if (this._isAlertApiSubscribed !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.isAlertApiSubscribed = this._isAlertApiSubscribed;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSentineloneAlertSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostname = undefined;
-      this._initialStartTime = undefined;
-      this._isAlertApiSubscribed = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostname = value.hostname;
-      this._initialStartTime = value.initialStartTime;
-      this._isAlertApiSubscribed = value.isAlertApiSubscribed;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // initial_start_time - computed: false, optional: true, required: false
-  private _initialStartTime?: string; 
-  public get initialStartTime() {
-    return this.getStringAttribute('initial_start_time');
-  }
-  public set initialStartTime(value: string) {
-    this._initialStartTime = value;
-  }
-  public resetInitialStartTime() {
-    this._initialStartTime = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get initialStartTimeInput() {
-    return this._initialStartTime;
-  }
-
-  // is_alert_api_subscribed - computed: false, optional: true, required: false
-  private _isAlertApiSubscribed?: boolean | cdktn.IResolvable; 
-  public get isAlertApiSubscribed() {
-    return this.getBooleanAttribute('is_alert_api_subscribed');
-  }
-  public set isAlertApiSubscribed(value: boolean | cdktn.IResolvable) {
-    this._isAlertApiSubscribed = value;
-  }
-  public resetIsAlertApiSubscribed() {
-    this._isAlertApiSubscribed = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get isAlertApiSubscribedInput() {
-    return this._isAlertApiSubscribed;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsSentineloneAlertSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication {
-  /**
-  * Secret of the account identified by user_name.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#secret GoogleChronicleFeed#secret}
-  */
-  readonly secret?: string;
-  /**
-  * Username of an identity used for authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#user GoogleChronicleFeed#user}
-  */
-  readonly user?: string;
-}
-
-export function googleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret: cdktn.stringToTerraform(struct!.secret),
-    user: cdktn.stringToTerraform(struct!.user),
-  }
-}
-
-
-export function googleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret: {
-      value: cdktn.stringToHclTerraform(struct!.secret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    user: {
-      value: cdktn.stringToHclTerraform(struct!.user),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secret = this._secret;
-    }
-    if (this._user !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.user = this._user;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secret = undefined;
-      this._user = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secret = value.secret;
-      this._user = value.user;
-    }
-  }
-
-  // secret - computed: false, optional: true, required: false
-  private _secret?: string; 
-  public get secret() {
-    return this.getStringAttribute('secret');
-  }
-  public set secret(value: string) {
-    this._secret = value;
-  }
-  public resetSecret() {
-    this._secret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretInput() {
-    return this._secret;
-  }
-
-  // user - computed: false, optional: true, required: false
-  private _user?: string; 
-  public get user() {
-    return this.getStringAttribute('user');
-  }
-  public set user(value: string) {
-    this._user = value;
-  }
-  public resetUser() {
-    this._user = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userInput() {
-    return this._user;
-  }
-}
-export interface GoogleChronicleFeedDetailsServiceNowCmdbSettings {
-  /**
-  * Feedname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#feedname GoogleChronicleFeed#feedname}
-  */
-  readonly feedname?: string;
-  /**
-  * API Hostname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsServiceNowCmdbSettingsToTerraform(struct?: GoogleChronicleFeedDetailsServiceNowCmdbSettingsOutputReference | GoogleChronicleFeedDetailsServiceNowCmdbSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    feedname: cdktn.stringToTerraform(struct!.feedname),
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    authentication: googleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsServiceNowCmdbSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsServiceNowCmdbSettingsOutputReference | GoogleChronicleFeedDetailsServiceNowCmdbSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    feedname: {
-      value: cdktn.stringToHclTerraform(struct!.feedname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsServiceNowCmdbSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsServiceNowCmdbSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._feedname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.feedname = this._feedname;
-    }
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsServiceNowCmdbSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._feedname = undefined;
-      this._hostname = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._feedname = value.feedname;
-      this._hostname = value.hostname;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // feedname - computed: false, optional: true, required: false
-  private _feedname?: string; 
-  public get feedname() {
-    return this.getStringAttribute('feedname');
-  }
-  public set feedname(value: string) {
-    this._feedname = value;
-  }
-  public resetFeedname() {
-    this._feedname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get feednameInput() {
-    return this._feedname;
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsServiceNowCmdbSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsSftpSettingsAuthentication {
-  /**
-  * Password. Used for username and password authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#password GoogleChronicleFeed#password}
-  */
-  readonly password?: string;
-  /**
-  * Private key. Used for private key authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#private_key GoogleChronicleFeed#private_key}
-  */
-  readonly privateKey?: string;
-  /**
-  * Private key passphrase. Used for private key authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#private_key_passphrase GoogleChronicleFeed#private_key_passphrase}
-  */
-  readonly privateKeyPassphrase?: string;
-  /**
-  * Username. Used for username and password authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#username GoogleChronicleFeed#username}
-  */
-  readonly username?: string;
-}
-
-export function googleChronicleFeedDetailsSftpSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsSftpSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSftpSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    password: cdktn.stringToTerraform(struct!.password),
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-    private_key_passphrase: cdktn.stringToTerraform(struct!.privateKeyPassphrase),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSftpSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsSftpSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSftpSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    private_key_passphrase: {
-      value: cdktn.stringToHclTerraform(struct!.privateKeyPassphrase),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSftpSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSftpSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    if (this._privateKeyPassphrase !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKeyPassphrase = this._privateKeyPassphrase;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSftpSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._password = undefined;
-      this._privateKey = undefined;
-      this._privateKeyPassphrase = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._password = value.password;
-      this._privateKey = value.privateKey;
-      this._privateKeyPassphrase = value.privateKeyPassphrase;
-      this._username = value.username;
-    }
-  }
-
-  // password - computed: false, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
-
-  // private_key_passphrase - computed: false, optional: true, required: false
-  private _privateKeyPassphrase?: string; 
-  public get privateKeyPassphrase() {
-    return this.getStringAttribute('private_key_passphrase');
-  }
-  public set privateKeyPassphrase(value: string) {
-    this._privateKeyPassphrase = value;
-  }
-  public resetPrivateKeyPassphrase() {
-    this._privateKeyPassphrase = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyPassphraseInput() {
-    return this._privateKeyPassphrase;
-  }
-
-  // username - computed: false, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-}
-export interface GoogleChronicleFeedDetailsSftpSettings {
-  /**
-  * Possible values:
-  * SOURCE_DELETION_NEVER
-  * SOURCE_DELETION_ON_SUCCESS
-  * SOURCE_DELETION_ON_SUCCESS_FILES_ONLY
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#source_deletion_option GoogleChronicleFeed#source_deletion_option}
-  */
-  readonly sourceDeletionOption?: string;
-  /**
-  * Possible values:
-  * FILES
-  * FOLDERS
-  * FOLDERS_RECURSIVE
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#source_type GoogleChronicleFeed#source_type}
-  */
-  readonly sourceType?: string;
-  /**
-  * SFTP URI.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#uri GoogleChronicleFeed#uri}
-  */
-  readonly uri?: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsSftpSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsSftpSettingsToTerraform(struct?: GoogleChronicleFeedDetailsSftpSettingsOutputReference | GoogleChronicleFeedDetailsSftpSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    source_deletion_option: cdktn.stringToTerraform(struct!.sourceDeletionOption),
-    source_type: cdktn.stringToTerraform(struct!.sourceType),
-    uri: cdktn.stringToTerraform(struct!.uri),
-    authentication: googleChronicleFeedDetailsSftpSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSftpSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsSftpSettingsOutputReference | GoogleChronicleFeedDetailsSftpSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    source_deletion_option: {
-      value: cdktn.stringToHclTerraform(struct!.sourceDeletionOption),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    source_type: {
-      value: cdktn.stringToHclTerraform(struct!.sourceType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    uri: {
-      value: cdktn.stringToHclTerraform(struct!.uri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsSftpSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSftpSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSftpSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSftpSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sourceDeletionOption !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceDeletionOption = this._sourceDeletionOption;
-    }
-    if (this._sourceType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sourceType = this._sourceType;
-    }
-    if (this._uri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.uri = this._uri;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSftpSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sourceDeletionOption = undefined;
-      this._sourceType = undefined;
-      this._uri = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sourceDeletionOption = value.sourceDeletionOption;
-      this._sourceType = value.sourceType;
-      this._uri = value.uri;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // source_deletion_option - computed: false, optional: true, required: false
-  private _sourceDeletionOption?: string; 
-  public get sourceDeletionOption() {
-    return this.getStringAttribute('source_deletion_option');
-  }
-  public set sourceDeletionOption(value: string) {
-    this._sourceDeletionOption = value;
-  }
-  public resetSourceDeletionOption() {
-    this._sourceDeletionOption = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceDeletionOptionInput() {
-    return this._sourceDeletionOption;
-  }
-
-  // source_type - computed: false, optional: true, required: false
-  private _sourceType?: string; 
-  public get sourceType() {
-    return this.getStringAttribute('source_type');
-  }
-  public set sourceType(value: string) {
-    this._sourceType = value;
-  }
-  public resetSourceType() {
-    this._sourceType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sourceTypeInput() {
-    return this._sourceType;
-  }
-
-  // uri - computed: false, optional: true, required: false
-  private _uri?: string; 
-  public get uri() {
-    return this.getStringAttribute('uri');
-  }
-  public set uri(value: string) {
-    this._uri = value;
-  }
-  public resetUri() {
-    this._uri = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get uriInput() {
-    return this._uri;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsSftpSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsSftpSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication {
-  /**
-  * Client ID.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_id GoogleChronicleFeed#client_id}
-  */
-  readonly clientId?: string;
-  /**
-  * Client secret.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_secret GoogleChronicleFeed#client_secret}
-  */
-  readonly clientSecret?: string;
-  /**
-  * Refresh token.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#refresh_token GoogleChronicleFeed#refresh_token}
-  */
-  readonly refreshToken?: string;
-  /**
-  * Token endpoint to get the OAuth token from.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#token_endpoint GoogleChronicleFeed#token_endpoint}
-  */
-  readonly tokenEndpoint?: string;
-}
-
-export function googleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    refresh_token: {
-      value: cdktn.stringToHclTerraform(struct!.refreshToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._refreshToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshToken = this._refreshToken;
-    }
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._refreshToken = undefined;
-      this._tokenEndpoint = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._refreshToken = value.refreshToken;
-      this._tokenEndpoint = value.tokenEndpoint;
-    }
-  }
-
-  // client_id - computed: false, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // refresh_token - computed: false, optional: true, required: false
-  private _refreshToken?: string; 
-  public get refreshToken() {
-    return this.getStringAttribute('refresh_token');
-  }
-  public set refreshToken(value: string) {
-    this._refreshToken = value;
-  }
-  public resetRefreshToken() {
-    this._refreshToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshTokenInput() {
-    return this._refreshToken;
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-}
-export interface GoogleChronicleFeedDetailsSymantecEventExportSettings {
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsSymantecEventExportSettingsToTerraform(struct?: GoogleChronicleFeedDetailsSymantecEventExportSettingsOutputReference | GoogleChronicleFeedDetailsSymantecEventExportSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    authentication: googleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsSymantecEventExportSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsSymantecEventExportSettingsOutputReference | GoogleChronicleFeedDetailsSymantecEventExportSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    authentication: {
-      value: googleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsSymantecEventExportSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsSymantecEventExportSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsSymantecEventExportSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsSymantecEventExportSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues {
-  /**
-  * Key.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#key GoogleChronicleFeed#key}
-  */
-  readonly key?: string;
-  /**
-  * Value.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#value GoogleChronicleFeed#value}
-  */
-  readonly value?: string;
-}
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesToTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesToHclTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesList extends cdktn.ComplexList {
-  public internalValue? : GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesOutputReference {
-    return new GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
-}
-export interface GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication {
-  /**
-  * header_key_values block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#header_key_values GoogleChronicleFeed#header_key_values}
-  */
-  readonly headerKeyValues?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable;
-}
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_key_values: cdktn.listMapper(googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesToTerraform, true)(struct!.headerKeyValues),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_key_values: {
-      value: cdktn.listMapperHcl(googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesToHclTerraform, true)(struct!.headerKeyValues),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerKeyValues?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerKeyValues = this._headerKeyValues?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._headerKeyValues.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._headerKeyValues.internalValue = value.headerKeyValues;
-    }
-  }
-
-  // header_key_values - computed: false, optional: true, required: false
-  private _headerKeyValues = new GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValuesList(this, "header_key_values", false);
-  public get headerKeyValues() {
-    return this._headerKeyValues;
-  }
-  public putHeaderKeyValues(value: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationHeaderKeyValues[] | cdktn.IResolvable) {
-    this._headerKeyValues.internalValue = value;
-  }
-  public resetHeaderKeyValues() {
-    this._headerKeyValues.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerKeyValuesInput() {
-    return this._headerKeyValues.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsThinkstCanarySettings {
-  /**
-  * API Hostname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsToTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsOutputReference | GoogleChronicleFeedDetailsThinkstCanarySettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    authentication: googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThinkstCanarySettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsThinkstCanarySettingsOutputReference | GoogleChronicleFeedDetailsThinkstCanarySettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsThinkstCanarySettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThinkstCanarySettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThinkstCanarySettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThinkstCanarySettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostname = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostname = value.hostname;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsThinkstCanarySettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsThinkstCanarySettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication {
-  /**
-  * Secret of the account identified by user_name.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#secret GoogleChronicleFeed#secret}
-  */
-  readonly secret?: string;
-  /**
-  * Username of an identity used for authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#user GoogleChronicleFeed#user}
-  */
-  readonly user?: string;
-}
-
-export function googleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret: cdktn.stringToTerraform(struct!.secret),
-    user: cdktn.stringToTerraform(struct!.user),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret: {
-      value: cdktn.stringToHclTerraform(struct!.secret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    user: {
-      value: cdktn.stringToHclTerraform(struct!.user),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secret = this._secret;
-    }
-    if (this._user !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.user = this._user;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secret = undefined;
-      this._user = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secret = value.secret;
-      this._user = value.user;
-    }
-  }
-
-  // secret - computed: false, optional: true, required: false
-  private _secret?: string; 
-  public get secret() {
-    return this.getStringAttribute('secret');
-  }
-  public set secret(value: string) {
-    this._secret = value;
-  }
-  public resetSecret() {
-    this._secret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretInput() {
-    return this._secret;
-  }
-
-  // user - computed: false, optional: true, required: false
-  private _user?: string; 
-  public get user() {
-    return this.getStringAttribute('user');
-  }
-  public set user(value: string) {
-    this._user = value;
-  }
-  public resetUser() {
-    this._user = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userInput() {
-    return this._user;
-  }
-}
-export interface GoogleChronicleFeedDetailsThreatConnectIocSettings {
-  /**
-  * API Hostname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * Owners.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#owners GoogleChronicleFeed#owners}
-  */
-  readonly owners?: string[];
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsThreatConnectIocSettingsToTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocSettingsOutputReference | GoogleChronicleFeedDetailsThreatConnectIocSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    owners: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.owners),
-    authentication: googleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThreatConnectIocSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocSettingsOutputReference | GoogleChronicleFeedDetailsThreatConnectIocSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owners: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.owners),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThreatConnectIocSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThreatConnectIocSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._owners !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owners = this._owners;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThreatConnectIocSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hostname = undefined;
-      this._owners = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hostname = value.hostname;
-      this._owners = value.owners;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // owners - computed: false, optional: true, required: false
-  private _owners?: string[]; 
-  public get owners() {
-    return this.getListAttribute('owners');
-  }
-  public set owners(value: string[]) {
-    this._owners = value;
-  }
-  public resetOwners() {
-    this._owners = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownersInput() {
-    return this._owners;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsThreatConnectIocSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication {
-  /**
-  * Secret of the account identified by user_name.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#secret GoogleChronicleFeed#secret}
-  */
-  readonly secret?: string;
-  /**
-  * Username of an identity used for authentication.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#user GoogleChronicleFeed#user}
-  */
-  readonly user?: string;
-}
-
-export function googleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret: cdktn.stringToTerraform(struct!.secret),
-    user: cdktn.stringToTerraform(struct!.user),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret: {
-      value: cdktn.stringToHclTerraform(struct!.secret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    user: {
-      value: cdktn.stringToHclTerraform(struct!.user),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secret = this._secret;
-    }
-    if (this._user !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.user = this._user;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secret = undefined;
-      this._user = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secret = value.secret;
-      this._user = value.user;
-    }
-  }
-
-  // secret - computed: false, optional: true, required: false
-  private _secret?: string; 
-  public get secret() {
-    return this.getStringAttribute('secret');
-  }
-  public set secret(value: string) {
-    this._secret = value;
-  }
-  public resetSecret() {
-    this._secret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretInput() {
-    return this._secret;
-  }
-
-  // user - computed: false, optional: true, required: false
-  private _user?: string; 
-  public get user() {
-    return this.getStringAttribute('user');
-  }
-  public set user(value: string) {
-    this._user = value;
-  }
-  public resetUser() {
-    this._user = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userInput() {
-    return this._user;
-  }
-}
-export interface GoogleChronicleFeedDetailsThreatConnectIocV3Settings {
-  /**
-  * Fields
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#fields GoogleChronicleFeed#fields}
-  */
-  readonly fields?: string[];
-  /**
-  * hostname.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#hostname GoogleChronicleFeed#hostname}
-  */
-  readonly hostname?: string;
-  /**
-  * Owners.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#owners GoogleChronicleFeed#owners}
-  */
-  readonly owners?: string[];
-  /**
-  * Schedule
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#schedule GoogleChronicleFeed#schedule}
-  */
-  readonly schedule?: number;
-  /**
-  * ThreatConnect Query Language filter.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#tql_query GoogleChronicleFeed#tql_query}
-  */
-  readonly tqlQuery?: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsThreatConnectIocV3SettingsToTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference | GoogleChronicleFeedDetailsThreatConnectIocV3Settings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    fields: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fields),
-    hostname: cdktn.stringToTerraform(struct!.hostname),
-    owners: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.owners),
-    schedule: cdktn.numberToTerraform(struct!.schedule),
-    tql_query: cdktn.stringToTerraform(struct!.tqlQuery),
-    authentication: googleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsThreatConnectIocV3SettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference | GoogleChronicleFeedDetailsThreatConnectIocV3Settings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    fields: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fields),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    hostname: {
-      value: cdktn.stringToHclTerraform(struct!.hostname),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    owners: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.owners),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    schedule: {
-      value: cdktn.numberToHclTerraform(struct!.schedule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    tql_query: {
-      value: cdktn.stringToHclTerraform(struct!.tqlQuery),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsThreatConnectIocV3Settings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fields !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fields = this._fields;
-    }
-    if (this._hostname !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hostname = this._hostname;
-    }
-    if (this._owners !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.owners = this._owners;
-    }
-    if (this._schedule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schedule = this._schedule;
-    }
-    if (this._tqlQuery !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tqlQuery = this._tqlQuery;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsThreatConnectIocV3Settings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fields = undefined;
-      this._hostname = undefined;
-      this._owners = undefined;
-      this._schedule = undefined;
-      this._tqlQuery = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fields = value.fields;
-      this._hostname = value.hostname;
-      this._owners = value.owners;
-      this._schedule = value.schedule;
-      this._tqlQuery = value.tqlQuery;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // fields - computed: false, optional: true, required: false
-  private _fields?: string[]; 
-  public get fields() {
-    return this.getListAttribute('fields');
-  }
-  public set fields(value: string[]) {
-    this._fields = value;
-  }
-  public resetFields() {
-    this._fields = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldsInput() {
-    return this._fields;
-  }
-
-  // hostname - computed: false, optional: true, required: false
-  private _hostname?: string; 
-  public get hostname() {
-    return this.getStringAttribute('hostname');
-  }
-  public set hostname(value: string) {
-    this._hostname = value;
-  }
-  public resetHostname() {
-    this._hostname = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostnameInput() {
-    return this._hostname;
-  }
-
-  // owners - computed: false, optional: true, required: false
-  private _owners?: string[]; 
-  public get owners() {
-    return this.getListAttribute('owners');
-  }
-  public set owners(value: string[]) {
-    this._owners = value;
-  }
-  public resetOwners() {
-    this._owners = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ownersInput() {
-    return this._owners;
-  }
-
-  // schedule - computed: false, optional: true, required: false
-  private _schedule?: number; 
-  public get schedule() {
-    return this.getNumberAttribute('schedule');
-  }
-  public set schedule(value: number) {
-    this._schedule = value;
-  }
-  public resetSchedule() {
-    this._schedule = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scheduleInput() {
-    return this._schedule;
-  }
-
-  // tql_query - computed: false, optional: true, required: false
-  private _tqlQuery?: string; 
-  public get tqlQuery() {
-    return this.getStringAttribute('tql_query');
-  }
-  public set tqlQuery(value: string) {
-    this._tqlQuery = value;
-  }
-  public resetTqlQuery() {
-    this._tqlQuery = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tqlQueryInput() {
-    return this._tqlQuery;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsThreatConnectIocV3SettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso {
-  /**
-  * The login api endpoint url.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#api_endpoint GoogleChronicleFeed#api_endpoint}
-  */
-  readonly apiEndpoint?: string;
-  /**
-  * Password of the account identified by username.
-  * There are no restrictions on the format of the password. It has no default,
-  * specifically enforced min / max length or character set. The password
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a password that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#password GoogleChronicleFeed#password}
-  */
-  readonly password?: string;
-  /**
-  * Username for MSSO authentication.
-  * There are no restrictions on the format of the username. It has no default,
-  * specifically enforced min / max length or character set. The username
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a username that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#username GoogleChronicleFeed#username}
-  */
-  readonly username?: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_endpoint: cdktn.stringToTerraform(struct!.apiEndpoint),
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.apiEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiEndpoint = this._apiEndpoint;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._apiEndpoint = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._apiEndpoint = value.apiEndpoint;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // api_endpoint - computed: false, optional: true, required: false
-  private _apiEndpoint?: string; 
-  public get apiEndpoint() {
-    return this.getStringAttribute('api_endpoint');
-  }
-  public set apiEndpoint(value: string) {
-    this._apiEndpoint = value;
-  }
-  public resetApiEndpoint() {
-    this._apiEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiEndpointInput() {
-    return this._apiEndpoint;
-  }
-
-  // password - computed: false, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam {
-  /**
-  * Client ID generated in Trellix IAM.
-  * This is a unique identifier for the user that is generated in Trellix IAM.
-  * It has no default, specifically enforced min / max length or character set.
-  * It is assumed that the Client ID generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_id GoogleChronicleFeed#client_id}
-  */
-  readonly clientId?: string;
-  /**
-  * Secret associated with the Client ID.
-  * This is the secret generated in Trellix IAM for the Client ID. It has no
-  * default, specifically enforced min / max length or character set. It is
-  * assumed that the secret generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_secret GoogleChronicleFeed#client_secret}
-  */
-  readonly clientSecret?: string;
-  /**
-  * OAUTH 2 scope to request for the authentication token.
-  * This is the OAUTH 2 scope to request for the authentication token. It has
-  * no default, specifically enforced min / max length or character set. It is
-  * assumed that the scope provided is internally consistent with Trellix IAM
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#scope GoogleChronicleFeed#scope}
-  */
-  readonly scope?: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    scope: cdktn.stringToTerraform(struct!.scope),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope: {
-      value: cdktn.stringToHclTerraform(struct!.scope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._scope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scope = this._scope;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._scope = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._scope = value.scope;
-    }
-  }
-
-  // client_id - computed: false, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // scope - computed: false, optional: true, required: false
-  private _scope?: string; 
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-  public set scope(value: string) {
-    this._scope = value;
-  }
-  public resetScope() {
-    this._scope = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
-    return this._scope;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication {
-  /**
-  * msso block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#msso GoogleChronicleFeed#msso}
-  */
-  readonly msso?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso;
-  /**
-  * trellix_iam block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#trellix_iam GoogleChronicleFeed#trellix_iam}
-  */
-  readonly trellixIam?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam;
-}
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    msso: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoToTerraform(struct!.msso),
-    trellix_iam: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamToTerraform(struct!.trellixIam),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    msso: {
-      value: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoToHclTerraform(struct!.msso),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoList",
-    },
-    trellix_iam: {
-      value: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamToHclTerraform(struct!.trellixIam),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._msso?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.msso = this._msso?.internalValue;
-    }
-    if (this._trellixIam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trellixIam = this._trellixIam?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._msso.internalValue = undefined;
-      this._trellixIam.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._msso.internalValue = value.msso;
-      this._trellixIam.internalValue = value.trellixIam;
-    }
-  }
-
-  // msso - computed: false, optional: true, required: false
-  private _msso = new GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMssoOutputReference(this, "msso");
-  public get msso() {
-    return this._msso;
-  }
-  public putMsso(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationMsso) {
-    this._msso.internalValue = value;
-  }
-  public resetMsso() {
-    this._msso.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mssoInput() {
-    return this._msso.internalValue;
-  }
-
-  // trellix_iam - computed: false, optional: true, required: false
-  private _trellixIam = new GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIamOutputReference(this, "trellix_iam");
-  public get trellixIam() {
-    return this._trellixIam;
-  }
-  public putTrellixIam(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationTrellixIam) {
-    this._trellixIam.internalValue = value;
-  }
-  public resetTrellixIam() {
-    this._trellixIam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trellixIamInput() {
-    return this._trellixIam.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxAlertsSettings {
-  /**
-  * Trellix HX Device URL.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  * Usually a device URL is in the form of either:
-  * https://xxx.trellix.com/hx/id//
-  * - or -
-  * https://htapdeviceproxy.md.mandiant.net/dphb/hx//
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
-  */
-  readonly endpoint?: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    endpoint: cdktn.stringToTerraform(struct!.endpoint),
-    authentication: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxAlertsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxAlertsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.endpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxAlertsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpoint = this._endpoint;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._endpoint = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._endpoint = value.endpoint;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // endpoint - computed: false, optional: true, required: false
-  private _endpoint?: string; 
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-  public set endpoint(value: string) {
-    this._endpoint = value;
-  }
-  public resetEndpoint() {
-    this._endpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointInput() {
-    return this._endpoint;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsTrellixHxAlertsSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso {
-  /**
-  * The login api endpoint url.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#api_endpoint GoogleChronicleFeed#api_endpoint}
-  */
-  readonly apiEndpoint: string;
-  /**
-  * Password of the account identified by username.
-  * There are no restrictions on the format of the password. It has no default,
-  * specifically enforced min / max length or character set. The password
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a password that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#password GoogleChronicleFeed#password}
-  */
-  readonly password: string;
-  /**
-  * Username for MSSO authentication.
-  * There are no restrictions on the format of the username. It has no default,
-  * specifically enforced min / max length or character set. The username
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a username that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#username GoogleChronicleFeed#username}
-  */
-  readonly username: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_endpoint: cdktn.stringToTerraform(struct!.apiEndpoint),
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.apiEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiEndpoint = this._apiEndpoint;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._apiEndpoint = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._apiEndpoint = value.apiEndpoint;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // api_endpoint - computed: false, optional: false, required: true
-  private _apiEndpoint?: string; 
-  public get apiEndpoint() {
-    return this.getStringAttribute('api_endpoint');
-  }
-  public set apiEndpoint(value: string) {
-    this._apiEndpoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiEndpointInput() {
-    return this._apiEndpoint;
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam {
-  /**
-  * Client ID generated in Trellix IAM.
-  * This is a unique identifier for the user that is generated in Trellix IAM.
-  * It has no default, specifically enforced min / max length or character set.
-  * It is assumed that the Client ID generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_id GoogleChronicleFeed#client_id}
-  */
-  readonly clientId: string;
-  /**
-  * Secret associated with the Client ID.
-  * This is the secret generated in Trellix IAM for the Client ID. It has no
-  * default, specifically enforced min / max length or character set. It is
-  * assumed that the secret generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_secret GoogleChronicleFeed#client_secret}
-  */
-  readonly clientSecret: string;
-  /**
-  * OAUTH 2 scope to request for the authentication token.
-  * This is the OAUTH 2 scope to request for the authentication token. It has
-  * no default, specifically enforced min / max length or character set. It is
-  * assumed that the scope provided is internally consistent with Trellix IAM
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#scope GoogleChronicleFeed#scope}
-  */
-  readonly scope: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    scope: cdktn.stringToTerraform(struct!.scope),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope: {
-      value: cdktn.stringToHclTerraform(struct!.scope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._scope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scope = this._scope;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._scope = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._scope = value.scope;
-    }
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // scope - computed: false, optional: false, required: true
-  private _scope?: string; 
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-  public set scope(value: string) {
-    this._scope = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
-    return this._scope;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication {
-  /**
-  * msso block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#msso GoogleChronicleFeed#msso}
-  */
-  readonly msso?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso;
-  /**
-  * trellix_iam block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#trellix_iam GoogleChronicleFeed#trellix_iam}
-  */
-  readonly trellixIam?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam;
-}
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    msso: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoToTerraform(struct!.msso),
-    trellix_iam: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamToTerraform(struct!.trellixIam),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    msso: {
-      value: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoToHclTerraform(struct!.msso),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoList",
-    },
-    trellix_iam: {
-      value: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamToHclTerraform(struct!.trellixIam),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._msso?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.msso = this._msso?.internalValue;
-    }
-    if (this._trellixIam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trellixIam = this._trellixIam?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._msso.internalValue = undefined;
-      this._trellixIam.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._msso.internalValue = value.msso;
-      this._trellixIam.internalValue = value.trellixIam;
-    }
-  }
-
-  // msso - computed: false, optional: true, required: false
-  private _msso = new GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMssoOutputReference(this, "msso");
-  public get msso() {
-    return this._msso;
-  }
-  public putMsso(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationMsso) {
-    this._msso.internalValue = value;
-  }
-  public resetMsso() {
-    this._msso.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mssoInput() {
-    return this._msso.internalValue;
-  }
-
-  // trellix_iam - computed: false, optional: true, required: false
-  private _trellixIam = new GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIamOutputReference(this, "trellix_iam");
-  public get trellixIam() {
-    return this._trellixIam;
-  }
-  public putTrellixIam(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationTrellixIam) {
-    this._trellixIam.internalValue = value;
-  }
-  public resetTrellixIam() {
-    this._trellixIam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trellixIamInput() {
-    return this._trellixIam.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings {
-  /**
-  * Trellix HX Device URL.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  * Usually a device URL is in the form of either:
-  * https://xxx.trellix.com/hx/id//
-  * - or -
-  * https://htapdeviceproxy.md.mandiant.net/dphb/hx//
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
-  */
-  readonly endpoint: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    endpoint: cdktn.stringToTerraform(struct!.endpoint),
-    authentication: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.endpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpoint = this._endpoint;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._endpoint = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._endpoint = value.endpoint;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // endpoint - computed: false, optional: false, required: true
-  private _endpoint?: string; 
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-  public set endpoint(value: string) {
-    this._endpoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointInput() {
-    return this._endpoint;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso {
-  /**
-  * The login api endpoint url.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#api_endpoint GoogleChronicleFeed#api_endpoint}
-  */
-  readonly apiEndpoint: string;
-  /**
-  * Password of the account identified by username.
-  * There are no restrictions on the format of the password. It has no default,
-  * specifically enforced min / max length or character set. The password
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a password that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#password GoogleChronicleFeed#password}
-  */
-  readonly password: string;
-  /**
-  * Username for MSSO authentication.
-  * There are no restrictions on the format of the username. It has no default,
-  * specifically enforced min / max length or character set. The username
-  * will have been provided by an MSSO administrator and it is assumed that
-  * they have provided a username that is internally consistent with MSSO
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#username GoogleChronicleFeed#username}
-  */
-  readonly username: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    api_endpoint: cdktn.stringToTerraform(struct!.apiEndpoint),
-    password: cdktn.stringToTerraform(struct!.password),
-    username: cdktn.stringToTerraform(struct!.username),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    api_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.apiEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._apiEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.apiEndpoint = this._apiEndpoint;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._apiEndpoint = undefined;
-      this._password = undefined;
-      this._username = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._apiEndpoint = value.apiEndpoint;
-      this._password = value.password;
-      this._username = value.username;
-    }
-  }
-
-  // api_endpoint - computed: false, optional: false, required: true
-  private _apiEndpoint?: string; 
-  public get apiEndpoint() {
-    return this.getStringAttribute('api_endpoint');
-  }
-  public set apiEndpoint(value: string) {
-    this._apiEndpoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get apiEndpointInput() {
-    return this._apiEndpoint;
-  }
-
-  // password - computed: false, optional: false, required: true
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // username - computed: false, optional: false, required: true
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam {
-  /**
-  * Client ID generated in Trellix IAM.
-  * This is a unique identifier for the user that is generated in Trellix IAM.
-  * It has no default, specifically enforced min / max length or character set.
-  * It is assumed that the Client ID generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_id GoogleChronicleFeed#client_id}
-  */
-  readonly clientId: string;
-  /**
-  * Secret associated with the Client ID.
-  * This is the secret generated in Trellix IAM for the Client ID. It has no
-  * default, specifically enforced min / max length or character set. It is
-  * assumed that the secret generated in Trellix IAM is internally
-  * consistent with Trellix IAM authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_secret GoogleChronicleFeed#client_secret}
-  */
-  readonly clientSecret: string;
-  /**
-  * OAUTH 2 scope to request for the authentication token.
-  * This is the OAUTH 2 scope to request for the authentication token. It has
-  * no default, specifically enforced min / max length or character set. It is
-  * assumed that the scope provided is internally consistent with Trellix IAM
-  * authentication requirements / validation.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#scope GoogleChronicleFeed#scope}
-  */
-  readonly scope: string;
-}
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    scope: cdktn.stringToTerraform(struct!.scope),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    scope: {
-      value: cdktn.stringToHclTerraform(struct!.scope),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._scope !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scope = this._scope;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._scope = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._scope = value.scope;
-    }
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // scope - computed: false, optional: false, required: true
-  private _scope?: string; 
-  public get scope() {
-    return this.getStringAttribute('scope');
-  }
-  public set scope(value: string) {
-    this._scope = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scopeInput() {
-    return this._scope;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication {
-  /**
-  * msso block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#msso GoogleChronicleFeed#msso}
-  */
-  readonly msso?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso;
-  /**
-  * trellix_iam block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#trellix_iam GoogleChronicleFeed#trellix_iam}
-  */
-  readonly trellixIam?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam;
-}
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    msso: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoToTerraform(struct!.msso),
-    trellix_iam: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamToTerraform(struct!.trellixIam),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    msso: {
-      value: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoToHclTerraform(struct!.msso),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoList",
-    },
-    trellix_iam: {
-      value: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamToHclTerraform(struct!.trellixIam),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._msso?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.msso = this._msso?.internalValue;
-    }
-    if (this._trellixIam?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.trellixIam = this._trellixIam?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._msso.internalValue = undefined;
-      this._trellixIam.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._msso.internalValue = value.msso;
-      this._trellixIam.internalValue = value.trellixIam;
-    }
-  }
-
-  // msso - computed: false, optional: true, required: false
-  private _msso = new GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMssoOutputReference(this, "msso");
-  public get msso() {
-    return this._msso;
-  }
-  public putMsso(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationMsso) {
-    this._msso.internalValue = value;
-  }
-  public resetMsso() {
-    this._msso.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mssoInput() {
-    return this._msso.internalValue;
-  }
-
-  // trellix_iam - computed: false, optional: true, required: false
-  private _trellixIam = new GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIamOutputReference(this, "trellix_iam");
-  public get trellixIam() {
-    return this._trellixIam;
-  }
-  public putTrellixIam(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationTrellixIam) {
-    this._trellixIam.internalValue = value;
-  }
-  public resetTrellixIam() {
-    this._trellixIam.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get trellixIamInput() {
-    return this._trellixIam.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsTrellixHxHostsSettings {
-  /**
-  * Trellix HX Device URL.
-  * This must be a valid URL with an http or https scheme. It has no default.
-  * Usually a device URL is in the form of either:
-  * https://xxx.trellix.com/hx/id//
-  * - or -
-  * https://htapdeviceproxy.md.mandiant.net/dphb/hx//
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#endpoint GoogleChronicleFeed#endpoint}
-  */
-  readonly endpoint: string;
-  /**
-  * authentication block
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#authentication GoogleChronicleFeed#authentication}
-  */
-  readonly authentication?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication;
-}
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    endpoint: cdktn.stringToTerraform(struct!.endpoint),
-    authentication: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationToTerraform(struct!.authentication),
-  }
-}
-
-
-export function googleChronicleFeedDetailsTrellixHxHostsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsTrellixHxHostsSettingsOutputReference | GoogleChronicleFeedDetailsTrellixHxHostsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.endpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsTrellixHxHostsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsTrellixHxHostsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._endpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.endpoint = this._endpoint;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsTrellixHxHostsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._endpoint = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._endpoint = value.endpoint;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // endpoint - computed: false, optional: false, required: true
-  private _endpoint?: string; 
-  public get endpoint() {
-    return this.getStringAttribute('endpoint');
-  }
-  public set endpoint(value: string) {
-    this._endpoint = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get endpointInput() {
-    return this._endpoint;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsTrellixHxHostsSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
-}
-export interface GoogleChronicleFeedDetailsWebhookSettings {
-}
-
-export function googleChronicleFeedDetailsWebhookSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWebhookSettingsOutputReference | GoogleChronicleFeedDetailsWebhookSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
-}
-
-
-export function googleChronicleFeedDetailsWebhookSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWebhookSettingsOutputReference | GoogleChronicleFeedDetailsWebhookSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleChronicleFeedDetailsWebhookSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWebhookSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWebhookSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-}
-export interface GoogleChronicleFeedDetailsWorkdaySettingsAuthentication {
-  /**
-  * Client ID.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_id GoogleChronicleFeed#client_id}
-  */
-  readonly clientId?: string;
-  /**
-  * Client Secret.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#client_secret GoogleChronicleFeed#client_secret}
-  */
-  readonly clientSecret?: string;
-  /**
-  * Refresh Token.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#refresh_token GoogleChronicleFeed#refresh_token}
-  */
-  readonly refreshToken?: string;
-  /**
-  * The access token used to authenticate against Workday. This field is called
-  * "secret" to maintain backwards compatibility. Workday was (only) configured
-  * using username (which was unused) and secret (which is used as the access
-  * token). Either this field or all of the other OAuth fields below must be
-  * specified.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#secret GoogleChronicleFeed#secret}
-  */
-  readonly secret?: string;
-  /**
-  * Token endpoint to get the OAuth token from.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#token_endpoint GoogleChronicleFeed#token_endpoint}
-  */
-  readonly tokenEndpoint?: string;
-  /**
-  * Username. This is unused: Workday feeds were originally configured using a
-  * username and secret authentication method, but only the secret field was
-  * used, and it was used to supply the OAuth access token.
-  *
-  * Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_feed#user GoogleChronicleFeed#user}
-  */
-  readonly user?: string;
-}
-
-export function googleChronicleFeedDetailsWorkdaySettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkdaySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: cdktn.stringToTerraform(struct!.clientSecret),
-    refresh_token: cdktn.stringToTerraform(struct!.refreshToken),
-    secret: cdktn.stringToTerraform(struct!.secret),
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    user: cdktn.stringToTerraform(struct!.user),
-  }
-}
-
-
-export function googleChronicleFeedDetailsWorkdaySettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkdaySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: cdktn.stringToHclTerraform(struct!.clientSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    refresh_token: {
-      value: cdktn.stringToHclTerraform(struct!.refreshToken),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    secret: {
-      value: cdktn.stringToHclTerraform(struct!.secret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    user: {
-      value: cdktn.stringToHclTerraform(struct!.user),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkdaySettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkdaySettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._clientSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret;
-    }
-    if (this._refreshToken !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.refreshToken = this._refreshToken;
-    }
-    if (this._secret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secret = this._secret;
-    }
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._user !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.user = this._user;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkdaySettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._clientId = undefined;
-      this._clientSecret = undefined;
-      this._refreshToken = undefined;
-      this._secret = undefined;
-      this._tokenEndpoint = undefined;
-      this._user = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._clientId = value.clientId;
-      this._clientSecret = value.clientSecret;
-      this._refreshToken = value.refreshToken;
-      this._secret = value.secret;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._user = value.user;
-    }
-  }
-
-  // client_id - computed: false, optional: true, required: false
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  public resetClientId() {
-    this._clientId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // client_secret - computed: false, optional: true, required: false
-  private _clientSecret?: string; 
-  public get clientSecret() {
-    return this.getStringAttribute('client_secret');
-  }
-  public set clientSecret(value: string) {
-    this._clientSecret = value;
-  }
-  public resetClientSecret() {
-    this._clientSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret;
-  }
-
-  // refresh_token - computed: false, optional: true, required: false
-  private _refreshToken?: string; 
-  public get refreshToken() {
-    return this.getStringAttribute('refresh_token');
-  }
-  public set refreshToken(value: string) {
-    this._refreshToken = value;
-  }
-  public resetRefreshToken() {
-    this._refreshToken = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get refreshTokenInput() {
-    return this._refreshToken;
-  }
-
-  // secret - computed: false, optional: true, required: false
-  private _secret?: string; 
-  public get secret() {
-    return this.getStringAttribute('secret');
-  }
-  public set secret(value: string) {
-    this._secret = value;
-  }
-  public resetSecret() {
-    this._secret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretInput() {
-    return this._secret;
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // user - computed: false, optional: true, required: false
-  private _user?: string; 
-  public get user() {
-    return this.getStringAttribute('user');
-  }
-  public set user(value: string) {
-    this._user = value;
-  }
-  public resetUser() {
-    this._user = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userInput() {
-    return this._user;
-  }
-}
+GoogleChronicleFeedDetailsRhIsacIocSettingsOutputReference,
+GoogleChronicleFeedDetailsSalesforceSettings,
+googleChronicleFeedDetailsSalesforceSettingsToTerraform,
+googleChronicleFeedDetailsSalesforceSettingsToHclTerraform,
+GoogleChronicleFeedDetailsSalesforceSettingsOutputReference,
+GoogleChronicleFeedDetailsSentineloneAlertSettings,
+googleChronicleFeedDetailsSentineloneAlertSettingsToTerraform,
+googleChronicleFeedDetailsSentineloneAlertSettingsToHclTerraform,
+GoogleChronicleFeedDetailsSentineloneAlertSettingsOutputReference,
+GoogleChronicleFeedDetailsServiceNowCmdbSettings,
+googleChronicleFeedDetailsServiceNowCmdbSettingsToTerraform,
+googleChronicleFeedDetailsServiceNowCmdbSettingsToHclTerraform,
+GoogleChronicleFeedDetailsServiceNowCmdbSettingsOutputReference,
+GoogleChronicleFeedDetailsSftpSettings,
+googleChronicleFeedDetailsSftpSettingsToTerraform,
+googleChronicleFeedDetailsSftpSettingsToHclTerraform,
+GoogleChronicleFeedDetailsSftpSettingsOutputReference,
+GoogleChronicleFeedDetailsSymantecEventExportSettings,
+googleChronicleFeedDetailsSymantecEventExportSettingsToTerraform,
+googleChronicleFeedDetailsSymantecEventExportSettingsToHclTerraform,
+GoogleChronicleFeedDetailsSymantecEventExportSettingsOutputReference,
+GoogleChronicleFeedDetailsThinkstCanarySettings,
+GoogleChronicleFeedDetailsThreatConnectIocSettings,
+googleChronicleFeedDetailsThreatConnectIocSettingsToTerraform,
+googleChronicleFeedDetailsThreatConnectIocSettingsToHclTerraform,
+GoogleChronicleFeedDetailsThreatConnectIocSettingsOutputReference,
+GoogleChronicleFeedDetailsThreatConnectIocV3Settings,
+googleChronicleFeedDetailsThreatConnectIocV3SettingsToTerraform,
+googleChronicleFeedDetailsThreatConnectIocV3SettingsToHclTerraform,
+GoogleChronicleFeedDetailsThreatConnectIocV3SettingsOutputReference,
+GoogleChronicleFeedDetailsTrellixHxAlertsSettings,
+googleChronicleFeedDetailsTrellixHxAlertsSettingsToTerraform,
+googleChronicleFeedDetailsTrellixHxAlertsSettingsToHclTerraform,
+GoogleChronicleFeedDetailsTrellixHxAlertsSettingsOutputReference,
+GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings,
+googleChronicleFeedDetailsTrellixHxHostsSettingsToTerraform,
+googleChronicleFeedDetailsTrellixHxHostsSettingsToHclTerraform,
+GoogleChronicleFeedDetailsTrellixHxHostsSettingsOutputReference,
+GoogleChronicleFeedDetailsTrellixHxHostsSettings,
+GoogleChronicleFeedDetailsWebhookSettings } from './structs0';
 export interface GoogleChronicleFeedDetailsWorkdaySettings {
   /**
   * API Hostname.
@@ -4976,140 +402,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticati
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials {
   /**
@@ -5120,82 +418,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticati
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication {
   /**
@@ -5218,140 +446,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticati
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceActivitySettings {
   /**
@@ -5382,7 +482,7 @@ export function googleChronicleFeedDetailsWorkspaceActivitySettingsToTerraform(s
   return {
     applications: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.applications),
     workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToTerraform(struct!.authentication),
+    authentication: googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct!.authentication),
   }
 }
 
@@ -5406,10 +506,10 @@ export function googleChronicleFeedDetailsWorkspaceActivitySettingsToHclTerrafor
       storageClassType: "string",
     },
     authentication: {
-      value: googleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationToHclTerraform(struct!.authentication),
+      value: googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct!.authentication),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationList",
     },
   };
 
@@ -5494,7 +594,7 @@ export class GoogleChronicleFeedDetailsWorkspaceActivitySettingsOutputReference 
   }
 
   // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthenticationOutputReference(this, "authentication");
+  private _authentication = new GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference(this, "authentication");
   public get authentication() {
     return this._authentication;
   }
@@ -5505,7 +605,7 @@ export class GoogleChronicleFeedDetailsWorkspaceActivitySettingsOutputReference 
     this._authentication.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
+  public get authenticationInput(): GoogleChronicleFeedDetailsWorkspaceActivitySettingsAuthentication | undefined {
     return this._authentication.internalValue;
   }
 }
@@ -5530,140 +630,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials {
   /**
@@ -5674,82 +646,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication {
   /**
@@ -5772,140 +674,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceAlertsSettings {
   /**
@@ -5929,7 +703,7 @@ export function googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(str
   }
   return {
     workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToTerraform(struct!.authentication),
+    authentication: googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct!.authentication),
   }
 }
 
@@ -5947,10 +721,10 @@ export function googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(
       storageClassType: "string",
     },
     authentication: {
-      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationToHclTerraform(struct!.authentication),
+      value: googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct!.authentication),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationList",
     },
   };
 
@@ -6013,7 +787,7 @@ export class GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference ex
   }
 
   // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthenticationOutputReference(this, "authentication");
+  private _authentication = new GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference(this, "authentication");
   public get authentication() {
     return this._authentication;
   }
@@ -6024,7 +798,7 @@ export class GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference ex
     this._authentication.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
+  public get authenticationInput(): GoogleChronicleFeedDetailsWorkspaceAlertsSettingsAuthentication | undefined {
     return this._authentication.internalValue;
   }
 }
@@ -6049,140 +823,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticati
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials {
   /**
@@ -6193,82 +839,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticati
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication {
   /**
@@ -6291,140 +867,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticati
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettings {
   /**
@@ -6441,111 +889,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceChromeOsSettings {
   readonly authentication?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication;
 }
 
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToTerraform(struct!.authentication),
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    workspace_customer_id: {
-      value: cdktn.stringToHclTerraform(struct!.workspaceCustomerId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceChromeOsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._workspaceCustomerId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workspaceCustomerId = this._workspaceCustomerId;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._workspaceCustomerId = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._workspaceCustomerId = value.workspaceCustomerId;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // workspace_customer_id - computed: false, optional: true, required: false
-  private _workspaceCustomerId?: string; 
-  public get workspaceCustomerId() {
-    return this.getStringAttribute('workspace_customer_id');
-  }
-  public set workspaceCustomerId(value: string) {
-    this._workspaceCustomerId = value;
-  }
-  public resetWorkspaceCustomerId() {
-    this._workspaceCustomerId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workspaceCustomerIdInput() {
-    return this._workspaceCustomerId;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceChromeOsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceChromeOsSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims {
   /**
@@ -6568,140 +917,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials {
   /**
@@ -6712,82 +933,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication {
   /**
@@ -6810,140 +961,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettings {
   /**
@@ -6960,111 +983,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceGroupsSettings {
   readonly authentication?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication;
 }
 
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToTerraform(struct!.authentication),
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceGroupsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    workspace_customer_id: {
-      value: cdktn.stringToHclTerraform(struct!.workspaceCustomerId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceGroupsSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceGroupsSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._workspaceCustomerId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workspaceCustomerId = this._workspaceCustomerId;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._workspaceCustomerId = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._workspaceCustomerId = value.workspaceCustomerId;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // workspace_customer_id - computed: false, optional: true, required: false
-  private _workspaceCustomerId?: string; 
-  public get workspaceCustomerId() {
-    return this.getStringAttribute('workspace_customer_id');
-  }
-  public set workspaceCustomerId(value: string) {
-    this._workspaceCustomerId = value;
-  }
-  public resetWorkspaceCustomerId() {
-    this._workspaceCustomerId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workspaceCustomerIdInput() {
-    return this._workspaceCustomerId;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsWorkspaceGroupsSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceGroupsSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceGroupsSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims {
   /**
@@ -7087,140 +1011,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials {
   /**
@@ -7231,82 +1027,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication {
   /**
@@ -7329,140 +1055,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceMobileSettings {
   /**
@@ -7479,111 +1077,12 @@ export interface GoogleChronicleFeedDetailsWorkspaceMobileSettings {
   readonly authentication?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication;
 }
 
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToTerraform(struct!.authentication),
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspaceMobileSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceMobileSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    workspace_customer_id: {
-      value: cdktn.stringToHclTerraform(struct!.workspaceCustomerId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspaceMobileSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspaceMobileSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._workspaceCustomerId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workspaceCustomerId = this._workspaceCustomerId;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspaceMobileSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._workspaceCustomerId = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._workspaceCustomerId = value.workspaceCustomerId;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // workspace_customer_id - computed: false, optional: true, required: false
-  private _workspaceCustomerId?: string; 
-  public get workspaceCustomerId() {
-    return this.getStringAttribute('workspace_customer_id');
-  }
-  public set workspaceCustomerId(value: string) {
-    this._workspaceCustomerId = value;
-  }
-  public resetWorkspaceCustomerId() {
-    this._workspaceCustomerId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workspaceCustomerIdInput() {
-    return this._workspaceCustomerId;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsWorkspaceMobileSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspaceMobileSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspaceMobileSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims {
   /**
@@ -7606,140 +1105,12 @@ export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentica
   readonly subject?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    audience: cdktn.stringToTerraform(struct!.audience),
-    issuer: cdktn.stringToTerraform(struct!.issuer),
-    subject: cdktn.stringToTerraform(struct!.subject),
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    audience: {
-      value: cdktn.stringToHclTerraform(struct!.audience),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer: {
-      value: cdktn.stringToHclTerraform(struct!.issuer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subject: {
-      value: cdktn.stringToHclTerraform(struct!.subject),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._audience !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.audience = this._audience;
-    }
-    if (this._issuer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuer = this._issuer;
-    }
-    if (this._subject !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subject = this._subject;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._audience = undefined;
-      this._issuer = undefined;
-      this._subject = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._audience = value.audience;
-      this._issuer = value.issuer;
-      this._subject = value.subject;
-    }
-  }
-
-  // audience - computed: false, optional: true, required: false
-  private _audience?: string; 
-  public get audience() {
-    return this.getStringAttribute('audience');
-  }
-  public set audience(value: string) {
-    this._audience = value;
-  }
-  public resetAudience() {
-    this._audience = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get audienceInput() {
-    return this._audience;
-  }
-
-  // issuer - computed: false, optional: true, required: false
-  private _issuer?: string; 
-  public get issuer() {
-    return this.getStringAttribute('issuer');
-  }
-  public set issuer(value: string) {
-    this._issuer = value;
-  }
-  public resetIssuer() {
-    this._issuer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerInput() {
-    return this._issuer;
-  }
-
-  // subject - computed: false, optional: true, required: false
-  private _subject?: string; 
-  public get subject() {
-    return this.getStringAttribute('subject');
-  }
-  public set subject(value: string) {
-    this._subject = value;
-  }
-  public resetSubject() {
-    this._subject = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subjectInput() {
-    return this._subject;
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaimsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials {
   /**
@@ -7750,82 +1121,12 @@ export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentica
   readonly privateKey?: string;
 }
 
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key: cdktn.stringToTerraform(struct!.privateKey),
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key: {
-      value: cdktn.stringToHclTerraform(struct!.privateKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKey = this._privateKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKey = value.privateKey;
-    }
-  }
-
-  // private_key - computed: false, optional: true, required: false
-  private _privateKey?: string; 
-  public get privateKey() {
-    return this.getStringAttribute('private_key');
-  }
-  public set privateKey(value: string) {
-    this._privateKey = value;
-  }
-  public resetPrivateKey() {
-    this._privateKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyInput() {
-    return this._privateKey;
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationRsCredentialsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication {
   /**
@@ -7848,140 +1149,12 @@ export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentica
   readonly rsCredentials?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials;
 }
 
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    token_endpoint: cdktn.stringToTerraform(struct!.tokenEndpoint),
-    claims: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToTerraform(struct!.claims),
-    rs_credentials: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToTerraform(struct!.rsCredentials),
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    token_endpoint: {
-      value: cdktn.stringToHclTerraform(struct!.tokenEndpoint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    claims: {
-      value: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsToHclTerraform(struct!.claims),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsList",
-    },
-    rs_credentials: {
-      value: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsToHclTerraform(struct!.rsCredentials),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._tokenEndpoint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tokenEndpoint = this._tokenEndpoint;
-    }
-    if (this._claims?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.claims = this._claims?.internalValue;
-    }
-    if (this._rsCredentials?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsCredentials = this._rsCredentials?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._tokenEndpoint = undefined;
-      this._claims.internalValue = undefined;
-      this._rsCredentials.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._tokenEndpoint = value.tokenEndpoint;
-      this._claims.internalValue = value.claims;
-      this._rsCredentials.internalValue = value.rsCredentials;
-    }
-  }
-
-  // token_endpoint - computed: false, optional: true, required: false
-  private _tokenEndpoint?: string; 
-  public get tokenEndpoint() {
-    return this.getStringAttribute('token_endpoint');
-  }
-  public set tokenEndpoint(value: string) {
-    this._tokenEndpoint = value;
-  }
-  public resetTokenEndpoint() {
-    this._tokenEndpoint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tokenEndpointInput() {
-    return this._tokenEndpoint;
-  }
-
-  // claims - computed: false, optional: true, required: false
-  private _claims = new GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaimsOutputReference(this, "claims");
-  public get claims() {
-    return this._claims;
-  }
-  public putClaims(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationClaims) {
-    this._claims.internalValue = value;
-  }
-  public resetClaims() {
-    this._claims.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get claimsInput() {
-    return this._claims.internalValue;
-  }
-
-  // rs_credentials - computed: false, optional: true, required: false
-  private _rsCredentials = new GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentialsOutputReference(this, "rs_credentials");
-  public get rsCredentials() {
-    return this._rsCredentials;
-  }
-  public putRsCredentials(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationRsCredentials) {
-    this._rsCredentials.internalValue = value;
-  }
-  public resetRsCredentials() {
-    this._rsCredentials.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsCredentialsInput() {
-    return this._rsCredentials.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication): any {
+  return googleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettings {
   /**
@@ -7998,111 +1171,12 @@ export interface GoogleChronicleFeedDetailsWorkspacePrivilegesSettings {
   readonly authentication?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication;
 }
 
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    workspace_customer_id: cdktn.stringToTerraform(struct!.workspaceCustomerId),
-    authentication: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToTerraform(struct!.authentication),
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsToTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct);
 }
 
-
-export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    workspace_customer_id: {
-      value: cdktn.stringToHclTerraform(struct!.workspaceCustomerId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    authentication: {
-      value: googleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationToHclTerraform(struct!.authentication),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleChronicleFeedDetailsWorkspacePrivilegesSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._workspaceCustomerId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.workspaceCustomerId = this._workspaceCustomerId;
-    }
-    if (this._authentication?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.authentication = this._authentication?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._workspaceCustomerId = undefined;
-      this._authentication.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._workspaceCustomerId = value.workspaceCustomerId;
-      this._authentication.internalValue = value.authentication;
-    }
-  }
-
-  // workspace_customer_id - computed: false, optional: true, required: false
-  private _workspaceCustomerId?: string; 
-  public get workspaceCustomerId() {
-    return this.getStringAttribute('workspace_customer_id');
-  }
-  public set workspaceCustomerId(value: string) {
-    this._workspaceCustomerId = value;
-  }
-  public resetWorkspaceCustomerId() {
-    this._workspaceCustomerId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get workspaceCustomerIdInput() {
-    return this._workspaceCustomerId;
-  }
-
-  // authentication - computed: false, optional: true, required: false
-  private _authentication = new GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthenticationOutputReference(this, "authentication");
-  public get authentication() {
-    return this._authentication;
-  }
-  public putAuthentication(value: GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsAuthentication) {
-    this._authentication.internalValue = value;
-  }
-  public resetAuthentication() {
-    this._authentication.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get authenticationInput() {
-    return this._authentication.internalValue;
-  }
+export function googleChronicleFeedDetailsWorkspacePrivilegesSettingsToHclTerraform(struct?: GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference | GoogleChronicleFeedDetailsWorkspacePrivilegesSettings): any {
+  return googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct);
 }
 export interface GoogleChronicleFeedDetailsWorkspaceUsersSettingsAuthenticationClaims {
   /**
@@ -9171,30 +2245,30 @@ export function googleChronicleFeedDetailsToTerraform(struct?: GoogleChronicleFe
     feed_source_type: cdktn.stringToTerraform(struct!.feedSourceType),
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     log_type: cdktn.stringToTerraform(struct!.logType),
-    amazon_kinesis_firehose_settings: googleChronicleFeedDetailsAmazonKinesisFirehoseSettingsToTerraform(struct!.amazonKinesisFirehoseSettings),
+    amazon_kinesis_firehose_settings: googleChronicleFeedDetailsWebhookSettingsToTerraform(struct!.amazonKinesisFirehoseSettings),
     amazon_s3_settings: googleChronicleFeedDetailsAmazonS3SettingsToTerraform(struct!.amazonS3Settings),
     amazon_s3_v2_settings: googleChronicleFeedDetailsAmazonS3V2SettingsToTerraform(struct!.amazonS3V2Settings),
     amazon_sqs_settings: googleChronicleFeedDetailsAmazonSqsSettingsToTerraform(struct!.amazonSqsSettings),
     amazon_sqs_v2_settings: googleChronicleFeedDetailsAmazonSqsV2SettingsToTerraform(struct!.amazonSqsV2Settings),
     anomali_settings: googleChronicleFeedDetailsAnomaliSettingsToTerraform(struct!.anomaliSettings),
-    aws_ec2_hosts_settings: googleChronicleFeedDetailsAwsEc2HostsSettingsToTerraform(struct!.awsEc2HostsSettings),
-    aws_ec2_instances_settings: googleChronicleFeedDetailsAwsEc2InstancesSettingsToTerraform(struct!.awsEc2InstancesSettings),
-    aws_ec2_vpcs_settings: googleChronicleFeedDetailsAwsEc2VpcsSettingsToTerraform(struct!.awsEc2VpcsSettings),
+    aws_ec2_hosts_settings: googleChronicleFeedDetailsAnomaliSettingsToTerraform(struct!.awsEc2HostsSettings),
+    aws_ec2_instances_settings: googleChronicleFeedDetailsAnomaliSettingsToTerraform(struct!.awsEc2InstancesSettings),
+    aws_ec2_vpcs_settings: googleChronicleFeedDetailsAnomaliSettingsToTerraform(struct!.awsEc2VpcsSettings),
     aws_iam_settings: googleChronicleFeedDetailsAwsIamSettingsToTerraform(struct!.awsIamSettings),
-    azure_ad_audit_settings: googleChronicleFeedDetailsAzureAdAuditSettingsToTerraform(struct!.azureAdAuditSettings),
+    azure_ad_audit_settings: googleChronicleFeedDetailsAzureAdSettingsToTerraform(struct!.azureAdAuditSettings),
     azure_ad_context_settings: googleChronicleFeedDetailsAzureAdContextSettingsToTerraform(struct!.azureAdContextSettings),
     azure_ad_settings: googleChronicleFeedDetailsAzureAdSettingsToTerraform(struct!.azureAdSettings),
     azure_blob_store_settings: googleChronicleFeedDetailsAzureBlobStoreSettingsToTerraform(struct!.azureBlobStoreSettings),
     azure_blob_store_v2_settings: googleChronicleFeedDetailsAzureBlobStoreV2SettingsToTerraform(struct!.azureBlobStoreV2Settings),
     azure_event_hub_settings: googleChronicleFeedDetailsAzureEventHubSettingsToTerraform(struct!.azureEventHubSettings),
-    azure_mdm_intune_settings: googleChronicleFeedDetailsAzureMdmIntuneSettingsToTerraform(struct!.azureMdmIntuneSettings),
+    azure_mdm_intune_settings: googleChronicleFeedDetailsAzureAdSettingsToTerraform(struct!.azureMdmIntuneSettings),
     cloud_passage_settings: googleChronicleFeedDetailsCloudPassageSettingsToTerraform(struct!.cloudPassageSettings),
     cortex_xdr_settings: googleChronicleFeedDetailsCortexXdrSettingsToTerraform(struct!.cortexXdrSettings),
     crowdstrike_alerts_settings: googleChronicleFeedDetailsCrowdstrikeAlertsSettingsToTerraform(struct!.crowdstrikeAlertsSettings),
     crowdstrike_detects_settings: googleChronicleFeedDetailsCrowdstrikeDetectsSettingsToTerraform(struct!.crowdstrikeDetectsSettings),
     dummy_log_type_settings: googleChronicleFeedDetailsDummyLogTypeSettingsToTerraform(struct!.dummyLogTypeSettings),
     duo_auth_settings: googleChronicleFeedDetailsDuoAuthSettingsToTerraform(struct!.duoAuthSettings),
-    duo_user_context_settings: googleChronicleFeedDetailsDuoUserContextSettingsToTerraform(struct!.duoUserContextSettings),
+    duo_user_context_settings: googleChronicleFeedDetailsDuoAuthSettingsToTerraform(struct!.duoUserContextSettings),
     fox_it_stix_settings: googleChronicleFeedDetailsFoxItStixSettingsToTerraform(struct!.foxItStixSettings),
     gcs_settings: googleChronicleFeedDetailsGcsSettingsToTerraform(struct!.gcsSettings),
     gcs_v2_settings: googleChronicleFeedDetailsGcsV2SettingsToTerraform(struct!.gcsV2Settings),
@@ -9202,14 +2276,14 @@ export function googleChronicleFeedDetailsToTerraform(struct?: GoogleChronicleFe
     google_cloud_identity_devices_settings: googleChronicleFeedDetailsGoogleCloudIdentityDevicesSettingsToTerraform(struct!.googleCloudIdentityDevicesSettings),
     google_cloud_storage_event_driven_settings: googleChronicleFeedDetailsGoogleCloudStorageEventDrivenSettingsToTerraform(struct!.googleCloudStorageEventDrivenSettings),
     http_settings: googleChronicleFeedDetailsHttpSettingsToTerraform(struct!.httpSettings),
-    https_push_amazon_kinesis_firehose_settings: googleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsToTerraform(struct!.httpsPushAmazonKinesisFirehoseSettings),
-    https_push_google_cloud_pubsub_settings: googleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsToTerraform(struct!.httpsPushGoogleCloudPubsubSettings),
+    https_push_amazon_kinesis_firehose_settings: googleChronicleFeedDetailsHttpsPushWebhookSettingsToTerraform(struct!.httpsPushAmazonKinesisFirehoseSettings),
+    https_push_google_cloud_pubsub_settings: googleChronicleFeedDetailsHttpsPushWebhookSettingsToTerraform(struct!.httpsPushGoogleCloudPubsubSettings),
     https_push_webhook_settings: googleChronicleFeedDetailsHttpsPushWebhookSettingsToTerraform(struct!.httpsPushWebhookSettings),
     imperva_waf_settings: googleChronicleFeedDetailsImpervaWafSettingsToTerraform(struct!.impervaWafSettings),
     mandiant_ioc_settings: googleChronicleFeedDetailsMandiantIocSettingsToTerraform(struct!.mandiantIocSettings),
-    microsoft_graph_alert_settings: googleChronicleFeedDetailsMicrosoftGraphAlertSettingsToTerraform(struct!.microsoftGraphAlertSettings),
+    microsoft_graph_alert_settings: googleChronicleFeedDetailsAzureAdSettingsToTerraform(struct!.microsoftGraphAlertSettings),
     microsoft_security_center_alert_settings: googleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsToTerraform(struct!.microsoftSecurityCenterAlertSettings),
-    mimecast_mail_settings: googleChronicleFeedDetailsMimecastMailSettingsToTerraform(struct!.mimecastMailSettings),
+    mimecast_mail_settings: googleChronicleFeedDetailsOktaSettingsToTerraform(struct!.mimecastMailSettings),
     mimecast_mail_v2_settings: googleChronicleFeedDetailsMimecastMailV2SettingsToTerraform(struct!.mimecastMailV2Settings),
     netskope_alert_settings: googleChronicleFeedDetailsNetskopeAlertSettingsToTerraform(struct!.netskopeAlertSettings),
     netskope_alert_v2_settings: googleChronicleFeedDetailsNetskopeAlertV2SettingsToTerraform(struct!.netskopeAlertV2Settings),
@@ -9218,33 +2292,33 @@ export function googleChronicleFeedDetailsToTerraform(struct?: GoogleChronicleFe
     okta_user_context_settings: googleChronicleFeedDetailsOktaUserContextSettingsToTerraform(struct!.oktaUserContextSettings),
     pan_ioc_settings: googleChronicleFeedDetailsPanIocSettingsToTerraform(struct!.panIocSettings),
     pan_prisma_cloud_settings: googleChronicleFeedDetailsPanPrismaCloudSettingsToTerraform(struct!.panPrismaCloudSettings),
-    proofpoint_mail_settings: googleChronicleFeedDetailsProofpointMailSettingsToTerraform(struct!.proofpointMailSettings),
+    proofpoint_mail_settings: googleChronicleFeedDetailsAnomaliSettingsToTerraform(struct!.proofpointMailSettings),
     proofpoint_on_demand_settings: googleChronicleFeedDetailsProofpointOnDemandSettingsToTerraform(struct!.proofpointOnDemandSettings),
     pubsub_settings: googleChronicleFeedDetailsPubsubSettingsToTerraform(struct!.pubsubSettings),
     qualys_scan_settings: googleChronicleFeedDetailsQualysScanSettingsToTerraform(struct!.qualysScanSettings),
-    qualys_vm_settings: googleChronicleFeedDetailsQualysVmSettingsToTerraform(struct!.qualysVmSettings),
-    rapid7_insight_settings: googleChronicleFeedDetailsRapid7InsightSettingsToTerraform(struct!.rapid7InsightSettings),
-    recorded_future_ioc_settings: googleChronicleFeedDetailsRecordedFutureIocSettingsToTerraform(struct!.recordedFutureIocSettings),
+    qualys_vm_settings: googleChronicleFeedDetailsDuoAuthSettingsToTerraform(struct!.qualysVmSettings),
+    rapid7_insight_settings: googleChronicleFeedDetailsCortexXdrSettingsToTerraform(struct!.rapid7InsightSettings),
+    recorded_future_ioc_settings: googleChronicleFeedDetailsImpervaWafSettingsToTerraform(struct!.recordedFutureIocSettings),
     rh_isac_ioc_settings: googleChronicleFeedDetailsRhIsacIocSettingsToTerraform(struct!.rhIsacIocSettings),
     salesforce_settings: googleChronicleFeedDetailsSalesforceSettingsToTerraform(struct!.salesforceSettings),
     sentinelone_alert_settings: googleChronicleFeedDetailsSentineloneAlertSettingsToTerraform(struct!.sentineloneAlertSettings),
     service_now_cmdb_settings: googleChronicleFeedDetailsServiceNowCmdbSettingsToTerraform(struct!.serviceNowCmdbSettings),
     sftp_settings: googleChronicleFeedDetailsSftpSettingsToTerraform(struct!.sftpSettings),
     symantec_event_export_settings: googleChronicleFeedDetailsSymantecEventExportSettingsToTerraform(struct!.symantecEventExportSettings),
-    thinkst_canary_settings: googleChronicleFeedDetailsThinkstCanarySettingsToTerraform(struct!.thinkstCanarySettings),
+    thinkst_canary_settings: googleChronicleFeedDetailsOktaSettingsToTerraform(struct!.thinkstCanarySettings),
     threat_connect_ioc_settings: googleChronicleFeedDetailsThreatConnectIocSettingsToTerraform(struct!.threatConnectIocSettings),
     threat_connect_ioc_v3_settings: googleChronicleFeedDetailsThreatConnectIocV3SettingsToTerraform(struct!.threatConnectIocV3Settings),
     trellix_hx_alerts_settings: googleChronicleFeedDetailsTrellixHxAlertsSettingsToTerraform(struct!.trellixHxAlertsSettings),
-    trellix_hx_bulk_acqs_settings: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsToTerraform(struct!.trellixHxBulkAcqsSettings),
+    trellix_hx_bulk_acqs_settings: googleChronicleFeedDetailsTrellixHxHostsSettingsToTerraform(struct!.trellixHxBulkAcqsSettings),
     trellix_hx_hosts_settings: googleChronicleFeedDetailsTrellixHxHostsSettingsToTerraform(struct!.trellixHxHostsSettings),
     webhook_settings: googleChronicleFeedDetailsWebhookSettingsToTerraform(struct!.webhookSettings),
     workday_settings: googleChronicleFeedDetailsWorkdaySettingsToTerraform(struct!.workdaySettings),
     workspace_activity_settings: googleChronicleFeedDetailsWorkspaceActivitySettingsToTerraform(struct!.workspaceActivitySettings),
     workspace_alerts_settings: googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct!.workspaceAlertsSettings),
-    workspace_chrome_os_settings: googleChronicleFeedDetailsWorkspaceChromeOsSettingsToTerraform(struct!.workspaceChromeOsSettings),
-    workspace_groups_settings: googleChronicleFeedDetailsWorkspaceGroupsSettingsToTerraform(struct!.workspaceGroupsSettings),
-    workspace_mobile_settings: googleChronicleFeedDetailsWorkspaceMobileSettingsToTerraform(struct!.workspaceMobileSettings),
-    workspace_privileges_settings: googleChronicleFeedDetailsWorkspacePrivilegesSettingsToTerraform(struct!.workspacePrivilegesSettings),
+    workspace_chrome_os_settings: googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct!.workspaceChromeOsSettings),
+    workspace_groups_settings: googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct!.workspaceGroupsSettings),
+    workspace_mobile_settings: googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct!.workspaceMobileSettings),
+    workspace_privileges_settings: googleChronicleFeedDetailsWorkspaceAlertsSettingsToTerraform(struct!.workspacePrivilegesSettings),
     workspace_users_settings: googleChronicleFeedDetailsWorkspaceUsersSettingsToTerraform(struct!.workspaceUsersSettings),
   }
 }
@@ -9281,10 +2355,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "string",
     },
     amazon_kinesis_firehose_settings: {
-      value: googleChronicleFeedDetailsAmazonKinesisFirehoseSettingsToHclTerraform(struct!.amazonKinesisFirehoseSettings),
+      value: googleChronicleFeedDetailsWebhookSettingsToHclTerraform(struct!.amazonKinesisFirehoseSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAmazonKinesisFirehoseSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsWebhookSettingsList",
     },
     amazon_s3_settings: {
       value: googleChronicleFeedDetailsAmazonS3SettingsToHclTerraform(struct!.amazonS3Settings),
@@ -9317,22 +2391,22 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsAnomaliSettingsList",
     },
     aws_ec2_hosts_settings: {
-      value: googleChronicleFeedDetailsAwsEc2HostsSettingsToHclTerraform(struct!.awsEc2HostsSettings),
+      value: googleChronicleFeedDetailsAnomaliSettingsToHclTerraform(struct!.awsEc2HostsSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAwsEc2HostsSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAnomaliSettingsList",
     },
     aws_ec2_instances_settings: {
-      value: googleChronicleFeedDetailsAwsEc2InstancesSettingsToHclTerraform(struct!.awsEc2InstancesSettings),
+      value: googleChronicleFeedDetailsAnomaliSettingsToHclTerraform(struct!.awsEc2InstancesSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAwsEc2InstancesSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAnomaliSettingsList",
     },
     aws_ec2_vpcs_settings: {
-      value: googleChronicleFeedDetailsAwsEc2VpcsSettingsToHclTerraform(struct!.awsEc2VpcsSettings),
+      value: googleChronicleFeedDetailsAnomaliSettingsToHclTerraform(struct!.awsEc2VpcsSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAwsEc2VpcsSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAnomaliSettingsList",
     },
     aws_iam_settings: {
       value: googleChronicleFeedDetailsAwsIamSettingsToHclTerraform(struct!.awsIamSettings),
@@ -9341,10 +2415,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsAwsIamSettingsList",
     },
     azure_ad_audit_settings: {
-      value: googleChronicleFeedDetailsAzureAdAuditSettingsToHclTerraform(struct!.azureAdAuditSettings),
+      value: googleChronicleFeedDetailsAzureAdSettingsToHclTerraform(struct!.azureAdAuditSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAzureAdAuditSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAzureAdSettingsList",
     },
     azure_ad_context_settings: {
       value: googleChronicleFeedDetailsAzureAdContextSettingsToHclTerraform(struct!.azureAdContextSettings),
@@ -9377,10 +2451,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsAzureEventHubSettingsList",
     },
     azure_mdm_intune_settings: {
-      value: googleChronicleFeedDetailsAzureMdmIntuneSettingsToHclTerraform(struct!.azureMdmIntuneSettings),
+      value: googleChronicleFeedDetailsAzureAdSettingsToHclTerraform(struct!.azureMdmIntuneSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsAzureMdmIntuneSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAzureAdSettingsList",
     },
     cloud_passage_settings: {
       value: googleChronicleFeedDetailsCloudPassageSettingsToHclTerraform(struct!.cloudPassageSettings),
@@ -9419,10 +2493,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsDuoAuthSettingsList",
     },
     duo_user_context_settings: {
-      value: googleChronicleFeedDetailsDuoUserContextSettingsToHclTerraform(struct!.duoUserContextSettings),
+      value: googleChronicleFeedDetailsDuoAuthSettingsToHclTerraform(struct!.duoUserContextSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsDuoUserContextSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsDuoAuthSettingsList",
     },
     fox_it_stix_settings: {
       value: googleChronicleFeedDetailsFoxItStixSettingsToHclTerraform(struct!.foxItStixSettings),
@@ -9467,16 +2541,16 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsHttpSettingsList",
     },
     https_push_amazon_kinesis_firehose_settings: {
-      value: googleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsToHclTerraform(struct!.httpsPushAmazonKinesisFirehoseSettings),
+      value: googleChronicleFeedDetailsHttpsPushWebhookSettingsToHclTerraform(struct!.httpsPushAmazonKinesisFirehoseSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsHttpsPushWebhookSettingsList",
     },
     https_push_google_cloud_pubsub_settings: {
-      value: googleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsToHclTerraform(struct!.httpsPushGoogleCloudPubsubSettings),
+      value: googleChronicleFeedDetailsHttpsPushWebhookSettingsToHclTerraform(struct!.httpsPushGoogleCloudPubsubSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsHttpsPushWebhookSettingsList",
     },
     https_push_webhook_settings: {
       value: googleChronicleFeedDetailsHttpsPushWebhookSettingsToHclTerraform(struct!.httpsPushWebhookSettings),
@@ -9497,10 +2571,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsMandiantIocSettingsList",
     },
     microsoft_graph_alert_settings: {
-      value: googleChronicleFeedDetailsMicrosoftGraphAlertSettingsToHclTerraform(struct!.microsoftGraphAlertSettings),
+      value: googleChronicleFeedDetailsAzureAdSettingsToHclTerraform(struct!.microsoftGraphAlertSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsMicrosoftGraphAlertSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAzureAdSettingsList",
     },
     microsoft_security_center_alert_settings: {
       value: googleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsToHclTerraform(struct!.microsoftSecurityCenterAlertSettings),
@@ -9509,10 +2583,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsMicrosoftSecurityCenterAlertSettingsList",
     },
     mimecast_mail_settings: {
-      value: googleChronicleFeedDetailsMimecastMailSettingsToHclTerraform(struct!.mimecastMailSettings),
+      value: googleChronicleFeedDetailsOktaSettingsToHclTerraform(struct!.mimecastMailSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsMimecastMailSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsOktaSettingsList",
     },
     mimecast_mail_v2_settings: {
       value: googleChronicleFeedDetailsMimecastMailV2SettingsToHclTerraform(struct!.mimecastMailV2Settings),
@@ -9563,10 +2637,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsPanPrismaCloudSettingsList",
     },
     proofpoint_mail_settings: {
-      value: googleChronicleFeedDetailsProofpointMailSettingsToHclTerraform(struct!.proofpointMailSettings),
+      value: googleChronicleFeedDetailsAnomaliSettingsToHclTerraform(struct!.proofpointMailSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsProofpointMailSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsAnomaliSettingsList",
     },
     proofpoint_on_demand_settings: {
       value: googleChronicleFeedDetailsProofpointOnDemandSettingsToHclTerraform(struct!.proofpointOnDemandSettings),
@@ -9587,22 +2661,22 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsQualysScanSettingsList",
     },
     qualys_vm_settings: {
-      value: googleChronicleFeedDetailsQualysVmSettingsToHclTerraform(struct!.qualysVmSettings),
+      value: googleChronicleFeedDetailsDuoAuthSettingsToHclTerraform(struct!.qualysVmSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsQualysVmSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsDuoAuthSettingsList",
     },
     rapid7_insight_settings: {
-      value: googleChronicleFeedDetailsRapid7InsightSettingsToHclTerraform(struct!.rapid7InsightSettings),
+      value: googleChronicleFeedDetailsCortexXdrSettingsToHclTerraform(struct!.rapid7InsightSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsRapid7InsightSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsCortexXdrSettingsList",
     },
     recorded_future_ioc_settings: {
-      value: googleChronicleFeedDetailsRecordedFutureIocSettingsToHclTerraform(struct!.recordedFutureIocSettings),
+      value: googleChronicleFeedDetailsImpervaWafSettingsToHclTerraform(struct!.recordedFutureIocSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsRecordedFutureIocSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsImpervaWafSettingsList",
     },
     rh_isac_ioc_settings: {
       value: googleChronicleFeedDetailsRhIsacIocSettingsToHclTerraform(struct!.rhIsacIocSettings),
@@ -9641,10 +2715,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsSymantecEventExportSettingsList",
     },
     thinkst_canary_settings: {
-      value: googleChronicleFeedDetailsThinkstCanarySettingsToHclTerraform(struct!.thinkstCanarySettings),
+      value: googleChronicleFeedDetailsOktaSettingsToHclTerraform(struct!.thinkstCanarySettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsThinkstCanarySettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsOktaSettingsList",
     },
     threat_connect_ioc_settings: {
       value: googleChronicleFeedDetailsThreatConnectIocSettingsToHclTerraform(struct!.threatConnectIocSettings),
@@ -9665,10 +2739,10 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsTrellixHxAlertsSettingsList",
     },
     trellix_hx_bulk_acqs_settings: {
-      value: googleChronicleFeedDetailsTrellixHxBulkAcqsSettingsToHclTerraform(struct!.trellixHxBulkAcqsSettings),
+      value: googleChronicleFeedDetailsTrellixHxHostsSettingsToHclTerraform(struct!.trellixHxBulkAcqsSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsTrellixHxHostsSettingsList",
     },
     trellix_hx_hosts_settings: {
       value: googleChronicleFeedDetailsTrellixHxHostsSettingsToHclTerraform(struct!.trellixHxHostsSettings),
@@ -9701,28 +2775,28 @@ export function googleChronicleFeedDetailsToHclTerraform(struct?: GoogleChronicl
       storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsList",
     },
     workspace_chrome_os_settings: {
-      value: googleChronicleFeedDetailsWorkspaceChromeOsSettingsToHclTerraform(struct!.workspaceChromeOsSettings),
+      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct!.workspaceChromeOsSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsList",
     },
     workspace_groups_settings: {
-      value: googleChronicleFeedDetailsWorkspaceGroupsSettingsToHclTerraform(struct!.workspaceGroupsSettings),
+      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct!.workspaceGroupsSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceGroupsSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsList",
     },
     workspace_mobile_settings: {
-      value: googleChronicleFeedDetailsWorkspaceMobileSettingsToHclTerraform(struct!.workspaceMobileSettings),
+      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct!.workspaceMobileSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspaceMobileSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsList",
     },
     workspace_privileges_settings: {
-      value: googleChronicleFeedDetailsWorkspacePrivilegesSettingsToHclTerraform(struct!.workspacePrivilegesSettings),
+      value: googleChronicleFeedDetailsWorkspaceAlertsSettingsToHclTerraform(struct!.workspacePrivilegesSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsList",
+      storageClassType: "GoogleChronicleFeedDetailsWorkspaceAlertsSettingsList",
     },
     workspace_users_settings: {
       value: googleChronicleFeedDetailsWorkspaceUsersSettingsToHclTerraform(struct!.workspaceUsersSettings),
@@ -10303,7 +3377,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // amazon_kinesis_firehose_settings - computed: false, optional: true, required: false
-  private _amazonKinesisFirehoseSettings = new GoogleChronicleFeedDetailsAmazonKinesisFirehoseSettingsOutputReference(this, "amazon_kinesis_firehose_settings");
+  private _amazonKinesisFirehoseSettings = new GoogleChronicleFeedDetailsWebhookSettingsOutputReference(this, "amazon_kinesis_firehose_settings");
   public get amazonKinesisFirehoseSettings() {
     return this._amazonKinesisFirehoseSettings;
   }
@@ -10314,7 +3388,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._amazonKinesisFirehoseSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get amazonKinesisFirehoseSettingsInput() {
+  public get amazonKinesisFirehoseSettingsInput(): GoogleChronicleFeedDetailsAmazonKinesisFirehoseSettings | undefined {
     return this._amazonKinesisFirehoseSettings.internalValue;
   }
 
@@ -10399,7 +3473,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // aws_ec2_hosts_settings - computed: false, optional: true, required: false
-  private _awsEc2HostsSettings = new GoogleChronicleFeedDetailsAwsEc2HostsSettingsOutputReference(this, "aws_ec2_hosts_settings");
+  private _awsEc2HostsSettings = new GoogleChronicleFeedDetailsAnomaliSettingsOutputReference(this, "aws_ec2_hosts_settings");
   public get awsEc2HostsSettings() {
     return this._awsEc2HostsSettings;
   }
@@ -10410,12 +3484,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._awsEc2HostsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsEc2HostsSettingsInput() {
+  public get awsEc2HostsSettingsInput(): GoogleChronicleFeedDetailsAwsEc2HostsSettings | undefined {
     return this._awsEc2HostsSettings.internalValue;
   }
 
   // aws_ec2_instances_settings - computed: false, optional: true, required: false
-  private _awsEc2InstancesSettings = new GoogleChronicleFeedDetailsAwsEc2InstancesSettingsOutputReference(this, "aws_ec2_instances_settings");
+  private _awsEc2InstancesSettings = new GoogleChronicleFeedDetailsAnomaliSettingsOutputReference(this, "aws_ec2_instances_settings");
   public get awsEc2InstancesSettings() {
     return this._awsEc2InstancesSettings;
   }
@@ -10426,12 +3500,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._awsEc2InstancesSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsEc2InstancesSettingsInput() {
+  public get awsEc2InstancesSettingsInput(): GoogleChronicleFeedDetailsAwsEc2InstancesSettings | undefined {
     return this._awsEc2InstancesSettings.internalValue;
   }
 
   // aws_ec2_vpcs_settings - computed: false, optional: true, required: false
-  private _awsEc2VpcsSettings = new GoogleChronicleFeedDetailsAwsEc2VpcsSettingsOutputReference(this, "aws_ec2_vpcs_settings");
+  private _awsEc2VpcsSettings = new GoogleChronicleFeedDetailsAnomaliSettingsOutputReference(this, "aws_ec2_vpcs_settings");
   public get awsEc2VpcsSettings() {
     return this._awsEc2VpcsSettings;
   }
@@ -10442,7 +3516,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._awsEc2VpcsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get awsEc2VpcsSettingsInput() {
+  public get awsEc2VpcsSettingsInput(): GoogleChronicleFeedDetailsAwsEc2VpcsSettings | undefined {
     return this._awsEc2VpcsSettings.internalValue;
   }
 
@@ -10463,7 +3537,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // azure_ad_audit_settings - computed: false, optional: true, required: false
-  private _azureAdAuditSettings = new GoogleChronicleFeedDetailsAzureAdAuditSettingsOutputReference(this, "azure_ad_audit_settings");
+  private _azureAdAuditSettings = new GoogleChronicleFeedDetailsAzureAdSettingsOutputReference(this, "azure_ad_audit_settings");
   public get azureAdAuditSettings() {
     return this._azureAdAuditSettings;
   }
@@ -10474,7 +3548,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._azureAdAuditSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get azureAdAuditSettingsInput() {
+  public get azureAdAuditSettingsInput(): GoogleChronicleFeedDetailsAzureAdAuditSettings | undefined {
     return this._azureAdAuditSettings.internalValue;
   }
 
@@ -10559,7 +3633,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // azure_mdm_intune_settings - computed: false, optional: true, required: false
-  private _azureMdmIntuneSettings = new GoogleChronicleFeedDetailsAzureMdmIntuneSettingsOutputReference(this, "azure_mdm_intune_settings");
+  private _azureMdmIntuneSettings = new GoogleChronicleFeedDetailsAzureAdSettingsOutputReference(this, "azure_mdm_intune_settings");
   public get azureMdmIntuneSettings() {
     return this._azureMdmIntuneSettings;
   }
@@ -10570,7 +3644,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._azureMdmIntuneSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get azureMdmIntuneSettingsInput() {
+  public get azureMdmIntuneSettingsInput(): GoogleChronicleFeedDetailsAzureMdmIntuneSettings | undefined {
     return this._azureMdmIntuneSettings.internalValue;
   }
 
@@ -10671,7 +3745,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // duo_user_context_settings - computed: false, optional: true, required: false
-  private _duoUserContextSettings = new GoogleChronicleFeedDetailsDuoUserContextSettingsOutputReference(this, "duo_user_context_settings");
+  private _duoUserContextSettings = new GoogleChronicleFeedDetailsDuoAuthSettingsOutputReference(this, "duo_user_context_settings");
   public get duoUserContextSettings() {
     return this._duoUserContextSettings;
   }
@@ -10682,7 +3756,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._duoUserContextSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get duoUserContextSettingsInput() {
+  public get duoUserContextSettingsInput(): GoogleChronicleFeedDetailsDuoUserContextSettings | undefined {
     return this._duoUserContextSettings.internalValue;
   }
 
@@ -10799,7 +3873,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // https_push_amazon_kinesis_firehose_settings - computed: false, optional: true, required: false
-  private _httpsPushAmazonKinesisFirehoseSettings = new GoogleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettingsOutputReference(this, "https_push_amazon_kinesis_firehose_settings");
+  private _httpsPushAmazonKinesisFirehoseSettings = new GoogleChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference(this, "https_push_amazon_kinesis_firehose_settings");
   public get httpsPushAmazonKinesisFirehoseSettings() {
     return this._httpsPushAmazonKinesisFirehoseSettings;
   }
@@ -10810,12 +3884,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._httpsPushAmazonKinesisFirehoseSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpsPushAmazonKinesisFirehoseSettingsInput() {
+  public get httpsPushAmazonKinesisFirehoseSettingsInput(): GoogleChronicleFeedDetailsHttpsPushAmazonKinesisFirehoseSettings | undefined {
     return this._httpsPushAmazonKinesisFirehoseSettings.internalValue;
   }
 
   // https_push_google_cloud_pubsub_settings - computed: false, optional: true, required: false
-  private _httpsPushGoogleCloudPubsubSettings = new GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettingsOutputReference(this, "https_push_google_cloud_pubsub_settings");
+  private _httpsPushGoogleCloudPubsubSettings = new GoogleChronicleFeedDetailsHttpsPushWebhookSettingsOutputReference(this, "https_push_google_cloud_pubsub_settings");
   public get httpsPushGoogleCloudPubsubSettings() {
     return this._httpsPushGoogleCloudPubsubSettings;
   }
@@ -10826,7 +3900,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._httpsPushGoogleCloudPubsubSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpsPushGoogleCloudPubsubSettingsInput() {
+  public get httpsPushGoogleCloudPubsubSettingsInput(): GoogleChronicleFeedDetailsHttpsPushGoogleCloudPubsubSettings | undefined {
     return this._httpsPushGoogleCloudPubsubSettings.internalValue;
   }
 
@@ -10879,7 +3953,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // microsoft_graph_alert_settings - computed: false, optional: true, required: false
-  private _microsoftGraphAlertSettings = new GoogleChronicleFeedDetailsMicrosoftGraphAlertSettingsOutputReference(this, "microsoft_graph_alert_settings");
+  private _microsoftGraphAlertSettings = new GoogleChronicleFeedDetailsAzureAdSettingsOutputReference(this, "microsoft_graph_alert_settings");
   public get microsoftGraphAlertSettings() {
     return this._microsoftGraphAlertSettings;
   }
@@ -10890,7 +3964,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._microsoftGraphAlertSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get microsoftGraphAlertSettingsInput() {
+  public get microsoftGraphAlertSettingsInput(): GoogleChronicleFeedDetailsMicrosoftGraphAlertSettings | undefined {
     return this._microsoftGraphAlertSettings.internalValue;
   }
 
@@ -10911,7 +3985,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // mimecast_mail_settings - computed: false, optional: true, required: false
-  private _mimecastMailSettings = new GoogleChronicleFeedDetailsMimecastMailSettingsOutputReference(this, "mimecast_mail_settings");
+  private _mimecastMailSettings = new GoogleChronicleFeedDetailsOktaSettingsOutputReference(this, "mimecast_mail_settings");
   public get mimecastMailSettings() {
     return this._mimecastMailSettings;
   }
@@ -10922,7 +3996,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._mimecastMailSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mimecastMailSettingsInput() {
+  public get mimecastMailSettingsInput(): GoogleChronicleFeedDetailsMimecastMailSettings | undefined {
     return this._mimecastMailSettings.internalValue;
   }
 
@@ -11055,7 +4129,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // proofpoint_mail_settings - computed: false, optional: true, required: false
-  private _proofpointMailSettings = new GoogleChronicleFeedDetailsProofpointMailSettingsOutputReference(this, "proofpoint_mail_settings");
+  private _proofpointMailSettings = new GoogleChronicleFeedDetailsAnomaliSettingsOutputReference(this, "proofpoint_mail_settings");
   public get proofpointMailSettings() {
     return this._proofpointMailSettings;
   }
@@ -11066,7 +4140,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._proofpointMailSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get proofpointMailSettingsInput() {
+  public get proofpointMailSettingsInput(): GoogleChronicleFeedDetailsProofpointMailSettings | undefined {
     return this._proofpointMailSettings.internalValue;
   }
 
@@ -11119,7 +4193,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // qualys_vm_settings - computed: false, optional: true, required: false
-  private _qualysVmSettings = new GoogleChronicleFeedDetailsQualysVmSettingsOutputReference(this, "qualys_vm_settings");
+  private _qualysVmSettings = new GoogleChronicleFeedDetailsDuoAuthSettingsOutputReference(this, "qualys_vm_settings");
   public get qualysVmSettings() {
     return this._qualysVmSettings;
   }
@@ -11130,12 +4204,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._qualysVmSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get qualysVmSettingsInput() {
+  public get qualysVmSettingsInput(): GoogleChronicleFeedDetailsQualysVmSettings | undefined {
     return this._qualysVmSettings.internalValue;
   }
 
   // rapid7_insight_settings - computed: false, optional: true, required: false
-  private _rapid7InsightSettings = new GoogleChronicleFeedDetailsRapid7InsightSettingsOutputReference(this, "rapid7_insight_settings");
+  private _rapid7InsightSettings = new GoogleChronicleFeedDetailsCortexXdrSettingsOutputReference(this, "rapid7_insight_settings");
   public get rapid7InsightSettings() {
     return this._rapid7InsightSettings;
   }
@@ -11146,12 +4220,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._rapid7InsightSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rapid7InsightSettingsInput() {
+  public get rapid7InsightSettingsInput(): GoogleChronicleFeedDetailsRapid7InsightSettings | undefined {
     return this._rapid7InsightSettings.internalValue;
   }
 
   // recorded_future_ioc_settings - computed: false, optional: true, required: false
-  private _recordedFutureIocSettings = new GoogleChronicleFeedDetailsRecordedFutureIocSettingsOutputReference(this, "recorded_future_ioc_settings");
+  private _recordedFutureIocSettings = new GoogleChronicleFeedDetailsImpervaWafSettingsOutputReference(this, "recorded_future_ioc_settings");
   public get recordedFutureIocSettings() {
     return this._recordedFutureIocSettings;
   }
@@ -11162,7 +4236,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._recordedFutureIocSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get recordedFutureIocSettingsInput() {
+  public get recordedFutureIocSettingsInput(): GoogleChronicleFeedDetailsRecordedFutureIocSettings | undefined {
     return this._recordedFutureIocSettings.internalValue;
   }
 
@@ -11263,7 +4337,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // thinkst_canary_settings - computed: false, optional: true, required: false
-  private _thinkstCanarySettings = new GoogleChronicleFeedDetailsThinkstCanarySettingsOutputReference(this, "thinkst_canary_settings");
+  private _thinkstCanarySettings = new GoogleChronicleFeedDetailsOktaSettingsOutputReference(this, "thinkst_canary_settings");
   public get thinkstCanarySettings() {
     return this._thinkstCanarySettings;
   }
@@ -11274,7 +4348,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._thinkstCanarySettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get thinkstCanarySettingsInput() {
+  public get thinkstCanarySettingsInput(): GoogleChronicleFeedDetailsThinkstCanarySettings | undefined {
     return this._thinkstCanarySettings.internalValue;
   }
 
@@ -11327,7 +4401,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // trellix_hx_bulk_acqs_settings - computed: false, optional: true, required: false
-  private _trellixHxBulkAcqsSettings = new GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettingsOutputReference(this, "trellix_hx_bulk_acqs_settings");
+  private _trellixHxBulkAcqsSettings = new GoogleChronicleFeedDetailsTrellixHxHostsSettingsOutputReference(this, "trellix_hx_bulk_acqs_settings");
   public get trellixHxBulkAcqsSettings() {
     return this._trellixHxBulkAcqsSettings;
   }
@@ -11338,7 +4412,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._trellixHxBulkAcqsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get trellixHxBulkAcqsSettingsInput() {
+  public get trellixHxBulkAcqsSettingsInput(): GoogleChronicleFeedDetailsTrellixHxBulkAcqsSettings | undefined {
     return this._trellixHxBulkAcqsSettings.internalValue;
   }
 
@@ -11423,7 +4497,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
   }
 
   // workspace_chrome_os_settings - computed: false, optional: true, required: false
-  private _workspaceChromeOsSettings = new GoogleChronicleFeedDetailsWorkspaceChromeOsSettingsOutputReference(this, "workspace_chrome_os_settings");
+  private _workspaceChromeOsSettings = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference(this, "workspace_chrome_os_settings");
   public get workspaceChromeOsSettings() {
     return this._workspaceChromeOsSettings;
   }
@@ -11434,12 +4508,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._workspaceChromeOsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workspaceChromeOsSettingsInput() {
+  public get workspaceChromeOsSettingsInput(): GoogleChronicleFeedDetailsWorkspaceChromeOsSettings | undefined {
     return this._workspaceChromeOsSettings.internalValue;
   }
 
   // workspace_groups_settings - computed: false, optional: true, required: false
-  private _workspaceGroupsSettings = new GoogleChronicleFeedDetailsWorkspaceGroupsSettingsOutputReference(this, "workspace_groups_settings");
+  private _workspaceGroupsSettings = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference(this, "workspace_groups_settings");
   public get workspaceGroupsSettings() {
     return this._workspaceGroupsSettings;
   }
@@ -11450,12 +4524,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._workspaceGroupsSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workspaceGroupsSettingsInput() {
+  public get workspaceGroupsSettingsInput(): GoogleChronicleFeedDetailsWorkspaceGroupsSettings | undefined {
     return this._workspaceGroupsSettings.internalValue;
   }
 
   // workspace_mobile_settings - computed: false, optional: true, required: false
-  private _workspaceMobileSettings = new GoogleChronicleFeedDetailsWorkspaceMobileSettingsOutputReference(this, "workspace_mobile_settings");
+  private _workspaceMobileSettings = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference(this, "workspace_mobile_settings");
   public get workspaceMobileSettings() {
     return this._workspaceMobileSettings;
   }
@@ -11466,12 +4540,12 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._workspaceMobileSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workspaceMobileSettingsInput() {
+  public get workspaceMobileSettingsInput(): GoogleChronicleFeedDetailsWorkspaceMobileSettings | undefined {
     return this._workspaceMobileSettings.internalValue;
   }
 
   // workspace_privileges_settings - computed: false, optional: true, required: false
-  private _workspacePrivilegesSettings = new GoogleChronicleFeedDetailsWorkspacePrivilegesSettingsOutputReference(this, "workspace_privileges_settings");
+  private _workspacePrivilegesSettings = new GoogleChronicleFeedDetailsWorkspaceAlertsSettingsOutputReference(this, "workspace_privileges_settings");
   public get workspacePrivilegesSettings() {
     return this._workspacePrivilegesSettings;
   }
@@ -11482,7 +4556,7 @@ export class GoogleChronicleFeedDetailsOutputReference extends cdktn.ComplexObje
     this._workspacePrivilegesSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get workspacePrivilegesSettingsInput() {
+  public get workspacePrivilegesSettingsInput(): GoogleChronicleFeedDetailsWorkspacePrivilegesSettings | undefined {
     return this._workspacePrivilegesSettings.internalValue;
   }
 

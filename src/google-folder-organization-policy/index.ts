@@ -172,111 +172,12 @@ export interface GoogleFolderOrganizationPolicyListPolicyAllow {
   readonly values?: string[];
 }
 
-export function googleFolderOrganizationPolicyListPolicyAllowToTerraform(struct?: GoogleFolderOrganizationPolicyListPolicyAllowOutputReference | GoogleFolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    all: cdktn.booleanToTerraform(struct!.all),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleFolderOrganizationPolicyListPolicyAllowToTerraform(struct?: GoogleFolderOrganizationPolicyListPolicyDenyOutputReference | GoogleFolderOrganizationPolicyListPolicyAllow): any {
+  return googleFolderOrganizationPolicyListPolicyDenyToTerraform(struct);
 }
 
-
-export function googleFolderOrganizationPolicyListPolicyAllowToHclTerraform(struct?: GoogleFolderOrganizationPolicyListPolicyAllowOutputReference | GoogleFolderOrganizationPolicyListPolicyAllow): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    all: {
-      value: cdktn.booleanToHclTerraform(struct!.all),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleFolderOrganizationPolicyListPolicyAllowOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleFolderOrganizationPolicyListPolicyAllow | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._all !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.all = this._all;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleFolderOrganizationPolicyListPolicyAllow | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._all = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._all = value.all;
-      this._values = value.values;
-    }
-  }
-
-  // all - computed: false, optional: true, required: false
-  private _all?: boolean | cdktn.IResolvable; 
-  public get all() {
-    return this.getBooleanAttribute('all');
-  }
-  public set all(value: boolean | cdktn.IResolvable) {
-    this._all = value;
-  }
-  public resetAll() {
-    this._all = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allInput() {
-    return this._all;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return cdktn.Fn.tolist(this.getListAttribute('values'));
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleFolderOrganizationPolicyListPolicyAllowToHclTerraform(struct?: GoogleFolderOrganizationPolicyListPolicyDenyOutputReference | GoogleFolderOrganizationPolicyListPolicyAllow): any {
+  return googleFolderOrganizationPolicyListPolicyDenyToHclTerraform(struct);
 }
 export interface GoogleFolderOrganizationPolicyListPolicyDeny {
   /**
@@ -434,7 +335,7 @@ export function googleFolderOrganizationPolicyListPolicyToTerraform(struct?: Goo
   return {
     inherit_from_parent: cdktn.booleanToTerraform(struct!.inheritFromParent),
     suggested_value: cdktn.stringToTerraform(struct!.suggestedValue),
-    allow: googleFolderOrganizationPolicyListPolicyAllowToTerraform(struct!.allow),
+    allow: googleFolderOrganizationPolicyListPolicyDenyToTerraform(struct!.allow),
     deny: googleFolderOrganizationPolicyListPolicyDenyToTerraform(struct!.deny),
   }
 }
@@ -459,10 +360,10 @@ export function googleFolderOrganizationPolicyListPolicyToHclTerraform(struct?: 
       storageClassType: "string",
     },
     allow: {
-      value: googleFolderOrganizationPolicyListPolicyAllowToHclTerraform(struct!.allow),
+      value: googleFolderOrganizationPolicyListPolicyDenyToHclTerraform(struct!.allow),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleFolderOrganizationPolicyListPolicyAllowList",
+      storageClassType: "GoogleFolderOrganizationPolicyListPolicyDenyList",
     },
     deny: {
       value: googleFolderOrganizationPolicyListPolicyDenyToHclTerraform(struct!.deny),
@@ -559,7 +460,7 @@ export class GoogleFolderOrganizationPolicyListPolicyOutputReference extends cdk
   }
 
   // allow - computed: false, optional: true, required: false
-  private _allow = new GoogleFolderOrganizationPolicyListPolicyAllowOutputReference(this, "allow");
+  private _allow = new GoogleFolderOrganizationPolicyListPolicyDenyOutputReference(this, "allow");
   public get allow() {
     return this._allow;
   }
@@ -570,7 +471,7 @@ export class GoogleFolderOrganizationPolicyListPolicyOutputReference extends cdk
     this._allow.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get allowInput() {
+  public get allowInput(): GoogleFolderOrganizationPolicyListPolicyAllow | undefined {
     return this._allow.internalValue;
   }
 

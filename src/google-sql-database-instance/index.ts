@@ -474,86 +474,11 @@ export interface GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAdd
 }
 
 export function googleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesToTerraform(struct?: GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddresses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleSqlDatabaseInstanceIpAddressToTerraform(struct);
 }
-
 
 export function googleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesToHclTerraform(struct?: GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddresses): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddresses | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddresses | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // ip_address - computed: true, optional: false, required: false
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-
-  // time_to_retire - computed: true, optional: false, required: false
-  public get timeToRetire() {
-    return this.getStringAttribute('time_to_retire');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesOutputReference {
-    return new GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleSqlDatabaseInstanceIpAddressToHclTerraform(struct);
 }
 export interface GoogleSqlDatabaseInstanceBlueGreenDeployment {
   /**
@@ -794,7 +719,7 @@ export class GoogleSqlDatabaseInstanceBlueGreenDeploymentOutputReference extends
   }
 
   // target_instance_ip_addresses - computed: true, optional: false, required: false
-  private _targetInstanceIpAddresses = new GoogleSqlDatabaseInstanceBlueGreenDeploymentTargetInstanceIpAddressesList(this, "target_instance_ip_addresses", false);
+  private _targetInstanceIpAddresses = new GoogleSqlDatabaseInstanceIpAddressList(this, "target_instance_ip_addresses", false);
   public get targetInstanceIpAddresses() {
     return this._targetInstanceIpAddresses;
   }
@@ -2849,136 +2774,11 @@ export interface GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags {
 }
 
 export function googleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsToTerraform(struct?: GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleSqlDatabaseInstanceSettingsDatabaseFlagsToTerraform(struct);
 }
-
 
 export function googleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsToHclTerraform(struct?: GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsList extends cdktn.ComplexList {
-  public internalValue? : GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsOutputReference {
-    return new GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleSqlDatabaseInstanceSettingsDatabaseFlagsToHclTerraform(struct);
 }
 export interface GoogleSqlDatabaseInstanceSettingsConnectionPoolConfig {
   /**
@@ -3002,7 +2802,7 @@ export function googleSqlDatabaseInstanceSettingsConnectionPoolConfigToTerraform
   }
   return {
     connection_pooling_enabled: cdktn.booleanToTerraform(struct!.connectionPoolingEnabled),
-    flags: cdktn.listMapper(googleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsToTerraform, true)(struct!.flags),
+    flags: cdktn.listMapper(googleSqlDatabaseInstanceSettingsDatabaseFlagsToTerraform, true)(struct!.flags),
   }
 }
 
@@ -3020,10 +2820,10 @@ export function googleSqlDatabaseInstanceSettingsConnectionPoolConfigToHclTerraf
       storageClassType: "boolean",
     },
     flags: {
-      value: cdktn.listMapperHcl(googleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsToHclTerraform, true)(struct!.flags),
+      value: cdktn.listMapperHcl(googleSqlDatabaseInstanceSettingsDatabaseFlagsToHclTerraform, true)(struct!.flags),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsList",
+      storageClassType: "GoogleSqlDatabaseInstanceSettingsDatabaseFlagsList",
     },
   };
 
@@ -3098,7 +2898,7 @@ export class GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigOutputReferenc
   }
 
   // flags - computed: false, optional: true, required: false
-  private _flags = new GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlagsList(this, "flags", true);
+  private _flags = new GoogleSqlDatabaseInstanceSettingsDatabaseFlagsList(this, "flags", true);
   public get flags() {
     return this._flags;
   }
@@ -3109,7 +2909,7 @@ export class GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigOutputReferenc
     this._flags.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get flagsInput() {
+  public get flagsInput(): GoogleSqlDatabaseInstanceSettingsConnectionPoolConfigFlags[] | cdktn.IResolvable | undefined {
     return this._flags.internalValue;
   }
 }

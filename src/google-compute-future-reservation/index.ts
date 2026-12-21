@@ -1706,111 +1706,12 @@ export interface GoogleComputeFutureReservationAutoCreatedReservationsDuration {
   readonly seconds?: string;
 }
 
-export function googleComputeFutureReservationAutoCreatedReservationsDurationToTerraform(struct?: GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference | GoogleComputeFutureReservationAutoCreatedReservationsDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.stringToTerraform(struct!.seconds),
-  }
+export function googleComputeFutureReservationAutoCreatedReservationsDurationToTerraform(struct?: GoogleComputeFutureReservationTimeWindowDurationOutputReference | GoogleComputeFutureReservationAutoCreatedReservationsDuration): any {
+  return googleComputeFutureReservationTimeWindowDurationToTerraform(struct);
 }
 
-
-export function googleComputeFutureReservationAutoCreatedReservationsDurationToHclTerraform(struct?: GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference | GoogleComputeFutureReservationAutoCreatedReservationsDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.stringToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeFutureReservationAutoCreatedReservationsDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeFutureReservationAutoCreatedReservationsDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: string; 
-  public get seconds() {
-    return this.getStringAttribute('seconds');
-  }
-  public set seconds(value: string) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeFutureReservationAutoCreatedReservationsDurationToHclTerraform(struct?: GoogleComputeFutureReservationTimeWindowDurationOutputReference | GoogleComputeFutureReservationAutoCreatedReservationsDuration): any {
+  return googleComputeFutureReservationTimeWindowDurationToHclTerraform(struct);
 }
 export interface GoogleComputeFutureReservationCommitmentInfo {
   /**
@@ -3911,7 +3812,7 @@ export class GoogleComputeFutureReservation extends cdktn.TerraformResource {
   }
 
   // auto_created_reservations_duration - computed: false, optional: true, required: false
-  private _autoCreatedReservationsDuration = new GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference(this, "auto_created_reservations_duration");
+  private _autoCreatedReservationsDuration = new GoogleComputeFutureReservationTimeWindowDurationOutputReference(this, "auto_created_reservations_duration");
   public get autoCreatedReservationsDuration() {
     return this._autoCreatedReservationsDuration;
   }
@@ -3922,7 +3823,7 @@ export class GoogleComputeFutureReservation extends cdktn.TerraformResource {
     this._autoCreatedReservationsDuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoCreatedReservationsDurationInput() {
+  public get autoCreatedReservationsDurationInput(): GoogleComputeFutureReservationAutoCreatedReservationsDuration | undefined {
     return this._autoCreatedReservationsDuration.internalValue;
   }
 
@@ -4041,7 +3942,7 @@ export class GoogleComputeFutureReservation extends cdktn.TerraformResource {
       specific_reservation_required: cdktn.booleanToTerraform(this._specificReservationRequired),
       zone: cdktn.stringToTerraform(this._zone),
       aggregate_reservation: googleComputeFutureReservationAggregateReservationToTerraform(this._aggregateReservation.internalValue),
-      auto_created_reservations_duration: googleComputeFutureReservationAutoCreatedReservationsDurationToTerraform(this._autoCreatedReservationsDuration.internalValue),
+      auto_created_reservations_duration: googleComputeFutureReservationTimeWindowDurationToTerraform(this._autoCreatedReservationsDuration.internalValue),
       commitment_info: googleComputeFutureReservationCommitmentInfoToTerraform(this._commitmentInfo.internalValue),
       params: googleComputeFutureReservationParamsToTerraform(this._params.internalValue),
       share_settings: googleComputeFutureReservationShareSettingsToTerraform(this._shareSettings.internalValue),
@@ -4150,10 +4051,10 @@ export class GoogleComputeFutureReservation extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeFutureReservationAggregateReservationList",
       },
       auto_created_reservations_duration: {
-        value: googleComputeFutureReservationAutoCreatedReservationsDurationToHclTerraform(this._autoCreatedReservationsDuration.internalValue),
+        value: googleComputeFutureReservationTimeWindowDurationToHclTerraform(this._autoCreatedReservationsDuration.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeFutureReservationAutoCreatedReservationsDurationList",
+        storageClassType: "GoogleComputeFutureReservationTimeWindowDurationList",
       },
       commitment_info: {
         value: googleComputeFutureReservationCommitmentInfoToHclTerraform(this._commitmentInfo.internalValue),

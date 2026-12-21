@@ -455,79 +455,12 @@ export interface GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedul
   readonly schedule: string;
 }
 
-export function googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct?: GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference | GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    schedule: cdktn.stringToTerraform(struct!.schedule),
-  }
+export function googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct?: GoogleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference | GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
+  return googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct);
 }
 
-
-export function googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct?: GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference | GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    schedule: {
-      value: cdktn.stringToHclTerraform(struct!.schedule),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._schedule !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.schedule = this._schedule;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._schedule = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._schedule = value.schedule;
-    }
-  }
-
-  // schedule - computed: false, optional: false, required: true
-  private _schedule?: string; 
-  public get schedule() {
-    return this.getStringAttribute('schedule');
-  }
-  public set schedule(value: string) {
-    this._schedule = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scheduleInput() {
-    return this._schedule;
-  }
+export function googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct?: GoogleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference | GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule): any {
+  return googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct);
 }
 export interface GoogleComputeResourcePolicyInstanceSchedulePolicyVmStopSchedule {
   /**
@@ -655,7 +588,7 @@ export function googleComputeResourcePolicyInstanceSchedulePolicyToTerraform(str
     expiration_time: cdktn.stringToTerraform(struct!.expirationTime),
     start_time: cdktn.stringToTerraform(struct!.startTime),
     time_zone: cdktn.stringToTerraform(struct!.timeZone),
-    vm_start_schedule: googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToTerraform(struct!.vmStartSchedule),
+    vm_start_schedule: googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct!.vmStartSchedule),
     vm_stop_schedule: googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToTerraform(struct!.vmStopSchedule),
   }
 }
@@ -686,10 +619,10 @@ export function googleComputeResourcePolicyInstanceSchedulePolicyToHclTerraform(
       storageClassType: "string",
     },
     vm_start_schedule: {
-      value: googleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleToHclTerraform(struct!.vmStartSchedule),
+      value: googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct!.vmStartSchedule),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleList",
+      storageClassType: "GoogleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleList",
     },
     vm_stop_schedule: {
       value: googleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleToHclTerraform(struct!.vmStopSchedule),
@@ -805,7 +738,7 @@ export class GoogleComputeResourcePolicyInstanceSchedulePolicyOutputReference ex
   }
 
   // vm_start_schedule - computed: false, optional: true, required: false
-  private _vmStartSchedule = new GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartScheduleOutputReference(this, "vm_start_schedule");
+  private _vmStartSchedule = new GoogleComputeResourcePolicyInstanceSchedulePolicyVmStopScheduleOutputReference(this, "vm_start_schedule");
   public get vmStartSchedule() {
     return this._vmStartSchedule;
   }
@@ -816,7 +749,7 @@ export class GoogleComputeResourcePolicyInstanceSchedulePolicyOutputReference ex
     this._vmStartSchedule.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get vmStartScheduleInput() {
+  public get vmStartScheduleInput(): GoogleComputeResourcePolicyInstanceSchedulePolicyVmStartSchedule | undefined {
     return this._vmStartSchedule.internalValue;
   }
 

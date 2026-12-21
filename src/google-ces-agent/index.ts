@@ -208,197 +208,11 @@ export interface GoogleCesAgentAfterAgentCallbacks {
 }
 
 export function googleCesAgentAfterAgentCallbacksToTerraform(struct?: GoogleCesAgentAfterAgentCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+  return googleCesAgentAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function googleCesAgentAfterAgentCallbacksToHclTerraform(struct?: GoogleCesAgentAfterAgentCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentAfterAgentCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesAgentAfterAgentCallbacks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentAfterAgentCallbacks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
-}
-
-export class GoogleCesAgentAfterAgentCallbacksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesAgentAfterAgentCallbacks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesAgentAfterAgentCallbacksOutputReference {
-    return new GoogleCesAgentAfterAgentCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesAgentAfterToolCallbacksToHclTerraform(struct);
 }
 export interface GoogleCesAgentAfterModelCallbacks {
   /**
@@ -434,197 +248,11 @@ export interface GoogleCesAgentAfterModelCallbacks {
 }
 
 export function googleCesAgentAfterModelCallbacksToTerraform(struct?: GoogleCesAgentAfterModelCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+  return googleCesAgentAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function googleCesAgentAfterModelCallbacksToHclTerraform(struct?: GoogleCesAgentAfterModelCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentAfterModelCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesAgentAfterModelCallbacks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentAfterModelCallbacks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
-}
-
-export class GoogleCesAgentAfterModelCallbacksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesAgentAfterModelCallbacks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesAgentAfterModelCallbacksOutputReference {
-    return new GoogleCesAgentAfterModelCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesAgentAfterToolCallbacksToHclTerraform(struct);
 }
 export interface GoogleCesAgentAfterToolCallbacks {
   /**
@@ -886,197 +514,11 @@ export interface GoogleCesAgentBeforeAgentCallbacks {
 }
 
 export function googleCesAgentBeforeAgentCallbacksToTerraform(struct?: GoogleCesAgentBeforeAgentCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+  return googleCesAgentAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function googleCesAgentBeforeAgentCallbacksToHclTerraform(struct?: GoogleCesAgentBeforeAgentCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentBeforeAgentCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesAgentBeforeAgentCallbacks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentBeforeAgentCallbacks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
-}
-
-export class GoogleCesAgentBeforeAgentCallbacksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesAgentBeforeAgentCallbacks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesAgentBeforeAgentCallbacksOutputReference {
-    return new GoogleCesAgentBeforeAgentCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesAgentAfterToolCallbacksToHclTerraform(struct);
 }
 export interface GoogleCesAgentBeforeModelCallbacks {
   /**
@@ -1112,197 +554,11 @@ export interface GoogleCesAgentBeforeModelCallbacks {
 }
 
 export function googleCesAgentBeforeModelCallbacksToTerraform(struct?: GoogleCesAgentBeforeModelCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+  return googleCesAgentAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function googleCesAgentBeforeModelCallbacksToHclTerraform(struct?: GoogleCesAgentBeforeModelCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentBeforeModelCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesAgentBeforeModelCallbacks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentBeforeModelCallbacks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
-}
-
-export class GoogleCesAgentBeforeModelCallbacksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesAgentBeforeModelCallbacks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesAgentBeforeModelCallbacksOutputReference {
-    return new GoogleCesAgentBeforeModelCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesAgentAfterToolCallbacksToHclTerraform(struct);
 }
 export interface GoogleCesAgentBeforeToolCallbacks {
   /**
@@ -1338,197 +594,11 @@ export interface GoogleCesAgentBeforeToolCallbacks {
 }
 
 export function googleCesAgentBeforeToolCallbacksToTerraform(struct?: GoogleCesAgentBeforeToolCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    disabled: cdktn.booleanToTerraform(struct!.disabled),
-    proactive_execution_enabled: cdktn.booleanToTerraform(struct!.proactiveExecutionEnabled),
-    python_code: cdktn.stringToTerraform(struct!.pythonCode),
-  }
+  return googleCesAgentAfterToolCallbacksToTerraform(struct);
 }
-
 
 export function googleCesAgentBeforeToolCallbacksToHclTerraform(struct?: GoogleCesAgentBeforeToolCallbacks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    disabled: {
-      value: cdktn.booleanToHclTerraform(struct!.disabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    proactive_execution_enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.proactiveExecutionEnabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    python_code: {
-      value: cdktn.stringToHclTerraform(struct!.pythonCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentBeforeToolCallbacksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesAgentBeforeToolCallbacks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._disabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.disabled = this._disabled;
-    }
-    if (this._proactiveExecutionEnabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proactiveExecutionEnabled = this._proactiveExecutionEnabled;
-    }
-    if (this._pythonCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pythonCode = this._pythonCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentBeforeToolCallbacks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._disabled = undefined;
-      this._proactiveExecutionEnabled = undefined;
-      this._pythonCode = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._disabled = value.disabled;
-      this._proactiveExecutionEnabled = value.proactiveExecutionEnabled;
-      this._pythonCode = value.pythonCode;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // disabled - computed: false, optional: true, required: false
-  private _disabled?: boolean | cdktn.IResolvable; 
-  public get disabled() {
-    return this.getBooleanAttribute('disabled');
-  }
-  public set disabled(value: boolean | cdktn.IResolvable) {
-    this._disabled = value;
-  }
-  public resetDisabled() {
-    this._disabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get disabledInput() {
-    return this._disabled;
-  }
-
-  // proactive_execution_enabled - computed: false, optional: true, required: false
-  private _proactiveExecutionEnabled?: boolean | cdktn.IResolvable; 
-  public get proactiveExecutionEnabled() {
-    return this.getBooleanAttribute('proactive_execution_enabled');
-  }
-  public set proactiveExecutionEnabled(value: boolean | cdktn.IResolvable) {
-    this._proactiveExecutionEnabled = value;
-  }
-  public resetProactiveExecutionEnabled() {
-    this._proactiveExecutionEnabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proactiveExecutionEnabledInput() {
-    return this._proactiveExecutionEnabled;
-  }
-
-  // python_code - computed: false, optional: false, required: true
-  private _pythonCode?: string; 
-  public get pythonCode() {
-    return this.getStringAttribute('python_code');
-  }
-  public set pythonCode(value: string) {
-    this._pythonCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pythonCodeInput() {
-    return this._pythonCode;
-  }
-}
-
-export class GoogleCesAgentBeforeToolCallbacksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesAgentBeforeToolCallbacks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesAgentBeforeToolCallbacksOutputReference {
-    return new GoogleCesAgentBeforeToolCallbacksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesAgentAfterToolCallbacksToHclTerraform(struct);
 }
 export interface GoogleCesAgentLlmAgent {
 }
@@ -4556,79 +3626,12 @@ export interface GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCond
   readonly expression: string;
 }
 
-export function googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToTerraform(struct?: GoogleCesAgentTransferRulesDisablePlannerTransferExpressionConditionOutputReference | GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    expression: cdktn.stringToTerraform(struct!.expression),
-  }
+export function googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToTerraform(struct?: GoogleCesAgentTransferRulesDeterministicTransferExpressionConditionOutputReference | GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition): any {
+  return googleCesAgentTransferRulesDeterministicTransferExpressionConditionToTerraform(struct);
 }
 
-
-export function googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToHclTerraform(struct?: GoogleCesAgentTransferRulesDisablePlannerTransferExpressionConditionOutputReference | GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    expression: {
-      value: cdktn.stringToHclTerraform(struct!.expression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesAgentTransferRulesDisablePlannerTransferExpressionConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._expression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.expression = this._expression;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._expression = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._expression = value.expression;
-    }
-  }
-
-  // expression - computed: false, optional: false, required: true
-  private _expression?: string; 
-  public get expression() {
-    return this.getStringAttribute('expression');
-  }
-  public set expression(value: string) {
-    this._expression = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get expressionInput() {
-    return this._expression;
-  }
+export function googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToHclTerraform(struct?: GoogleCesAgentTransferRulesDeterministicTransferExpressionConditionOutputReference | GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition): any {
+  return googleCesAgentTransferRulesDeterministicTransferExpressionConditionToHclTerraform(struct);
 }
 export interface GoogleCesAgentTransferRulesDisablePlannerTransfer {
   /**
@@ -4645,7 +3648,7 @@ export function googleCesAgentTransferRulesDisablePlannerTransferToTerraform(str
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    expression_condition: googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToTerraform(struct!.expressionCondition),
+    expression_condition: googleCesAgentTransferRulesDeterministicTransferExpressionConditionToTerraform(struct!.expressionCondition),
   }
 }
 
@@ -4657,10 +3660,10 @@ export function googleCesAgentTransferRulesDisablePlannerTransferToHclTerraform(
   }
   const attrs = {
     expression_condition: {
-      value: googleCesAgentTransferRulesDisablePlannerTransferExpressionConditionToHclTerraform(struct!.expressionCondition),
+      value: googleCesAgentTransferRulesDeterministicTransferExpressionConditionToHclTerraform(struct!.expressionCondition),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesAgentTransferRulesDisablePlannerTransferExpressionConditionList",
+      storageClassType: "GoogleCesAgentTransferRulesDeterministicTransferExpressionConditionList",
     },
   };
 
@@ -4701,7 +3704,7 @@ export class GoogleCesAgentTransferRulesDisablePlannerTransferOutputReference ex
   }
 
   // expression_condition - computed: false, optional: false, required: true
-  private _expressionCondition = new GoogleCesAgentTransferRulesDisablePlannerTransferExpressionConditionOutputReference(this, "expression_condition");
+  private _expressionCondition = new GoogleCesAgentTransferRulesDeterministicTransferExpressionConditionOutputReference(this, "expression_condition");
   public get expressionCondition() {
     return this._expressionCondition;
   }
@@ -4709,7 +3712,7 @@ export class GoogleCesAgentTransferRulesDisablePlannerTransferOutputReference ex
     this._expressionCondition.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get expressionConditionInput() {
+  public get expressionConditionInput(): GoogleCesAgentTransferRulesDisablePlannerTransferExpressionCondition | undefined {
     return this._expressionCondition.internalValue;
   }
 }
@@ -5223,7 +4226,7 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
   }
 
   // after_agent_callbacks - computed: false, optional: true, required: false
-  private _afterAgentCallbacks = new GoogleCesAgentAfterAgentCallbacksList(this, "after_agent_callbacks", false);
+  private _afterAgentCallbacks = new GoogleCesAgentAfterToolCallbacksList(this, "after_agent_callbacks", false);
   public get afterAgentCallbacks() {
     return this._afterAgentCallbacks;
   }
@@ -5234,12 +4237,12 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
     this._afterAgentCallbacks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get afterAgentCallbacksInput() {
+  public get afterAgentCallbacksInput(): GoogleCesAgentAfterAgentCallbacks[] | cdktn.IResolvable | undefined {
     return this._afterAgentCallbacks.internalValue;
   }
 
   // after_model_callbacks - computed: false, optional: true, required: false
-  private _afterModelCallbacks = new GoogleCesAgentAfterModelCallbacksList(this, "after_model_callbacks", false);
+  private _afterModelCallbacks = new GoogleCesAgentAfterToolCallbacksList(this, "after_model_callbacks", false);
   public get afterModelCallbacks() {
     return this._afterModelCallbacks;
   }
@@ -5250,7 +4253,7 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
     this._afterModelCallbacks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get afterModelCallbacksInput() {
+  public get afterModelCallbacksInput(): GoogleCesAgentAfterModelCallbacks[] | cdktn.IResolvable | undefined {
     return this._afterModelCallbacks.internalValue;
   }
 
@@ -5271,7 +4274,7 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
   }
 
   // before_agent_callbacks - computed: false, optional: true, required: false
-  private _beforeAgentCallbacks = new GoogleCesAgentBeforeAgentCallbacksList(this, "before_agent_callbacks", false);
+  private _beforeAgentCallbacks = new GoogleCesAgentAfterToolCallbacksList(this, "before_agent_callbacks", false);
   public get beforeAgentCallbacks() {
     return this._beforeAgentCallbacks;
   }
@@ -5282,12 +4285,12 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
     this._beforeAgentCallbacks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeAgentCallbacksInput() {
+  public get beforeAgentCallbacksInput(): GoogleCesAgentBeforeAgentCallbacks[] | cdktn.IResolvable | undefined {
     return this._beforeAgentCallbacks.internalValue;
   }
 
   // before_model_callbacks - computed: false, optional: true, required: false
-  private _beforeModelCallbacks = new GoogleCesAgentBeforeModelCallbacksList(this, "before_model_callbacks", false);
+  private _beforeModelCallbacks = new GoogleCesAgentAfterToolCallbacksList(this, "before_model_callbacks", false);
   public get beforeModelCallbacks() {
     return this._beforeModelCallbacks;
   }
@@ -5298,12 +4301,12 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
     this._beforeModelCallbacks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeModelCallbacksInput() {
+  public get beforeModelCallbacksInput(): GoogleCesAgentBeforeModelCallbacks[] | cdktn.IResolvable | undefined {
     return this._beforeModelCallbacks.internalValue;
   }
 
   // before_tool_callbacks - computed: false, optional: true, required: false
-  private _beforeToolCallbacks = new GoogleCesAgentBeforeToolCallbacksList(this, "before_tool_callbacks", false);
+  private _beforeToolCallbacks = new GoogleCesAgentAfterToolCallbacksList(this, "before_tool_callbacks", false);
   public get beforeToolCallbacks() {
     return this._beforeToolCallbacks;
   }
@@ -5314,7 +4317,7 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
     this._beforeToolCallbacks.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get beforeToolCallbacksInput() {
+  public get beforeToolCallbacksInput(): GoogleCesAgentBeforeToolCallbacks[] | cdktn.IResolvable | undefined {
     return this._beforeToolCallbacks.internalValue;
   }
 
@@ -5448,12 +4451,12 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
       location: cdktn.stringToTerraform(this._location),
       project: cdktn.stringToTerraform(this._project),
       tools: cdktn.listMapper(cdktn.stringToTerraform, false)(this._tools),
-      after_agent_callbacks: cdktn.listMapper(googleCesAgentAfterAgentCallbacksToTerraform, true)(this._afterAgentCallbacks.internalValue),
-      after_model_callbacks: cdktn.listMapper(googleCesAgentAfterModelCallbacksToTerraform, true)(this._afterModelCallbacks.internalValue),
+      after_agent_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._afterAgentCallbacks.internalValue),
+      after_model_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._afterModelCallbacks.internalValue),
       after_tool_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._afterToolCallbacks.internalValue),
-      before_agent_callbacks: cdktn.listMapper(googleCesAgentBeforeAgentCallbacksToTerraform, true)(this._beforeAgentCallbacks.internalValue),
-      before_model_callbacks: cdktn.listMapper(googleCesAgentBeforeModelCallbacksToTerraform, true)(this._beforeModelCallbacks.internalValue),
-      before_tool_callbacks: cdktn.listMapper(googleCesAgentBeforeToolCallbacksToTerraform, true)(this._beforeToolCallbacks.internalValue),
+      before_agent_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._beforeAgentCallbacks.internalValue),
+      before_model_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._beforeModelCallbacks.internalValue),
+      before_tool_callbacks: cdktn.listMapper(googleCesAgentAfterToolCallbacksToTerraform, true)(this._beforeToolCallbacks.internalValue),
       llm_agent: googleCesAgentLlmAgentToTerraform(this._llmAgent.internalValue),
       model_settings: googleCesAgentModelSettingsToTerraform(this._modelSettings.internalValue),
       remote_a2a_agent: googleCesAgentRemoteA2AAgentToTerraform(this._remoteA2AAgent.internalValue),
@@ -5539,16 +4542,16 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
         storageClassType: "stringList",
       },
       after_agent_callbacks: {
-        value: cdktn.listMapperHcl(googleCesAgentAfterAgentCallbacksToHclTerraform, true)(this._afterAgentCallbacks.internalValue),
+        value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._afterAgentCallbacks.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCesAgentAfterAgentCallbacksList",
+        storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       after_model_callbacks: {
-        value: cdktn.listMapperHcl(googleCesAgentAfterModelCallbacksToHclTerraform, true)(this._afterModelCallbacks.internalValue),
+        value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._afterModelCallbacks.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCesAgentAfterModelCallbacksList",
+        storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       after_tool_callbacks: {
         value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._afterToolCallbacks.internalValue),
@@ -5557,22 +4560,22 @@ export class GoogleCesAgent extends cdktn.TerraformResource {
         storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       before_agent_callbacks: {
-        value: cdktn.listMapperHcl(googleCesAgentBeforeAgentCallbacksToHclTerraform, true)(this._beforeAgentCallbacks.internalValue),
+        value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._beforeAgentCallbacks.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCesAgentBeforeAgentCallbacksList",
+        storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       before_model_callbacks: {
-        value: cdktn.listMapperHcl(googleCesAgentBeforeModelCallbacksToHclTerraform, true)(this._beforeModelCallbacks.internalValue),
+        value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._beforeModelCallbacks.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCesAgentBeforeModelCallbacksList",
+        storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       before_tool_callbacks: {
-        value: cdktn.listMapperHcl(googleCesAgentBeforeToolCallbacksToHclTerraform, true)(this._beforeToolCallbacks.internalValue),
+        value: cdktn.listMapperHcl(googleCesAgentAfterToolCallbacksToHclTerraform, true)(this._beforeToolCallbacks.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleCesAgentBeforeToolCallbacksList",
+        storageClassType: "GoogleCesAgentAfterToolCallbacksList",
       },
       llm_agent: {
         value: googleCesAgentLlmAgentToHclTerraform(this._llmAgent.internalValue),

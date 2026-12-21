@@ -367,113 +367,11 @@ export interface GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas {
 }
 
 export function googleCertificateManagerTrustConfigTrustStoresIntermediateCasToTerraform(struct?: GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pem_certificate: cdktn.stringToTerraform(struct!.pemCertificate),
-  }
+  return googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToTerraform(struct);
 }
-
 
 export function googleCertificateManagerTrustConfigTrustStoresIntermediateCasToHclTerraform(struct?: GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pem_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.pemCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pemCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pemCertificate = this._pemCertificate;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._pemCertificate = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._pemCertificate = value.pemCertificate;
-    }
-  }
-
-  // pem_certificate - computed: false, optional: true, required: false
-  private _pemCertificate?: string; 
-  public get pemCertificate() {
-    return this.getStringAttribute('pem_certificate');
-  }
-  public set pemCertificate(value: string) {
-    this._pemCertificate = value;
-  }
-  public resetPemCertificate() {
-    this._pemCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pemCertificateInput() {
-    return this._pemCertificate;
-  }
-}
-
-export class GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasList extends cdktn.ComplexList {
-  public internalValue? : GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasOutputReference {
-    return new GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToHclTerraform(struct);
 }
 export interface GoogleCertificateManagerTrustConfigTrustStoresTrustAnchors {
   /**
@@ -615,7 +513,7 @@ export function googleCertificateManagerTrustConfigTrustStoresToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    intermediate_cas: cdktn.listMapper(googleCertificateManagerTrustConfigTrustStoresIntermediateCasToTerraform, true)(struct!.intermediateCas),
+    intermediate_cas: cdktn.listMapper(googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToTerraform, true)(struct!.intermediateCas),
     trust_anchors: cdktn.listMapper(googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToTerraform, true)(struct!.trustAnchors),
   }
 }
@@ -628,10 +526,10 @@ export function googleCertificateManagerTrustConfigTrustStoresToHclTerraform(str
   }
   const attrs = {
     intermediate_cas: {
-      value: cdktn.listMapperHcl(googleCertificateManagerTrustConfigTrustStoresIntermediateCasToHclTerraform, true)(struct!.intermediateCas),
+      value: cdktn.listMapperHcl(googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToHclTerraform, true)(struct!.intermediateCas),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasList",
+      storageClassType: "GoogleCertificateManagerTrustConfigTrustStoresTrustAnchorsList",
     },
     trust_anchors: {
       value: cdktn.listMapperHcl(googleCertificateManagerTrustConfigTrustStoresTrustAnchorsToHclTerraform, true)(struct!.trustAnchors),
@@ -696,7 +594,7 @@ export class GoogleCertificateManagerTrustConfigTrustStoresOutputReference exten
   }
 
   // intermediate_cas - computed: false, optional: true, required: false
-  private _intermediateCas = new GoogleCertificateManagerTrustConfigTrustStoresIntermediateCasList(this, "intermediate_cas", false);
+  private _intermediateCas = new GoogleCertificateManagerTrustConfigTrustStoresTrustAnchorsList(this, "intermediate_cas", false);
   public get intermediateCas() {
     return this._intermediateCas;
   }
@@ -707,7 +605,7 @@ export class GoogleCertificateManagerTrustConfigTrustStoresOutputReference exten
     this._intermediateCas.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get intermediateCasInput() {
+  public get intermediateCasInput(): GoogleCertificateManagerTrustConfigTrustStoresIntermediateCas[] | cdktn.IResolvable | undefined {
     return this._intermediateCas.internalValue;
   }
 

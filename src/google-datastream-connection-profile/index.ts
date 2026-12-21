@@ -681,51 +681,12 @@ export class GoogleDatastreamConnectionProfileMongodbProfileHostAddressesList ex
 export interface GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat {
 }
 
-export function googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToTerraform(struct?: GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatOutputReference | GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToTerraform(struct?: GoogleDatastreamConnectionProfileBigqueryProfileOutputReference | GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat): any {
+  return googleDatastreamConnectionProfileBigqueryProfileToTerraform(struct);
 }
 
-
-export function googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToHclTerraform(struct?: GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatOutputReference | GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToHclTerraform(struct?: GoogleDatastreamConnectionProfileBigqueryProfileOutputReference | GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat): any {
+  return googleDatastreamConnectionProfileBigqueryProfileToHclTerraform(struct);
 }
 export interface GoogleDatastreamConnectionProfileMongodbProfileSslConfig {
   /**
@@ -1100,7 +1061,7 @@ export function googleDatastreamConnectionProfileMongodbProfileToTerraform(struc
     secret_manager_stored_password: cdktn.stringToTerraform(struct!.secretManagerStoredPassword),
     username: cdktn.stringToTerraform(struct!.username),
     host_addresses: cdktn.listMapper(googleDatastreamConnectionProfileMongodbProfileHostAddressesToTerraform, true)(struct!.hostAddresses),
-    srv_connection_format: googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToTerraform(struct!.srvConnectionFormat),
+    srv_connection_format: googleDatastreamConnectionProfileBigqueryProfileToTerraform(struct!.srvConnectionFormat),
     ssl_config: googleDatastreamConnectionProfileMongodbProfileSslConfigToTerraform(struct!.sslConfig),
     standard_connection_format: googleDatastreamConnectionProfileMongodbProfileStandardConnectionFormatToTerraform(struct!.standardConnectionFormat),
   }
@@ -1150,10 +1111,10 @@ export function googleDatastreamConnectionProfileMongodbProfileToHclTerraform(st
       storageClassType: "GoogleDatastreamConnectionProfileMongodbProfileHostAddressesList",
     },
     srv_connection_format: {
-      value: googleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatToHclTerraform(struct!.srvConnectionFormat),
+      value: googleDatastreamConnectionProfileBigqueryProfileToHclTerraform(struct!.srvConnectionFormat),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatList",
+      storageClassType: "GoogleDatastreamConnectionProfileBigqueryProfileList",
     },
     ssl_config: {
       value: googleDatastreamConnectionProfileMongodbProfileSslConfigToHclTerraform(struct!.sslConfig),
@@ -1344,7 +1305,7 @@ export class GoogleDatastreamConnectionProfileMongodbProfileOutputReference exte
   }
 
   // srv_connection_format - computed: false, optional: true, required: false
-  private _srvConnectionFormat = new GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormatOutputReference(this, "srv_connection_format");
+  private _srvConnectionFormat = new GoogleDatastreamConnectionProfileBigqueryProfileOutputReference(this, "srv_connection_format");
   public get srvConnectionFormat() {
     return this._srvConnectionFormat;
   }
@@ -1355,7 +1316,7 @@ export class GoogleDatastreamConnectionProfileMongodbProfileOutputReference exte
     this._srvConnectionFormat.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get srvConnectionFormatInput() {
+  public get srvConnectionFormatInput(): GoogleDatastreamConnectionProfileMongodbProfileSrvConnectionFormat | undefined {
     return this._srvConnectionFormat.internalValue;
   }
 

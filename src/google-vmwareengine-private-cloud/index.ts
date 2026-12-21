@@ -184,181 +184,21 @@ export interface GoogleVmwareenginePrivateCloudNsx {
 }
 
 export function googleVmwareenginePrivateCloudNsxToTerraform(struct?: GoogleVmwareenginePrivateCloudNsx): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleVmwareenginePrivateCloudHcxToTerraform(struct);
 }
-
 
 export function googleVmwareenginePrivateCloudNsxToHclTerraform(struct?: GoogleVmwareenginePrivateCloudNsx): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVmwareenginePrivateCloudNsxOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleVmwareenginePrivateCloudNsx | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareenginePrivateCloudNsx | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // fqdn - computed: true, optional: false, required: false
-  public get fqdn() {
-    return this.getStringAttribute('fqdn');
-  }
-
-  // internal_ip - computed: true, optional: false, required: false
-  public get internalIp() {
-    return this.getStringAttribute('internal_ip');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-}
-
-export class GoogleVmwareenginePrivateCloudNsxList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleVmwareenginePrivateCloudNsxOutputReference {
-    return new GoogleVmwareenginePrivateCloudNsxOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleVmwareenginePrivateCloudHcxToHclTerraform(struct);
 }
 export interface GoogleVmwareenginePrivateCloudVcenter {
 }
 
 export function googleVmwareenginePrivateCloudVcenterToTerraform(struct?: GoogleVmwareenginePrivateCloudVcenter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleVmwareenginePrivateCloudHcxToTerraform(struct);
 }
-
 
 export function googleVmwareenginePrivateCloudVcenterToHclTerraform(struct?: GoogleVmwareenginePrivateCloudVcenter): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVmwareenginePrivateCloudVcenterOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleVmwareenginePrivateCloudVcenter | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareenginePrivateCloudVcenter | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // fqdn - computed: true, optional: false, required: false
-  public get fqdn() {
-    return this.getStringAttribute('fqdn');
-  }
-
-  // internal_ip - computed: true, optional: false, required: false
-  public get internalIp() {
-    return this.getStringAttribute('internal_ip');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // version - computed: true, optional: false, required: false
-  public get version() {
-    return this.getStringAttribute('version');
-  }
-}
-
-export class GoogleVmwareenginePrivateCloudVcenterList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleVmwareenginePrivateCloudVcenterOutputReference {
-    return new GoogleVmwareenginePrivateCloudVcenterOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleVmwareenginePrivateCloudHcxToHclTerraform(struct);
 }
 export interface GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds {
   /**
@@ -375,105 +215,12 @@ export interface GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSetti
   readonly scaleOut: number;
 }
 
-export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scale_in: cdktn.numberToTerraform(struct!.scaleIn),
-    scale_out: cdktn.numberToTerraform(struct!.scaleOut),
-  }
+export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
+  return googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct);
 }
 
-
-export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scale_in: {
-      value: cdktn.numberToHclTerraform(struct!.scaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOut),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleIn = this._scaleIn;
-    }
-    if (this._scaleOut !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOut = this._scaleOut;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._scaleIn = undefined;
-      this._scaleOut = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._scaleIn = value.scaleIn;
-      this._scaleOut = value.scaleOut;
-    }
-  }
-
-  // scale_in - computed: false, optional: false, required: true
-  private _scaleIn?: number; 
-  public get scaleIn() {
-    return this.getNumberAttribute('scale_in');
-  }
-  public set scaleIn(value: number) {
-    this._scaleIn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInInput() {
-    return this._scaleIn;
-  }
-
-  // scale_out - computed: false, optional: false, required: true
-  private _scaleOut?: number; 
-  public get scaleOut() {
-    return this.getNumberAttribute('scale_out');
-  }
-  public set scaleOut(value: number) {
-    this._scaleOut = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutInput() {
-    return this._scaleOut;
-  }
+export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
+  return googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct);
 }
 export interface GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholds {
   /**
@@ -605,105 +352,12 @@ export interface GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSetti
   readonly scaleOut: number;
 }
 
-export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scale_in: cdktn.numberToTerraform(struct!.scaleIn),
-    scale_out: cdktn.numberToTerraform(struct!.scaleOut),
-  }
+export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
+  return googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct);
 }
 
-
-export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scale_in: {
-      value: cdktn.numberToHclTerraform(struct!.scaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOut),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleIn = this._scaleIn;
-    }
-    if (this._scaleOut !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOut = this._scaleOut;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._scaleIn = undefined;
-      this._scaleOut = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._scaleIn = value.scaleIn;
-      this._scaleOut = value.scaleOut;
-    }
-  }
-
-  // scale_in - computed: false, optional: false, required: true
-  private _scaleIn?: number; 
-  public get scaleIn() {
-    return this.getNumberAttribute('scale_in');
-  }
-  public set scaleIn(value: number) {
-    this._scaleIn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInInput() {
-    return this._scaleIn;
-  }
-
-  // scale_out - computed: false, optional: false, required: true
-  private _scaleOut?: number; 
-  public get scaleOut() {
-    return this.getNumberAttribute('scale_out');
-  }
-  public set scaleOut(value: number) {
-    this._scaleOut = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutInput() {
-    return this._scaleOut;
-  }
+export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct?: GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
+  return googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct);
 }
 export interface GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPolicies {
   /**
@@ -752,9 +406,9 @@ export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettin
     autoscale_policy_id: cdktn.stringToTerraform(struct!.autoscalePolicyId),
     node_type_id: cdktn.stringToTerraform(struct!.nodeTypeId),
     scale_out_size: cdktn.numberToTerraform(struct!.scaleOutSize),
-    consumed_memory_thresholds: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct!.consumedMemoryThresholds),
+    consumed_memory_thresholds: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.consumedMemoryThresholds),
     cpu_thresholds: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.cpuThresholds),
-    storage_thresholds: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct!.storageThresholds),
+    storage_thresholds: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.storageThresholds),
   }
 }
 
@@ -784,10 +438,10 @@ export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettin
       storageClassType: "number",
     },
     consumed_memory_thresholds: {
-      value: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct!.consumedMemoryThresholds),
+      value: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.consumedMemoryThresholds),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsList",
+      storageClassType: "GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
     cpu_thresholds: {
       value: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.cpuThresholds),
@@ -796,10 +450,10 @@ export function googleVmwareenginePrivateCloudManagementClusterAutoscalingSettin
       storageClassType: "GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
     storage_thresholds: {
-      value: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct!.storageThresholds),
+      value: googleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.storageThresholds),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsList",
+      storageClassType: "GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
   };
 
@@ -921,7 +575,7 @@ export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsA
   }
 
   // consumed_memory_thresholds - computed: false, optional: true, required: false
-  private _consumedMemoryThresholds = new GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference(this, "consumed_memory_thresholds");
+  private _consumedMemoryThresholds = new GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference(this, "consumed_memory_thresholds");
   public get consumedMemoryThresholds() {
     return this._consumedMemoryThresholds;
   }
@@ -932,7 +586,7 @@ export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsA
     this._consumedMemoryThresholds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get consumedMemoryThresholdsInput() {
+  public get consumedMemoryThresholdsInput(): GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined {
     return this._consumedMemoryThresholds.internalValue;
   }
 
@@ -953,7 +607,7 @@ export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsA
   }
 
   // storage_thresholds - computed: false, optional: true, required: false
-  private _storageThresholds = new GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference(this, "storage_thresholds");
+  private _storageThresholds = new GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference(this, "storage_thresholds");
   public get storageThresholds() {
     return this._storageThresholds;
   }
@@ -964,7 +618,7 @@ export class GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsA
     this._storageThresholds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get storageThresholdsInput() {
+  public get storageThresholdsInput(): GoogleVmwareenginePrivateCloudManagementClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined {
     return this._storageThresholds.internalValue;
   }
 }
@@ -2158,7 +1812,7 @@ export class GoogleVmwareenginePrivateCloud extends cdktn.TerraformResource {
   }
 
   // nsx - computed: true, optional: false, required: false
-  private _nsx = new GoogleVmwareenginePrivateCloudNsxList(this, "nsx", false);
+  private _nsx = new GoogleVmwareenginePrivateCloudHcxList(this, "nsx", false);
   public get nsx() {
     return this._nsx;
   }
@@ -2227,7 +1881,7 @@ export class GoogleVmwareenginePrivateCloud extends cdktn.TerraformResource {
   }
 
   // vcenter - computed: true, optional: false, required: false
-  private _vcenter = new GoogleVmwareenginePrivateCloudVcenterList(this, "vcenter", false);
+  private _vcenter = new GoogleVmwareenginePrivateCloudHcxList(this, "vcenter", false);
   public get vcenter() {
     return this._vcenter;
   }

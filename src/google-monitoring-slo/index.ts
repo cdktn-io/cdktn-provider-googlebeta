@@ -1231,82 +1231,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicS
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToTerraform(struct?: GoogleMonitoringSloBasicSliAvailabilityOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability): any {
+  return googleMonitoringSloBasicSliAvailabilityToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToHclTerraform(struct?: GoogleMonitoringSloBasicSliAvailabilityOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability): any {
+  return googleMonitoringSloBasicSliAvailabilityToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency {
   /**
@@ -1319,79 +1249,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicS
   readonly threshold: string;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    threshold: cdktn.stringToTerraform(struct!.threshold),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToTerraform(struct?: GoogleMonitoringSloBasicSliLatencyOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency): any {
+  return googleMonitoringSloBasicSliLatencyToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    threshold: {
-      value: cdktn.stringToHclTerraform(struct!.threshold),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._threshold !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.threshold = this._threshold;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._threshold = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._threshold = value.threshold;
-    }
-  }
-
-  // threshold - computed: false, optional: false, required: true
-  private _threshold?: string; 
-  public get threshold() {
-    return this.getStringAttribute('threshold');
-  }
-  public set threshold(value: string) {
-    this._threshold = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get thresholdInput() {
-    return this._threshold;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToHclTerraform(struct?: GoogleMonitoringSloBasicSliLatencyOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency): any {
+  return googleMonitoringSloBasicSliLatencyToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance {
   /**
@@ -1441,198 +1304,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicS
   readonly latency?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    location: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.location),
-    method: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.method),
-    version: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.version),
-    availability: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToTerraform(struct!.availability),
-    latency: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToTerraform(struct!.latency),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToTerraform(struct?: GoogleMonitoringSloBasicSliOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance): any {
+  return googleMonitoringSloBasicSliToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    location: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.location),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    method: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.method),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    version: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.version),
-      isBlock: false,
-      type: "set",
-      storageClassType: "stringList",
-    },
-    availability: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityToHclTerraform(struct!.availability),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityList",
-    },
-    latency: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyToHclTerraform(struct!.latency),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._location !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.location = this._location;
-    }
-    if (this._method !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.method = this._method;
-    }
-    if (this._version !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.version = this._version;
-    }
-    if (this._availability?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.availability = this._availability?.internalValue;
-    }
-    if (this._latency?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.latency = this._latency?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._location = undefined;
-      this._method = undefined;
-      this._version = undefined;
-      this._availability.internalValue = undefined;
-      this._latency.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._location = value.location;
-      this._method = value.method;
-      this._version = value.version;
-      this._availability.internalValue = value.availability;
-      this._latency.internalValue = value.latency;
-    }
-  }
-
-  // location - computed: false, optional: true, required: false
-  private _location?: string[]; 
-  public get location() {
-    return cdktn.Fn.tolist(this.getListAttribute('location'));
-  }
-  public set location(value: string[]) {
-    this._location = value;
-  }
-  public resetLocation() {
-    this._location = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationInput() {
-    return this._location;
-  }
-
-  // method - computed: false, optional: true, required: false
-  private _method?: string[]; 
-  public get method() {
-    return cdktn.Fn.tolist(this.getListAttribute('method'));
-  }
-  public set method(value: string[]) {
-    this._method = value;
-  }
-  public resetMethod() {
-    this._method = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get methodInput() {
-    return this._method;
-  }
-
-  // version - computed: false, optional: true, required: false
-  private _version?: string[]; 
-  public get version() {
-    return cdktn.Fn.tolist(this.getListAttribute('version'));
-  }
-  public set version(value: string[]) {
-    this._version = value;
-  }
-  public resetVersion() {
-    this._version = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get versionInput() {
-    return this._version;
-  }
-
-  // availability - computed: false, optional: true, required: false
-  private _availability = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailabilityOutputReference(this, "availability");
-  public get availability() {
-    return this._availability;
-  }
-  public putAvailability(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceAvailability) {
-    this._availability.internalValue = value;
-  }
-  public resetAvailability() {
-    this._availability.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get availabilityInput() {
-    return this._availability.internalValue;
-  }
-
-  // latency - computed: false, optional: true, required: false
-  private _latency = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatencyOutputReference(this, "latency");
-  public get latency() {
-    return this._latency;
-  }
-  public putLatency(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceLatency) {
-    this._latency.internalValue = value;
-  }
-  public resetLatency() {
-    this._latency.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get latencyInput() {
-    return this._latency.internalValue;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToHclTerraform(struct?: GoogleMonitoringSloBasicSliOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance): any {
+  return googleMonitoringSloBasicSliToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange {
   /**
@@ -1651,111 +1328,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerfor
   readonly min?: number;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: false, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: false, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut {
   /**
@@ -1776,105 +1354,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerfor
   readonly range: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    distribution_filter: cdktn.stringToTerraform(struct!.distributionFilter),
-    range: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToTerraform(struct!.range),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    distribution_filter: {
-      value: cdktn.stringToHclTerraform(struct!.distributionFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    range: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeToHclTerraform(struct!.range),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._distributionFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.distributionFilter = this._distributionFilter;
-    }
-    if (this._range?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.range = this._range?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._distributionFilter = undefined;
-      this._range.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._distributionFilter = value.distributionFilter;
-      this._range.internalValue = value.range;
-    }
-  }
-
-  // distribution_filter - computed: false, optional: false, required: true
-  private _distributionFilter?: string; 
-  public get distributionFilter() {
-    return this.getStringAttribute('distribution_filter');
-  }
-  public set distributionFilter(value: string) {
-    this._distributionFilter = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get distributionFilterInput() {
-    return this._distributionFilter;
-  }
-
-  // range - computed: false, optional: false, required: true
-  private _range = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRangeOutputReference(this, "range");
-  public get range() {
-    return this._range;
-  }
-  public putRange(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutRange) {
-    this._range.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rangeInput() {
-    return this._range.internalValue;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio {
   /**
@@ -1917,140 +1402,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerfor
   readonly totalServiceFilter?: string;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bad_service_filter: cdktn.stringToTerraform(struct!.badServiceFilter),
-    good_service_filter: cdktn.stringToTerraform(struct!.goodServiceFilter),
-    total_service_filter: cdktn.stringToTerraform(struct!.totalServiceFilter),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToTerraform(struct?: GoogleMonitoringSloRequestBasedSliGoodTotalRatioOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio): any {
+  return googleMonitoringSloRequestBasedSliGoodTotalRatioToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bad_service_filter: {
-      value: cdktn.stringToHclTerraform(struct!.badServiceFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    good_service_filter: {
-      value: cdktn.stringToHclTerraform(struct!.goodServiceFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    total_service_filter: {
-      value: cdktn.stringToHclTerraform(struct!.totalServiceFilter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._badServiceFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.badServiceFilter = this._badServiceFilter;
-    }
-    if (this._goodServiceFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.goodServiceFilter = this._goodServiceFilter;
-    }
-    if (this._totalServiceFilter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.totalServiceFilter = this._totalServiceFilter;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._badServiceFilter = undefined;
-      this._goodServiceFilter = undefined;
-      this._totalServiceFilter = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._badServiceFilter = value.badServiceFilter;
-      this._goodServiceFilter = value.goodServiceFilter;
-      this._totalServiceFilter = value.totalServiceFilter;
-    }
-  }
-
-  // bad_service_filter - computed: false, optional: true, required: false
-  private _badServiceFilter?: string; 
-  public get badServiceFilter() {
-    return this.getStringAttribute('bad_service_filter');
-  }
-  public set badServiceFilter(value: string) {
-    this._badServiceFilter = value;
-  }
-  public resetBadServiceFilter() {
-    this._badServiceFilter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get badServiceFilterInput() {
-    return this._badServiceFilter;
-  }
-
-  // good_service_filter - computed: false, optional: true, required: false
-  private _goodServiceFilter?: string; 
-  public get goodServiceFilter() {
-    return this.getStringAttribute('good_service_filter');
-  }
-  public set goodServiceFilter(value: string) {
-    this._goodServiceFilter = value;
-  }
-  public resetGoodServiceFilter() {
-    this._goodServiceFilter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get goodServiceFilterInput() {
-    return this._goodServiceFilter;
-  }
-
-  // total_service_filter - computed: false, optional: true, required: false
-  private _totalServiceFilter?: string; 
-  public get totalServiceFilter() {
-    return this.getStringAttribute('total_service_filter');
-  }
-  public set totalServiceFilter(value: string) {
-    this._totalServiceFilter = value;
-  }
-  public resetTotalServiceFilter() {
-    this._totalServiceFilter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get totalServiceFilterInput() {
-    return this._totalServiceFilter;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliGoodTotalRatioOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio): any {
+  return googleMonitoringSloRequestBasedSliGoodTotalRatioToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance {
   /**
@@ -2067,111 +1424,12 @@ export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerfor
   readonly goodTotalRatio?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio;
 }
 
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    distribution_cut: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToTerraform(struct!.distributionCut),
-    good_total_ratio: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToTerraform(struct!.goodTotalRatio),
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToTerraform(struct?: GoogleMonitoringSloRequestBasedSliOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance): any {
+  return googleMonitoringSloRequestBasedSliToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    distribution_cut: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutToHclTerraform(struct!.distributionCut),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutList",
-    },
-    good_total_ratio: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioToHclTerraform(struct!.goodTotalRatio),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._distributionCut?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.distributionCut = this._distributionCut?.internalValue;
-    }
-    if (this._goodTotalRatio?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.goodTotalRatio = this._goodTotalRatio?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._distributionCut.internalValue = undefined;
-      this._goodTotalRatio.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._distributionCut.internalValue = value.distributionCut;
-      this._goodTotalRatio.internalValue = value.goodTotalRatio;
-    }
-  }
-
-  // distribution_cut - computed: false, optional: true, required: false
-  private _distributionCut = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCutOutputReference(this, "distribution_cut");
-  public get distributionCut() {
-    return this._distributionCut;
-  }
-  public putDistributionCut(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceDistributionCut) {
-    this._distributionCut.internalValue = value;
-  }
-  public resetDistributionCut() {
-    this._distributionCut.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get distributionCutInput() {
-    return this._distributionCut.internalValue;
-  }
-
-  // good_total_ratio - computed: false, optional: true, required: false
-  private _goodTotalRatio = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatioOutputReference(this, "good_total_ratio");
-  public get goodTotalRatio() {
-    return this._goodTotalRatio;
-  }
-  public putGoodTotalRatio(value: GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceGoodTotalRatio) {
-    this._goodTotalRatio.internalValue = value;
-  }
-  public resetGoodTotalRatio() {
-    this._goodTotalRatio.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get goodTotalRatioInput() {
-    return this._goodTotalRatio.internalValue;
-  }
+export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliOutputReference | GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance): any {
+  return googleMonitoringSloRequestBasedSliToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThreshold {
   /**
@@ -2202,8 +1460,8 @@ export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdToTerra
   }
   return {
     threshold: cdktn.numberToTerraform(struct!.threshold),
-    basic_sli_performance: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToTerraform(struct!.basicSliPerformance),
-    performance: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToTerraform(struct!.performance),
+    basic_sli_performance: googleMonitoringSloBasicSliToTerraform(struct!.basicSliPerformance),
+    performance: googleMonitoringSloRequestBasedSliToTerraform(struct!.performance),
   }
 }
 
@@ -2221,16 +1479,16 @@ export function googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdToHclTe
       storageClassType: "number",
     },
     basic_sli_performance: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceToHclTerraform(struct!.basicSliPerformance),
+      value: googleMonitoringSloBasicSliToHclTerraform(struct!.basicSliPerformance),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceList",
+      storageClassType: "GoogleMonitoringSloBasicSliList",
     },
     performance: {
-      value: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceToHclTerraform(struct!.performance),
+      value: googleMonitoringSloRequestBasedSliToHclTerraform(struct!.performance),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceList",
+      storageClassType: "GoogleMonitoringSloRequestBasedSliList",
     },
   };
 
@@ -2299,7 +1557,7 @@ export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdOutputRefe
   }
 
   // basic_sli_performance - computed: false, optional: true, required: false
-  private _basicSliPerformance = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformanceOutputReference(this, "basic_sli_performance");
+  private _basicSliPerformance = new GoogleMonitoringSloBasicSliOutputReference(this, "basic_sli_performance");
   public get basicSliPerformance() {
     return this._basicSliPerformance;
   }
@@ -2310,12 +1568,12 @@ export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdOutputRefe
     this._basicSliPerformance.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get basicSliPerformanceInput() {
+  public get basicSliPerformanceInput(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdBasicSliPerformance | undefined {
     return this._basicSliPerformance.internalValue;
   }
 
   // performance - computed: false, optional: true, required: false
-  private _performance = new GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformanceOutputReference(this, "performance");
+  private _performance = new GoogleMonitoringSloRequestBasedSliOutputReference(this, "performance");
   public get performance() {
     return this._performance;
   }
@@ -2326,7 +1584,7 @@ export class GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdOutputRefe
     this._performance.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get performanceInput() {
+  public get performanceInput(): GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdPerformance | undefined {
     return this._performance.internalValue;
   }
 }
@@ -2349,111 +1607,12 @@ export interface GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange {
   readonly min?: number;
 }
 
-export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: false, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: false, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliMetricMeanInRange {
   /**
@@ -2475,105 +1634,12 @@ export interface GoogleMonitoringSloWindowsBasedSliMetricMeanInRange {
   readonly range: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange;
 }
 
-export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    time_series: cdktn.stringToTerraform(struct!.timeSeries),
-    range: googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToTerraform(struct!.range),
-  }
+export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricSumInRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRange): any {
+  return googleMonitoringSloWindowsBasedSliMetricSumInRangeToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    time_series: {
-      value: cdktn.stringToHclTerraform(struct!.timeSeries),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    range: {
-      value: googleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeToHclTerraform(struct!.range),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliMetricMeanInRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._timeSeries !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeSeries = this._timeSeries;
-    }
-    if (this._range?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.range = this._range?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliMetricMeanInRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._timeSeries = undefined;
-      this._range.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._timeSeries = value.timeSeries;
-      this._range.internalValue = value.range;
-    }
-  }
-
-  // time_series - computed: false, optional: false, required: true
-  private _timeSeries?: string; 
-  public get timeSeries() {
-    return this.getStringAttribute('time_series');
-  }
-  public set timeSeries(value: string) {
-    this._timeSeries = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeSeriesInput() {
-    return this._timeSeries;
-  }
-
-  // range - computed: false, optional: false, required: true
-  private _range = new GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRangeOutputReference(this, "range");
-  public get range() {
-    return this._range;
-  }
-  public putRange(value: GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeRange) {
-    this._range.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rangeInput() {
-    return this._range.internalValue;
-  }
+export function googleMonitoringSloWindowsBasedSliMetricMeanInRangeToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricSumInRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricMeanInRange): any {
+  return googleMonitoringSloWindowsBasedSliMetricSumInRangeToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange {
   /**
@@ -2594,111 +1660,12 @@ export interface GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange {
   readonly min?: number;
 }
 
-export function googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.numberToTerraform(struct!.max),
-    min: cdktn.numberToTerraform(struct!.min),
-  }
+export function googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToTerraform(struct);
 }
 
-
-export function googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToHclTerraform(struct?: GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.numberToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    min: {
-      value: cdktn.numberToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: false, optional: true, required: false
-  private _max?: number; 
-  public get max() {
-    return this.getNumberAttribute('max');
-  }
-  public set max(value: number) {
-    this._max = value;
-  }
-  public resetMax() {
-    this._max = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: false, optional: true, required: false
-  private _min?: number; 
-  public get min() {
-    return this.getNumberAttribute('min');
-  }
-  public set min(value: number) {
-    this._min = value;
-  }
-  public resetMin() {
-    this._min = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+export function googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToHclTerraform(struct?: GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference | GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange): any {
+  return googleMonitoringSloRequestBasedSliDistributionCutRangeToHclTerraform(struct);
 }
 export interface GoogleMonitoringSloWindowsBasedSliMetricSumInRange {
   /**
@@ -2729,7 +1696,7 @@ export function googleMonitoringSloWindowsBasedSliMetricSumInRangeToTerraform(st
   }
   return {
     time_series: cdktn.stringToTerraform(struct!.timeSeries),
-    range: googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToTerraform(struct!.range),
+    range: googleMonitoringSloRequestBasedSliDistributionCutRangeToTerraform(struct!.range),
   }
 }
 
@@ -2747,10 +1714,10 @@ export function googleMonitoringSloWindowsBasedSliMetricSumInRangeToHclTerraform
       storageClassType: "string",
     },
     range: {
-      value: googleMonitoringSloWindowsBasedSliMetricSumInRangeRangeToHclTerraform(struct!.range),
+      value: googleMonitoringSloRequestBasedSliDistributionCutRangeToHclTerraform(struct!.range),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRangeList",
+      storageClassType: "GoogleMonitoringSloRequestBasedSliDistributionCutRangeList",
     },
   };
 
@@ -2810,7 +1777,7 @@ export class GoogleMonitoringSloWindowsBasedSliMetricSumInRangeOutputReference e
   }
 
   // range - computed: false, optional: false, required: true
-  private _range = new GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRangeOutputReference(this, "range");
+  private _range = new GoogleMonitoringSloRequestBasedSliDistributionCutRangeOutputReference(this, "range");
   public get range() {
     return this._range;
   }
@@ -2818,7 +1785,7 @@ export class GoogleMonitoringSloWindowsBasedSliMetricSumInRangeOutputReference e
     this._range.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get rangeInput() {
+  public get rangeInput(): GoogleMonitoringSloWindowsBasedSliMetricSumInRangeRange | undefined {
     return this._range.internalValue;
   }
 }
@@ -2870,7 +1837,7 @@ export function googleMonitoringSloWindowsBasedSliToTerraform(struct?: GoogleMon
     good_bad_metric_filter: cdktn.stringToTerraform(struct!.goodBadMetricFilter),
     window_period: cdktn.stringToTerraform(struct!.windowPeriod),
     good_total_ratio_threshold: googleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdToTerraform(struct!.goodTotalRatioThreshold),
-    metric_mean_in_range: googleMonitoringSloWindowsBasedSliMetricMeanInRangeToTerraform(struct!.metricMeanInRange),
+    metric_mean_in_range: googleMonitoringSloWindowsBasedSliMetricSumInRangeToTerraform(struct!.metricMeanInRange),
     metric_sum_in_range: googleMonitoringSloWindowsBasedSliMetricSumInRangeToTerraform(struct!.metricSumInRange),
   }
 }
@@ -2901,10 +1868,10 @@ export function googleMonitoringSloWindowsBasedSliToHclTerraform(struct?: Google
       storageClassType: "GoogleMonitoringSloWindowsBasedSliGoodTotalRatioThresholdList",
     },
     metric_mean_in_range: {
-      value: googleMonitoringSloWindowsBasedSliMetricMeanInRangeToHclTerraform(struct!.metricMeanInRange),
+      value: googleMonitoringSloWindowsBasedSliMetricSumInRangeToHclTerraform(struct!.metricMeanInRange),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeList",
+      storageClassType: "GoogleMonitoringSloWindowsBasedSliMetricSumInRangeList",
     },
     metric_sum_in_range: {
       value: googleMonitoringSloWindowsBasedSliMetricSumInRangeToHclTerraform(struct!.metricSumInRange),
@@ -3023,7 +1990,7 @@ export class GoogleMonitoringSloWindowsBasedSliOutputReference extends cdktn.Com
   }
 
   // metric_mean_in_range - computed: false, optional: true, required: false
-  private _metricMeanInRange = new GoogleMonitoringSloWindowsBasedSliMetricMeanInRangeOutputReference(this, "metric_mean_in_range");
+  private _metricMeanInRange = new GoogleMonitoringSloWindowsBasedSliMetricSumInRangeOutputReference(this, "metric_mean_in_range");
   public get metricMeanInRange() {
     return this._metricMeanInRange;
   }
@@ -3034,7 +2001,7 @@ export class GoogleMonitoringSloWindowsBasedSliOutputReference extends cdktn.Com
     this._metricMeanInRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get metricMeanInRangeInput() {
+  public get metricMeanInRangeInput(): GoogleMonitoringSloWindowsBasedSliMetricMeanInRange | undefined {
     return this._metricMeanInRange.internalValue;
   }
 

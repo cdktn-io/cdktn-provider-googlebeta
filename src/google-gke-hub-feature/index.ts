@@ -1538,111 +1538,12 @@ export interface GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPoli
   readonly memory?: string;
 }
 
-export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct?: GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference | GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    cpu: cdktn.stringToTerraform(struct!.cpu),
-    memory: cdktn.stringToTerraform(struct!.memory),
-  }
+export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct?: GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference | GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
+  return googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct);
 }
 
-
-export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct?: GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference | GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    cpu: {
-      value: cdktn.stringToHclTerraform(struct!.cpu),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    memory: {
-      value: cdktn.stringToHclTerraform(struct!.memory),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._cpu !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpu = this._cpu;
-    }
-    if (this._memory !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memory = this._memory;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._cpu = undefined;
-      this._memory = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._cpu = value.cpu;
-      this._memory = value.memory;
-    }
-  }
-
-  // cpu - computed: false, optional: true, required: false
-  private _cpu?: string; 
-  public get cpu() {
-    return this.getStringAttribute('cpu');
-  }
-  public set cpu(value: string) {
-    this._cpu = value;
-  }
-  public resetCpu() {
-    this._cpu = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuInput() {
-    return this._cpu;
-  }
-
-  // memory - computed: false, optional: true, required: false
-  private _memory?: string; 
-  public get memory() {
-    return this.getStringAttribute('memory');
-  }
-  public set memory(value: string) {
-    this._memory = value;
-  }
-  public resetMemory() {
-    this._memory = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryInput() {
-    return this._memory;
-  }
+export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct?: GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference | GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests): any {
+  return googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToHclTerraform(struct);
 }
 export interface GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResources {
   /**
@@ -1666,7 +1567,7 @@ export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolic
   }
   return {
     limits: googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct!.limits),
-    requests: googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToTerraform(struct!.requests),
+    requests: googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToTerraform(struct!.requests),
   }
 }
 
@@ -1684,10 +1585,10 @@ export function googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolic
       storageClassType: "GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList",
     },
     requests: {
-      value: googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsToHclTerraform(struct!.requests),
+      value: googleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsToHclTerraform(struct!.requests),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsList",
+      storageClassType: "GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList",
     },
   };
 
@@ -1750,7 +1651,7 @@ export class GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyCo
   }
 
   // requests - computed: false, optional: true, required: false
-  private _requests = new GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequestsOutputReference(this, "requests");
+  private _requests = new GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference(this, "requests");
   public get requests() {
     return this._requests;
   }
@@ -1761,7 +1662,7 @@ export class GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyCo
     this._requests.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestsInput() {
+  public get requestsInput(): GoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesRequests | undefined {
     return this._requests.internalValue;
   }
 }
@@ -3363,79 +3264,12 @@ export interface GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostCon
   readonly soaking: string;
 }
 
-export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToTerraform(struct?: GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsOutputReference | GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    soaking: cdktn.stringToTerraform(struct!.soaking),
-  }
+export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToTerraform(struct?: GoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference | GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions): any {
+  return googleGkeHubFeatureSpecClusterupgradePostConditionsToTerraform(struct);
 }
 
-
-export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToHclTerraform(struct?: GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsOutputReference | GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    soaking: {
-      value: cdktn.stringToHclTerraform(struct!.soaking),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._soaking !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.soaking = this._soaking;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._soaking = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._soaking = value.soaking;
-    }
-  }
-
-  // soaking - computed: false, optional: false, required: true
-  private _soaking?: string; 
-  public get soaking() {
-    return this.getStringAttribute('soaking');
-  }
-  public set soaking(value: string) {
-    this._soaking = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get soakingInput() {
-    return this._soaking;
-  }
+export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToHclTerraform(struct?: GoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference | GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions): any {
+  return googleGkeHubFeatureSpecClusterupgradePostConditionsToHclTerraform(struct);
 }
 export interface GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgrade {
   /**
@@ -3573,7 +3407,7 @@ export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    post_conditions: googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToTerraform(struct!.postConditions),
+    post_conditions: googleGkeHubFeatureSpecClusterupgradePostConditionsToTerraform(struct!.postConditions),
     upgrade: googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeToTerraform(struct!.upgrade),
   }
 }
@@ -3586,10 +3420,10 @@ export function googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesToHclTer
   }
   const attrs = {
     post_conditions: {
-      value: googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsToHclTerraform(struct!.postConditions),
+      value: googleGkeHubFeatureSpecClusterupgradePostConditionsToHclTerraform(struct!.postConditions),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsList",
+      storageClassType: "GoogleGkeHubFeatureSpecClusterupgradePostConditionsList",
     },
     upgrade: {
       value: googleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeToHclTerraform(struct!.upgrade),
@@ -3654,7 +3488,7 @@ export class GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputRefer
   }
 
   // post_conditions - computed: false, optional: false, required: true
-  private _postConditions = new GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditionsOutputReference(this, "post_conditions");
+  private _postConditions = new GoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference(this, "post_conditions");
   public get postConditions() {
     return this._postConditions;
   }
@@ -3662,7 +3496,7 @@ export class GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputRefer
     this._postConditions.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get postConditionsInput() {
+  public get postConditionsInput(): GoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesPostConditions | undefined {
     return this._postConditions.internalValue;
   }
 
@@ -4030,82 +3864,12 @@ export interface GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScop
   readonly mode?: string;
 }
 
-export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToTerraform(struct?: GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigOutputReference | GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mode: cdktn.stringToTerraform(struct!.mode),
-  }
+export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToTerraform(struct?: GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference | GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig): any {
+  return googleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigToTerraform(struct);
 }
 
-
-export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToHclTerraform(struct?: GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigOutputReference | GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mode: {
-      value: cdktn.stringToHclTerraform(struct!.mode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mode = this._mode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._mode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._mode = value.mode;
-    }
-  }
-
-  // mode - computed: false, optional: true, required: false
-  private _mode?: string; 
-  public get mode() {
-    return this.getStringAttribute('mode');
-  }
-  public set mode(value: string) {
-    this._mode = value;
-  }
-  public resetMode() {
-    this._mode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modeInput() {
-    return this._mode;
-  }
+export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToHclTerraform(struct?: GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference | GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig): any {
+  return googleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigToHclTerraform(struct);
 }
 export interface GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfig {
   /**
@@ -4129,7 +3893,7 @@ export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigToTerrafor
   }
   return {
     default_config: googleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigToTerraform(struct!.defaultConfig),
-    fleet_scope_logs_config: googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToTerraform(struct!.fleetScopeLogsConfig),
+    fleet_scope_logs_config: googleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigToTerraform(struct!.fleetScopeLogsConfig),
   }
 }
 
@@ -4147,10 +3911,10 @@ export function googleGkeHubFeatureSpecFleetobservabilityLoggingConfigToHclTerra
       storageClassType: "GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList",
     },
     fleet_scope_logs_config: {
-      value: googleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigToHclTerraform(struct!.fleetScopeLogsConfig),
+      value: googleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigToHclTerraform(struct!.fleetScopeLogsConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigList",
+      storageClassType: "GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList",
     },
   };
 
@@ -4213,7 +3977,7 @@ export class GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReferen
   }
 
   // fleet_scope_logs_config - computed: false, optional: true, required: false
-  private _fleetScopeLogsConfig = new GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfigOutputReference(this, "fleet_scope_logs_config");
+  private _fleetScopeLogsConfig = new GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference(this, "fleet_scope_logs_config");
   public get fleetScopeLogsConfig() {
     return this._fleetScopeLogsConfig;
   }
@@ -4224,7 +3988,7 @@ export class GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReferen
     this._fleetScopeLogsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fleetScopeLogsConfigInput() {
+  public get fleetScopeLogsConfigInput(): GoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigFleetScopeLogsConfig | undefined {
     return this._fleetScopeLogsConfig.internalValue;
   }
 }

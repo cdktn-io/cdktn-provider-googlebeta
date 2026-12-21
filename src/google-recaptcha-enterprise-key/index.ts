@@ -676,51 +676,12 @@ export class GoogleRecaptchaEnterpriseKeyTimeoutsOutputReference extends cdktn.C
 export interface GoogleRecaptchaEnterpriseKeyUniversalSettings {
 }
 
-export function googleRecaptchaEnterpriseKeyUniversalSettingsToTerraform(struct?: GoogleRecaptchaEnterpriseKeyUniversalSettingsOutputReference | GoogleRecaptchaEnterpriseKeyUniversalSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleRecaptchaEnterpriseKeyUniversalSettingsToTerraform(struct?: GoogleRecaptchaEnterpriseKeyExpressSettingsOutputReference | GoogleRecaptchaEnterpriseKeyUniversalSettings): any {
+  return googleRecaptchaEnterpriseKeyExpressSettingsToTerraform(struct);
 }
 
-
-export function googleRecaptchaEnterpriseKeyUniversalSettingsToHclTerraform(struct?: GoogleRecaptchaEnterpriseKeyUniversalSettingsOutputReference | GoogleRecaptchaEnterpriseKeyUniversalSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleRecaptchaEnterpriseKeyUniversalSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleRecaptchaEnterpriseKeyUniversalSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleRecaptchaEnterpriseKeyUniversalSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleRecaptchaEnterpriseKeyUniversalSettingsToHclTerraform(struct?: GoogleRecaptchaEnterpriseKeyExpressSettingsOutputReference | GoogleRecaptchaEnterpriseKeyUniversalSettings): any {
+  return googleRecaptchaEnterpriseKeyExpressSettingsToHclTerraform(struct);
 }
 export interface GoogleRecaptchaEnterpriseKeyWafSettings {
   /**
@@ -1694,7 +1655,7 @@ export class GoogleRecaptchaEnterpriseKey extends cdktn.TerraformResource {
   }
 
   // universal_settings - computed: false, optional: true, required: false
-  private _universalSettings = new GoogleRecaptchaEnterpriseKeyUniversalSettingsOutputReference(this, "universal_settings");
+  private _universalSettings = new GoogleRecaptchaEnterpriseKeyExpressSettingsOutputReference(this, "universal_settings");
   public get universalSettings() {
     return this._universalSettings;
   }
@@ -1705,7 +1666,7 @@ export class GoogleRecaptchaEnterpriseKey extends cdktn.TerraformResource {
     this._universalSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get universalSettingsInput() {
+  public get universalSettingsInput(): GoogleRecaptchaEnterpriseKeyUniversalSettings | undefined {
     return this._universalSettings.internalValue;
   }
 
@@ -1757,7 +1718,7 @@ export class GoogleRecaptchaEnterpriseKey extends cdktn.TerraformResource {
       ios_settings: googleRecaptchaEnterpriseKeyIosSettingsToTerraform(this._iosSettings.internalValue),
       testing_options: googleRecaptchaEnterpriseKeyTestingOptionsToTerraform(this._testingOptions.internalValue),
       timeouts: googleRecaptchaEnterpriseKeyTimeoutsToTerraform(this._timeouts.internalValue),
-      universal_settings: googleRecaptchaEnterpriseKeyUniversalSettingsToTerraform(this._universalSettings.internalValue),
+      universal_settings: googleRecaptchaEnterpriseKeyExpressSettingsToTerraform(this._universalSettings.internalValue),
       waf_settings: googleRecaptchaEnterpriseKeyWafSettingsToTerraform(this._wafSettings.internalValue),
       web_settings: googleRecaptchaEnterpriseKeyWebSettingsToTerraform(this._webSettings.internalValue),
     };
@@ -1826,10 +1787,10 @@ export class GoogleRecaptchaEnterpriseKey extends cdktn.TerraformResource {
         storageClassType: "GoogleRecaptchaEnterpriseKeyTimeouts",
       },
       universal_settings: {
-        value: googleRecaptchaEnterpriseKeyUniversalSettingsToHclTerraform(this._universalSettings.internalValue),
+        value: googleRecaptchaEnterpriseKeyExpressSettingsToHclTerraform(this._universalSettings.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleRecaptchaEnterpriseKeyUniversalSettingsList",
+        storageClassType: "GoogleRecaptchaEnterpriseKeyExpressSettingsList",
       },
       waf_settings: {
         value: googleRecaptchaEnterpriseKeyWafSettingsToHclTerraform(this._wafSettings.internalValue),

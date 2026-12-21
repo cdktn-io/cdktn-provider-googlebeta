@@ -1426,82 +1426,12 @@ export interface GoogleDataplexDatascanDataProfileSpecIncludeFields {
   readonly fieldNames?: string[];
 }
 
-export function googleDataplexDatascanDataProfileSpecIncludeFieldsToTerraform(struct?: GoogleDataplexDatascanDataProfileSpecIncludeFieldsOutputReference | GoogleDataplexDatascanDataProfileSpecIncludeFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field_names: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.fieldNames),
-  }
+export function googleDataplexDatascanDataProfileSpecIncludeFieldsToTerraform(struct?: GoogleDataplexDatascanDataProfileSpecExcludeFieldsOutputReference | GoogleDataplexDatascanDataProfileSpecIncludeFields): any {
+  return googleDataplexDatascanDataProfileSpecExcludeFieldsToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataProfileSpecIncludeFieldsToHclTerraform(struct?: GoogleDataplexDatascanDataProfileSpecIncludeFieldsOutputReference | GoogleDataplexDatascanDataProfileSpecIncludeFields): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field_names: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.fieldNames),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataplexDatascanDataProfileSpecIncludeFieldsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataProfileSpecIncludeFields | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fieldNames !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fieldNames = this._fieldNames;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataProfileSpecIncludeFields | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fieldNames = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fieldNames = value.fieldNames;
-    }
-  }
-
-  // field_names - computed: false, optional: true, required: false
-  private _fieldNames?: string[]; 
-  public get fieldNames() {
-    return this.getListAttribute('field_names');
-  }
-  public set fieldNames(value: string[]) {
-    this._fieldNames = value;
-  }
-  public resetFieldNames() {
-    this._fieldNames = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldNamesInput() {
-    return this._fieldNames;
-  }
+export function googleDataplexDatascanDataProfileSpecIncludeFieldsToHclTerraform(struct?: GoogleDataplexDatascanDataProfileSpecExcludeFieldsOutputReference | GoogleDataplexDatascanDataProfileSpecIncludeFields): any {
+  return googleDataplexDatascanDataProfileSpecExcludeFieldsToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExport {
   /**
@@ -1734,7 +1664,7 @@ export function googleDataplexDatascanDataProfileSpecToTerraform(struct?: Google
     row_filter: cdktn.stringToTerraform(struct!.rowFilter),
     sampling_percent: cdktn.numberToTerraform(struct!.samplingPercent),
     exclude_fields: googleDataplexDatascanDataProfileSpecExcludeFieldsToTerraform(struct!.excludeFields),
-    include_fields: googleDataplexDatascanDataProfileSpecIncludeFieldsToTerraform(struct!.includeFields),
+    include_fields: googleDataplexDatascanDataProfileSpecExcludeFieldsToTerraform(struct!.includeFields),
     post_scan_actions: googleDataplexDatascanDataProfileSpecPostScanActionsToTerraform(struct!.postScanActions),
   }
 }
@@ -1777,10 +1707,10 @@ export function googleDataplexDatascanDataProfileSpecToHclTerraform(struct?: Goo
       storageClassType: "GoogleDataplexDatascanDataProfileSpecExcludeFieldsList",
     },
     include_fields: {
-      value: googleDataplexDatascanDataProfileSpecIncludeFieldsToHclTerraform(struct!.includeFields),
+      value: googleDataplexDatascanDataProfileSpecExcludeFieldsToHclTerraform(struct!.includeFields),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataProfileSpecIncludeFieldsList",
+      storageClassType: "GoogleDataplexDatascanDataProfileSpecExcludeFieldsList",
     },
     post_scan_actions: {
       value: googleDataplexDatascanDataProfileSpecPostScanActionsToHclTerraform(struct!.postScanActions),
@@ -1943,7 +1873,7 @@ export class GoogleDataplexDatascanDataProfileSpecOutputReference extends cdktn.
   }
 
   // include_fields - computed: false, optional: true, required: false
-  private _includeFields = new GoogleDataplexDatascanDataProfileSpecIncludeFieldsOutputReference(this, "include_fields");
+  private _includeFields = new GoogleDataplexDatascanDataProfileSpecExcludeFieldsOutputReference(this, "include_fields");
   public get includeFields() {
     return this._includeFields;
   }
@@ -1954,7 +1884,7 @@ export class GoogleDataplexDatascanDataProfileSpecOutputReference extends cdktn.
     this._includeFields.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get includeFieldsInput() {
+  public get includeFieldsInput(): GoogleDataplexDatascanDataProfileSpecIncludeFields | undefined {
     return this._includeFields.internalValue;
   }
 
@@ -1984,180 +1914,32 @@ export interface GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExp
   readonly resultsTable?: string;
 }
 
-export function googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    results_table: cdktn.stringToTerraform(struct!.resultsTable),
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToTerraform(struct?: GoogleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport): any {
+  return googleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    results_table: {
-      value: cdktn.stringToHclTerraform(struct!.resultsTable),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._resultsTable !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.resultsTable = this._resultsTable;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._resultsTable = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._resultsTable = value.resultsTable;
-    }
-  }
-
-  // results_table - computed: false, optional: true, required: false
-  private _resultsTable?: string; 
-  public get resultsTable() {
-    return this.getStringAttribute('results_table');
-  }
-  public set resultsTable(value: string) {
-    this._resultsTable = value;
-  }
-  public resetResultsTable() {
-    this._resultsTable = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get resultsTableInput() {
-    return this._resultsTable;
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToHclTerraform(struct?: GoogleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport): any {
+  return googleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger {
 }
 
-export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger {
 }
 
-export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportRecipients {
   /**
@@ -2364,8 +2146,8 @@ export function googleDataplexDatascanDataQualitySpecPostScanActionsNotification
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    job_end_trigger: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToTerraform(struct!.jobEndTrigger),
-    job_failure_trigger: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToTerraform(struct!.jobFailureTrigger),
+    job_end_trigger: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.jobEndTrigger),
+    job_failure_trigger: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.jobFailureTrigger),
     recipients: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportRecipientsToTerraform(struct!.recipients),
     score_threshold_trigger: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportScoreThresholdTriggerToTerraform(struct!.scoreThresholdTrigger),
   }
@@ -2379,16 +2161,16 @@ export function googleDataplexDatascanDataQualitySpecPostScanActionsNotification
   }
   const attrs = {
     job_end_trigger: {
-      value: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerToHclTerraform(struct!.jobEndTrigger),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.jobEndTrigger),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
     job_failure_trigger: {
-      value: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerToHclTerraform(struct!.jobFailureTrigger),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.jobFailureTrigger),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
     recipients: {
       value: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportRecipientsToHclTerraform(struct!.recipients),
@@ -2459,7 +2241,7 @@ export class GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationRep
   }
 
   // job_end_trigger - computed: false, optional: true, required: false
-  private _jobEndTrigger = new GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTriggerOutputReference(this, "job_end_trigger");
+  private _jobEndTrigger = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "job_end_trigger");
   public get jobEndTrigger() {
     return this._jobEndTrigger;
   }
@@ -2470,12 +2252,12 @@ export class GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationRep
     this._jobEndTrigger.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jobEndTriggerInput() {
+  public get jobEndTriggerInput(): GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobEndTrigger | undefined {
     return this._jobEndTrigger.internalValue;
   }
 
   // job_failure_trigger - computed: false, optional: true, required: false
-  private _jobFailureTrigger = new GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTriggerOutputReference(this, "job_failure_trigger");
+  private _jobFailureTrigger = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "job_failure_trigger");
   public get jobFailureTrigger() {
     return this._jobFailureTrigger;
   }
@@ -2486,7 +2268,7 @@ export class GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationRep
     this._jobFailureTrigger.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get jobFailureTriggerInput() {
+  public get jobFailureTriggerInput(): GoogleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportJobFailureTrigger | undefined {
     return this._jobFailureTrigger.internalValue;
   }
 
@@ -2540,7 +2322,7 @@ export function googleDataplexDatascanDataQualitySpecPostScanActionsToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    bigquery_export: googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToTerraform(struct!.bigqueryExport),
+    bigquery_export: googleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportToTerraform(struct!.bigqueryExport),
     notification_report: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportToTerraform(struct!.notificationReport),
   }
 }
@@ -2553,10 +2335,10 @@ export function googleDataplexDatascanDataQualitySpecPostScanActionsToHclTerrafo
   }
   const attrs = {
     bigquery_export: {
-      value: googleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportToHclTerraform(struct!.bigqueryExport),
+      value: googleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportToHclTerraform(struct!.bigqueryExport),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportList",
+      storageClassType: "GoogleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportList",
     },
     notification_report: {
       value: googleDataplexDatascanDataQualitySpecPostScanActionsNotificationReportToHclTerraform(struct!.notificationReport),
@@ -2609,7 +2391,7 @@ export class GoogleDataplexDatascanDataQualitySpecPostScanActionsOutputReference
   }
 
   // bigquery_export - computed: false, optional: true, required: false
-  private _bigqueryExport = new GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExportOutputReference(this, "bigquery_export");
+  private _bigqueryExport = new GoogleDataplexDatascanDataProfileSpecPostScanActionsBigqueryExportOutputReference(this, "bigquery_export");
   public get bigqueryExport() {
     return this._bigqueryExport;
   }
@@ -2620,7 +2402,7 @@ export class GoogleDataplexDatascanDataQualitySpecPostScanActionsOutputReference
     this._bigqueryExport.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get bigqueryExportInput() {
+  public get bigqueryExportInput(): GoogleDataplexDatascanDataQualitySpecPostScanActionsBigqueryExport | undefined {
     return this._bigqueryExport.internalValue;
   }
 
@@ -2794,51 +2576,12 @@ export class GoogleDataplexDatascanDataQualitySpecRulesDebugQueriesList extends 
 export interface GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation {
 }
 
-export function googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecRulesRangeExpectation {
   /**
@@ -3601,79 +3344,12 @@ export interface GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpecta
   readonly sqlExpression: string;
 }
 
-export function googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    sql_expression: cdktn.stringToTerraform(struct!.sqlExpression),
-  }
+export function googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesRowConditionExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation): any {
+  return googleDataplexDatascanDataQualitySpecRulesRowConditionExpectationToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    sql_expression: {
-      value: cdktn.stringToHclTerraform(struct!.sqlExpression),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sqlExpression !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sqlExpression = this._sqlExpression;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sqlExpression = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sqlExpression = value.sqlExpression;
-    }
-  }
-
-  // sql_expression - computed: false, optional: false, required: true
-  private _sqlExpression?: string; 
-  public get sqlExpression() {
-    return this.getStringAttribute('sql_expression');
-  }
-  public set sqlExpression(value: string) {
-    this._sqlExpression = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sqlExpressionInput() {
-    return this._sqlExpression;
-  }
+export function googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesRowConditionExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation): any {
+  return googleDataplexDatascanDataQualitySpecRulesRowConditionExpectationToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecRulesTemplateReferenceValues {
   /**
@@ -3941,51 +3617,12 @@ export class GoogleDataplexDatascanDataQualitySpecRulesTemplateReferenceOutputRe
 export interface GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation {
 }
 
-export function googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToHclTerraform(struct?: GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectationOutputReference | GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanDataQualitySpecRules {
   /**
@@ -4124,16 +3761,16 @@ export function googleDataplexDatascanDataQualitySpecRulesToTerraform(struct?: G
     suspended: cdktn.booleanToTerraform(struct!.suspended),
     threshold: cdktn.numberToTerraform(struct!.threshold),
     debug_queries: cdktn.listMapper(googleDataplexDatascanDataQualitySpecRulesDebugQueriesToTerraform, true)(struct!.debugQueries),
-    non_null_expectation: googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToTerraform(struct!.nonNullExpectation),
+    non_null_expectation: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.nonNullExpectation),
     range_expectation: googleDataplexDatascanDataQualitySpecRulesRangeExpectationToTerraform(struct!.rangeExpectation),
     regex_expectation: googleDataplexDatascanDataQualitySpecRulesRegexExpectationToTerraform(struct!.regexExpectation),
     row_condition_expectation: googleDataplexDatascanDataQualitySpecRulesRowConditionExpectationToTerraform(struct!.rowConditionExpectation),
     set_expectation: googleDataplexDatascanDataQualitySpecRulesSetExpectationToTerraform(struct!.setExpectation),
     sql_assertion: googleDataplexDatascanDataQualitySpecRulesSqlAssertionToTerraform(struct!.sqlAssertion),
     statistic_range_expectation: googleDataplexDatascanDataQualitySpecRulesStatisticRangeExpectationToTerraform(struct!.statisticRangeExpectation),
-    table_condition_expectation: googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToTerraform(struct!.tableConditionExpectation),
+    table_condition_expectation: googleDataplexDatascanDataQualitySpecRulesRowConditionExpectationToTerraform(struct!.tableConditionExpectation),
     template_reference: googleDataplexDatascanDataQualitySpecRulesTemplateReferenceToTerraform(struct!.templateReference),
-    uniqueness_expectation: googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToTerraform(struct!.uniquenessExpectation),
+    uniqueness_expectation: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.uniquenessExpectation),
   }
 }
 
@@ -4199,10 +3836,10 @@ export function googleDataplexDatascanDataQualitySpecRulesToHclTerraform(struct?
       storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesDebugQueriesList",
     },
     non_null_expectation: {
-      value: googleDataplexDatascanDataQualitySpecRulesNonNullExpectationToHclTerraform(struct!.nonNullExpectation),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.nonNullExpectation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectationList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
     range_expectation: {
       value: googleDataplexDatascanDataQualitySpecRulesRangeExpectationToHclTerraform(struct!.rangeExpectation),
@@ -4241,10 +3878,10 @@ export function googleDataplexDatascanDataQualitySpecRulesToHclTerraform(struct?
       storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesStatisticRangeExpectationList",
     },
     table_condition_expectation: {
-      value: googleDataplexDatascanDataQualitySpecRulesTableConditionExpectationToHclTerraform(struct!.tableConditionExpectation),
+      value: googleDataplexDatascanDataQualitySpecRulesRowConditionExpectationToHclTerraform(struct!.tableConditionExpectation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectationList",
+      storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesRowConditionExpectationList",
     },
     template_reference: {
       value: googleDataplexDatascanDataQualitySpecRulesTemplateReferenceToHclTerraform(struct!.templateReference),
@@ -4253,10 +3890,10 @@ export function googleDataplexDatascanDataQualitySpecRulesToHclTerraform(struct?
       storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesTemplateReferenceList",
     },
     uniqueness_expectation: {
-      value: googleDataplexDatascanDataQualitySpecRulesUniquenessExpectationToHclTerraform(struct!.uniquenessExpectation),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.uniquenessExpectation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectationList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
   };
 
@@ -4558,7 +4195,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
   }
 
   // non_null_expectation - computed: false, optional: true, required: false
-  private _nonNullExpectation = new GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectationOutputReference(this, "non_null_expectation");
+  private _nonNullExpectation = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "non_null_expectation");
   public get nonNullExpectation() {
     return this._nonNullExpectation;
   }
@@ -4569,7 +4206,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
     this._nonNullExpectation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nonNullExpectationInput() {
+  public get nonNullExpectationInput(): GoogleDataplexDatascanDataQualitySpecRulesNonNullExpectation | undefined {
     return this._nonNullExpectation.internalValue;
   }
 
@@ -4670,7 +4307,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
   }
 
   // table_condition_expectation - computed: false, optional: true, required: false
-  private _tableConditionExpectation = new GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectationOutputReference(this, "table_condition_expectation");
+  private _tableConditionExpectation = new GoogleDataplexDatascanDataQualitySpecRulesRowConditionExpectationOutputReference(this, "table_condition_expectation");
   public get tableConditionExpectation() {
     return this._tableConditionExpectation;
   }
@@ -4681,7 +4318,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
     this._tableConditionExpectation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tableConditionExpectationInput() {
+  public get tableConditionExpectationInput(): GoogleDataplexDatascanDataQualitySpecRulesTableConditionExpectation | undefined {
     return this._tableConditionExpectation.internalValue;
   }
 
@@ -4702,7 +4339,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
   }
 
   // uniqueness_expectation - computed: false, optional: true, required: false
-  private _uniquenessExpectation = new GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectationOutputReference(this, "uniqueness_expectation");
+  private _uniquenessExpectation = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "uniqueness_expectation");
   public get uniquenessExpectation() {
     return this._uniquenessExpectation;
   }
@@ -4713,7 +4350,7 @@ export class GoogleDataplexDatascanDataQualitySpecRulesOutputReference extends c
     this._uniquenessExpectation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get uniquenessExpectationInput() {
+  public get uniquenessExpectationInput(): GoogleDataplexDatascanDataQualitySpecRulesUniquenessExpectation | undefined {
     return this._uniquenessExpectation.internalValue;
   }
 }
@@ -5038,51 +4675,12 @@ export class GoogleDataplexDatascanDataQualitySpecOutputReference extends cdktn.
 export interface GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent {
 }
 
-export function googleDataplexDatascanExecutionIdentityDataplexServiceAgentToTerraform(struct?: GoogleDataplexDatascanExecutionIdentityDataplexServiceAgentOutputReference | GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanExecutionIdentityDataplexServiceAgentToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanExecutionIdentityDataplexServiceAgentToHclTerraform(struct?: GoogleDataplexDatascanExecutionIdentityDataplexServiceAgentOutputReference | GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanExecutionIdentityDataplexServiceAgentOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanExecutionIdentityDataplexServiceAgentToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanExecutionIdentityServiceAccount {
   /**
@@ -5170,51 +4768,12 @@ export class GoogleDataplexDatascanExecutionIdentityServiceAccountOutputReferenc
 export interface GoogleDataplexDatascanExecutionIdentityUserCredential {
 }
 
-export function googleDataplexDatascanExecutionIdentityUserCredentialToTerraform(struct?: GoogleDataplexDatascanExecutionIdentityUserCredentialOutputReference | GoogleDataplexDatascanExecutionIdentityUserCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleDataplexDatascanExecutionIdentityUserCredentialToTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanExecutionIdentityUserCredential): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct);
 }
 
-
-export function googleDataplexDatascanExecutionIdentityUserCredentialToHclTerraform(struct?: GoogleDataplexDatascanExecutionIdentityUserCredentialOutputReference | GoogleDataplexDatascanExecutionIdentityUserCredential): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataplexDatascanExecutionIdentityUserCredentialOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataplexDatascanExecutionIdentityUserCredential | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataplexDatascanExecutionIdentityUserCredential | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleDataplexDatascanExecutionIdentityUserCredentialToHclTerraform(struct?: GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference | GoogleDataplexDatascanExecutionIdentityUserCredential): any {
+  return googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct);
 }
 export interface GoogleDataplexDatascanExecutionIdentity {
   /**
@@ -5243,9 +4802,9 @@ export function googleDataplexDatascanExecutionIdentityToTerraform(struct?: Goog
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dataplex_service_agent: googleDataplexDatascanExecutionIdentityDataplexServiceAgentToTerraform(struct!.dataplexServiceAgent),
+    dataplex_service_agent: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.dataplexServiceAgent),
     service_account: googleDataplexDatascanExecutionIdentityServiceAccountToTerraform(struct!.serviceAccount),
-    user_credential: googleDataplexDatascanExecutionIdentityUserCredentialToTerraform(struct!.userCredential),
+    user_credential: googleDataplexDatascanExecutionSpecTriggerOnDemandToTerraform(struct!.userCredential),
   }
 }
 
@@ -5257,10 +4816,10 @@ export function googleDataplexDatascanExecutionIdentityToHclTerraform(struct?: G
   }
   const attrs = {
     dataplex_service_agent: {
-      value: googleDataplexDatascanExecutionIdentityDataplexServiceAgentToHclTerraform(struct!.dataplexServiceAgent),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.dataplexServiceAgent),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanExecutionIdentityDataplexServiceAgentList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
     service_account: {
       value: googleDataplexDatascanExecutionIdentityServiceAccountToHclTerraform(struct!.serviceAccount),
@@ -5269,10 +4828,10 @@ export function googleDataplexDatascanExecutionIdentityToHclTerraform(struct?: G
       storageClassType: "GoogleDataplexDatascanExecutionIdentityServiceAccountList",
     },
     user_credential: {
-      value: googleDataplexDatascanExecutionIdentityUserCredentialToHclTerraform(struct!.userCredential),
+      value: googleDataplexDatascanExecutionSpecTriggerOnDemandToHclTerraform(struct!.userCredential),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataplexDatascanExecutionIdentityUserCredentialList",
+      storageClassType: "GoogleDataplexDatascanExecutionSpecTriggerOnDemandList",
     },
   };
 
@@ -5325,7 +4884,7 @@ export class GoogleDataplexDatascanExecutionIdentityOutputReference extends cdkt
   }
 
   // dataplex_service_agent - computed: false, optional: true, required: false
-  private _dataplexServiceAgent = new GoogleDataplexDatascanExecutionIdentityDataplexServiceAgentOutputReference(this, "dataplex_service_agent");
+  private _dataplexServiceAgent = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "dataplex_service_agent");
   public get dataplexServiceAgent() {
     return this._dataplexServiceAgent;
   }
@@ -5336,7 +4895,7 @@ export class GoogleDataplexDatascanExecutionIdentityOutputReference extends cdkt
     this._dataplexServiceAgent.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dataplexServiceAgentInput() {
+  public get dataplexServiceAgentInput(): GoogleDataplexDatascanExecutionIdentityDataplexServiceAgent | undefined {
     return this._dataplexServiceAgent.internalValue;
   }
 
@@ -5357,7 +4916,7 @@ export class GoogleDataplexDatascanExecutionIdentityOutputReference extends cdkt
   }
 
   // user_credential - computed: false, optional: true, required: false
-  private _userCredential = new GoogleDataplexDatascanExecutionIdentityUserCredentialOutputReference(this, "user_credential");
+  private _userCredential = new GoogleDataplexDatascanExecutionSpecTriggerOnDemandOutputReference(this, "user_credential");
   public get userCredential() {
     return this._userCredential;
   }
@@ -5368,7 +4927,7 @@ export class GoogleDataplexDatascanExecutionIdentityOutputReference extends cdkt
     this._userCredential.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get userCredentialInput() {
+  public get userCredentialInput(): GoogleDataplexDatascanExecutionIdentityUserCredential | undefined {
     return this._userCredential.internalValue;
   }
 }

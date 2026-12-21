@@ -228,148 +228,12 @@ export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientCli
   readonly plainTextWoVersion?: string;
 }
 
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    plain_text: cdktn.stringToTerraform(struct!.plainText),
-    plain_text_wo: cdktn.stringToTerraform(struct!.plainTextWo),
-    plain_text_wo_version: cdktn.stringToTerraform(struct!.plainTextWoVersion),
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretValueToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    plain_text: {
-      value: cdktn.stringToHclTerraform(struct!.plainText),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    plain_text_wo: {
-      value: cdktn.stringToHclTerraform(struct!.plainTextWo),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    plain_text_wo_version: {
-      value: cdktn.stringToHclTerraform(struct!.plainTextWoVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._plainText !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainText = this._plainText;
-    }
-    if (this._plainTextWo !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainTextWo = this._plainTextWo;
-    }
-    if (this._plainTextWoVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainTextWoVersion = this._plainTextWoVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._plainText = undefined;
-      this._plainTextWo = undefined;
-      this._plainTextWoVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._plainText = value.plainText;
-      this._plainTextWo = value.plainTextWo;
-      this._plainTextWoVersion = value.plainTextWoVersion;
-    }
-  }
-
-  // plain_text - computed: false, optional: true, required: false
-  private _plainText?: string; 
-  public get plainText() {
-    return this.getStringAttribute('plain_text');
-  }
-  public set plainText(value: string) {
-    this._plainText = value;
-  }
-  public resetPlainText() {
-    this._plainText = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextInput() {
-    return this._plainText;
-  }
-
-  // plain_text_wo - computed: false, optional: true, required: false
-  private _plainTextWo?: string; 
-  /**
-  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
-  */
-  public get plainTextWo() {
-    return this.getStringAttribute('plain_text_wo');
-  }
-  public set plainTextWo(value: string) {
-    this._plainTextWo = value;
-  }
-  public resetPlainTextWo() {
-    this._plainTextWo = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextWoInput() {
-    return this._plainTextWo;
-  }
-
-  // plain_text_wo_version - computed: false, optional: true, required: false
-  private _plainTextWoVersion?: string; 
-  public get plainTextWoVersion() {
-    return this.getStringAttribute('plain_text_wo_version');
-  }
-  public set plainTextWoVersion(value: string) {
-    this._plainTextWoVersion = value;
-  }
-  public resetPlainTextWoVersion() {
-    this._plainTextWoVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextWoVersionInput() {
-    return this._plainTextWoVersion;
-  }
-
-  // thumbprint - computed: true, optional: false, required: false
-  public get thumbprint() {
-    return this.getStringAttribute('thumbprint');
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToHclTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretValueToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret {
   /**
@@ -380,82 +244,12 @@ export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientCli
   readonly value?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue;
 }
 
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToTerraform(struct!.value),
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._value.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value = new GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToHclTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters {
   /**
@@ -468,82 +262,12 @@ export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQue
   readonly filter?: string;
 }
 
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter: cdktn.stringToTerraform(struct!.filter),
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters): any {
+  return googleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter: {
-      value: cdktn.stringToHclTerraform(struct!.filter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filter = this._filter;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filter = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filter = value.filter;
-    }
-  }
-
-  // filter - computed: false, optional: true, required: false
-  private _filter?: string; 
-  public get filter() {
-    return this.getStringAttribute('filter');
-  }
-  public set filter(value: string) {
-    this._filter = value;
-  }
-  public resetFilter() {
-    this._filter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterInput() {
-    return this._filter;
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters): any {
+  return googleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client {
   /**
@@ -586,186 +310,12 @@ export interface GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client {
   readonly queryParameters?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters;
 }
 
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attributes_type: cdktn.stringToTerraform(struct!.attributesType),
-    client_id: cdktn.stringToTerraform(struct!.clientId),
-    issuer_uri: cdktn.stringToTerraform(struct!.issuerUri),
-    client_secret: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToTerraform(struct!.clientSecret),
-    query_parameters: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToTerraform(struct!.queryParameters),
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client): any {
+  return googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attributes_type: {
-      value: cdktn.stringToHclTerraform(struct!.attributesType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_id: {
-      value: cdktn.stringToHclTerraform(struct!.clientId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    issuer_uri: {
-      value: cdktn.stringToHclTerraform(struct!.issuerUri),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_secret: {
-      value: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretToHclTerraform(struct!.clientSecret),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretList",
-    },
-    query_parameters: {
-      value: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersToHclTerraform(struct!.queryParameters),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributesType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributesType = this._attributesType;
-    }
-    if (this._clientId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientId = this._clientId;
-    }
-    if (this._issuerUri !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.issuerUri = this._issuerUri;
-    }
-    if (this._clientSecret?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientSecret = this._clientSecret?.internalValue;
-    }
-    if (this._queryParameters?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.queryParameters = this._queryParameters?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attributesType = undefined;
-      this._clientId = undefined;
-      this._issuerUri = undefined;
-      this._clientSecret.internalValue = undefined;
-      this._queryParameters.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attributesType = value.attributesType;
-      this._clientId = value.clientId;
-      this._issuerUri = value.issuerUri;
-      this._clientSecret.internalValue = value.clientSecret;
-      this._queryParameters.internalValue = value.queryParameters;
-    }
-  }
-
-  // attributes_type - computed: false, optional: false, required: true
-  private _attributesType?: string; 
-  public get attributesType() {
-    return this.getStringAttribute('attributes_type');
-  }
-  public set attributesType(value: string) {
-    this._attributesType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributesTypeInput() {
-    return this._attributesType;
-  }
-
-  // client_id - computed: false, optional: false, required: true
-  private _clientId?: string; 
-  public get clientId() {
-    return this.getStringAttribute('client_id');
-  }
-  public set clientId(value: string) {
-    this._clientId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientIdInput() {
-    return this._clientId;
-  }
-
-  // issuer_uri - computed: false, optional: false, required: true
-  private _issuerUri?: string; 
-  public get issuerUri() {
-    return this.getStringAttribute('issuer_uri');
-  }
-  public set issuerUri(value: string) {
-    this._issuerUri = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get issuerUriInput() {
-    return this._issuerUri;
-  }
-
-  // client_secret - computed: false, optional: false, required: true
-  private _clientSecret = new GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecretOutputReference(this, "client_secret");
-  public get clientSecret() {
-    return this._clientSecret;
-  }
-  public putClientSecret(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientClientSecret) {
-    this._clientSecret.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
-    return this._clientSecret.internalValue;
-  }
-
-  // query_parameters - computed: false, optional: true, required: false
-  private _queryParameters = new GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParametersOutputReference(this, "query_parameters");
-  public get queryParameters() {
-    return this._queryParameters;
-  }
-  public putQueryParameters(value: GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientQueryParameters) {
-    this._queryParameters.internalValue = value;
-  }
-  public resetQueryParameters() {
-    this._queryParameters.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get queryParametersInput() {
-    return this._queryParameters.internalValue;
-  }
+export function googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientOutputReference | GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client): any {
+  return googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue {
   /**
@@ -788,148 +338,12 @@ export interface GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClient
   readonly plainTextWoVersion?: string;
 }
 
-export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    plain_text: cdktn.stringToTerraform(struct!.plainText),
-    plain_text_wo: cdktn.stringToTerraform(struct!.plainTextWo),
-    plain_text_wo_version: cdktn.stringToTerraform(struct!.plainTextWoVersion),
-  }
+export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretValueToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    plain_text: {
-      value: cdktn.stringToHclTerraform(struct!.plainText),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    plain_text_wo: {
-      value: cdktn.stringToHclTerraform(struct!.plainTextWo),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    plain_text_wo_version: {
-      value: cdktn.stringToHclTerraform(struct!.plainTextWoVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._plainText !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainText = this._plainText;
-    }
-    if (this._plainTextWo !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainTextWo = this._plainTextWo;
-    }
-    if (this._plainTextWoVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.plainTextWoVersion = this._plainTextWoVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._plainText = undefined;
-      this._plainTextWo = undefined;
-      this._plainTextWoVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._plainText = value.plainText;
-      this._plainTextWo = value.plainTextWo;
-      this._plainTextWoVersion = value.plainTextWoVersion;
-    }
-  }
-
-  // plain_text - computed: false, optional: true, required: false
-  private _plainText?: string; 
-  public get plainText() {
-    return this.getStringAttribute('plain_text');
-  }
-  public set plainText(value: string) {
-    this._plainText = value;
-  }
-  public resetPlainText() {
-    this._plainText = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextInput() {
-    return this._plainText;
-  }
-
-  // plain_text_wo - computed: false, optional: true, required: false
-  private _plainTextWo?: string; 
-  /**
-  * @deprecated Write-only: the provider never returns this value; reading it always yields null by protocol contract. The getter remains for compatibility and will be removed in a future prebuilt-provider major.
-  */
-  public get plainTextWo() {
-    return this.getStringAttribute('plain_text_wo');
-  }
-  public set plainTextWo(value: string) {
-    this._plainTextWo = value;
-  }
-  public resetPlainTextWo() {
-    this._plainTextWo = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextWoInput() {
-    return this._plainTextWo;
-  }
-
-  // plain_text_wo_version - computed: false, optional: true, required: false
-  private _plainTextWoVersion?: string; 
-  public get plainTextWoVersion() {
-    return this.getStringAttribute('plain_text_wo_version');
-  }
-  public set plainTextWoVersion(value: string) {
-    this._plainTextWoVersion = value;
-  }
-  public resetPlainTextWoVersion() {
-    this._plainTextWoVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get plainTextWoVersionInput() {
-    return this._plainTextWoVersion;
-  }
-
-  // thumbprint - computed: true, optional: false, required: false
-  public get thumbprint() {
-    return this.getStringAttribute('thumbprint');
-  }
+export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToHclTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretValueOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretValueToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret {
   /**
@@ -940,82 +354,12 @@ export interface GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClient
   readonly value?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue;
 }
 
-export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToTerraform(struct!.value),
-  }
+export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretToTerraform(struct);
 }
 
-
-export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToHclTerraform(struct?: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueToHclTerraform(struct!.value),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._value.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._value.internalValue = value.value;
-    }
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value = new GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValueOutputReference(this, "value");
-  public get value() {
-    return this._value;
-  }
-  public putValue(value: GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretValue) {
-    this._value.internalValue = value;
-  }
-  public resetValue() {
-    this._value.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value.internalValue;
-  }
+export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToHclTerraform(struct?: GoogleIamWorkforcePoolProviderOidcClientSecretOutputReference | GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret): any {
+  return googleIamWorkforcePoolProviderOidcClientSecretToHclTerraform(struct);
 }
 export interface GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParameters {
   /**
@@ -1169,7 +513,7 @@ export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToTerra
     attributes_type: cdktn.stringToTerraform(struct!.attributesType),
     client_id: cdktn.stringToTerraform(struct!.clientId),
     issuer_uri: cdktn.stringToTerraform(struct!.issuerUri),
-    client_secret: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToTerraform(struct!.clientSecret),
+    client_secret: googleIamWorkforcePoolProviderOidcClientSecretToTerraform(struct!.clientSecret),
     query_parameters: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersToTerraform(struct!.queryParameters),
   }
 }
@@ -1200,10 +544,10 @@ export function googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToHclTe
       storageClassType: "string",
     },
     client_secret: {
-      value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretToHclTerraform(struct!.clientSecret),
+      value: googleIamWorkforcePoolProviderOidcClientSecretToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretList",
+      storageClassType: "GoogleIamWorkforcePoolProviderOidcClientSecretList",
     },
     query_parameters: {
       value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientQueryParametersToHclTerraform(struct!.queryParameters),
@@ -1313,7 +657,7 @@ export class GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientOutputRefe
   }
 
   // client_secret - computed: false, optional: false, required: true
-  private _clientSecret = new GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new GoogleIamWorkforcePoolProviderOidcClientSecretOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -1321,7 +665,7 @@ export class GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientOutputRefe
     this._clientSecret.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientClientSecret | undefined {
     return this._clientSecret.internalValue;
   }
 
@@ -2516,7 +1860,7 @@ export class GoogleIamWorkforcePoolProvider extends cdktn.TerraformResource {
   }
 
   // extended_attributes_oauth2_client - computed: false, optional: true, required: false
-  private _extendedAttributesOauth2Client = new GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientOutputReference(this, "extended_attributes_oauth2_client");
+  private _extendedAttributesOauth2Client = new GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientOutputReference(this, "extended_attributes_oauth2_client");
   public get extendedAttributesOauth2Client() {
     return this._extendedAttributesOauth2Client;
   }
@@ -2527,7 +1871,7 @@ export class GoogleIamWorkforcePoolProvider extends cdktn.TerraformResource {
     this._extendedAttributesOauth2Client.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get extendedAttributesOauth2ClientInput() {
+  public get extendedAttributesOauth2ClientInput(): GoogleIamWorkforcePoolProviderExtendedAttributesOauth2Client | undefined {
     return this._extendedAttributesOauth2Client.internalValue;
   }
 
@@ -2613,7 +1957,7 @@ export class GoogleIamWorkforcePoolProvider extends cdktn.TerraformResource {
       provider_id: cdktn.stringToTerraform(this._providerId),
       scim_usage: cdktn.stringToTerraform(this._scimUsage),
       workforce_pool_id: cdktn.stringToTerraform(this._workforcePoolId),
-      extended_attributes_oauth2_client: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToTerraform(this._extendedAttributesOauth2Client.internalValue),
+      extended_attributes_oauth2_client: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToTerraform(this._extendedAttributesOauth2Client.internalValue),
       extra_attributes_oauth2_client: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToTerraform(this._extraAttributesOauth2Client.internalValue),
       oidc: googleIamWorkforcePoolProviderOidcToTerraform(this._oidc.internalValue),
       saml: googleIamWorkforcePoolProviderSamlToTerraform(this._saml.internalValue),
@@ -2696,10 +2040,10 @@ export class GoogleIamWorkforcePoolProvider extends cdktn.TerraformResource {
         storageClassType: "string",
       },
       extended_attributes_oauth2_client: {
-        value: googleIamWorkforcePoolProviderExtendedAttributesOauth2ClientToHclTerraform(this._extendedAttributesOauth2Client.internalValue),
+        value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToHclTerraform(this._extendedAttributesOauth2Client.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleIamWorkforcePoolProviderExtendedAttributesOauth2ClientList",
+        storageClassType: "GoogleIamWorkforcePoolProviderExtraAttributesOauth2ClientList",
       },
       extra_attributes_oauth2_client: {
         value: googleIamWorkforcePoolProviderExtraAttributesOauth2ClientToHclTerraform(this._extraAttributesOauth2Client.internalValue),

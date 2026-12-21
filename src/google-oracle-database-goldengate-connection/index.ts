@@ -3186,111 +3186,12 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQuer
   readonly technologyType?: string;
 }
 
-export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service_account_key_file: cdktn.stringToTerraform(struct!.serviceAccountKeyFile),
-    technology_type: cdktn.stringToTerraform(struct!.technologyType),
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToTerraform(struct);
 }
 
-
-export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service_account_key_file: {
-      value: cdktn.stringToHclTerraform(struct!.serviceAccountKeyFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    technology_type: {
-      value: cdktn.stringToHclTerraform(struct!.technologyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._serviceAccountKeyFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAccountKeyFile = this._serviceAccountKeyFile;
-    }
-    if (this._technologyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.technologyType = this._technologyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._serviceAccountKeyFile = undefined;
-      this._technologyType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._serviceAccountKeyFile = value.serviceAccountKeyFile;
-      this._technologyType = value.technologyType;
-    }
-  }
-
-  // service_account_key_file - computed: false, optional: true, required: false
-  private _serviceAccountKeyFile?: string; 
-  public get serviceAccountKeyFile() {
-    return this.getStringAttribute('service_account_key_file');
-  }
-  public set serviceAccountKeyFile(value: string) {
-    this._serviceAccountKeyFile = value;
-  }
-  public resetServiceAccountKeyFile() {
-    this._serviceAccountKeyFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAccountKeyFileInput() {
-    return this._serviceAccountKeyFile;
-  }
-
-  // technology_type - computed: false, optional: true, required: false
-  private _technologyType?: string; 
-  public get technologyType() {
-    return this.getStringAttribute('technology_type');
-  }
-  public set technologyType(value: string) {
-    this._technologyType = value;
-  }
-  public resetTechnologyType() {
-    this._technologyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get technologyTypeInput() {
-    return this._technologyType;
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties {
   /**
@@ -3308,111 +3209,12 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudSt
   readonly technologyType?: string;
 }
 
-export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    service_account_key_file: cdktn.stringToTerraform(struct!.serviceAccountKeyFile),
-    technology_type: cdktn.stringToTerraform(struct!.technologyType),
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToTerraform(struct);
 }
 
-
-export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    service_account_key_file: {
-      value: cdktn.stringToHclTerraform(struct!.serviceAccountKeyFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    technology_type: {
-      value: cdktn.stringToHclTerraform(struct!.technologyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._serviceAccountKeyFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAccountKeyFile = this._serviceAccountKeyFile;
-    }
-    if (this._technologyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.technologyType = this._technologyType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._serviceAccountKeyFile = undefined;
-      this._technologyType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._serviceAccountKeyFile = value.serviceAccountKeyFile;
-      this._technologyType = value.technologyType;
-    }
-  }
-
-  // service_account_key_file - computed: false, optional: true, required: false
-  private _serviceAccountKeyFile?: string; 
-  public get serviceAccountKeyFile() {
-    return this.getStringAttribute('service_account_key_file');
-  }
-  public set serviceAccountKeyFile(value: string) {
-    this._serviceAccountKeyFile = value;
-  }
-  public resetServiceAccountKeyFile() {
-    this._serviceAccountKeyFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAccountKeyFileInput() {
-    return this._serviceAccountKeyFile;
-  }
-
-  // technology_type - computed: false, optional: true, required: false
-  private _technologyType?: string; 
-  public get technologyType() {
-    return this.getStringAttribute('technology_type');
-  }
-  public set technologyType(value: string) {
-    this._technologyType = value;
-  }
-  public resetTechnologyType() {
-    this._technologyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get technologyTypeInput() {
-    return this._technologyType;
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionProperties {
   /**
@@ -7912,136 +7714,11 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqls
 }
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToTerraform(struct);
 }
-
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesOutputReference {
-    return new GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionProperties {
   /**
@@ -8138,7 +7815,7 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlse
     ssl_ca_file: cdktn.stringToTerraform(struct!.sslCaFile),
     technology_type: cdktn.stringToTerraform(struct!.technologyType),
     username: cdktn.stringToTerraform(struct!.username),
-    additional_attributes: cdktn.listMapper(googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesToTerraform, true)(struct!.additionalAttributes),
+    additional_attributes: cdktn.listMapper(googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToTerraform, true)(struct!.additionalAttributes),
   }
 }
 
@@ -8210,10 +7887,10 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlse
       storageClassType: "string",
     },
     additional_attributes: {
-      value: cdktn.listMapperHcl(googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesToHclTerraform, true)(struct!.additionalAttributes),
+      value: cdktn.listMapperHcl(googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToHclTerraform, true)(struct!.additionalAttributes),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList",
     },
   };
 
@@ -8474,7 +8151,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserve
   }
 
   // additional_attributes - computed: false, optional: true, required: false
-  private _additionalAttributes = new GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributesList(this, "additional_attributes", false);
+  private _additionalAttributes = new GoogleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList(this, "additional_attributes", false);
   public get additionalAttributes() {
     return this._additionalAttributes;
   }
@@ -8485,7 +8162,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserve
     this._additionalAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalAttributesInput() {
+  public get additionalAttributesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable | undefined {
     return this._additionalAttributes.internalValue;
   }
 }
@@ -8953,136 +8630,11 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnecti
 }
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToTerraform(struct);
 }
-
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesOutputReference {
-    return new GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionProperties {
   /**
@@ -9214,7 +8766,7 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectio
     ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
     technology_type: cdktn.stringToTerraform(struct!.technologyType),
     username: cdktn.stringToTerraform(struct!.username),
-    additional_attributes: cdktn.listMapper(googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesToTerraform, true)(struct!.additionalAttributes),
+    additional_attributes: cdktn.listMapper(googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToTerraform, true)(struct!.additionalAttributes),
   }
 }
 
@@ -9310,10 +8862,10 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectio
       storageClassType: "string",
     },
     additional_attributes: {
-      value: cdktn.listMapperHcl(googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesToHclTerraform, true)(struct!.additionalAttributes),
+      value: cdktn.listMapperHcl(googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToHclTerraform, true)(struct!.additionalAttributes),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList",
     },
   };
 
@@ -9662,7 +9214,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPr
   }
 
   // additional_attributes - computed: false, optional: true, required: false
-  private _additionalAttributes = new GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributesList(this, "additional_attributes", false);
+  private _additionalAttributes = new GoogleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesList(this, "additional_attributes", false);
   public get additionalAttributes() {
     return this._additionalAttributes;
   }
@@ -9673,7 +9225,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPr
     this._additionalAttributes.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalAttributesInput() {
+  public get additionalAttributesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable | undefined {
     return this._additionalAttributes.internalValue;
   }
 }
@@ -9732,285 +9284,12 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStor
   readonly userId?: string;
 }
 
-export function googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_key_file: cdktn.stringToTerraform(struct!.privateKeyFile),
-    private_key_passphrase_secret: cdktn.stringToTerraform(struct!.privateKeyPassphraseSecret),
-    public_key_fingerprint: cdktn.stringToTerraform(struct!.publicKeyFingerprint),
-    region: cdktn.stringToTerraform(struct!.region),
-    technology_type: cdktn.stringToTerraform(struct!.technologyType),
-    tenancy_id: cdktn.stringToTerraform(struct!.tenancyId),
-    use_resource_principal: cdktn.booleanToTerraform(struct!.useResourcePrincipal),
-    user_id: cdktn.stringToTerraform(struct!.userId),
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesToTerraform(struct);
 }
 
-
-export function googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_key_file: {
-      value: cdktn.stringToHclTerraform(struct!.privateKeyFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    private_key_passphrase_secret: {
-      value: cdktn.stringToHclTerraform(struct!.privateKeyPassphraseSecret),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    public_key_fingerprint: {
-      value: cdktn.stringToHclTerraform(struct!.publicKeyFingerprint),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    technology_type: {
-      value: cdktn.stringToHclTerraform(struct!.technologyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tenancy_id: {
-      value: cdktn.stringToHclTerraform(struct!.tenancyId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_resource_principal: {
-      value: cdktn.booleanToHclTerraform(struct!.useResourcePrincipal),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    user_id: {
-      value: cdktn.stringToHclTerraform(struct!.userId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateKeyFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKeyFile = this._privateKeyFile;
-    }
-    if (this._privateKeyPassphraseSecret !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateKeyPassphraseSecret = this._privateKeyPassphraseSecret;
-    }
-    if (this._publicKeyFingerprint !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.publicKeyFingerprint = this._publicKeyFingerprint;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    if (this._technologyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.technologyType = this._technologyType;
-    }
-    if (this._tenancyId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tenancyId = this._tenancyId;
-    }
-    if (this._useResourcePrincipal !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useResourcePrincipal = this._useResourcePrincipal;
-    }
-    if (this._userId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.userId = this._userId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateKeyFile = undefined;
-      this._privateKeyPassphraseSecret = undefined;
-      this._publicKeyFingerprint = undefined;
-      this._region = undefined;
-      this._technologyType = undefined;
-      this._tenancyId = undefined;
-      this._useResourcePrincipal = undefined;
-      this._userId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateKeyFile = value.privateKeyFile;
-      this._privateKeyPassphraseSecret = value.privateKeyPassphraseSecret;
-      this._publicKeyFingerprint = value.publicKeyFingerprint;
-      this._region = value.region;
-      this._technologyType = value.technologyType;
-      this._tenancyId = value.tenancyId;
-      this._useResourcePrincipal = value.useResourcePrincipal;
-      this._userId = value.userId;
-    }
-  }
-
-  // private_key_file - computed: false, optional: true, required: false
-  private _privateKeyFile?: string; 
-  public get privateKeyFile() {
-    return this.getStringAttribute('private_key_file');
-  }
-  public set privateKeyFile(value: string) {
-    this._privateKeyFile = value;
-  }
-  public resetPrivateKeyFile() {
-    this._privateKeyFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyFileInput() {
-    return this._privateKeyFile;
-  }
-
-  // private_key_passphrase_secret - computed: false, optional: true, required: false
-  private _privateKeyPassphraseSecret?: string; 
-  public get privateKeyPassphraseSecret() {
-    return this.getStringAttribute('private_key_passphrase_secret');
-  }
-  public set privateKeyPassphraseSecret(value: string) {
-    this._privateKeyPassphraseSecret = value;
-  }
-  public resetPrivateKeyPassphraseSecret() {
-    this._privateKeyPassphraseSecret = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateKeyPassphraseSecretInput() {
-    return this._privateKeyPassphraseSecret;
-  }
-
-  // public_key_fingerprint - computed: false, optional: true, required: false
-  private _publicKeyFingerprint?: string; 
-  public get publicKeyFingerprint() {
-    return this.getStringAttribute('public_key_fingerprint');
-  }
-  public set publicKeyFingerprint(value: string) {
-    this._publicKeyFingerprint = value;
-  }
-  public resetPublicKeyFingerprint() {
-    this._publicKeyFingerprint = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get publicKeyFingerprintInput() {
-    return this._publicKeyFingerprint;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-
-  // technology_type - computed: false, optional: true, required: false
-  private _technologyType?: string; 
-  public get technologyType() {
-    return this.getStringAttribute('technology_type');
-  }
-  public set technologyType(value: string) {
-    this._technologyType = value;
-  }
-  public resetTechnologyType() {
-    this._technologyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get technologyTypeInput() {
-    return this._technologyType;
-  }
-
-  // tenancy_id - computed: false, optional: true, required: false
-  private _tenancyId?: string; 
-  public get tenancyId() {
-    return this.getStringAttribute('tenancy_id');
-  }
-  public set tenancyId(value: string) {
-    this._tenancyId = value;
-  }
-  public resetTenancyId() {
-    this._tenancyId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tenancyIdInput() {
-    return this._tenancyId;
-  }
-
-  // use_resource_principal - computed: false, optional: true, required: false
-  private _useResourcePrincipal?: boolean | cdktn.IResolvable; 
-  public get useResourcePrincipal() {
-    return this.getBooleanAttribute('use_resource_principal');
-  }
-  public set useResourcePrincipal(value: boolean | cdktn.IResolvable) {
-    this._useResourcePrincipal = value;
-  }
-  public resetUseResourcePrincipal() {
-    this._useResourcePrincipal = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useResourcePrincipalInput() {
-    return this._useResourcePrincipal;
-  }
-
-  // user_id - computed: false, optional: true, required: false
-  private _userId?: string; 
-  public get userId() {
-    return this.getStringAttribute('user_id');
-  }
-  public set userId(value: string) {
-    this._userId = value;
-  }
-  public resetUserId() {
-    this._userId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get userIdInput() {
-    return this._userId;
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionProperties {
   /**
@@ -11107,136 +10386,11 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlCon
 }
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToTerraform(struct);
 }
-
 
 export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesList extends cdktn.ComplexList {
-  public internalValue? : GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesOutputReference {
-    return new GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleOracleDatabaseGoldengateConnectionPropertiesDb2ConnectionPropertiesAdditionalAttributesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties {
   /**
@@ -11346,488 +10500,12 @@ export interface GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlCon
   readonly additionalAttributes?: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable;
 }
 
-export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    database: cdktn.stringToTerraform(struct!.database),
-    db_system_id: cdktn.stringToTerraform(struct!.dbSystemId),
-    host: cdktn.stringToTerraform(struct!.host),
-    password: cdktn.stringToTerraform(struct!.password),
-    password_secret_version: cdktn.stringToTerraform(struct!.passwordSecretVersion),
-    port: cdktn.numberToTerraform(struct!.port),
-    security_protocol: cdktn.stringToTerraform(struct!.securityProtocol),
-    ssl_ca_file: cdktn.stringToTerraform(struct!.sslCaFile),
-    ssl_cert_file: cdktn.stringToTerraform(struct!.sslCertFile),
-    ssl_crl_file: cdktn.stringToTerraform(struct!.sslCrlFile),
-    ssl_key_file: cdktn.stringToTerraform(struct!.sslKeyFile),
-    ssl_mode: cdktn.stringToTerraform(struct!.sslMode),
-    technology_type: cdktn.stringToTerraform(struct!.technologyType),
-    username: cdktn.stringToTerraform(struct!.username),
-    additional_attributes: cdktn.listMapper(googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesToTerraform, true)(struct!.additionalAttributes),
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesToTerraform(struct);
 }
 
-
-export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    database: {
-      value: cdktn.stringToHclTerraform(struct!.database),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    db_system_id: {
-      value: cdktn.stringToHclTerraform(struct!.dbSystemId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password: {
-      value: cdktn.stringToHclTerraform(struct!.password),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    password_secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.passwordSecretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    security_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.securityProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_ca_file: {
-      value: cdktn.stringToHclTerraform(struct!.sslCaFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_cert_file: {
-      value: cdktn.stringToHclTerraform(struct!.sslCertFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_crl_file: {
-      value: cdktn.stringToHclTerraform(struct!.sslCrlFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_key_file: {
-      value: cdktn.stringToHclTerraform(struct!.sslKeyFile),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ssl_mode: {
-      value: cdktn.stringToHclTerraform(struct!.sslMode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    technology_type: {
-      value: cdktn.stringToHclTerraform(struct!.technologyType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    username: {
-      value: cdktn.stringToHclTerraform(struct!.username),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    additional_attributes: {
-      value: cdktn.listMapperHcl(googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesToHclTerraform, true)(struct!.additionalAttributes),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._database !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.database = this._database;
-    }
-    if (this._dbSystemId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dbSystemId = this._dbSystemId;
-    }
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._password !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.password = this._password;
-    }
-    if (this._passwordSecretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.passwordSecretVersion = this._passwordSecretVersion;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._securityProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.securityProtocol = this._securityProtocol;
-    }
-    if (this._sslCaFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslCaFile = this._sslCaFile;
-    }
-    if (this._sslCertFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslCertFile = this._sslCertFile;
-    }
-    if (this._sslCrlFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslCrlFile = this._sslCrlFile;
-    }
-    if (this._sslKeyFile !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslKeyFile = this._sslKeyFile;
-    }
-    if (this._sslMode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sslMode = this._sslMode;
-    }
-    if (this._technologyType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.technologyType = this._technologyType;
-    }
-    if (this._username !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.username = this._username;
-    }
-    if (this._additionalAttributes?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.additionalAttributes = this._additionalAttributes?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._database = undefined;
-      this._dbSystemId = undefined;
-      this._host = undefined;
-      this._password = undefined;
-      this._passwordSecretVersion = undefined;
-      this._port = undefined;
-      this._securityProtocol = undefined;
-      this._sslCaFile = undefined;
-      this._sslCertFile = undefined;
-      this._sslCrlFile = undefined;
-      this._sslKeyFile = undefined;
-      this._sslMode = undefined;
-      this._technologyType = undefined;
-      this._username = undefined;
-      this._additionalAttributes.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._database = value.database;
-      this._dbSystemId = value.dbSystemId;
-      this._host = value.host;
-      this._password = value.password;
-      this._passwordSecretVersion = value.passwordSecretVersion;
-      this._port = value.port;
-      this._securityProtocol = value.securityProtocol;
-      this._sslCaFile = value.sslCaFile;
-      this._sslCertFile = value.sslCertFile;
-      this._sslCrlFile = value.sslCrlFile;
-      this._sslKeyFile = value.sslKeyFile;
-      this._sslMode = value.sslMode;
-      this._technologyType = value.technologyType;
-      this._username = value.username;
-      this._additionalAttributes.internalValue = value.additionalAttributes;
-    }
-  }
-
-  // database - computed: false, optional: true, required: false
-  private _database?: string; 
-  public get database() {
-    return this.getStringAttribute('database');
-  }
-  public set database(value: string) {
-    this._database = value;
-  }
-  public resetDatabase() {
-    this._database = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get databaseInput() {
-    return this._database;
-  }
-
-  // db_system_id - computed: false, optional: true, required: false
-  private _dbSystemId?: string; 
-  public get dbSystemId() {
-    return this.getStringAttribute('db_system_id');
-  }
-  public set dbSystemId(value: string) {
-    this._dbSystemId = value;
-  }
-  public resetDbSystemId() {
-    this._dbSystemId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dbSystemIdInput() {
-    return this._dbSystemId;
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // password - computed: false, optional: true, required: false
-  private _password?: string; 
-  public get password() {
-    return this.getStringAttribute('password');
-  }
-  public set password(value: string) {
-    this._password = value;
-  }
-  public resetPassword() {
-    this._password = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
-    return this._password;
-  }
-
-  // password_secret_version - computed: false, optional: true, required: false
-  private _passwordSecretVersion?: string; 
-  public get passwordSecretVersion() {
-    return this.getStringAttribute('password_secret_version');
-  }
-  public set passwordSecretVersion(value: string) {
-    this._passwordSecretVersion = value;
-  }
-  public resetPasswordSecretVersion() {
-    this._passwordSecretVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get passwordSecretVersionInput() {
-    return this._passwordSecretVersion;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // security_protocol - computed: false, optional: true, required: false
-  private _securityProtocol?: string; 
-  public get securityProtocol() {
-    return this.getStringAttribute('security_protocol');
-  }
-  public set securityProtocol(value: string) {
-    this._securityProtocol = value;
-  }
-  public resetSecurityProtocol() {
-    this._securityProtocol = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get securityProtocolInput() {
-    return this._securityProtocol;
-  }
-
-  // ssl_ca_file - computed: false, optional: true, required: false
-  private _sslCaFile?: string; 
-  public get sslCaFile() {
-    return this.getStringAttribute('ssl_ca_file');
-  }
-  public set sslCaFile(value: string) {
-    this._sslCaFile = value;
-  }
-  public resetSslCaFile() {
-    this._sslCaFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslCaFileInput() {
-    return this._sslCaFile;
-  }
-
-  // ssl_cert_file - computed: false, optional: true, required: false
-  private _sslCertFile?: string; 
-  public get sslCertFile() {
-    return this.getStringAttribute('ssl_cert_file');
-  }
-  public set sslCertFile(value: string) {
-    this._sslCertFile = value;
-  }
-  public resetSslCertFile() {
-    this._sslCertFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslCertFileInput() {
-    return this._sslCertFile;
-  }
-
-  // ssl_crl_file - computed: false, optional: true, required: false
-  private _sslCrlFile?: string; 
-  public get sslCrlFile() {
-    return this.getStringAttribute('ssl_crl_file');
-  }
-  public set sslCrlFile(value: string) {
-    this._sslCrlFile = value;
-  }
-  public resetSslCrlFile() {
-    this._sslCrlFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslCrlFileInput() {
-    return this._sslCrlFile;
-  }
-
-  // ssl_key_file - computed: false, optional: true, required: false
-  private _sslKeyFile?: string; 
-  public get sslKeyFile() {
-    return this.getStringAttribute('ssl_key_file');
-  }
-  public set sslKeyFile(value: string) {
-    this._sslKeyFile = value;
-  }
-  public resetSslKeyFile() {
-    this._sslKeyFile = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslKeyFileInput() {
-    return this._sslKeyFile;
-  }
-
-  // ssl_mode - computed: false, optional: true, required: false
-  private _sslMode?: string; 
-  public get sslMode() {
-    return this.getStringAttribute('ssl_mode');
-  }
-  public set sslMode(value: string) {
-    this._sslMode = value;
-  }
-  public resetSslMode() {
-    this._sslMode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sslModeInput() {
-    return this._sslMode;
-  }
-
-  // technology_type - computed: false, optional: true, required: false
-  private _technologyType?: string; 
-  public get technologyType() {
-    return this.getStringAttribute('technology_type');
-  }
-  public set technologyType(value: string) {
-    this._technologyType = value;
-  }
-  public resetTechnologyType() {
-    this._technologyType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get technologyTypeInput() {
-    return this._technologyType;
-  }
-
-  // username - computed: false, optional: true, required: false
-  private _username?: string; 
-  public get username() {
-    return this.getStringAttribute('username');
-  }
-  public set username(value: string) {
-    this._username = value;
-  }
-  public resetUsername() {
-    this._username = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get usernameInput() {
-    return this._username;
-  }
-
-  // additional_attributes - computed: false, optional: true, required: false
-  private _additionalAttributes = new GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributesList(this, "additional_attributes", false);
-  public get additionalAttributes() {
-    return this._additionalAttributes;
-  }
-  public putAdditionalAttributes(value: GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesAdditionalAttributes[] | cdktn.IResolvable) {
-    this._additionalAttributes.internalValue = value;
-  }
-  public resetAdditionalAttributes() {
-    this._additionalAttributes.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get additionalAttributesInput() {
-    return this._additionalAttributes.internalValue;
-  }
+export function googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToHclTerraform(struct?: GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference | GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties): any {
+  return googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesToHclTerraform(struct);
 }
 export interface GoogleOracleDatabaseGoldengateConnectionPropertiesRedisConnectionProperties {
   /**
@@ -12979,8 +11657,8 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesToTerraform(st
     elasticsearch_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesElasticsearchConnectionPropertiesToTerraform(struct!.elasticsearchConnectionProperties),
     generic_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGenericConnectionPropertiesToTerraform(struct!.genericConnectionProperties),
     goldengate_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesToTerraform(struct!.goldengateConnectionProperties),
-    google_big_query_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToTerraform(struct!.googleBigQueryConnectionProperties),
-    google_cloud_storage_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToTerraform(struct!.googleCloudStorageConnectionProperties),
+    google_big_query_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToTerraform(struct!.googleBigQueryConnectionProperties),
+    google_cloud_storage_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToTerraform(struct!.googleCloudStorageConnectionProperties),
     google_pubsub_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToTerraform(struct!.googlePubsubConnectionProperties),
     hdfs_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesHdfsConnectionPropertiesToTerraform(struct!.hdfsConnectionProperties),
     iceberg_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesIcebergConnectionPropertiesToTerraform(struct!.icebergConnectionProperties),
@@ -12991,11 +11669,11 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesToTerraform(st
     microsoft_sqlserver_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesMicrosoftSqlserverConnectionPropertiesToTerraform(struct!.microsoftSqlserverConnectionProperties),
     mongodb_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesMongodbConnectionPropertiesToTerraform(struct!.mongodbConnectionProperties),
     mysql_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesToTerraform(struct!.mysqlConnectionProperties),
-    oci_object_storage_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToTerraform(struct!.ociObjectStorageConnectionProperties),
+    oci_object_storage_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesToTerraform(struct!.ociObjectStorageConnectionProperties),
     oracle_ai_data_platform_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesToTerraform(struct!.oracleAiDataPlatformConnectionProperties),
     oracle_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesOracleConnectionPropertiesToTerraform(struct!.oracleConnectionProperties),
     oracle_nosql_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesToTerraform(struct!.oracleNosqlConnectionProperties),
-    postgresql_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToTerraform(struct!.postgresqlConnectionProperties),
+    postgresql_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesToTerraform(struct!.postgresqlConnectionProperties),
     redis_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesToTerraform(struct!.redisConnectionProperties),
     snowflake_connection_properties: googleOracleDatabaseGoldengateConnectionPropertiesSnowflakeConnectionPropertiesToTerraform(struct!.snowflakeConnectionProperties),
   }
@@ -13093,16 +11771,16 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesToHclTerraform
       storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesGoldengateConnectionPropertiesList",
     },
     google_big_query_connection_properties: {
-      value: googleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesToHclTerraform(struct!.googleBigQueryConnectionProperties),
+      value: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToHclTerraform(struct!.googleBigQueryConnectionProperties),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesList",
     },
     google_cloud_storage_connection_properties: {
-      value: googleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesToHclTerraform(struct!.googleCloudStorageConnectionProperties),
+      value: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToHclTerraform(struct!.googleCloudStorageConnectionProperties),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesList",
     },
     google_pubsub_connection_properties: {
       value: googleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesToHclTerraform(struct!.googlePubsubConnectionProperties),
@@ -13165,10 +11843,10 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesToHclTerraform
       storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesList",
     },
     oci_object_storage_connection_properties: {
-      value: googleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesToHclTerraform(struct!.ociObjectStorageConnectionProperties),
+      value: googleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesToHclTerraform(struct!.ociObjectStorageConnectionProperties),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesList",
     },
     oracle_ai_data_platform_connection_properties: {
       value: googleOracleDatabaseGoldengateConnectionPropertiesOracleAiDataPlatformConnectionPropertiesToHclTerraform(struct!.oracleAiDataPlatformConnectionProperties),
@@ -13189,10 +11867,10 @@ export function googleOracleDatabaseGoldengateConnectionPropertiesToHclTerraform
       storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesList",
     },
     postgresql_connection_properties: {
-      value: googleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesToHclTerraform(struct!.postgresqlConnectionProperties),
+      value: googleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesToHclTerraform(struct!.postgresqlConnectionProperties),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesList",
+      storageClassType: "GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesList",
     },
     redis_connection_properties: {
       value: googleOracleDatabaseGoldengateConnectionPropertiesRedisConnectionPropertiesToHclTerraform(struct!.redisConnectionProperties),
@@ -13680,7 +12358,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
   }
 
   // google_big_query_connection_properties - computed: false, optional: true, required: false
-  private _googleBigQueryConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionPropertiesOutputReference(this, "google_big_query_connection_properties");
+  private _googleBigQueryConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference(this, "google_big_query_connection_properties");
   public get googleBigQueryConnectionProperties() {
     return this._googleBigQueryConnectionProperties;
   }
@@ -13691,12 +12369,12 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
     this._googleBigQueryConnectionProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleBigQueryConnectionPropertiesInput() {
+  public get googleBigQueryConnectionPropertiesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleBigQueryConnectionProperties | undefined {
     return this._googleBigQueryConnectionProperties.internalValue;
   }
 
   // google_cloud_storage_connection_properties - computed: false, optional: true, required: false
-  private _googleCloudStorageConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionPropertiesOutputReference(this, "google_cloud_storage_connection_properties");
+  private _googleCloudStorageConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesGooglePubsubConnectionPropertiesOutputReference(this, "google_cloud_storage_connection_properties");
   public get googleCloudStorageConnectionProperties() {
     return this._googleCloudStorageConnectionProperties;
   }
@@ -13707,7 +12385,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
     this._googleCloudStorageConnectionProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get googleCloudStorageConnectionPropertiesInput() {
+  public get googleCloudStorageConnectionPropertiesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesGoogleCloudStorageConnectionProperties | undefined {
     return this._googleCloudStorageConnectionProperties.internalValue;
   }
 
@@ -13872,7 +12550,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
   }
 
   // oci_object_storage_connection_properties - computed: false, optional: true, required: false
-  private _ociObjectStorageConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionPropertiesOutputReference(this, "oci_object_storage_connection_properties");
+  private _ociObjectStorageConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesOracleNosqlConnectionPropertiesOutputReference(this, "oci_object_storage_connection_properties");
   public get ociObjectStorageConnectionProperties() {
     return this._ociObjectStorageConnectionProperties;
   }
@@ -13883,7 +12561,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
     this._ociObjectStorageConnectionProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ociObjectStorageConnectionPropertiesInput() {
+  public get ociObjectStorageConnectionPropertiesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesOciObjectStorageConnectionProperties | undefined {
     return this._ociObjectStorageConnectionProperties.internalValue;
   }
 
@@ -13936,7 +12614,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
   }
 
   // postgresql_connection_properties - computed: false, optional: true, required: false
-  private _postgresqlConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionPropertiesOutputReference(this, "postgresql_connection_properties");
+  private _postgresqlConnectionProperties = new GoogleOracleDatabaseGoldengateConnectionPropertiesMysqlConnectionPropertiesOutputReference(this, "postgresql_connection_properties");
   public get postgresqlConnectionProperties() {
     return this._postgresqlConnectionProperties;
   }
@@ -13947,7 +12625,7 @@ export class GoogleOracleDatabaseGoldengateConnectionPropertiesOutputReference e
     this._postgresqlConnectionProperties.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postgresqlConnectionPropertiesInput() {
+  public get postgresqlConnectionPropertiesInput(): GoogleOracleDatabaseGoldengateConnectionPropertiesPostgresqlConnectionProperties | undefined {
     return this._postgresqlConnectionProperties.internalValue;
   }
 

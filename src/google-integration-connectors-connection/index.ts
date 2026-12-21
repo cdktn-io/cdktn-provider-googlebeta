@@ -500,108 +500,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariab
   readonly type: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableEncryptionKeyValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-      this._type = value.type;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableEncryptionKeyValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue {
   /**
@@ -612,79 +516,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariab
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable {
   /**
@@ -726,255 +563,11 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariab
 }
 
 export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    integer_value: cdktn.numberToTerraform(struct!.integerValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    encryption_key_value: googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct!.encryptionKeyValue),
-    secret_value: googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToTerraform(struct!.secretValue),
-  }
+  return googleIntegrationConnectorsConnectionConfigVariableToTerraform(struct);
 }
-
 
 export function googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    integer_value: {
-      value: cdktn.numberToHclTerraform(struct!.integerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_key_value: {
-      value: googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct!.encryptionKeyValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueList",
-    },
-    secret_value: {
-      value: googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueToHclTerraform(struct!.secretValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._integerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.integerValue = this._integerValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._encryptionKeyValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyValue = this._encryptionKeyValue?.internalValue;
-    }
-    if (this._secretValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretValue = this._secretValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._integerValue = undefined;
-      this._key = undefined;
-      this._stringValue = undefined;
-      this._encryptionKeyValue.internalValue = undefined;
-      this._secretValue.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._integerValue = value.integerValue;
-      this._key = value.key;
-      this._stringValue = value.stringValue;
-      this._encryptionKeyValue.internalValue = value.encryptionKeyValue;
-      this._secretValue.internalValue = value.secretValue;
-    }
-  }
-
-  // boolean_value - computed: false, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // integer_value - computed: false, optional: true, required: false
-  private _integerValue?: number; 
-  public get integerValue() {
-    return this.getNumberAttribute('integer_value');
-  }
-  public set integerValue(value: number) {
-    this._integerValue = value;
-  }
-  public resetIntegerValue() {
-    this._integerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get integerValueInput() {
-    return this._integerValue;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // encryption_key_value - computed: false, optional: true, required: false
-  private _encryptionKeyValue = new GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValueOutputReference(this, "encryption_key_value");
-  public get encryptionKeyValue() {
-    return this._encryptionKeyValue;
-  }
-  public putEncryptionKeyValue(value: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableEncryptionKeyValue) {
-    this._encryptionKeyValue.internalValue = value;
-  }
-  public resetEncryptionKeyValue() {
-    this._encryptionKeyValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyValueInput() {
-    return this._encryptionKeyValue.internalValue;
-  }
-
-  // secret_value - computed: false, optional: true, required: false
-  private _secretValue = new GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValueOutputReference(this, "secret_value");
-  public get secretValue() {
-    return this._secretValue;
-  }
-  public putSecretValue(value: GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableSecretValue) {
-    this._secretValue.internalValue = value;
-  }
-  public resetSecretValue() {
-    this._secretValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretValueInput() {
-    return this._secretValue.internalValue;
-  }
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableList extends cdktn.ComplexList {
-  public internalValue? : GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableOutputReference {
-    return new GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleIntegrationConnectorsConnectionConfigVariableToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret {
   /**
@@ -988,79 +581,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFl
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlow {
   /**
@@ -1105,7 +631,7 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlo
     client_id: cdktn.stringToTerraform(struct!.clientId),
     enable_pkce: cdktn.booleanToTerraform(struct!.enablePkce),
     scopes: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.scopes),
-    client_secret: googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToTerraform(struct!.clientSecret),
+    client_secret: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientSecret),
   }
 }
 
@@ -1141,10 +667,10 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlo
       storageClassType: "stringList",
     },
     client_secret: {
-      value: googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretToHclTerraform(struct!.clientSecret),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -1273,7 +799,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowOu
   }
 
   // client_secret - computed: false, optional: true, required: false
-  private _clientSecret = new GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -1284,7 +810,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowOu
     this._clientSecret.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowClientSecret | undefined {
     return this._clientSecret.internalValue;
   }
 }
@@ -1300,79 +826,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCred
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentials {
   /**
@@ -1396,7 +855,7 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCrede
   }
   return {
     client_id: cdktn.stringToTerraform(struct!.clientId),
-    client_secret: googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToTerraform(struct!.clientSecret),
+    client_secret: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientSecret),
   }
 }
 
@@ -1414,10 +873,10 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCrede
       storageClassType: "string",
     },
     client_secret: {
-      value: googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretToHclTerraform(struct!.clientSecret),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientSecret),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -1477,7 +936,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredenti
   }
 
   // client_secret - computed: false, optional: true, required: false
-  private _clientSecret = new GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecretOutputReference(this, "client_secret");
+  private _clientSecret = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_secret");
   public get clientSecret() {
     return this._clientSecret;
   }
@@ -1488,7 +947,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredenti
     this._clientSecret.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientSecretInput() {
+  public get clientSecretInput(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsClientSecret | undefined {
     return this._clientSecret.internalValue;
   }
 }
@@ -1504,79 +963,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerC
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerJwtClaims {
   /**
@@ -1755,7 +1147,7 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerTo
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    client_key: googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToTerraform(struct!.clientKey),
+    client_key: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientKey),
     jwt_claims: googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerJwtClaimsToTerraform(struct!.jwtClaims),
   }
 }
@@ -1768,10 +1160,10 @@ export function googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerTo
   }
   const attrs = {
     client_key: {
-      value: googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyToHclTerraform(struct!.clientKey),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientKey),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
     jwt_claims: {
       value: googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerJwtClaimsToHclTerraform(struct!.jwtClaims),
@@ -1824,7 +1216,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerOutpu
   }
 
   // client_key - computed: false, optional: true, required: false
-  private _clientKey = new GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKeyOutputReference(this, "client_key");
+  private _clientKey = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_key");
   public get clientKey() {
     return this._clientKey;
   }
@@ -1835,7 +1227,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerOutpu
     this._clientKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientKeyInput() {
+  public get clientKeyInput(): GoogleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerClientKey | undefined {
     return this._clientKey.internalValue;
   }
 
@@ -1867,79 +1259,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshC
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass {
   /**
@@ -1953,79 +1278,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshC
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKey {
   /**
@@ -2062,8 +1320,8 @@ export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeyToTer
   return {
     cert_type: cdktn.stringToTerraform(struct!.certType),
     username: cdktn.stringToTerraform(struct!.username),
-    ssh_client_cert: googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToTerraform(struct!.sshClientCert),
-    ssh_client_cert_pass: googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToTerraform(struct!.sshClientCertPass),
+    ssh_client_cert: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.sshClientCert),
+    ssh_client_cert_pass: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.sshClientCertPass),
   }
 }
 
@@ -2087,16 +1345,16 @@ export function googleIntegrationConnectorsConnectionAuthConfigSshPublicKeyToHcl
       storageClassType: "string",
     },
     ssh_client_cert: {
-      value: googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertToHclTerraform(struct!.sshClientCert),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.sshClientCert),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
     ssh_client_cert_pass: {
-      value: googleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassToHclTerraform(struct!.sshClientCertPass),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.sshClientCertPass),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -2184,7 +1442,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeyOutputRe
   }
 
   // ssh_client_cert - computed: false, optional: true, required: false
-  private _sshClientCert = new GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertOutputReference(this, "ssh_client_cert");
+  private _sshClientCert = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "ssh_client_cert");
   public get sshClientCert() {
     return this._sshClientCert;
   }
@@ -2195,12 +1453,12 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeyOutputRe
     this._sshClientCert.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sshClientCertInput() {
+  public get sshClientCertInput(): GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCert | undefined {
     return this._sshClientCert.internalValue;
   }
 
   // ssh_client_cert_pass - computed: false, optional: true, required: false
-  private _sshClientCertPass = new GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPassOutputReference(this, "ssh_client_cert_pass");
+  private _sshClientCertPass = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "ssh_client_cert_pass");
   public get sshClientCertPass() {
     return this._sshClientCertPass;
   }
@@ -2211,7 +1469,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeyOutputRe
     this._sshClientCertPass.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sshClientCertPassInput() {
+  public get sshClientCertPassInput(): GoogleIntegrationConnectorsConnectionAuthConfigSshPublicKeySshClientCertPass | undefined {
     return this._sshClientCertPass.internalValue;
   }
 }
@@ -2227,79 +1485,12 @@ export interface GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPass
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionAuthConfigUserPassword {
   /**
@@ -2323,7 +1514,7 @@ export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordToTer
   }
   return {
     username: cdktn.stringToTerraform(struct!.username),
-    password: googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToTerraform(struct!.password),
+    password: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.password),
   }
 }
 
@@ -2341,10 +1532,10 @@ export function googleIntegrationConnectorsConnectionAuthConfigUserPasswordToHcl
       storageClassType: "string",
     },
     password: {
-      value: googleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordToHclTerraform(struct!.password),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.password),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -2404,7 +1595,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordOutputRe
   }
 
   // password - computed: false, optional: true, required: false
-  private _password = new GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPasswordOutputReference(this, "password");
+  private _password = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "password");
   public get password() {
     return this._password;
   }
@@ -2415,7 +1606,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordOutputRe
     this._password.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
+  public get passwordInput(): GoogleIntegrationConnectorsConnectionAuthConfigUserPasswordPassword | undefined {
     return this._password.internalValue;
   }
 }
@@ -2478,7 +1669,7 @@ export function googleIntegrationConnectorsConnectionAuthConfigToTerraform(struc
   return {
     auth_key: cdktn.stringToTerraform(struct!.authKey),
     auth_type: cdktn.stringToTerraform(struct!.authType),
-    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
+    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionConfigVariableToTerraform, true)(struct!.additionalVariable),
     oauth2_auth_code_flow: googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowToTerraform(struct!.oauth2AuthCodeFlow),
     oauth2_client_credentials: googleIntegrationConnectorsConnectionAuthConfigOauth2ClientCredentialsToTerraform(struct!.oauth2ClientCredentials),
     oauth2_jwt_bearer: googleIntegrationConnectorsConnectionAuthConfigOauth2JwtBearerToTerraform(struct!.oauth2JwtBearer),
@@ -2507,10 +1698,10 @@ export function googleIntegrationConnectorsConnectionAuthConfigToHclTerraform(st
       storageClassType: "string",
     },
     additional_variable: {
-      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionAuthConfigAdditionalVariableToHclTerraform, true)(struct!.additionalVariable),
+      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionConfigVariableToHclTerraform, true)(struct!.additionalVariable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableList",
     },
     oauth2_auth_code_flow: {
       value: googleIntegrationConnectorsConnectionAuthConfigOauth2AuthCodeFlowToHclTerraform(struct!.oauth2AuthCodeFlow),
@@ -2652,7 +1843,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOutputReference exte
   }
 
   // additional_variable - computed: false, optional: true, required: false
-  private _additionalVariable = new GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariableList(this, "additional_variable", false);
+  private _additionalVariable = new GoogleIntegrationConnectorsConnectionConfigVariableList(this, "additional_variable", false);
   public get additionalVariable() {
     return this._additionalVariable;
   }
@@ -2663,7 +1854,7 @@ export class GoogleIntegrationConnectorsConnectionAuthConfigOutputReference exte
     this._additionalVariable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalVariableInput() {
+  public get additionalVariableInput(): GoogleIntegrationConnectorsConnectionAuthConfigAdditionalVariable[] | cdktn.IResolvable | undefined {
     return this._additionalVariable.internalValue;
   }
 
@@ -3601,111 +2792,12 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVa
   readonly type?: string;
 }
 
-export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-      this._type = value.type;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue {
   /**
@@ -3716,79 +2808,12 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVa
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable {
   /**
@@ -3830,255 +2855,11 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVa
 }
 
 export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    integer_value: cdktn.numberToTerraform(struct!.integerValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    encryption_key_value: googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToTerraform(struct!.encryptionKeyValue),
-    secret_value: googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToTerraform(struct!.secretValue),
-  }
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToTerraform(struct);
 }
-
 
 export function googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    integer_value: {
-      value: cdktn.numberToHclTerraform(struct!.integerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_key_value: {
-      value: googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct!.encryptionKeyValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueList",
-    },
-    secret_value: {
-      value: googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueToHclTerraform(struct!.secretValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._integerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.integerValue = this._integerValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._encryptionKeyValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyValue = this._encryptionKeyValue?.internalValue;
-    }
-    if (this._secretValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretValue = this._secretValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._integerValue = undefined;
-      this._key = undefined;
-      this._stringValue = undefined;
-      this._encryptionKeyValue.internalValue = undefined;
-      this._secretValue.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._integerValue = value.integerValue;
-      this._key = value.key;
-      this._stringValue = value.stringValue;
-      this._encryptionKeyValue.internalValue = value.encryptionKeyValue;
-      this._secretValue.internalValue = value.secretValue;
-    }
-  }
-
-  // boolean_value - computed: false, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // integer_value - computed: false, optional: true, required: false
-  private _integerValue?: number; 
-  public get integerValue() {
-    return this.getNumberAttribute('integer_value');
-  }
-  public set integerValue(value: number) {
-    this._integerValue = value;
-  }
-  public resetIntegerValue() {
-    this._integerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get integerValueInput() {
-    return this._integerValue;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // encryption_key_value - computed: false, optional: true, required: false
-  private _encryptionKeyValue = new GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValueOutputReference(this, "encryption_key_value");
-  public get encryptionKeyValue() {
-    return this._encryptionKeyValue;
-  }
-  public putEncryptionKeyValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableEncryptionKeyValue) {
-    this._encryptionKeyValue.internalValue = value;
-  }
-  public resetEncryptionKeyValue() {
-    this._encryptionKeyValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyValueInput() {
-    return this._encryptionKeyValue.internalValue;
-  }
-
-  // secret_value - computed: false, optional: true, required: false
-  private _secretValue = new GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValueOutputReference(this, "secret_value");
-  public get secretValue() {
-    return this._secretValue;
-  }
-  public putSecretValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableSecretValue) {
-    this._secretValue.internalValue = value;
-  }
-  public resetSecretValue() {
-    this._secretValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretValueInput() {
-    return this._secretValue.internalValue;
-  }
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableList extends cdktn.ComplexList {
-  public internalValue? : GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableOutputReference {
-    return new GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue {
   /**
@@ -4099,111 +2880,12 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAd
   readonly type?: string;
 }
 
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-      this._type = value.type;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: true, required: false
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  public resetKmsKeyName() {
-    this._kmsKeyName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue): any {
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue {
   /**
@@ -4214,79 +2896,12 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAd
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable {
   /**
@@ -4328,255 +2943,11 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAd
 }
 
 export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boolean_value: cdktn.booleanToTerraform(struct!.booleanValue),
-    integer_value: cdktn.numberToTerraform(struct!.integerValue),
-    key: cdktn.stringToTerraform(struct!.key),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    encryption_key_value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToTerraform(struct!.encryptionKeyValue),
-    secret_value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToTerraform(struct!.secretValue),
-  }
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToTerraform(struct);
 }
-
 
 export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boolean_value: {
-      value: cdktn.booleanToHclTerraform(struct!.booleanValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    integer_value: {
-      value: cdktn.numberToHclTerraform(struct!.integerValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    encryption_key_value: {
-      value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueToHclTerraform(struct!.encryptionKeyValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueList",
-    },
-    secret_value: {
-      value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueToHclTerraform(struct!.secretValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._booleanValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.booleanValue = this._booleanValue;
-    }
-    if (this._integerValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.integerValue = this._integerValue;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._encryptionKeyValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.encryptionKeyValue = this._encryptionKeyValue?.internalValue;
-    }
-    if (this._secretValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretValue = this._secretValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._booleanValue = undefined;
-      this._integerValue = undefined;
-      this._key = undefined;
-      this._stringValue = undefined;
-      this._encryptionKeyValue.internalValue = undefined;
-      this._secretValue.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._booleanValue = value.booleanValue;
-      this._integerValue = value.integerValue;
-      this._key = value.key;
-      this._stringValue = value.stringValue;
-      this._encryptionKeyValue.internalValue = value.encryptionKeyValue;
-      this._secretValue.internalValue = value.secretValue;
-    }
-  }
-
-  // boolean_value - computed: false, optional: true, required: false
-  private _booleanValue?: boolean | cdktn.IResolvable; 
-  public get booleanValue() {
-    return this.getBooleanAttribute('boolean_value');
-  }
-  public set booleanValue(value: boolean | cdktn.IResolvable) {
-    this._booleanValue = value;
-  }
-  public resetBooleanValue() {
-    this._booleanValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get booleanValueInput() {
-    return this._booleanValue;
-  }
-
-  // integer_value - computed: false, optional: true, required: false
-  private _integerValue?: number; 
-  public get integerValue() {
-    return this.getNumberAttribute('integer_value');
-  }
-  public set integerValue(value: number) {
-    this._integerValue = value;
-  }
-  public resetIntegerValue() {
-    this._integerValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get integerValueInput() {
-    return this._integerValue;
-  }
-
-  // key - computed: false, optional: false, required: true
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // encryption_key_value - computed: false, optional: true, required: false
-  private _encryptionKeyValue = new GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValueOutputReference(this, "encryption_key_value");
-  public get encryptionKeyValue() {
-    return this._encryptionKeyValue;
-  }
-  public putEncryptionKeyValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableEncryptionKeyValue) {
-    this._encryptionKeyValue.internalValue = value;
-  }
-  public resetEncryptionKeyValue() {
-    this._encryptionKeyValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get encryptionKeyValueInput() {
-    return this._encryptionKeyValue.internalValue;
-  }
-
-  // secret_value - computed: false, optional: true, required: false
-  private _secretValue = new GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValueOutputReference(this, "secret_value");
-  public get secretValue() {
-    return this._secretValue;
-  }
-  public putSecretValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableSecretValue) {
-    this._secretValue.internalValue = value;
-  }
-  public resetSecretValue() {
-    this._secretValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretValueInput() {
-    return this._secretValue.internalValue;
-  }
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableList extends cdktn.ComplexList {
-  public internalValue? : GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableOutputReference {
-    return new GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword {
   /**
@@ -4590,79 +2961,12 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUs
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPassword {
   /**
@@ -4686,7 +2990,7 @@ export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUse
   }
   return {
     username: cdktn.stringToTerraform(struct!.username),
-    password: googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToTerraform(struct!.password),
+    password: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.password),
   }
 }
 
@@ -4704,10 +3008,10 @@ export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigUse
       storageClassType: "string",
     },
     password: {
-      value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordToHclTerraform(struct!.password),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.password),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -4770,7 +3074,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPa
   }
 
   // password - computed: false, optional: true, required: false
-  private _password = new GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPasswordOutputReference(this, "password");
+  private _password = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "password");
   public get password() {
     return this._password;
   }
@@ -4781,7 +3085,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPa
     this._password.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get passwordInput() {
+  public get passwordInput(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordPassword | undefined {
     return this._password.internalValue;
   }
 }
@@ -4820,7 +3124,7 @@ export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigToT
   return {
     auth_key: cdktn.stringToTerraform(struct!.authKey),
     auth_type: cdktn.stringToTerraform(struct!.authType),
-    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
+    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
     user_password: googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordToTerraform(struct!.userPassword),
   }
 }
@@ -4845,10 +3149,10 @@ export function googleIntegrationConnectorsConnectionEventingConfigAuthConfigToH
       storageClassType: "string",
     },
     additional_variable: {
-      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableToHclTerraform, true)(struct!.additionalVariable),
+      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToHclTerraform, true)(struct!.additionalVariable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableList",
     },
     user_password: {
       value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigUserPasswordToHclTerraform(struct!.userPassword),
@@ -4942,7 +3246,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigOutput
   }
 
   // additional_variable - computed: false, optional: true, required: false
-  private _additionalVariable = new GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariableList(this, "additional_variable", false);
+  private _additionalVariable = new GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableList(this, "additional_variable", false);
   public get additionalVariable() {
     return this._additionalVariable;
   }
@@ -4953,7 +3257,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigOutput
     this._additionalVariable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalVariableInput() {
+  public get additionalVariableInput(): GoogleIntegrationConnectorsConnectionEventingConfigAuthConfigAdditionalVariable[] | cdktn.IResolvable | undefined {
     return this._additionalVariable.internalValue;
   }
 
@@ -5193,171 +3497,11 @@ export interface GoogleIntegrationConnectorsConnectionEventingConfigRegistration
 }
 
 export function googleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationToTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    service_attachment: cdktn.stringToTerraform(struct!.serviceAttachment),
-  }
+  return googleIntegrationConnectorsConnectionDestinationConfigDestinationToTerraform(struct);
 }
-
 
 export function googleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    service_attachment: {
-      value: cdktn.stringToHclTerraform(struct!.serviceAttachment),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._serviceAttachment !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.serviceAttachment = this._serviceAttachment;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._host = undefined;
-      this._port = undefined;
-      this._serviceAttachment = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._host = value.host;
-      this._port = value.port;
-      this._serviceAttachment = value.serviceAttachment;
-    }
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // service_attachment - computed: false, optional: true, required: false
-  private _serviceAttachment?: string; 
-  public get serviceAttachment() {
-    return this.getStringAttribute('service_attachment');
-  }
-  public set serviceAttachment(value: string) {
-    this._serviceAttachment = value;
-  }
-  public resetServiceAttachment() {
-    this._serviceAttachment = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceAttachmentInput() {
-    return this._serviceAttachment;
-  }
-}
-
-export class GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationList extends cdktn.ComplexList {
-  public internalValue? : GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationOutputReference {
-    return new GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleIntegrationConnectorsConnectionDestinationConfigDestinationToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfig {
   /**
@@ -5381,7 +3525,7 @@ export function googleIntegrationConnectorsConnectionEventingConfigRegistrationD
   }
   return {
     key: cdktn.stringToTerraform(struct!.key),
-    destination: cdktn.listMapper(googleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationToTerraform, true)(struct!.destination),
+    destination: cdktn.listMapper(googleIntegrationConnectorsConnectionDestinationConfigDestinationToTerraform, true)(struct!.destination),
   }
 }
 
@@ -5399,10 +3543,10 @@ export function googleIntegrationConnectorsConnectionEventingConfigRegistrationD
       storageClassType: "string",
     },
     destination: {
-      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationToHclTerraform, true)(struct!.destination),
+      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionDestinationConfigDestinationToHclTerraform, true)(struct!.destination),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionDestinationConfigDestinationList",
     },
   };
 
@@ -5465,7 +3609,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDest
   }
 
   // destination - computed: false, optional: true, required: false
-  private _destination = new GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestinationList(this, "destination", false);
+  private _destination = new GoogleIntegrationConnectorsConnectionDestinationConfigDestinationList(this, "destination", false);
   public get destination() {
     return this._destination;
   }
@@ -5476,7 +3620,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDest
     this._destination.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationInput() {
+  public get destinationInput(): GoogleIntegrationConnectorsConnectionEventingConfigRegistrationDestinationConfigDestination[] | cdktn.IResolvable | undefined {
     return this._destination.internalValue;
   }
 }
@@ -5540,7 +3684,7 @@ export function googleIntegrationConnectorsConnectionEventingConfigToTerraform(s
     allowed_event_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.allowedEventTypes),
     enrichment_enabled: cdktn.booleanToTerraform(struct!.enrichmentEnabled),
     global_event_filter: cdktn.stringToTerraform(struct!.globalEventFilter),
-    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
+    additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
     auth_config: googleIntegrationConnectorsConnectionEventingConfigAuthConfigToTerraform(struct!.authConfig),
     dead_letter_config: googleIntegrationConnectorsConnectionEventingConfigDeadLetterConfigToTerraform(struct!.deadLetterConfig),
     enrichment_config: googleIntegrationConnectorsConnectionEventingConfigEnrichmentConfigToTerraform(struct!.enrichmentConfig),
@@ -5574,10 +3718,10 @@ export function googleIntegrationConnectorsConnectionEventingConfigToHclTerrafor
       storageClassType: "string",
     },
     additional_variable: {
-      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionEventingConfigAdditionalVariableToHclTerraform, true)(struct!.additionalVariable),
+      value: cdktn.listMapperHcl(googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToHclTerraform, true)(struct!.additionalVariable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableList",
     },
     auth_config: {
       value: googleIntegrationConnectorsConnectionEventingConfigAuthConfigToHclTerraform(struct!.authConfig),
@@ -5732,7 +3876,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigOutputReference 
   }
 
   // additional_variable - computed: false, optional: true, required: false
-  private _additionalVariable = new GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariableList(this, "additional_variable", false);
+  private _additionalVariable = new GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableList(this, "additional_variable", false);
   public get additionalVariable() {
     return this._additionalVariable;
   }
@@ -5743,7 +3887,7 @@ export class GoogleIntegrationConnectorsConnectionEventingConfigOutputReference 
     this._additionalVariable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalVariableInput() {
+  public get additionalVariableInput(): GoogleIntegrationConnectorsConnectionEventingConfigAdditionalVariable[] | cdktn.IResolvable | undefined {
     return this._additionalVariable.internalValue;
   }
 
@@ -6299,79 +4443,12 @@ export interface GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariabl
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariable {
   /**
@@ -6423,7 +4500,7 @@ export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariable
     key: cdktn.stringToTerraform(struct!.key),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
     encryption_key_value: googleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueToTerraform(struct!.encryptionKeyValue),
-    secret_value: googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToTerraform(struct!.secretValue),
+    secret_value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.secretValue),
   }
 }
 
@@ -6465,10 +4542,10 @@ export function googleIntegrationConnectorsConnectionSslConfigAdditionalVariable
       storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableEncryptionKeyValueList",
     },
     secret_value: {
-      value: googleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueToHclTerraform(struct!.secretValue),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.secretValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -6628,7 +4705,7 @@ export class GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableOut
   }
 
   // secret_value - computed: false, optional: true, required: false
-  private _secretValue = new GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValueOutputReference(this, "secret_value");
+  private _secretValue = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "secret_value");
   public get secretValue() {
     return this._secretValue;
   }
@@ -6639,7 +4716,7 @@ export class GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableOut
     this._secretValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretValueInput() {
+  public get secretValueInput(): GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableSecretValue | undefined {
     return this._secretValue.internalValue;
   }
 }
@@ -6672,79 +4749,12 @@ export interface GoogleIntegrationConnectorsConnectionSslConfigClientCertificate
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionSslConfigClientCertificateToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientCertificateOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientCertificateToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientCertificate): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionSslConfigClientCertificateToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientCertificateOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionSslConfigClientCertificateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionSslConfigClientCertificate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionSslConfigClientCertificate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientCertificateToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientCertificate): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey {
   /**
@@ -6755,79 +4765,12 @@ export interface GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey 
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass {
   /**
@@ -6838,79 +4781,12 @@ export interface GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyP
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate {
   /**
@@ -6921,79 +4797,12 @@ export interface GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCert
   readonly secretVersion: string;
 }
 
-export function googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateOutputReference | GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    secret_version: cdktn.stringToTerraform(struct!.secretVersion),
-  }
+export function googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct);
 }
 
-
-export function googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateOutputReference | GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    secret_version: {
-      value: cdktn.stringToHclTerraform(struct!.secretVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._secretVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.secretVersion = this._secretVersion;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._secretVersion = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._secretVersion = value.secretVersion;
-    }
-  }
-
-  // secret_version - computed: false, optional: false, required: true
-  private _secretVersion?: string; 
-  public get secretVersion() {
-    return this.getStringAttribute('secret_version');
-  }
-  public set secretVersion(value: string) {
-    this._secretVersion = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secretVersionInput() {
-    return this._secretVersion;
-  }
+export function googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToHclTerraform(struct?: GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference | GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate): any {
+  return googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct);
 }
 export interface GoogleIntegrationConnectorsConnectionSslConfig {
   /**
@@ -7070,10 +4879,10 @@ export function googleIntegrationConnectorsConnectionSslConfigToTerraform(struct
     type: cdktn.stringToTerraform(struct!.type),
     use_ssl: cdktn.booleanToTerraform(struct!.useSsl),
     additional_variable: cdktn.listMapper(googleIntegrationConnectorsConnectionSslConfigAdditionalVariableToTerraform, true)(struct!.additionalVariable),
-    client_certificate: googleIntegrationConnectorsConnectionSslConfigClientCertificateToTerraform(struct!.clientCertificate),
-    client_private_key: googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToTerraform(struct!.clientPrivateKey),
-    client_private_key_pass: googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToTerraform(struct!.clientPrivateKeyPass),
-    private_server_certificate: googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToTerraform(struct!.privateServerCertificate),
+    client_certificate: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientCertificate),
+    client_private_key: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientPrivateKey),
+    client_private_key_pass: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.clientPrivateKeyPass),
+    private_server_certificate: googleIntegrationConnectorsConnectionConfigVariableSecretValueToTerraform(struct!.privateServerCertificate),
   }
 }
 
@@ -7121,28 +4930,28 @@ export function googleIntegrationConnectorsConnectionSslConfigToHclTerraform(str
       storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigAdditionalVariableList",
     },
     client_certificate: {
-      value: googleIntegrationConnectorsConnectionSslConfigClientCertificateToHclTerraform(struct!.clientCertificate),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientCertificate),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigClientCertificateList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
     client_private_key: {
-      value: googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyToHclTerraform(struct!.clientPrivateKey),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientPrivateKey),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
     client_private_key_pass: {
-      value: googleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassToHclTerraform(struct!.clientPrivateKeyPass),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.clientPrivateKeyPass),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
     private_server_certificate: {
-      value: googleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateToHclTerraform(struct!.privateServerCertificate),
+      value: googleIntegrationConnectorsConnectionConfigVariableSecretValueToHclTerraform(struct!.privateServerCertificate),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateList",
+      storageClassType: "GoogleIntegrationConnectorsConnectionConfigVariableSecretValueList",
     },
   };
 
@@ -7330,7 +5139,7 @@ export class GoogleIntegrationConnectorsConnectionSslConfigOutputReference exten
   }
 
   // client_certificate - computed: false, optional: true, required: false
-  private _clientCertificate = new GoogleIntegrationConnectorsConnectionSslConfigClientCertificateOutputReference(this, "client_certificate");
+  private _clientCertificate = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_certificate");
   public get clientCertificate() {
     return this._clientCertificate;
   }
@@ -7341,12 +5150,12 @@ export class GoogleIntegrationConnectorsConnectionSslConfigOutputReference exten
     this._clientCertificate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientCertificateInput() {
+  public get clientCertificateInput(): GoogleIntegrationConnectorsConnectionSslConfigClientCertificate | undefined {
     return this._clientCertificate.internalValue;
   }
 
   // client_private_key - computed: false, optional: true, required: false
-  private _clientPrivateKey = new GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyOutputReference(this, "client_private_key");
+  private _clientPrivateKey = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_private_key");
   public get clientPrivateKey() {
     return this._clientPrivateKey;
   }
@@ -7357,12 +5166,12 @@ export class GoogleIntegrationConnectorsConnectionSslConfigOutputReference exten
     this._clientPrivateKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientPrivateKeyInput() {
+  public get clientPrivateKeyInput(): GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKey | undefined {
     return this._clientPrivateKey.internalValue;
   }
 
   // client_private_key_pass - computed: false, optional: true, required: false
-  private _clientPrivateKeyPass = new GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPassOutputReference(this, "client_private_key_pass");
+  private _clientPrivateKeyPass = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "client_private_key_pass");
   public get clientPrivateKeyPass() {
     return this._clientPrivateKeyPass;
   }
@@ -7373,12 +5182,12 @@ export class GoogleIntegrationConnectorsConnectionSslConfigOutputReference exten
     this._clientPrivateKeyPass.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get clientPrivateKeyPassInput() {
+  public get clientPrivateKeyPassInput(): GoogleIntegrationConnectorsConnectionSslConfigClientPrivateKeyPass | undefined {
     return this._clientPrivateKeyPass.internalValue;
   }
 
   // private_server_certificate - computed: false, optional: true, required: false
-  private _privateServerCertificate = new GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificateOutputReference(this, "private_server_certificate");
+  private _privateServerCertificate = new GoogleIntegrationConnectorsConnectionConfigVariableSecretValueOutputReference(this, "private_server_certificate");
   public get privateServerCertificate() {
     return this._privateServerCertificate;
   }
@@ -7389,7 +5198,7 @@ export class GoogleIntegrationConnectorsConnectionSslConfigOutputReference exten
     this._privateServerCertificate.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get privateServerCertificateInput() {
+  public get privateServerCertificateInput(): GoogleIntegrationConnectorsConnectionSslConfigPrivateServerCertificate | undefined {
     return this._privateServerCertificate.internalValue;
   }
 }

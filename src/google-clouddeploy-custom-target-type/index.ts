@@ -1191,166 +1191,12 @@ export interface GoogleClouddeployCustomTargetTypeTasksRenderContainer {
   readonly image: string;
 }
 
-export function googleClouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksRenderContainerOutputReference | GoogleClouddeployCustomTargetTypeTasksRenderContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    args: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.args),
-    command: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.command),
-    env: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.env),
-    image: cdktn.stringToTerraform(struct!.image),
-  }
+export function googleClouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksDeployContainerOutputReference | GoogleClouddeployCustomTargetTypeTasksRenderContainer): any {
+  return googleClouddeployCustomTargetTypeTasksDeployContainerToTerraform(struct);
 }
 
-
-export function googleClouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksRenderContainerOutputReference | GoogleClouddeployCustomTargetTypeTasksRenderContainer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    args: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.args),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    command: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.command),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    env: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.env),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    image: {
-      value: cdktn.stringToHclTerraform(struct!.image),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddeployCustomTargetTypeTasksRenderContainerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddeployCustomTargetTypeTasksRenderContainer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._command !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.command = this._command;
-    }
-    if (this._env !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.env = this._env;
-    }
-    if (this._image !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.image = this._image;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddeployCustomTargetTypeTasksRenderContainer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._args = undefined;
-      this._command = undefined;
-      this._env = undefined;
-      this._image = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._args = value.args;
-      this._command = value.command;
-      this._env = value.env;
-      this._image = value.image;
-    }
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: string[]; 
-  public get args() {
-    return this.getListAttribute('args');
-  }
-  public set args(value: string[]) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // command - computed: false, optional: true, required: false
-  private _command?: string[]; 
-  public get command() {
-    return this.getListAttribute('command');
-  }
-  public set command(value: string[]) {
-    this._command = value;
-  }
-  public resetCommand() {
-    this._command = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commandInput() {
-    return this._command;
-  }
-
-  // env - computed: false, optional: true, required: false
-  private _env?: { [key: string]: string }; 
-  public get env() {
-    return this.getStringMapAttribute('env');
-  }
-  public set env(value: { [key: string]: string }) {
-    this._env = value;
-  }
-  public resetEnv() {
-    this._env = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get envInput() {
-    return this._env;
-  }
-
-  // image - computed: false, optional: false, required: true
-  private _image?: string; 
-  public get image() {
-    return this.getStringAttribute('image');
-  }
-  public set image(value: string) {
-    this._image = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageInput() {
-    return this._image;
-  }
+export function googleClouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksDeployContainerOutputReference | GoogleClouddeployCustomTargetTypeTasksRenderContainer): any {
+  return googleClouddeployCustomTargetTypeTasksDeployContainerToHclTerraform(struct);
 }
 export interface GoogleClouddeployCustomTargetTypeTasksRender {
   /**
@@ -1361,82 +1207,12 @@ export interface GoogleClouddeployCustomTargetTypeTasksRender {
   readonly container?: GoogleClouddeployCustomTargetTypeTasksRenderContainer;
 }
 
-export function googleClouddeployCustomTargetTypeTasksRenderToTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksRenderOutputReference | GoogleClouddeployCustomTargetTypeTasksRender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    container: googleClouddeployCustomTargetTypeTasksRenderContainerToTerraform(struct!.container),
-  }
+export function googleClouddeployCustomTargetTypeTasksRenderToTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksDeployOutputReference | GoogleClouddeployCustomTargetTypeTasksRender): any {
+  return googleClouddeployCustomTargetTypeTasksDeployToTerraform(struct);
 }
 
-
-export function googleClouddeployCustomTargetTypeTasksRenderToHclTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksRenderOutputReference | GoogleClouddeployCustomTargetTypeTasksRender): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    container: {
-      value: googleClouddeployCustomTargetTypeTasksRenderContainerToHclTerraform(struct!.container),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleClouddeployCustomTargetTypeTasksRenderContainerList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddeployCustomTargetTypeTasksRenderOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddeployCustomTargetTypeTasksRender | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._container?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.container = this._container?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddeployCustomTargetTypeTasksRender | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._container.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._container.internalValue = value.container;
-    }
-  }
-
-  // container - computed: false, optional: true, required: false
-  private _container = new GoogleClouddeployCustomTargetTypeTasksRenderContainerOutputReference(this, "container");
-  public get container() {
-    return this._container;
-  }
-  public putContainer(value: GoogleClouddeployCustomTargetTypeTasksRenderContainer) {
-    this._container.internalValue = value;
-  }
-  public resetContainer() {
-    this._container.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get containerInput() {
-    return this._container.internalValue;
-  }
+export function googleClouddeployCustomTargetTypeTasksRenderToHclTerraform(struct?: GoogleClouddeployCustomTargetTypeTasksDeployOutputReference | GoogleClouddeployCustomTargetTypeTasksRender): any {
+  return googleClouddeployCustomTargetTypeTasksDeployToHclTerraform(struct);
 }
 export interface GoogleClouddeployCustomTargetTypeTasks {
   /**
@@ -1460,7 +1236,7 @@ export function googleClouddeployCustomTargetTypeTasksToTerraform(struct?: Googl
   }
   return {
     deploy: googleClouddeployCustomTargetTypeTasksDeployToTerraform(struct!.deploy),
-    render: googleClouddeployCustomTargetTypeTasksRenderToTerraform(struct!.render),
+    render: googleClouddeployCustomTargetTypeTasksDeployToTerraform(struct!.render),
   }
 }
 
@@ -1478,10 +1254,10 @@ export function googleClouddeployCustomTargetTypeTasksToHclTerraform(struct?: Go
       storageClassType: "GoogleClouddeployCustomTargetTypeTasksDeployList",
     },
     render: {
-      value: googleClouddeployCustomTargetTypeTasksRenderToHclTerraform(struct!.render),
+      value: googleClouddeployCustomTargetTypeTasksDeployToHclTerraform(struct!.render),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleClouddeployCustomTargetTypeTasksRenderList",
+      storageClassType: "GoogleClouddeployCustomTargetTypeTasksDeployList",
     },
   };
 
@@ -1541,7 +1317,7 @@ export class GoogleClouddeployCustomTargetTypeTasksOutputReference extends cdktn
   }
 
   // render - computed: false, optional: true, required: false
-  private _render = new GoogleClouddeployCustomTargetTypeTasksRenderOutputReference(this, "render");
+  private _render = new GoogleClouddeployCustomTargetTypeTasksDeployOutputReference(this, "render");
   public get render() {
     return this._render;
   }
@@ -1552,7 +1328,7 @@ export class GoogleClouddeployCustomTargetTypeTasksOutputReference extends cdktn
     this._render.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get renderInput() {
+  public get renderInput(): GoogleClouddeployCustomTargetTypeTasksRender | undefined {
     return this._render.internalValue;
   }
 }

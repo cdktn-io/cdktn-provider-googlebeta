@@ -182,136 +182,11 @@ export interface GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupN
 }
 
 export function googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsToTerraform(struct?: GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    accelerator_count: cdktn.numberToTerraform(struct!.acceleratorCount),
-    accelerator_type: cdktn.stringToTerraform(struct!.acceleratorType),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigAcceleratorsToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsToHclTerraform(struct?: GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    accelerator_count: {
-      value: cdktn.numberToHclTerraform(struct!.acceleratorCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    accelerator_type: {
-      value: cdktn.stringToHclTerraform(struct!.acceleratorType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acceleratorCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorCount = this._acceleratorCount;
-    }
-    if (this._acceleratorType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorType = this._acceleratorType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = undefined;
-      this._acceleratorType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = value.acceleratorCount;
-      this._acceleratorType = value.acceleratorType;
-    }
-  }
-
-  // accelerator_count - computed: false, optional: false, required: true
-  private _acceleratorCount?: number; 
-  public get acceleratorCount() {
-    return this.getNumberAttribute('accelerator_count');
-  }
-  public set acceleratorCount(value: number) {
-    this._acceleratorCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
-    return this._acceleratorCount;
-  }
-
-  // accelerator_type - computed: false, optional: false, required: true
-  private _acceleratorType?: string; 
-  public get acceleratorType() {
-    return this.getStringAttribute('accelerator_type');
-  }
-  public set acceleratorType(value: string) {
-    this._acceleratorType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorTypeInput() {
-    return this._acceleratorType;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsOutputReference {
-    return new GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigAcceleratorsToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigDiskConfig {
   /**
@@ -616,7 +491,7 @@ export function googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNo
     machine_type: cdktn.stringToTerraform(struct!.machineType),
     min_cpu_platform: cdktn.stringToTerraform(struct!.minCpuPlatform),
     num_instances: cdktn.numberToTerraform(struct!.numInstances),
-    accelerators: cdktn.listMapper(googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsToTerraform, true)(struct!.accelerators),
+    accelerators: cdktn.listMapper(googleDataprocClusterClusterConfigMasterConfigAcceleratorsToTerraform, true)(struct!.accelerators),
     disk_config: googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigDiskConfigToTerraform(struct!.diskConfig),
   }
 }
@@ -647,10 +522,10 @@ export function googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNo
       storageClassType: "number",
     },
     accelerators: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
+      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigMasterConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigAcceleratorsList",
     },
     disk_config: {
       value: googleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigDiskConfigToHclTerraform(struct!.diskConfig),
@@ -774,7 +649,7 @@ export class GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeG
   }
 
   // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAcceleratorsList(this, "accelerators", true);
+  private _accelerators = new GoogleDataprocClusterClusterConfigMasterConfigAcceleratorsList(this, "accelerators", true);
   public get accelerators() {
     return this._accelerators;
   }
@@ -785,7 +660,7 @@ export class GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeG
     this._accelerators.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
+  public get acceleratorsInput(): GoogleDataprocClusterClusterConfigAuxiliaryNodeGroupsNodeGroupNodeGroupConfigAccelerators[] | cdktn.IResolvable | undefined {
     return this._accelerators.internalValue;
   }
 
@@ -3816,229 +3691,11 @@ export interface GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibili
 }
 
 export function googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: false, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: false, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: false, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: false, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -4097,7 +3754,7 @@ export function googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilit
     boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
     local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
     num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
+    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
   }
 }
 
@@ -4145,10 +3802,10 @@ export function googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilit
       storageClassType: "number",
     },
     attached_disk_config: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
+      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigList",
     },
   };
 
@@ -4321,7 +3978,7 @@ export class GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPo
   }
 
   // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
+  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
   public get attachedDiskConfig() {
     return this._attachedDiskConfig;
   }
@@ -4332,7 +3989,7 @@ export class GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPo
     this._attachedDiskConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
+  public get attachedDiskConfigInput(): GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable | undefined {
     return this._attachedDiskConfig.internalValue;
   }
 }
@@ -5222,229 +4879,11 @@ export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskCo
 }
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: false, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: false, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: false, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: false, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigOutputReference {
-    return new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig {
   /**
@@ -5491,336 +4930,22 @@ export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskCo
   readonly attachedDiskConfig?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: false, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: false, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: false, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: false, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults {
 }
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getStringAttribute('machine_type');
-  }
-
-  // vm_count - computed: true, optional: false, required: false
-  public get vmCount() {
-    return this.getNumberAttribute('vm_count');
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference {
-    return new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig {
   /**
@@ -5856,229 +4981,11 @@ export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstan
 }
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: false, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: false, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: false, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: false, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -6125,256 +5032,12 @@ export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstan
   readonly attachedDiskConfig?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct);
 }
 
-
-export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: false, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: false, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: false, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: false, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: false, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: false, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct {
   /**
@@ -6398,171 +5061,11 @@ export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstan
 }
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    machine_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.machineTypes),
-    rank: cdktn.numberToTerraform(struct!.rank),
-    disk_config: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct!.diskConfig),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct?: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    machine_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.machineTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    rank: {
-      value: cdktn.numberToHclTerraform(struct!.rank),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_config: {
-      value: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct!.diskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._machineTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.machineTypes = this._machineTypes;
-    }
-    if (this._rank !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rank = this._rank;
-    }
-    if (this._diskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskConfig = this._diskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._machineTypes = undefined;
-      this._rank = undefined;
-      this._diskConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._machineTypes = value.machineTypes;
-      this._rank = value.rank;
-      this._diskConfig.internalValue = value.diskConfig;
-    }
-  }
-
-  // machine_types - computed: true, optional: true, required: false
-  private _machineTypes?: string[]; 
-  public get machineTypes() {
-    return this.getListAttribute('machine_types');
-  }
-  public set machineTypes(value: string[]) {
-    this._machineTypes = value;
-  }
-  public resetMachineTypes() {
-    this._machineTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get machineTypesInput() {
-    return this._machineTypes;
-  }
-
-  // rank - computed: true, optional: true, required: false
-  private _rank?: number; 
-  public get rank() {
-    return this.getNumberAttribute('rank');
-  }
-  public set rank(value: number) {
-    this._rank = value;
-  }
-  public resetRank() {
-    this._rank = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rankInput() {
-    return this._rank;
-  }
-
-  // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference(this, "disk_config");
-  public get diskConfig() {
-    return this._diskConfig;
-  }
-  public putDiskConfig(value: GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig) {
-    this._diskConfig.internalValue = value;
-  }
-  public resetDiskConfig() {
-    this._diskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
-    return this._diskConfig.internalValue;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference {
-    return new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyProvisioningModelMix {
   /**
@@ -6706,7 +5209,7 @@ export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    instance_selection_list: cdktn.listMapper(googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
+    instance_selection_list: cdktn.listMapper(googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
     provisioning_model_mix: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyProvisioningModelMixToTerraform(struct!.provisioningModelMix),
   }
 }
@@ -6719,10 +5222,10 @@ export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanc
   }
   const attrs = {
     instance_selection_list: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
+      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
     },
     provisioning_model_mix: {
       value: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyProvisioningModelMixToHclTerraform(struct!.provisioningModelMix),
@@ -6775,13 +5278,13 @@ export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFl
   }
 
   // instance_selection_results - computed: true, optional: false, required: false
-  private _instanceSelectionResults = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
+  private _instanceSelectionResults = new GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
   public get instanceSelectionResults() {
     return this._instanceSelectionResults;
   }
 
   // instance_selection_list - computed: false, optional: true, required: false
-  private _instanceSelectionList = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
+  private _instanceSelectionList = new GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
   public get instanceSelectionList() {
     return this._instanceSelectionList;
   }
@@ -6792,7 +5295,7 @@ export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFl
     this._instanceSelectionList.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceSelectionListInput() {
+  public get instanceSelectionListInput(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable | undefined {
     return this._instanceSelectionList.internalValue;
   }
 
@@ -6847,7 +5350,7 @@ export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigToTerra
   return {
     num_instances: cdktn.numberToTerraform(struct!.numInstances),
     preemptibility: cdktn.stringToTerraform(struct!.preemptibility),
-    disk_config: googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToTerraform(struct!.diskConfig),
+    disk_config: googleDataprocClusterClusterConfigMasterConfigDiskConfigToTerraform(struct!.diskConfig),
     instance_flexibility_policy: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyToTerraform(struct!.instanceFlexibilityPolicy),
   }
 }
@@ -6872,10 +5375,10 @@ export function googleDataprocClusterClusterConfigPreemptibleWorkerConfigToHclTe
       storageClassType: "string",
     },
     disk_config: {
-      value: googleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigToHclTerraform(struct!.diskConfig),
+      value: googleDataprocClusterClusterConfigMasterConfigDiskConfigToHclTerraform(struct!.diskConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigDiskConfigList",
     },
     instance_flexibility_policy: {
       value: googleDataprocClusterClusterConfigPreemptibleWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct!.instanceFlexibilityPolicy),
@@ -6977,7 +5480,7 @@ export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigOutputRefe
   }
 
   // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfigOutputReference(this, "disk_config");
+  private _diskConfig = new GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference(this, "disk_config");
   public get diskConfig() {
     return this._diskConfig;
   }
@@ -6988,7 +5491,7 @@ export class GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigOutputRefe
     this._diskConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
+  public get diskConfigInput(): GoogleDataprocClusterClusterConfigPreemptibleWorkerConfigDiskConfig | undefined {
     return this._diskConfig.internalValue;
   }
 
@@ -8151,136 +6654,11 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigAccelerators {
 }
 
 export function googleDataprocClusterClusterConfigWorkerConfigAcceleratorsToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    accelerator_count: cdktn.numberToTerraform(struct!.acceleratorCount),
-    accelerator_type: cdktn.stringToTerraform(struct!.acceleratorType),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigAcceleratorsToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigWorkerConfigAcceleratorsToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    accelerator_count: {
-      value: cdktn.numberToHclTerraform(struct!.acceleratorCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    accelerator_type: {
-      value: cdktn.stringToHclTerraform(struct!.acceleratorType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._acceleratorCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorCount = this._acceleratorCount;
-    }
-    if (this._acceleratorType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.acceleratorType = this._acceleratorType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = undefined;
-      this._acceleratorType = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._acceleratorCount = value.acceleratorCount;
-      this._acceleratorType = value.acceleratorType;
-    }
-  }
-
-  // accelerator_count - computed: false, optional: false, required: true
-  private _acceleratorCount?: number; 
-  public get acceleratorCount() {
-    return this.getNumberAttribute('accelerator_count');
-  }
-  public set acceleratorCount(value: number) {
-    this._acceleratorCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorCountInput() {
-    return this._acceleratorCount;
-  }
-
-  // accelerator_type - computed: false, optional: false, required: true
-  private _acceleratorType?: string; 
-  public get acceleratorType() {
-    return this.getStringAttribute('accelerator_type');
-  }
-  public set acceleratorType(value: string) {
-    this._acceleratorType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get acceleratorTypeInput() {
-    return this._acceleratorType;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigWorkerConfigAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsOutputReference {
-    return new GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigAcceleratorsToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig {
   /**
@@ -8316,229 +6694,11 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttache
 }
 
 export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: false, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: false, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: false, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: false, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference {
-    return new GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig {
   /**
@@ -8585,336 +6745,22 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig {
   readonly attachedDiskConfig?: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigToTerraform(struct);
 }
 
-
-export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: false, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: false, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: true, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: false, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: false, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: true, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults {
 }
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResults | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // machine_type - computed: true, optional: false, required: false
-  public get machineType() {
-    return this.getStringAttribute('machine_type');
-  }
-
-  // vm_count - computed: true, optional: false, required: false
-  public get vmCount() {
-    return this.getNumberAttribute('vm_count');
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference {
-    return new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionResultsToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig {
   /**
@@ -8950,229 +6796,11 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibili
 }
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    disk_size_gb: cdktn.numberToTerraform(struct!.diskSizeGb),
-    disk_type: cdktn.stringToTerraform(struct!.diskType),
-    provisioned_iops: cdktn.numberToTerraform(struct!.provisionedIops),
-    provisioned_throughput: cdktn.numberToTerraform(struct!.provisionedThroughput),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.diskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.diskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.provisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._diskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskSizeGb = this._diskSizeGb;
-    }
-    if (this._diskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskType = this._diskType;
-    }
-    if (this._provisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedIops = this._provisionedIops;
-    }
-    if (this._provisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.provisionedThroughput = this._provisionedThroughput;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = undefined;
-      this._diskType = undefined;
-      this._provisionedIops = undefined;
-      this._provisionedThroughput = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._diskSizeGb = value.diskSizeGb;
-      this._diskType = value.diskType;
-      this._provisionedIops = value.provisionedIops;
-      this._provisionedThroughput = value.provisionedThroughput;
-      this._type = value.type;
-    }
-  }
-
-  // disk_size_gb - computed: false, optional: true, required: false
-  private _diskSizeGb?: number; 
-  public get diskSizeGb() {
-    return this.getNumberAttribute('disk_size_gb');
-  }
-  public set diskSizeGb(value: number) {
-    this._diskSizeGb = value;
-  }
-  public resetDiskSizeGb() {
-    this._diskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskSizeGbInput() {
-    return this._diskSizeGb;
-  }
-
-  // disk_type - computed: false, optional: true, required: false
-  private _diskType?: string; 
-  public get diskType() {
-    return this.getStringAttribute('disk_type');
-  }
-  public set diskType(value: string) {
-    this._diskType = value;
-  }
-  public resetDiskType() {
-    this._diskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskTypeInput() {
-    return this._diskType;
-  }
-
-  // provisioned_iops - computed: false, optional: true, required: false
-  private _provisionedIops?: number; 
-  public get provisionedIops() {
-    return this.getNumberAttribute('provisioned_iops');
-  }
-  public set provisionedIops(value: number) {
-    this._provisionedIops = value;
-  }
-  public resetProvisionedIops() {
-    this._provisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedIopsInput() {
-    return this._provisionedIops;
-  }
-
-  // provisioned_throughput - computed: false, optional: true, required: false
-  private _provisionedThroughput?: number; 
-  public get provisionedThroughput() {
-    return this.getNumberAttribute('provisioned_throughput');
-  }
-  public set provisionedThroughput(value: number) {
-    this._provisionedThroughput = value;
-  }
-  public resetProvisionedThroughput() {
-    this._provisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get provisionedThroughputInput() {
-    return this._provisionedThroughput;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference {
-    return new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigDiskConfigAttachedDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig {
   /**
@@ -9219,256 +6847,12 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibili
   readonly attachedDiskConfig?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable;
 }
 
-export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    boot_disk_provisioned_iops: cdktn.numberToTerraform(struct!.bootDiskProvisionedIops),
-    boot_disk_provisioned_throughput: cdktn.numberToTerraform(struct!.bootDiskProvisionedThroughput),
-    boot_disk_size_gb: cdktn.numberToTerraform(struct!.bootDiskSizeGb),
-    boot_disk_type: cdktn.stringToTerraform(struct!.bootDiskType),
-    local_ssd_interface: cdktn.stringToTerraform(struct!.localSsdInterface),
-    num_local_ssds: cdktn.numberToTerraform(struct!.numLocalSsds),
-    attached_disk_config: cdktn.listMapper(googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToTerraform, true)(struct!.attachedDiskConfig),
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct);
 }
 
-
-export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    boot_disk_provisioned_iops: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedIops),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_provisioned_throughput: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskProvisionedThroughput),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_size_gb: {
-      value: cdktn.numberToHclTerraform(struct!.bootDiskSizeGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    boot_disk_type: {
-      value: cdktn.stringToHclTerraform(struct!.bootDiskType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_ssd_interface: {
-      value: cdktn.stringToHclTerraform(struct!.localSsdInterface),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    num_local_ssds: {
-      value: cdktn.numberToHclTerraform(struct!.numLocalSsds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    attached_disk_config: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigToHclTerraform, true)(struct!.attachedDiskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bootDiskProvisionedIops !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedIops = this._bootDiskProvisionedIops;
-    }
-    if (this._bootDiskProvisionedThroughput !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskProvisionedThroughput = this._bootDiskProvisionedThroughput;
-    }
-    if (this._bootDiskSizeGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskSizeGb = this._bootDiskSizeGb;
-    }
-    if (this._bootDiskType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bootDiskType = this._bootDiskType;
-    }
-    if (this._localSsdInterface !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localSsdInterface = this._localSsdInterface;
-    }
-    if (this._numLocalSsds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numLocalSsds = this._numLocalSsds;
-    }
-    if (this._attachedDiskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attachedDiskConfig = this._attachedDiskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bootDiskProvisionedIops = undefined;
-      this._bootDiskProvisionedThroughput = undefined;
-      this._bootDiskSizeGb = undefined;
-      this._bootDiskType = undefined;
-      this._localSsdInterface = undefined;
-      this._numLocalSsds = undefined;
-      this._attachedDiskConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bootDiskProvisionedIops = value.bootDiskProvisionedIops;
-      this._bootDiskProvisionedThroughput = value.bootDiskProvisionedThroughput;
-      this._bootDiskSizeGb = value.bootDiskSizeGb;
-      this._bootDiskType = value.bootDiskType;
-      this._localSsdInterface = value.localSsdInterface;
-      this._numLocalSsds = value.numLocalSsds;
-      this._attachedDiskConfig.internalValue = value.attachedDiskConfig;
-    }
-  }
-
-  // boot_disk_provisioned_iops - computed: false, optional: true, required: false
-  private _bootDiskProvisionedIops?: number; 
-  public get bootDiskProvisionedIops() {
-    return this.getNumberAttribute('boot_disk_provisioned_iops');
-  }
-  public set bootDiskProvisionedIops(value: number) {
-    this._bootDiskProvisionedIops = value;
-  }
-  public resetBootDiskProvisionedIops() {
-    this._bootDiskProvisionedIops = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedIopsInput() {
-    return this._bootDiskProvisionedIops;
-  }
-
-  // boot_disk_provisioned_throughput - computed: false, optional: true, required: false
-  private _bootDiskProvisionedThroughput?: number; 
-  public get bootDiskProvisionedThroughput() {
-    return this.getNumberAttribute('boot_disk_provisioned_throughput');
-  }
-  public set bootDiskProvisionedThroughput(value: number) {
-    this._bootDiskProvisionedThroughput = value;
-  }
-  public resetBootDiskProvisionedThroughput() {
-    this._bootDiskProvisionedThroughput = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskProvisionedThroughputInput() {
-    return this._bootDiskProvisionedThroughput;
-  }
-
-  // boot_disk_size_gb - computed: false, optional: true, required: false
-  private _bootDiskSizeGb?: number; 
-  public get bootDiskSizeGb() {
-    return this.getNumberAttribute('boot_disk_size_gb');
-  }
-  public set bootDiskSizeGb(value: number) {
-    this._bootDiskSizeGb = value;
-  }
-  public resetBootDiskSizeGb() {
-    this._bootDiskSizeGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskSizeGbInput() {
-    return this._bootDiskSizeGb;
-  }
-
-  // boot_disk_type - computed: false, optional: true, required: false
-  private _bootDiskType?: string; 
-  public get bootDiskType() {
-    return this.getStringAttribute('boot_disk_type');
-  }
-  public set bootDiskType(value: string) {
-    this._bootDiskType = value;
-  }
-  public resetBootDiskType() {
-    this._bootDiskType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bootDiskTypeInput() {
-    return this._bootDiskType;
-  }
-
-  // local_ssd_interface - computed: false, optional: true, required: false
-  private _localSsdInterface?: string; 
-  public get localSsdInterface() {
-    return this.getStringAttribute('local_ssd_interface');
-  }
-  public set localSsdInterface(value: string) {
-    this._localSsdInterface = value;
-  }
-  public resetLocalSsdInterface() {
-    this._localSsdInterface = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localSsdInterfaceInput() {
-    return this._localSsdInterface;
-  }
-
-  // num_local_ssds - computed: false, optional: true, required: false
-  private _numLocalSsds?: number; 
-  public get numLocalSsds() {
-    return this.getNumberAttribute('num_local_ssds');
-  }
-  public set numLocalSsds(value: number) {
-    this._numLocalSsds = value;
-  }
-  public resetNumLocalSsds() {
-    this._numLocalSsds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numLocalSsdsInput() {
-    return this._numLocalSsds;
-  }
-
-  // attached_disk_config - computed: false, optional: true, required: false
-  private _attachedDiskConfig = new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfigList(this, "attached_disk_config", false);
-  public get attachedDiskConfig() {
-    return this._attachedDiskConfig;
-  }
-  public putAttachedDiskConfig(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigAttachedDiskConfig[] | cdktn.IResolvable) {
-    this._attachedDiskConfig.internalValue = value;
-  }
-  public resetAttachedDiskConfig() {
-    this._attachedDiskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attachedDiskConfigInput() {
-    return this._attachedDiskConfig.internalValue;
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct {
   /**
@@ -9492,171 +6876,11 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibili
 }
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    machine_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.machineTypes),
-    rank: cdktn.numberToTerraform(struct!.rank),
-    disk_config: googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToTerraform(struct!.diskConfig),
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform(struct);
 }
-
 
 export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    machine_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.machineTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    rank: {
-      value: cdktn.numberToHclTerraform(struct!.rank),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    disk_config: {
-      value: googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigToHclTerraform(struct!.diskConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._machineTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.machineTypes = this._machineTypes;
-    }
-    if (this._rank !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rank = this._rank;
-    }
-    if (this._diskConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.diskConfig = this._diskConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._machineTypes = undefined;
-      this._rank = undefined;
-      this._diskConfig.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._machineTypes = value.machineTypes;
-      this._rank = value.rank;
-      this._diskConfig.internalValue = value.diskConfig;
-    }
-  }
-
-  // machine_types - computed: true, optional: true, required: false
-  private _machineTypes?: string[]; 
-  public get machineTypes() {
-    return this.getListAttribute('machine_types');
-  }
-  public set machineTypes(value: string[]) {
-    this._machineTypes = value;
-  }
-  public resetMachineTypes() {
-    this._machineTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get machineTypesInput() {
-    return this._machineTypes;
-  }
-
-  // rank - computed: true, optional: true, required: false
-  private _rank?: number; 
-  public get rank() {
-    return this.getNumberAttribute('rank');
-  }
-  public set rank(value: number) {
-    this._rank = value;
-  }
-  public resetRank() {
-    this._rank = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rankInput() {
-    return this._rank;
-  }
-
-  // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfigOutputReference(this, "disk_config");
-  public get diskConfig() {
-    return this._diskConfig;
-  }
-  public putDiskConfig(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListDiskConfig) {
-    this._diskConfig.internalValue = value;
-  }
-  public resetDiskConfig() {
-    this._diskConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
-    return this._diskConfig.internalValue;
-  }
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference {
-    return new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy {
   /**
@@ -9667,88 +6891,12 @@ export interface GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibili
   readonly instanceSelectionList?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable;
 }
 
-export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    instance_selection_list: cdktn.listMapper(googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToTerraform, true)(struct!.instanceSelectionList),
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyToTerraform(struct);
 }
 
-
-export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct?: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    instance_selection_list: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructToHclTerraform, true)(struct!.instanceSelectionList),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._instanceSelectionList?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.instanceSelectionList = this._instanceSelectionList?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._instanceSelectionList.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._instanceSelectionList.internalValue = value.instanceSelectionList;
-    }
-  }
-
-  // instance_selection_results - computed: true, optional: false, required: false
-  private _instanceSelectionResults = new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionResultsList(this, "instance_selection_results", false);
-  public get instanceSelectionResults() {
-    return this._instanceSelectionResults;
-  }
-
-  // instance_selection_list - computed: false, optional: true, required: false
-  private _instanceSelectionList = new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStructList(this, "instance_selection_list", false);
-  public get instanceSelectionList() {
-    return this._instanceSelectionList;
-  }
-  public putInstanceSelectionList(value: GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyInstanceSelectionListStruct[] | cdktn.IResolvable) {
-    this._instanceSelectionList.internalValue = value;
-  }
-  public resetInstanceSelectionList() {
-    this._instanceSelectionList.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get instanceSelectionListInput() {
-    return this._instanceSelectionList.internalValue;
-  }
+export function googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct?: GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyOutputReference | GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy): any {
+  return googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyToHclTerraform(struct);
 }
 export interface GoogleDataprocClusterClusterConfigWorkerConfig {
   /**
@@ -9812,9 +6960,9 @@ export function googleDataprocClusterClusterConfigWorkerConfigToTerraform(struct
     min_cpu_platform: cdktn.stringToTerraform(struct!.minCpuPlatform),
     min_num_instances: cdktn.numberToTerraform(struct!.minNumInstances),
     num_instances: cdktn.numberToTerraform(struct!.numInstances),
-    accelerators: cdktn.listMapper(googleDataprocClusterClusterConfigWorkerConfigAcceleratorsToTerraform, true)(struct!.accelerators),
-    disk_config: googleDataprocClusterClusterConfigWorkerConfigDiskConfigToTerraform(struct!.diskConfig),
-    instance_flexibility_policy: googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToTerraform(struct!.instanceFlexibilityPolicy),
+    accelerators: cdktn.listMapper(googleDataprocClusterClusterConfigMasterConfigAcceleratorsToTerraform, true)(struct!.accelerators),
+    disk_config: googleDataprocClusterClusterConfigMasterConfigDiskConfigToTerraform(struct!.diskConfig),
+    instance_flexibility_policy: googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyToTerraform(struct!.instanceFlexibilityPolicy),
   }
 }
 
@@ -9856,22 +7004,22 @@ export function googleDataprocClusterClusterConfigWorkerConfigToHclTerraform(str
       storageClassType: "number",
     },
     accelerators: {
-      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigWorkerConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
+      value: cdktn.listMapperHcl(googleDataprocClusterClusterConfigMasterConfigAcceleratorsToHclTerraform, true)(struct!.accelerators),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigAcceleratorsList",
     },
     disk_config: {
-      value: googleDataprocClusterClusterConfigWorkerConfigDiskConfigToHclTerraform(struct!.diskConfig),
+      value: googleDataprocClusterClusterConfigMasterConfigDiskConfigToHclTerraform(struct!.diskConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigDiskConfigList",
     },
     instance_flexibility_policy: {
-      value: googleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyToHclTerraform(struct!.instanceFlexibilityPolicy),
+      value: googleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyToHclTerraform(struct!.instanceFlexibilityPolicy),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyList",
+      storageClassType: "GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyList",
     },
   };
 
@@ -10039,7 +7187,7 @@ export class GoogleDataprocClusterClusterConfigWorkerConfigOutputReference exten
   }
 
   // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new GoogleDataprocClusterClusterConfigWorkerConfigAcceleratorsList(this, "accelerators", true);
+  private _accelerators = new GoogleDataprocClusterClusterConfigMasterConfigAcceleratorsList(this, "accelerators", true);
   public get accelerators() {
     return this._accelerators;
   }
@@ -10050,12 +7198,12 @@ export class GoogleDataprocClusterClusterConfigWorkerConfigOutputReference exten
     this._accelerators.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
+  public get acceleratorsInput(): GoogleDataprocClusterClusterConfigWorkerConfigAccelerators[] | cdktn.IResolvable | undefined {
     return this._accelerators.internalValue;
   }
 
   // disk_config - computed: false, optional: true, required: false
-  private _diskConfig = new GoogleDataprocClusterClusterConfigWorkerConfigDiskConfigOutputReference(this, "disk_config");
+  private _diskConfig = new GoogleDataprocClusterClusterConfigMasterConfigDiskConfigOutputReference(this, "disk_config");
   public get diskConfig() {
     return this._diskConfig;
   }
@@ -10066,12 +7214,12 @@ export class GoogleDataprocClusterClusterConfigWorkerConfigOutputReference exten
     this._diskConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get diskConfigInput() {
+  public get diskConfigInput(): GoogleDataprocClusterClusterConfigWorkerConfigDiskConfig | undefined {
     return this._diskConfig.internalValue;
   }
 
   // instance_flexibility_policy - computed: false, optional: true, required: false
-  private _instanceFlexibilityPolicy = new GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicyOutputReference(this, "instance_flexibility_policy");
+  private _instanceFlexibilityPolicy = new GoogleDataprocClusterClusterConfigMasterConfigInstanceFlexibilityPolicyOutputReference(this, "instance_flexibility_policy");
   public get instanceFlexibilityPolicy() {
     return this._instanceFlexibilityPolicy;
   }
@@ -10082,7 +7230,7 @@ export class GoogleDataprocClusterClusterConfigWorkerConfigOutputReference exten
     this._instanceFlexibilityPolicy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get instanceFlexibilityPolicyInput() {
+  public get instanceFlexibilityPolicyInput(): GoogleDataprocClusterClusterConfigWorkerConfigInstanceFlexibilityPolicy | undefined {
     return this._instanceFlexibilityPolicy.internalValue;
   }
 }
