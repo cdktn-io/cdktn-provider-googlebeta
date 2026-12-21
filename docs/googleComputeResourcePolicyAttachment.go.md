@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.NewGoogleComputeResourcePolicyAttachment(scope Construct, id *string, config GoogleComputeResourcePolicyAttachmentConfig) GoogleComputeResourcePolicyAttachment
 ```
@@ -483,7 +483,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -926,7 +926,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 &googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachmentConfig {
 	Connection: interface{},
@@ -941,7 +941,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachmentTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachmentTimeouts,
 	Zone: *string,
 }
 ```
@@ -1146,7 +1146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachmentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 &googlecomputeresourcepolicyattachment.GoogleComputeResourcePolicyAttachmentTimeouts {
 	Create: *string,
@@ -1194,7 +1194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeResourcePolicyAttachment.GoogleComputeResourcePolicyAttachmentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeresourcepolicyattachment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeresourcepolicyattachment"
 
 googlecomputeresourcepolicyattachment.NewGoogleComputeResourcePolicyAttachmentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeResourcePolicyAttachmentTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.NewGoogleDataprocAutoscalingPolicyIamBinding(scope Construct, id *string, config GoogleDataprocAutoscalingPolicyIamBindingConfig) GoogleDataprocAutoscalingPolicyIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBind
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBind
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 &googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 &googledataprocautoscalingpolicyiambinding.GoogleDataprocAutoscalingPolicyIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Members: *[]*string,
 	PolicyId: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocAutoscalingPolicyIamBinding.GoogleDataprocAutoscalingPolicyIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocautoscalingpolicyiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocautoscalingpolicyiambinding"
 
 googledataprocautoscalingpolicyiambinding.NewGoogleDataprocAutoscalingPolicyIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocAutoscalingPolicyIamBindingConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.NewGoogleGeminiDataAnalyticsDataAgentIamMember(scope Construct, id *string, config GoogleGeminiDataAnalyticsDataAgentIamMemberConfig) GoogleGeminiDataAnalyticsDataAgentIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIa
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 &googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 &googlegeminidataanalyticsdataagentiammember.GoogleGeminiDataAnalyticsDataAgentIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlege
 	DataAgentId: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamMember.GoogleGeminiDataAnalyticsDataAgentIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminidataanalyticsdataagentiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/googlegeminidataanalyticsdataagentiammember"
 
 googlegeminidataanalyticsdataagentiammember.NewGoogleGeminiDataAnalyticsDataAgentIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGeminiDataAnalyticsDataAgentIamMemberConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespace.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.NewGoogleGkeHubNamespace(scope Construct, id *string, config GoogleGkeHubNamespaceConfig) GoogleGkeHubNamespace
 ```
@@ -490,7 +490,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespace.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.GoogleGkeHubNamespace_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespace.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.GoogleGkeHubNamespace_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlegkehubnamespace.GoogleGkeHubNamespace_IsTerraformElement(x interface{}) *b
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespace.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.GoogleGkeHubNamespace_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ googlegkehubnamespace.GoogleGkeHubNamespace_IsTerraformResource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespace.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.GoogleGkeHubNamespace_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1065,7 +1065,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 &googlegkehubnamespace.GoogleGkeHubNamespaceConfig {
 	Connection: interface{},
@@ -1083,7 +1083,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegk
 	Labels: *map[string]*string,
 	NamespaceLabels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGkeHubNamespace.GoogleGkeHubNamespaceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23.googleGkeHubNamespace.GoogleGkeHubNamespaceTimeouts,
 }
 ```
 
@@ -1326,7 +1326,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceState.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 &googlegkehubnamespace.GoogleGkeHubNamespaceState {
 
@@ -1339,7 +1339,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegk
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 &googlegkehubnamespace.GoogleGkeHubNamespaceTimeouts {
 	Create: *string,
@@ -1401,7 +1401,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceStateList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.NewGoogleGkeHubNamespaceStateList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleGkeHubNamespaceStateList
 ```
@@ -1550,7 +1550,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceStateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.NewGoogleGkeHubNamespaceStateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleGkeHubNamespaceStateOutputReference
 ```
@@ -1828,7 +1828,7 @@ func InternalValue() GoogleGkeHubNamespaceState
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubNamespace.GoogleGkeHubNamespaceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubnamespace"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubnamespace"
 
 googlegkehubnamespace.NewGoogleGkeHubNamespaceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGkeHubNamespaceTimeoutsOutputReference
 ```

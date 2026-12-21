@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.NewGoogleApigeeEnvironmentKeyvaluemaps(scope Construct, id *string, config GoogleApigeeEnvironmentKeyvaluemapsConfig) GoogleApigeeEnvironmentKeyvaluemaps
 ```
@@ -469,7 +469,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemaps_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -868,7 +868,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 &googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsConfig {
 	Connection: interface{},
@@ -882,7 +882,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleap
 	Name: *string,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsTimeouts,
 }
 ```
 
@@ -1058,7 +1058,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 &googleapigeeenvironmentkeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsTimeouts {
 	Create: *string,
@@ -1106,7 +1106,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeEnvironmentKeyvaluemaps.GoogleApigeeEnvironmentKeyvaluemapsTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeeenvironmentkeyvaluemaps"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeeenvironmentkeyvaluemaps"
 
 googleapigeeenvironmentkeyvaluemaps.NewGoogleApigeeEnvironmentKeyvaluemapsTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleApigeeEnvironmentKeyvaluemapsTimeoutsOutputReference
 ```

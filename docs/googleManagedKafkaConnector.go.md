@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.NewGoogleManagedKafkaConnector(scope Construct, id *string, config GoogleManagedKafkaConnectorConfig) GoogleManagedKafkaConnector
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnector.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.GoogleManagedKafkaConnector_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnector.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.GoogleManagedKafkaConnector_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlemanagedkafkaconnector.GoogleManagedKafkaConnector_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnector.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.GoogleManagedKafkaConnector_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googlemanagedkafkaconnector.GoogleManagedKafkaConnector_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnector.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.GoogleManagedKafkaConnector_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1012,7 +1012,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnectorConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 &googlemanagedkafkaconnector.GoogleManagedKafkaConnectorConfig {
 	Connection: interface{},
@@ -1029,8 +1029,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlema
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	TaskRestartPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTaskRestartPolicy,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTimeouts,
+	TaskRestartPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTaskRestartPolicy,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTimeouts,
 }
 ```
 
@@ -1266,7 +1266,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTaskRestartPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 &googlemanagedkafkaconnector.GoogleManagedKafkaConnectorTaskRestartPolicy {
 	MaximumBackoff: *string,
@@ -1322,7 +1322,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 &googlemanagedkafkaconnector.GoogleManagedKafkaConnectorTimeouts {
 	Create: *string,
@@ -1384,7 +1384,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTaskRestartPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.NewGoogleManagedKafkaConnectorTaskRestartPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleManagedKafkaConnectorTaskRestartPolicyOutputReference
 ```
@@ -1691,7 +1691,7 @@ func InternalValue() GoogleManagedKafkaConnectorTaskRestartPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleManagedKafkaConnector.GoogleManagedKafkaConnectorTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemanagedkafkaconnector"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/managedkafka/v23/googlemanagedkafkaconnector"
 
 googlemanagedkafkaconnector.NewGoogleManagedKafkaConnectorTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleManagedKafkaConnectorTimeoutsOutputReference
 ```

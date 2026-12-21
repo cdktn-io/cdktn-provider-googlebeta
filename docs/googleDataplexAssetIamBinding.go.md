@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.NewGoogleDataplexAssetIamBinding(scope Construct, id *string, config GoogleDataplexAssetIamBindingConfig) GoogleDataplexAssetIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.GoogleDataplexAssetIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.GoogleDataplexAssetIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googledataplexassetiambinding.GoogleDataplexAssetIamBinding_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.GoogleDataplexAssetIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googledataplexassetiambinding.GoogleDataplexAssetIamBinding_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.GoogleDataplexAssetIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -974,7 +974,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 &googledataplexassetiambinding.GoogleDataplexAssetIamBindingCondition {
 	Expression: *string,
@@ -1034,7 +1034,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 &googledataplexassetiambinding.GoogleDataplexAssetIamBindingConfig {
 	Connection: interface{},
@@ -1049,7 +1049,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Lake: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1269,7 +1269,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataplexAssetIamBinding.GoogleDataplexAssetIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexassetiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexassetiambinding"
 
 googledataplexassetiambinding.NewGoogleDataplexAssetIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataplexAssetIamBindingConditionOutputReference
 ```

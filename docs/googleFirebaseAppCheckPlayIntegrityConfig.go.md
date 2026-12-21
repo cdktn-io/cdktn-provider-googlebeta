@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.NewGoogleFirebaseAppCheckPlayIntegrityConfig(scope Construct, id *string, config GoogleFirebaseAppCheckPlayIntegrityConfigConfig) GoogleFirebaseAppCheckPlayIntegrityConfig
 ```
@@ -476,7 +476,7 @@ func ResetTokenTtl()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfig_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityCon
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityCon
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -886,7 +886,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 &googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfigConfig {
 	Connection: interface{},
@@ -899,7 +899,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefi
 	AppId: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfigTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfigTimeouts,
 	TokenTtl: *string,
 }
 ```
@@ -1071,7 +1071,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 &googlefirebaseappcheckplayintegrityconfig.GoogleFirebaseAppCheckPlayIntegrityConfigTimeouts {
 	Create: *string,
@@ -1133,7 +1133,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaseAppCheckPlayIntegrityConfig.GoogleFirebaseAppCheckPlayIntegrityConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaseappcheckplayintegrityconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaseappcheck/v23/googlefirebaseappcheckplayintegrityconfig"
 
 googlefirebaseappcheckplayintegrityconfig.NewGoogleFirebaseAppCheckPlayIntegrityConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirebaseAppCheckPlayIntegrityConfigTimeoutsOutputReference
 ```

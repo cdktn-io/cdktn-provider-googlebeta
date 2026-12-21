@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.NewGoogleIapWebForwardingRuleServiceIamMember(scope Construct, id *string, config GoogleIapWebForwardingRuleServiceIamMemberConfig) GoogleIapWebForwardingRuleServiceIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamM
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamM
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 &googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 &googleiapwebforwardingruleserviceiammember.GoogleIapWebForwardingRuleServiceIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	ForwardingRuleServiceName: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebForwardingRuleServiceIamMember.GoogleIapWebForwardingRuleServiceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebforwardingruleserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebforwardingruleserviceiammember"
 
 googleiapwebforwardingruleserviceiammember.NewGoogleIapWebForwardingRuleServiceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIapWebForwardingRuleServiceIamMemberConditionOutputReference
 ```

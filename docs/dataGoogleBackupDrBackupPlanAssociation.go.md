@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.NewDataGoogleBackupDrBackupPlanAssociation(scope Construct, id *string, config DataGoogleBackupDrBackupPlanAssociationConfig) DataGoogleBackupDrBackupPlanAssociation
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociation.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -812,7 +812,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 &datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociationConfig {
 	Connection: interface{},
@@ -977,7 +977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 &datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfo {
 
@@ -990,7 +990,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 &datagooglebackupdrbackupplanassociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupError {
 
@@ -1005,7 +1005,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.NewDataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorList
 ```
@@ -1154,7 +1154,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.NewDataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastBackupErrorOutputReference
 ```
@@ -1443,7 +1443,7 @@ func InternalValue() DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoLastB
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.NewDataGoogleBackupDrBackupPlanAssociationRulesConfigInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoList
 ```
@@ -1592,7 +1592,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrBackupPlanAssociation.DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrbackupplanassociation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrbackupplanassociation"
 
 datagooglebackupdrbackupplanassociation.NewDataGoogleBackupDrBackupPlanAssociationRulesConfigInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrBackupPlanAssociationRulesConfigInfoOutputReference
 ```

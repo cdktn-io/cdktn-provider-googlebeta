@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicy(scope Construct, id *string, config GoogleBackupDrAutoProtectionPolicyConfig) GoogleBackupDrAutoProtectionPolicy
 ```
@@ -509,7 +509,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -541,7 +541,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1073,7 +1073,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBackupPlanDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyBackupPlanDetails {
 	BackupPlan: *string,
@@ -1126,7 +1126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBindingSummary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyBindingSummary {
 
@@ -1139,7 +1139,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleba
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyConfig {
 	Connection: interface{},
@@ -1151,13 +1151,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleba
 	Provisioners: *[]interface{},
 	AutoProtectionPolicyId: *string,
 	BackupPlanDetails: interface{},
-	Criteria: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteria,
+	Criteria: github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteria,
 	Location: *string,
 	DeletionPolicy: *string,
 	Description: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyTimeouts,
 }
 ```
 
@@ -1391,7 +1391,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteria.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyCriteria {
 	MatchingConditions: interface{},
@@ -1425,10 +1425,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditions {
-	LabelCondition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelCondition,
+	LabelCondition: github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelCondition,
 }
 ```
 
@@ -1459,7 +1459,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelCondition {
 	Key: *string,
@@ -1512,7 +1512,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummary {
 
@@ -1525,7 +1525,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleba
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 &googlebackupdrautoprotectionpolicy.GoogleBackupDrAutoProtectionPolicyTimeouts {
 	Create: *string,
@@ -1587,7 +1587,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBackupPlanDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyBackupPlanDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBackupDrAutoProtectionPolicyBackupPlanDetailsList
 ```
@@ -1747,7 +1747,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBackupPlanDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyBackupPlanDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBackupDrAutoProtectionPolicyBackupPlanDetailsOutputReference
 ```
@@ -2058,7 +2058,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBindingSummaryList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyBindingSummaryList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBackupDrAutoProtectionPolicyBindingSummaryList
 ```
@@ -2207,7 +2207,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyBindingSummaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyBindingSummaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBackupDrAutoProtectionPolicyBindingSummaryOutputReference
 ```
@@ -2485,7 +2485,7 @@ func InternalValue() GoogleBackupDrAutoProtectionPolicyBindingSummary
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsLabelConditionOutputReference
 ```
@@ -2778,7 +2778,7 @@ func InternalValue() GoogleBackupDrAutoProtectionPolicyCriteriaMatchingCondition
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsList
 ```
@@ -2938,7 +2938,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBackupDrAutoProtectionPolicyCriteriaMatchingConditionsOutputReference
 ```
@@ -3247,7 +3247,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyCriteriaOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyCriteriaOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBackupDrAutoProtectionPolicyCriteriaOutputReference
 ```
@@ -3531,7 +3531,7 @@ func InternalValue() GoogleBackupDrAutoProtectionPolicyCriteria
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryList
 ```
@@ -3680,7 +3680,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummaryOutputReference
 ```
@@ -3980,7 +3980,7 @@ func InternalValue() GoogleBackupDrAutoProtectionPolicyPolicyEvaluationSummary
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBackupDrAutoProtectionPolicy.GoogleBackupDrAutoProtectionPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebackupdrautoprotectionpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/googlebackupdrautoprotectionpolicy"
 
 googlebackupdrautoprotectionpolicy.NewGoogleBackupDrAutoProtectionPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBackupDrAutoProtectionPolicyTimeoutsOutputReference
 ```

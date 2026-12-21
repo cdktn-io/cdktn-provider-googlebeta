@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicy(scope Construct, id *string, config GoogleComputeSnapshotRecycleBinPolicyConfig) GoogleComputeSnapshotRecycleBinPolicy
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -877,7 +877,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicyConfig {
 	Connection: interface{},
@@ -890,7 +890,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Id: *string,
 	Project: *string,
 	Rules: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyTimeouts,
 }
 ```
 
@@ -1042,11 +1042,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicyRules {
 	Name: *string,
-	StandardSnapshots: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshots,
+	StandardSnapshots: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshots,
 }
 ```
 
@@ -1090,7 +1090,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshots.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshots {
 	RetentionDurationDays: *f64,
@@ -1124,7 +1124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicySystemRules {
 
@@ -1137,7 +1137,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshots.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshots {
 
@@ -1150,7 +1150,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 &googlecomputesnapshotrecyclebinpolicy.GoogleComputeSnapshotRecycleBinPolicyTimeouts {
 	Create: *string,
@@ -1212,7 +1212,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeSnapshotRecycleBinPolicyRulesList
 ```
@@ -1372,7 +1372,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeSnapshotRecycleBinPolicyRulesOutputReference
 ```
@@ -1703,7 +1703,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshotsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshotsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshotsOutputReference
 ```
@@ -1981,7 +1981,7 @@ func InternalValue() GoogleComputeSnapshotRecycleBinPolicyRulesStandardSnapshots
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicySystemRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeSnapshotRecycleBinPolicySystemRulesList
 ```
@@ -2130,7 +2130,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicySystemRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeSnapshotRecycleBinPolicySystemRulesOutputReference
 ```
@@ -2419,7 +2419,7 @@ func InternalValue() GoogleComputeSnapshotRecycleBinPolicySystemRules
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsList
 ```
@@ -2568,7 +2568,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSnapshotsOutputReference
 ```
@@ -2846,7 +2846,7 @@ func InternalValue() GoogleComputeSnapshotRecycleBinPolicySystemRulesStandardSna
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeSnapshotRecycleBinPolicy.GoogleComputeSnapshotRecycleBinPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputesnapshotrecyclebinpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputesnapshotrecyclebinpolicy"
 
 googlecomputesnapshotrecyclebinpolicy.NewGoogleComputeSnapshotRecycleBinPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeSnapshotRecycleBinPolicyTimeoutsOutputReference
 ```

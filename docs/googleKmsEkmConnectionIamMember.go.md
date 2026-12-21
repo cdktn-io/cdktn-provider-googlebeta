@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.NewGoogleKmsEkmConnectionIamMember(scope Construct, id *string, config GoogleKmsEkmConnectionIamMemberConfig) GoogleKmsEkmConnectionIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_IsTerraformEleme
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_IsTerraformResou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 &googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 &googlekmsekmconnectioniammember.GoogleKmsEkmConnectionIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekm
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleKmsEkmConnectionIamMember.GoogleKmsEkmConnectionIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlekmsekmconnectioniammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/googlekmsekmconnectioniammember"
 
 googlekmsekmconnectioniammember.NewGoogleKmsEkmConnectionIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleKmsEkmConnectionIamMemberConditionOutputReference
 ```

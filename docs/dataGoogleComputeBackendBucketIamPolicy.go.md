@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 datagooglecomputebackendbucketiampolicy.NewDataGoogleComputeBackendBucketIamPolicy(scope Construct, id *string, config DataGoogleComputeBackendBucketIamPolicyConfig) DataGoogleComputeBackendBucketIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeBackendBucketIamPolicy.DataGoogleComputeBackendBucketIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputebackendbucketiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputebackendbucketiampolicy"
 
 &datagooglecomputebackendbucketiampolicy.DataGoogleComputeBackendBucketIamPolicyConfig {
 	Connection: interface{},

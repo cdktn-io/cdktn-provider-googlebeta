@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.NewGoogleDataCatalogTagTemplateIamMember(scope Construct, id *string, config GoogleDataCatalogTagTemplateIamMemberConfig) GoogleDataCatalogTagTemplateIamMember
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 &googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 &googledatacatalogtagtemplateiammember.GoogleDataCatalogTagTemplateIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Member: *string,
 	Role: *string,
 	TagTemplate: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMemberCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataCatalogTagTemplateIamMember.GoogleDataCatalogTagTemplateIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatacatalogtagtemplateiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datacatalog/v23/googledatacatalogtagtemplateiammember"
 
 googledatacatalogtagtemplateiammember.NewGoogleDataCatalogTagTemplateIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataCatalogTagTemplateIamMemberConditionOutputReference
 ```

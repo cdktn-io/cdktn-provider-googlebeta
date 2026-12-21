@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.NewGoogleGeminiGdaObservabilitySetting(scope Construct, id *string, config GoogleGeminiGdaObservabilitySettingConfig) GoogleGeminiGdaObservabilitySetting
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySetting.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySetting.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySetting.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySetting.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySetting_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1023,7 +1023,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 &googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySettingConfig {
 	Connection: interface{},
@@ -1035,12 +1035,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlege
 	Provisioners: *[]interface{},
 	GdaObservabilitySettingId: *string,
 	Location: *string,
-	ConversationalAnalyticsSetting: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSetting,
+	ConversationalAnalyticsSetting: github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSetting,
 	DeletionPolicy: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingTimeouts,
 }
 ```
 
@@ -1262,7 +1262,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 &googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSetting {
 	FeedbackEnabled: interface{},
@@ -1344,7 +1344,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 &googlegeminigdaobservabilitysetting.GoogleGeminiGdaObservabilitySettingTimeouts {
 	Create: *string,
@@ -1406,7 +1406,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSettingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.NewGoogleGeminiGdaObservabilitySettingConversationalAnalyticsSettingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGeminiGdaObservabilitySettingConversationalAnalyticsSettingOutputReference
 ```
@@ -1771,7 +1771,7 @@ func InternalValue() GoogleGeminiGdaObservabilitySettingConversationalAnalyticsS
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySetting.GoogleGeminiGdaObservabilitySettingTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigdaobservabilitysetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigdaobservabilitysetting"
 
 googlegeminigdaobservabilitysetting.NewGoogleGeminiGdaObservabilitySettingTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGeminiGdaObservabilitySettingTimeoutsOutputReference
 ```

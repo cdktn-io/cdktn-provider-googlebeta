@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.NewGoogleSecretManagerRegionalSecretIamBinding(scope Construct, id *string, config GoogleSecretManagerRegionalSecretIamBindingConfig) GoogleSecretManagerRegionalSecretIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIam
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIam
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 &googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 &googlesecretmanagerregionalsecretiambinding.GoogleSecretManagerRegionalSecretIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlese
 	Members: *[]*string,
 	Role: *string,
 	SecretId: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretIamBinding.GoogleSecretManagerRegionalSecretIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretiambinding"
 
 googlesecretmanagerregionalsecretiambinding.NewGoogleSecretManagerRegionalSecretIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleSecretManagerRegionalSecretIamBindingConditionOutputReference
 ```

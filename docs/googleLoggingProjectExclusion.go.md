@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 googleloggingprojectexclusion.NewGoogleLoggingProjectExclusion(scope Construct, id *string, config GoogleLoggingProjectExclusionConfig) GoogleLoggingProjectExclusion
 ```
@@ -463,7 +463,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 googleloggingprojectexclusion.GoogleLoggingProjectExclusion_IsConstruct(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 googleloggingprojectexclusion.GoogleLoggingProjectExclusion_IsTerraformElement(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ googleloggingprojectexclusion.GoogleLoggingProjectExclusion_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 googleloggingprojectexclusion.GoogleLoggingProjectExclusion_IsTerraformResource(x interface{}) *bool
 ```
@@ -523,7 +523,7 @@ googleloggingprojectexclusion.GoogleLoggingProjectExclusion_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 googleloggingprojectexclusion.GoogleLoggingProjectExclusion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -884,7 +884,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleLoggingProjectExclusion.GoogleLoggingProjectExclusionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleloggingprojectexclusion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/logging/v23/googleloggingprojectexclusion"
 
 &googleloggingprojectexclusion.GoogleLoggingProjectExclusionConfig {
 	Connection: interface{},

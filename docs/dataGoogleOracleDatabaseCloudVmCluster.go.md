@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmCluster(scope Construct, id *string, config DataGoogleOracleDatabaseCloudVmClusterConfig) DataGoogleOracleDatabaseCloudVmCluster
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmCluster.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmCluster.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmCluster.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmCluster.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmCluster_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -922,7 +922,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 &datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmClusterConfig {
 	Connection: interface{},
@@ -1092,7 +1092,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterIdentityConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 &datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmClusterIdentityConnector {
 
@@ -1105,7 +1105,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 &datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmClusterProperties {
 
@@ -1118,7 +1118,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 &datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptions {
 
@@ -1131,7 +1131,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 &datagoogleoracledatabasecloudvmcluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZone {
 
@@ -1146,7 +1146,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorList
 ```
@@ -1295,7 +1295,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterIdentityConnectorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudVmClusterIdentityConnectorOutputReference
 ```
@@ -1584,7 +1584,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudVmClusterIdentityConnector
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsList
 ```
@@ -1733,7 +1733,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnosticsDataCollectionOptionsOutputReference
 ```
@@ -2033,7 +2033,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudVmClusterPropertiesDiagnostics
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesList
 ```
@@ -2182,7 +2182,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesOutputReference
 ```
@@ -2834,7 +2834,7 @@ func InternalValue() DataGoogleOracleDatabaseCloudVmClusterProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneList
 ```
@@ -2983,7 +2983,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseCloudVmCluster.DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasecloudvmcluster"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasecloudvmcluster"
 
 datagoogleoracledatabasecloudvmcluster.NewDataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseCloudVmClusterPropertiesTimeZoneOutputReference
 ```

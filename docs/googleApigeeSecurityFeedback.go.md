@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedback.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.NewGoogleApigeeSecurityFeedback(scope Construct, id *string, config GoogleApigeeSecurityFeedbackConfig) GoogleApigeeSecurityFeedback
 ```
@@ -503,7 +503,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedback.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedback.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedback.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedback.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.GoogleApigeeSecurityFeedback_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1045,7 +1045,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 &googleapigeesecurityfeedback.GoogleApigeeSecurityFeedbackConfig {
 	Connection: interface{},
@@ -1064,7 +1064,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleap
 	DisplayName: *string,
 	Id: *string,
 	Reason: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackTimeouts,
 }
 ```
 
@@ -1315,7 +1315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackFeedbackContexts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 &googleapigeesecurityfeedback.GoogleApigeeSecurityFeedbackFeedbackContexts {
 	Attribute: *string,
@@ -1365,7 +1365,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 &googleapigeesecurityfeedback.GoogleApigeeSecurityFeedbackTimeouts {
 	Create: *string,
@@ -1427,7 +1427,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackFeedbackContextsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.NewGoogleApigeeSecurityFeedbackFeedbackContextsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleApigeeSecurityFeedbackFeedbackContextsList
 ```
@@ -1587,7 +1587,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackFeedbackContextsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.NewGoogleApigeeSecurityFeedbackFeedbackContextsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleApigeeSecurityFeedbackFeedbackContextsOutputReference
 ```
@@ -1898,7 +1898,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityFeedback.GoogleApigeeSecurityFeedbackTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleapigeesecurityfeedback"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigeesecurityfeedback"
 
 googleapigeesecurityfeedback.NewGoogleApigeeSecurityFeedbackTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleApigeeSecurityFeedbackTimeoutsOutputReference
 ```

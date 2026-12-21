@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.NewGoogleEndpointsServiceConsumersIamMember(scope Construct, id *string, config GoogleEndpointsServiceConsumersIamMemberConfig) GoogleEndpointsServiceConsumersIamMember
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMembe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMembe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -894,7 +894,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 &googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMemberCondition {
 	Expression: *string,
@@ -954,7 +954,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 &googleendpointsserviceconsumersiammember.GoogleEndpointsServiceConsumersIamMemberConfig {
 	Connection: interface{},
@@ -968,7 +968,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleen
 	Member: *string,
 	Role: *string,
 	ServiceName: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMemberCondition,
 	Id: *string,
 }
 ```
@@ -1147,7 +1147,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleEndpointsServiceConsumersIamMember.GoogleEndpointsServiceConsumersIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleendpointsserviceconsumersiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/googleendpointsserviceconsumersiammember"
 
 googleendpointsserviceconsumersiammember.NewGoogleEndpointsServiceConsumersIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleEndpointsServiceConsumersIamMemberConditionOutputReference
 ```

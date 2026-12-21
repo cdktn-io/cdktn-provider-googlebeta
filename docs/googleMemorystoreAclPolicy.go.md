@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.NewGoogleMemorystoreAclPolicy(scope Construct, id *string, config GoogleMemorystoreAclPolicyConfig) GoogleMemorystoreAclPolicy
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.GoogleMemorystoreAclPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -965,7 +965,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 &googlememorystoreaclpolicy.GoogleMemorystoreAclPolicyConfig {
 	Connection: interface{},
@@ -981,7 +981,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleme
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyTimeouts,
 }
 ```
 
@@ -1191,7 +1191,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 &googlememorystoreaclpolicy.GoogleMemorystoreAclPolicyRules {
 	Rule: *string,
@@ -1247,7 +1247,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 &googlememorystoreaclpolicy.GoogleMemorystoreAclPolicyTimeouts {
 	Create: *string,
@@ -1309,7 +1309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.NewGoogleMemorystoreAclPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleMemorystoreAclPolicyRulesList
 ```
@@ -1469,7 +1469,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.NewGoogleMemorystoreAclPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleMemorystoreAclPolicyRulesOutputReference
 ```
@@ -1780,7 +1780,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMemorystoreAclPolicy.GoogleMemorystoreAclPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/googlememorystoreaclpolicy"
 
 googlememorystoreaclpolicy.NewGoogleMemorystoreAclPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleMemorystoreAclPolicyTimeoutsOutputReference
 ```

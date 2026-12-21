@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.NewDataGoogleBackupDrDataSourceReferences(scope Construct, id *string, config DataGoogleBackupDrDataSourceReferencesConfig) DataGoogleBackupDrDataSourceReferences
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferences.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferences.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferences.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferences.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferences_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -691,7 +691,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferencesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 &datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferencesConfig {
 	Connection: interface{},
@@ -842,7 +842,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferencesDataSourceReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 &datagooglebackupdrdatasourcereferences.DataGoogleBackupDrDataSourceReferencesDataSourceReferences {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferencesDataSourceReferencesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.NewDataGoogleBackupDrDataSourceReferencesDataSourceReferencesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBackupDrDataSourceReferencesDataSourceReferencesList
 ```
@@ -1006,7 +1006,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBackupDrDataSourceReferences.DataGoogleBackupDrDataSourceReferencesDataSourceReferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebackupdrdatasourcereferences"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/backupdr/v23/datagooglebackupdrdatasourcereferences"
 
 datagooglebackupdrdatasourcereferences.NewDataGoogleBackupDrDataSourceReferencesDataSourceReferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBackupDrDataSourceReferencesDataSourceReferencesOutputReference
 ```

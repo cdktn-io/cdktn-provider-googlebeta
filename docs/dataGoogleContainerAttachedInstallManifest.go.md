@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifest.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 datagooglecontainerattachedinstallmanifest.NewDataGoogleContainerAttachedInstallManifest(scope Construct, id *string, config DataGoogleContainerAttachedInstallManifestConfig) DataGoogleContainerAttachedInstallManifest
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifest.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallManifest_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifest.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallManifest_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallMan
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifest.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallManifest_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallMan
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifest.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallManifest_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -728,7 +728,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleContainerAttachedInstallManifest.DataGoogleContainerAttachedInstallManifestConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecontainerattachedinstallmanifest"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/containerattached/v23/datagooglecontainerattachedinstallmanifest"
 
 &datagooglecontainerattachedinstallmanifest.DataGoogleContainerAttachedInstallManifestConfig {
 	Connection: interface{},

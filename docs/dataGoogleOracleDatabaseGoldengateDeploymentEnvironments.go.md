@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.NewDataGoogleOracleDatabaseGoldengateDeploymentEnvironments(scope Construct, id *string, config DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsConfig) DataGoogleOracleDatabaseGoldengateDeploymentEnvironments
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabas
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabas
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -691,7 +691,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 &datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsConfig {
 	Connection: interface{},
@@ -844,7 +844,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 &datagoogleoracledatabasegoldengatedeploymentenvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironments {
 
@@ -859,7 +859,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.NewDataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsList
 ```
@@ -1008,7 +1008,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseGoldengateDeploymentEnvironments.DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabasegoldengatedeploymentenvironments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabasegoldengatedeploymentenvironments"
 
 datagoogleoracledatabasegoldengatedeploymentenvironments.NewDataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseGoldengateDeploymentEnvironmentsGoldengateDeploymentEnvironmentsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpus(scope Construct, id *string, config GoogleVertexAiRagCorpusConfig) GoogleVertexAiRagCorpus
 ```
@@ -543,7 +543,7 @@ func ResetVertexAiSearchConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpus.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.GoogleVertexAiRagCorpus_IsConstruct(x interface{}) *bool
 ```
@@ -575,7 +575,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpus.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.GoogleVertexAiRagCorpus_IsTerraformElement(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ googlevertexairagcorpus.GoogleVertexAiRagCorpus_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpus.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.GoogleVertexAiRagCorpus_IsTerraformResource(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ googlevertexairagcorpus.GoogleVertexAiRagCorpus_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpus.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.GoogleVertexAiRagCorpus_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1096,7 +1096,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusConfig {
 	Connection: interface{},
@@ -1110,12 +1110,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 	Region: *string,
 	DeletionPolicy: *string,
 	Description: *string,
-	EncryptionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusEncryptionSpec,
+	EncryptionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusEncryptionSpec,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusTimeouts,
-	VectorDbConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfig,
-	VertexAiSearchConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVertexAiSearchConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusTimeouts,
+	VectorDbConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfig,
+	VertexAiSearchConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVertexAiSearchConfig,
 }
 ```
 
@@ -1367,7 +1367,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusCorpusStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusCorpusStatus {
 
@@ -1380,7 +1380,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusEncryptionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusEncryptionSpec {
 	KmsKeyName: *string,
@@ -1420,7 +1420,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusTimeouts {
 	Create: *string,
@@ -1480,14 +1480,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfig {
-	ApiAuth: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuth,
-	Pinecone: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigPinecone,
-	RagEmbeddingModelConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfig,
-	RagManagedDb: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDb,
-	VertexVectorSearch: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearch,
+	ApiAuth: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuth,
+	Pinecone: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigPinecone,
+	RagEmbeddingModelConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfig,
+	RagManagedDb: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDb,
+	VertexVectorSearch: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearch,
 }
 ```
 
@@ -1578,10 +1578,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuth.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuth {
-	ApiKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfig,
+	ApiKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfig,
 }
 ```
 
@@ -1612,7 +1612,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfig {
 	ApiKeySecretVersion: *string,
@@ -1662,7 +1662,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigPinecone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigPinecone {
 	IndexName: *string,
@@ -1696,10 +1696,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfig {
-	VertexPredictionEndpoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpoint,
+	VertexPredictionEndpoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpoint,
 }
 ```
 
@@ -1730,7 +1730,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpoint {
 	Endpoint: *string,
@@ -1764,11 +1764,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDb.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDb {
-	Ann: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnn,
-	Knn: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnn,
+	Ann: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnn,
+	Knn: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnn,
 }
 ```
 
@@ -1814,7 +1814,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnn.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnn {
 	LeafCount: *f64,
@@ -1864,7 +1864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnn.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnn {
 
@@ -1877,7 +1877,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearch {
 	Index: *string,
@@ -1927,7 +1927,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVertexAiSearchConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 &googlevertexairagcorpus.GoogleVertexAiRagCorpusVertexAiSearchConfig {
 	ServingConfig: *string,
@@ -1963,7 +1963,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusCorpusStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusCorpusStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleVertexAiRagCorpusCorpusStatusList
 ```
@@ -2112,7 +2112,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusCorpusStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusCorpusStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleVertexAiRagCorpusCorpusStatusOutputReference
 ```
@@ -2401,7 +2401,7 @@ func InternalValue() GoogleVertexAiRagCorpusCorpusStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusEncryptionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusEncryptionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusEncryptionSpecOutputReference
 ```
@@ -2672,7 +2672,7 @@ func InternalValue() GoogleVertexAiRagCorpusEncryptionSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusTimeoutsOutputReference
 ```
@@ -3008,7 +3008,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfigOutputReference
 ```
@@ -3315,7 +3315,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigApiAuthApiKeyConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigApiAuthOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigApiAuthOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigApiAuthOutputReference
 ```
@@ -3606,7 +3606,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigApiAuth
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigOutputReference
 ```
@@ -4065,7 +4065,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigPineconeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigPineconeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigPineconeOutputReference
 ```
@@ -4336,7 +4336,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigPinecone
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigOutputReference
 ```
@@ -4627,7 +4627,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfigVertexPredictionEndpointOutputReference
 ```
@@ -4920,7 +4920,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigRagEmbeddingModelConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnnOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnnOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnnOutputReference
 ```
@@ -5227,7 +5227,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbAnn
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnnOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnnOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnnOutputReference
 ```
@@ -5476,7 +5476,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbKnn
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigRagManagedDbOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigRagManagedDbOutputReference
 ```
@@ -5809,7 +5809,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigRagManagedDb
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearchOutputReference
 ```
@@ -6102,7 +6102,7 @@ func InternalValue() GoogleVertexAiRagCorpusVectorDbConfigVertexVectorSearch
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiRagCorpus.GoogleVertexAiRagCorpusVertexAiSearchConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexairagcorpus"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexairagcorpus"
 
 googlevertexairagcorpus.NewGoogleVertexAiRagCorpusVertexAiSearchConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiRagCorpusVertexAiSearchConfigOutputReference
 ```

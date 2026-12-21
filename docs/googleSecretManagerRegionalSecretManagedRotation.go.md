@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotation(scope Construct, id *string, config GoogleSecretManagerRegionalSecretManagedRotationConfig) GoogleSecretManagerRegionalSecretManagedRotation
 ```
@@ -482,7 +482,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotation_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotation_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotation_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -914,7 +914,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentials {
 	InstanceId: *string,
@@ -1014,7 +1014,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationConfig {
 	Connection: interface{},
@@ -1024,12 +1024,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlese
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	CloudSqlSingleUserCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentials,
+	CloudSqlSingleUserCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentials,
 	Location: *string,
 	SecretId: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationTimeouts,
 }
 ```
 
@@ -1211,7 +1211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationRotation {
 
@@ -1224,7 +1224,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlese
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatus {
 
@@ -1237,7 +1237,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlese
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusError {
 
@@ -1250,7 +1250,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlese
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 &googlesecretmanagerregionalsecretmanagedrotation.GoogleSecretManagerRegionalSecretManagedRotationTimeouts {
 	Create: *string,
@@ -1298,7 +1298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSingleUserCredentialsOutputReference
 ```
@@ -1680,7 +1680,7 @@ func InternalValue() GoogleSecretManagerRegionalSecretManagedRotationCloudSqlSin
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationList
 ```
@@ -1829,7 +1829,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorList
 ```
@@ -1978,7 +1978,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusErrorOutputReference
 ```
@@ -2267,7 +2267,7 @@ func InternalValue() GoogleSecretManagerRegionalSecretManagedRotationRotationMan
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusList
 ```
@@ -2416,7 +2416,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationManagedRotationStatusOutputReference
 ```
@@ -2705,7 +2705,7 @@ func InternalValue() GoogleSecretManagerRegionalSecretManagedRotationRotationMan
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationRotationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationRotationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleSecretManagerRegionalSecretManagedRotationRotationOutputReference
 ```
@@ -2983,7 +2983,7 @@ func InternalValue() GoogleSecretManagerRegionalSecretManagedRotationRotation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSecretManagerRegionalSecretManagedRotation.GoogleSecretManagerRegionalSecretManagedRotationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesecretmanagerregionalsecretmanagedrotation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/secretmanagerregional/v23/googlesecretmanagerregionalsecretmanagedrotation"
 
 googlesecretmanagerregionalsecretmanagedrotation.NewGoogleSecretManagerRegionalSecretManagedRotationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleSecretManagerRegionalSecretManagedRotationTimeoutsOutputReference
 ```

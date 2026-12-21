@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndex.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.NewGoogleVectorSearchIndex(scope Construct, id *string, config GoogleVectorSearchIndexConfig) GoogleVectorSearchIndex
 ```
@@ -565,7 +565,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndex.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.GoogleVectorSearchIndex_IsConstruct(x interface{}) *bool
 ```
@@ -597,7 +597,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndex.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.GoogleVectorSearchIndex_IsTerraformElement(x interface{}) *bool
 ```
@@ -611,7 +611,7 @@ googlevectorsearchindex.GoogleVectorSearchIndex_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndex.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.GoogleVectorSearchIndex_IsTerraformResource(x interface{}) *bool
 ```
@@ -625,7 +625,7 @@ googlevectorsearchindex.GoogleVectorSearchIndex_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndex.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.GoogleVectorSearchIndex_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1283,7 +1283,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 &googlevectorsearchindex.GoogleVectorSearchIndexConfig {
 	Connection: interface{},
@@ -1297,9 +1297,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 	IndexField: *string,
 	IndexId: *string,
 	Location: *string,
-	DedicatedInfrastructure: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructure,
+	DedicatedInfrastructure: github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructure,
 	DeletionPolicy: *string,
-	DenseScann: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVectorSearchIndex.GoogleVectorSearchIndexDenseScann,
+	DenseScann: github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23.googleVectorSearchIndex.GoogleVectorSearchIndexDenseScann,
 	Description: *string,
 	DisplayName: *string,
 	DistanceMetric: *string,
@@ -1309,7 +1309,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 	Project: *string,
 	SkipWait: interface{},
 	StoreFields: *[]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVectorSearchIndex.GoogleVectorSearchIndexTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23.googleVectorSearchIndex.GoogleVectorSearchIndexTimeouts,
 }
 ```
 
@@ -1681,10 +1681,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructure.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 &googlevectorsearchindex.GoogleVectorSearchIndexDedicatedInfrastructure {
-	AutoscalingSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpec,
+	AutoscalingSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpec,
 	Mode: *string,
 }
 ```
@@ -1731,7 +1731,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 &googlevectorsearchindex.GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpec {
 	MaxReplicaCount: *f64,
@@ -1788,7 +1788,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDenseScann.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 &googlevectorsearchindex.GoogleVectorSearchIndexDenseScann {
 	FeatureNormType: *string,
@@ -1822,7 +1822,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 &googlevectorsearchindex.GoogleVectorSearchIndexTimeouts {
 	Create: *string,
@@ -1884,7 +1884,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.NewGoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSpecOutputReference
 ```
@@ -2191,7 +2191,7 @@ func InternalValue() GoogleVectorSearchIndexDedicatedInfrastructureAutoscalingSp
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDedicatedInfrastructureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.NewGoogleVectorSearchIndexDedicatedInfrastructureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVectorSearchIndexDedicatedInfrastructureOutputReference
 ```
@@ -2511,7 +2511,7 @@ func InternalValue() GoogleVectorSearchIndexDedicatedInfrastructure
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexDenseScannOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.NewGoogleVectorSearchIndexDenseScannOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVectorSearchIndexDenseScannOutputReference
 ```
@@ -2789,7 +2789,7 @@ func InternalValue() GoogleVectorSearchIndexDenseScann
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVectorSearchIndex.GoogleVectorSearchIndexTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevectorsearchindex"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vectorsearch/v23/googlevectorsearchindex"
 
 googlevectorsearchindex.NewGoogleVectorSearchIndexTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVectorSearchIndexTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 googleclouddeploydeliverypipelineiampolicy.NewGoogleClouddeployDeliveryPipelineIamPolicy(scope Construct, id *string, config GoogleClouddeployDeliveryPipelineIamPolicyConfig) GoogleClouddeployDeliveryPipelineIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamP
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamP
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleClouddeployDeliveryPipelineIamPolicy.GoogleClouddeployDeliveryPipelineIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleclouddeploydeliverypipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/clouddeploy/v23/googleclouddeploydeliverypipelineiampolicy"
 
 &googleclouddeploydeliverypipelineiampolicy.GoogleClouddeployDeliveryPipelineIamPolicyConfig {
 	Connection: interface{},

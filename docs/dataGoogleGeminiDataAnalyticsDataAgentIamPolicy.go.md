@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 datagooglegeminidataanalyticsdataagentiampolicy.NewDataGoogleGeminiDataAnalyticsDataAgentIamPolicy(scope Construct, id *string, config DataGoogleGeminiDataAnalyticsDataAgentIamPolicyConfig) DataGoogleGeminiDataAnalyticsDataAgentIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleGeminiDataAnalyticsDataAgentIamPolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglegeminidataanalyticsdataagentiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23/datagooglegeminidataanalyticsdataagentiampolicy"
 
 &datagooglegeminidataanalyticsdataagentiampolicy.DataGoogleGeminiDataAnalyticsDataAgentIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 googlebiglakeicebergcatalogiampolicy.NewGoogleBiglakeIcebergCatalogIamPolicy(scope Construct, id *string, config GoogleBiglakeIcebergCatalogIamPolicyConfig) GoogleBiglakeIcebergCatalogIamPolicy
 ```
@@ -449,7 +449,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -837,7 +837,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamPolicy.GoogleBiglakeIcebergCatalogIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiampolicy"
 
 &googlebiglakeicebergcatalogiampolicy.GoogleBiglakeIcebergCatalogIamPolicyConfig {
 	Connection: interface{},

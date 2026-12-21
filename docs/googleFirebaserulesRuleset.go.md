@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRuleset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRuleset(scope Construct, id *string, config GoogleFirebaserulesRulesetConfig) GoogleFirebaserulesRuleset
 ```
@@ -489,7 +489,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRuleset.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.GoogleFirebaserulesRuleset_IsConstruct(x interface{}) *bool
 ```
@@ -521,7 +521,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRuleset.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.GoogleFirebaserulesRuleset_IsTerraformElement(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ googlefirebaserulesruleset.GoogleFirebaserulesRuleset_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRuleset.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.GoogleFirebaserulesRuleset_IsTerraformResource(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlefirebaserulesruleset.GoogleFirebaserulesRuleset_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRuleset.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.GoogleFirebaserulesRuleset_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -921,7 +921,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 &googlefirebaserulesruleset.GoogleFirebaserulesRulesetConfig {
 	Connection: interface{},
@@ -931,11 +931,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefi
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Source: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSource,
+	Source: github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSource,
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetTimeouts,
 }
 ```
 
@@ -1111,7 +1111,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetMetadata.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 &googlefirebaserulesruleset.GoogleFirebaserulesRulesetMetadata {
 
@@ -1124,7 +1124,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 &googlefirebaserulesruleset.GoogleFirebaserulesRulesetSource {
 	Files: interface{},
@@ -1174,7 +1174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSourceFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 &googlefirebaserulesruleset.GoogleFirebaserulesRulesetSourceFiles {
 	Content: *string,
@@ -1240,7 +1240,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 &googlefirebaserulesruleset.GoogleFirebaserulesRulesetTimeouts {
 	Create: *string,
@@ -1288,7 +1288,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetMetadataList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetMetadataList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleFirebaserulesRulesetMetadataList
 ```
@@ -1437,7 +1437,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetMetadataOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetMetadataOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleFirebaserulesRulesetMetadataOutputReference
 ```
@@ -1715,7 +1715,7 @@ func InternalValue() GoogleFirebaserulesRulesetMetadata
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSourceFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetSourceFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleFirebaserulesRulesetSourceFilesList
 ```
@@ -1875,7 +1875,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSourceFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetSourceFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleFirebaserulesRulesetSourceFilesOutputReference
 ```
@@ -2215,7 +2215,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirebaserulesRulesetSourceOutputReference
 ```
@@ -2528,7 +2528,7 @@ func InternalValue() GoogleFirebaserulesRulesetSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirebaserulesRuleset.GoogleFirebaserulesRulesetTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirebaserulesruleset"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firebaserules/v23/googlefirebaserulesruleset"
 
 googlefirebaserulesruleset.NewGoogleFirebaserulesRulesetTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirebaserulesRulesetTimeoutsOutputReference
 ```

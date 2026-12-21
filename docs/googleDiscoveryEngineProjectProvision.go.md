@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvision.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.NewGoogleDiscoveryEngineProjectProvision(scope Construct, id *string, config GoogleDiscoveryEngineProjectProvisionConfig) GoogleDiscoveryEngineProjectProvision
 ```
@@ -517,7 +517,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvision.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvision.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvision.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvision.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvision_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -982,7 +982,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 &googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvisionConfig {
 	Connection: interface{},
@@ -998,8 +998,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledi
 	Location: *string,
 	Project: *string,
 	ProvisionIntent: *string,
-	SaasParams: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionSaasParams,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionTimeouts,
+	SaasParams: github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionSaasParams,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionTimeouts,
 }
 ```
 
@@ -1220,7 +1220,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionSaasParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 &googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvisionSaasParams {
 	AcceptBizQos: interface{},
@@ -1270,7 +1270,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 &googlediscoveryengineprojectprovision.GoogleDiscoveryEngineProjectProvisionTimeouts {
 	Create: *string,
@@ -1318,7 +1318,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionSaasParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.NewGoogleDiscoveryEngineProjectProvisionSaasParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDiscoveryEngineProjectProvisionSaasParamsOutputReference
 ```
@@ -1625,7 +1625,7 @@ func InternalValue() GoogleDiscoveryEngineProjectProvisionSaasParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineProjectProvision.GoogleDiscoveryEngineProjectProvisionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlediscoveryengineprojectprovision"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/discoveryengine/v23/googlediscoveryengineprojectprovision"
 
 googlediscoveryengineprojectprovision.NewGoogleDiscoveryEngineProjectProvisionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDiscoveryEngineProjectProvisionTimeoutsOutputReference
 ```

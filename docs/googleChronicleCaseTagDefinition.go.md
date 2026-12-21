@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.NewGoogleChronicleCaseTagDefinition(scope Construct, id *string, config GoogleChronicleCaseTagDefinitionConfig) GoogleChronicleCaseTagDefinition
 ```
@@ -483,7 +483,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1080,7 +1080,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 &googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinitionConfig {
 	Connection: interface{},
@@ -1102,7 +1102,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlech
 	Id: *string,
 	Project: *string,
 	PropertyName: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts,
 }
 ```
 
@@ -1398,7 +1398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 &googlechroniclecasetagdefinition.GoogleChronicleCaseTagDefinitionTimeouts {
 	Create: *string,
@@ -1460,7 +1460,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasetagdefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasetagdefinition"
 
 googlechroniclecasetagdefinition.NewGoogleChronicleCaseTagDefinitionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleChronicleCaseTagDefinitionTimeoutsOutputReference
 ```

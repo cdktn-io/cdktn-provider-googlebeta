@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnection(scope Construct, id *string, config GoogleDatabaseMigrationServicePrivateConnectionConfig) GoogleDatabaseMigrationServicePrivateConnection
 ```
@@ -557,7 +557,7 @@ func ResetVpcPeeringConfig()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnection_IsConstruct(x interface{}) *bool
 ```
@@ -589,7 +589,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnection_IsTerraformResource(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1165,7 +1165,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionConfig {
 	Connection: interface{},
@@ -1183,10 +1183,10 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	PscInterfaceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfig,
-	ReservedPublicIpConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfig,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionTimeouts,
-	VpcPeeringConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfig,
+	PscInterfaceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfig,
+	ReservedPublicIpConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionTimeouts,
+	VpcPeeringConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfig,
 }
 ```
 
@@ -1468,7 +1468,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionError.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionError {
 
@@ -1481,7 +1481,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfig {
 	NetworkAttachment: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfig {
 	NatIpsCount: *f64,
@@ -1549,7 +1549,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionTimeouts {
 	Create: *string,
@@ -1609,7 +1609,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 &googledatabasemigrationserviceprivateconnection.GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfig {
 	Subnet: *string,
@@ -1661,7 +1661,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionErrorList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionErrorList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDatabaseMigrationServicePrivateConnectionErrorList
 ```
@@ -1810,7 +1810,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionErrorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionErrorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDatabaseMigrationServicePrivateConnectionErrorOutputReference
 ```
@@ -2099,7 +2099,7 @@ func InternalValue() GoogleDatabaseMigrationServicePrivateConnectionError
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDatabaseMigrationServicePrivateConnectionPscInterfaceConfigOutputReference
 ```
@@ -2370,7 +2370,7 @@ func InternalValue() GoogleDatabaseMigrationServicePrivateConnectionPscInterface
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDatabaseMigrationServicePrivateConnectionReservedPublicIpConfigOutputReference
 ```
@@ -2659,7 +2659,7 @@ func InternalValue() GoogleDatabaseMigrationServicePrivateConnectionReservedPubl
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDatabaseMigrationServicePrivateConnectionTimeoutsOutputReference
 ```
@@ -2995,7 +2995,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDatabaseMigrationServicePrivateConnection.GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatabasemigrationserviceprivateconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/databasemigrationservice/v23/googledatabasemigrationserviceprivateconnection"
 
 googledatabasemigrationserviceprivateconnection.NewGoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDatabaseMigrationServicePrivateConnectionVpcPeeringConfigOutputReference
 ```

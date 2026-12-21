@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.NewGoogleDataplexEntryGroup(scope Construct, id *string, config GoogleDataplexEntryGroupConfig) GoogleDataplexEntryGroup
 ```
@@ -511,7 +511,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.GoogleDataplexEntryGroup_IsConstruct(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.GoogleDataplexEntryGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ googledataplexentrygroup.GoogleDataplexEntryGroup_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.GoogleDataplexEntryGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -571,7 +571,7 @@ googledataplexentrygroup.GoogleDataplexEntryGroup_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.GoogleDataplexEntryGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1075,7 +1075,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 &googledataplexentrygroup.GoogleDataplexEntryGroupConfig {
 	Connection: interface{},
@@ -1093,7 +1093,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Labels: *map[string]*string,
 	Location: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataplexEntryGroup.GoogleDataplexEntryGroupTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23.googleDataplexEntryGroup.GoogleDataplexEntryGroupTimeouts,
 }
 ```
 
@@ -1330,7 +1330,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroupTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 &googledataplexentrygroup.GoogleDataplexEntryGroupTimeouts {
 	Create: *string,
@@ -1392,7 +1392,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataplexEntryGroup.GoogleDataplexEntryGroupTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataplexentrygroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataplex/v23/googledataplexentrygroup"
 
 googledataplexentrygroup.NewGoogleDataplexEntryGroupTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataplexEntryGroupTimeoutsOutputReference
 ```

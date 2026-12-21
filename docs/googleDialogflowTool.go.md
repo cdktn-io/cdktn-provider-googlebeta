@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowTool.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowTool(scope Construct, id *string, config GoogleDialogflowToolConfig) GoogleDialogflowTool
 ```
@@ -564,7 +564,7 @@ func ResetToolId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowTool.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.GoogleDialogflowTool_IsConstruct(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowTool.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.GoogleDialogflowTool_IsTerraformElement(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ googledialogflowtool.GoogleDialogflowTool_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowTool.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.GoogleDialogflowTool_IsTerraformResource(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ googledialogflowtool.GoogleDialogflowTool_IsTerraformResource(x interface{}) *bo
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowTool.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.GoogleDialogflowTool_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1194,7 +1194,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolConfig {
 	Connection: interface{},
@@ -1207,15 +1207,15 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledi
 	Location: *string,
 	ToolKey: *string,
 	ActionConfirmationRequirement: *map[string]*string,
-	ConnectorSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolConnectorSpec,
+	ConnectorSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolConnectorSpec,
 	DeletionPolicy: *string,
 	Description: *string,
 	DisplayName: *string,
-	FunctionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolFunctionSpec,
+	FunctionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolFunctionSpec,
 	Id: *string,
-	OpenApiSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpec,
+	OpenApiSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpec,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolTimeouts,
 	ToolId: *string,
 }
 ```
@@ -1520,7 +1520,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolConnectorSpec {
 	Actions: interface{},
@@ -1572,11 +1572,11 @@ Note: The above comment contained a comment block ending sequence (* followed by
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolConnectorSpecActions {
 	ConnectionActionId: *string,
-	EntityOperation: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsEntityOperation,
+	EntityOperation: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsEntityOperation,
 	InputFields: *[]*string,
 	OutputFields: *[]*string,
 }
@@ -1658,7 +1658,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsEntityOperation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolConnectorSpecActionsEntityOperation {
 	EntityId: *string,
@@ -1708,7 +1708,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolFunctionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolFunctionSpec {
 	InputSchema: *string,
@@ -1782,13 +1782,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpec {
 	TextSchema: *string,
-	Authentication: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthentication,
-	ServiceDirectoryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecServiceDirectoryConfig,
-	TlsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfig,
+	Authentication: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthentication,
+	ServiceDirectoryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecServiceDirectoryConfig,
+	TlsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfig,
 }
 ```
 
@@ -1867,13 +1867,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecAuthentication {
-	ApiKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfig,
-	BearerTokenConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfig,
-	OauthConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfig,
-	ServiceAgentAuthConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfig,
+	ApiKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfig,
+	BearerTokenConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfig,
+	OauthConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfig,
+	ServiceAgentAuthConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfig,
 }
 ```
 
@@ -1949,7 +1949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfig {
 	KeyName: *string,
@@ -2037,7 +2037,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfig {
 	SecretVersionForToken: *string,
@@ -2091,7 +2091,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfig {
 	ClientId: *string,
@@ -2209,7 +2209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfig {
 	ServiceAgentAuth: *string,
@@ -2246,7 +2246,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecServiceDirectoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecServiceDirectoryConfig {
 	Service: *string,
@@ -2280,7 +2280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecTlsConfig {
 	CaCerts: interface{},
@@ -2314,7 +2314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfigCaCerts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolOpenApiSpecTlsConfigCaCerts {
 	Cert: *string,
@@ -2369,7 +2369,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 &googledialogflowtool.GoogleDialogflowToolTimeouts {
 	Create: *string,
@@ -2431,7 +2431,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsEntityOperationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolConnectorSpecActionsEntityOperationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolConnectorSpecActionsEntityOperationOutputReference
 ```
@@ -2724,7 +2724,7 @@ func InternalValue() GoogleDialogflowToolConnectorSpecActionsEntityOperation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolConnectorSpecActionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDialogflowToolConnectorSpecActionsList
 ```
@@ -2884,7 +2884,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecActionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolConnectorSpecActionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDialogflowToolConnectorSpecActionsOutputReference
 ```
@@ -3280,7 +3280,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolConnectorSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolConnectorSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolConnectorSpecOutputReference
 ```
@@ -3586,7 +3586,7 @@ func InternalValue() GoogleDialogflowToolConnectorSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolFunctionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolFunctionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolFunctionSpecOutputReference
 ```
@@ -3922,7 +3922,7 @@ func InternalValue() GoogleDialogflowToolFunctionSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfigOutputReference
 ```
@@ -4273,7 +4273,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecAuthenticationApiKeyConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenConfigOutputReference
 ```
@@ -4580,7 +4580,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecAuthenticationBearerTokenCon
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecAuthenticationOauthConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfigOutputReference
 ```
@@ -4982,7 +4982,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecAuthenticationOauthConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecAuthenticationOutputReference
 ```
@@ -5399,7 +5399,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecAuthentication
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAuthConfigOutputReference
 ```
@@ -5677,7 +5677,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecAuthenticationServiceAgentAu
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecOutputReference
 ```
@@ -6074,7 +6074,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecServiceDirectoryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecServiceDirectoryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecServiceDirectoryConfigOutputReference
 ```
@@ -6345,7 +6345,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecServiceDirectoryConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfigCaCertsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecTlsConfigCaCertsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDialogflowToolOpenApiSpecTlsConfigCaCertsList
 ```
@@ -6505,7 +6505,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfigCaCertsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecTlsConfigCaCertsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDialogflowToolOpenApiSpecTlsConfigCaCertsOutputReference
 ```
@@ -6816,7 +6816,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolOpenApiSpecTlsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolOpenApiSpecTlsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolOpenApiSpecTlsConfigOutputReference
 ```
@@ -7100,7 +7100,7 @@ func InternalValue() GoogleDialogflowToolOpenApiSpecTlsConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowTool.GoogleDialogflowToolTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowtool"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledialogflowtool"
 
 googledialogflowtool.NewGoogleDialogflowToolTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowToolTimeoutsOutputReference
 ```

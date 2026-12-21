@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.NewGoogleStorageManagedFolder(scope Construct, id *string, config GoogleStorageManagedFolderConfig) GoogleStorageManagedFolder
 ```
@@ -496,7 +496,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolder.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.GoogleStorageManagedFolder_IsConstruct(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolder.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.GoogleStorageManagedFolder_IsTerraformElement(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ googlestoragemanagedfolder.GoogleStorageManagedFolder_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolder.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.GoogleStorageManagedFolder_IsTerraformResource(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ googlestoragemanagedfolder.GoogleStorageManagedFolder_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolder.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.GoogleStorageManagedFolder_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -983,7 +983,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 &googlestoragemanagedfolder.GoogleStorageManagedFolderConfig {
 	Connection: interface{},
@@ -998,8 +998,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlest
 	DeletionPolicy: *string,
 	ForceDestroy: interface{},
 	Id: *string,
-	RapidCacheConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfig,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleStorageManagedFolder.GoogleStorageManagedFolderTimeouts,
+	RapidCacheConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23.googleStorageManagedFolder.GoogleStorageManagedFolderTimeouts,
 }
 ```
 
@@ -1209,7 +1209,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 &googlestoragemanagedfolder.GoogleStorageManagedFolderRapidCacheConfig {
 	Policies: interface{},
@@ -1243,7 +1243,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfigPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 &googlestoragemanagedfolder.GoogleStorageManagedFolderRapidCacheConfigPolicies {
 	RapidCacheId: *string,
@@ -1298,7 +1298,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 &googlestoragemanagedfolder.GoogleStorageManagedFolderTimeouts {
 	Create: *string,
@@ -1360,7 +1360,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.NewGoogleStorageManagedFolderRapidCacheConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleStorageManagedFolderRapidCacheConfigOutputReference
 ```
@@ -1644,7 +1644,7 @@ func InternalValue() GoogleStorageManagedFolderRapidCacheConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfigPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.NewGoogleStorageManagedFolderRapidCacheConfigPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleStorageManagedFolderRapidCacheConfigPoliciesList
 ```
@@ -1804,7 +1804,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderRapidCacheConfigPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.NewGoogleStorageManagedFolderRapidCacheConfigPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleStorageManagedFolderRapidCacheConfigPoliciesOutputReference
 ```
@@ -2122,7 +2122,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolder.GoogleStorageManagedFolderTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestoragemanagedfolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storage/v23/googlestoragemanagedfolder"
 
 googlestoragemanagedfolder.NewGoogleStorageManagedFolderTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleStorageManagedFolderTimeoutsOutputReference
 ```

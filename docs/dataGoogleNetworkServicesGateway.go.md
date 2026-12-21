@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGateway.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 datagooglenetworkservicesgateway.NewDataGoogleNetworkServicesGateway(scope Construct, id *string, config DataGoogleNetworkServicesGatewayConfig) DataGoogleNetworkServicesGateway
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGateway.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGateway.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_IsTerraformEle
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGateway.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_IsTerraformDat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGateway.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 datagooglenetworkservicesgateway.DataGoogleNetworkServicesGateway_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -955,7 +955,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleNetworkServicesGateway.DataGoogleNetworkServicesGatewayConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglenetworkservicesgateway"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/datagooglenetworkservicesgateway"
 
 &datagooglenetworkservicesgateway.DataGoogleNetworkServicesGatewayConfig {
 	Connection: interface{},

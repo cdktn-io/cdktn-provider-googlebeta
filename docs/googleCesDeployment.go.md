@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeployment(scope Construct, id *string, config GoogleCesDeploymentConfig) GoogleCesDeployment
 ```
@@ -556,7 +556,7 @@ func ResetWhatsappCredentials()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeployment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.GoogleCesDeployment_IsConstruct(x interface{}) *bool
 ```
@@ -588,7 +588,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeployment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.GoogleCesDeployment_IsTerraformElement(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ googlecesdeployment.GoogleCesDeployment_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeployment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.GoogleCesDeployment_IsTerraformResource(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ googlecesdeployment.GoogleCesDeployment_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeployment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.GoogleCesDeployment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1175,16 +1175,16 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfile.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentChannelProfile {
 	ChannelType: *string,
 	DisableBargeInControl: interface{},
 	DisableDtmf: interface{},
-	PersonaProperty: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentChannelProfilePersonaProperty,
+	PersonaProperty: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentChannelProfilePersonaProperty,
 	ProfileId: *string,
-	WebWidgetConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfig,
-	WhatsappConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentChannelProfileWhatsappConfig,
+	WebWidgetConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfig,
+	WhatsappConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentChannelProfileWhatsappConfig,
 }
 ```
 
@@ -1309,7 +1309,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfilePersonaProperty.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentChannelProfilePersonaProperty {
 	Persona: *string,
@@ -1343,11 +1343,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentChannelProfileWebWidgetConfig {
 	Modality: *string,
-	SecuritySettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettings,
+	SecuritySettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettings,
 	Theme: *string,
 	WebWidgetTitle: *string,
 }
@@ -1425,7 +1425,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettings {
 	AllowedOrigins: *[]*string,
@@ -1513,7 +1513,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWhatsappConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentChannelProfileWhatsappConfig {
 	PhoneNumberId: *string,
@@ -1579,7 +1579,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentConfig {
 	Connection: interface{},
@@ -1591,17 +1591,17 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlece
 	Provisioners: *[]interface{},
 	App: *string,
 	AppVersion: *string,
-	ChannelProfile: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentChannelProfile,
+	ChannelProfile: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentChannelProfile,
 	DisplayName: *string,
 	Location: *string,
 	DeletionPolicy: *string,
 	Id: *string,
-	InstagramCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentInstagramCredentials,
+	InstagramCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentInstagramCredentials,
 	Modality: *string,
-	ModelSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentModelSettings,
+	ModelSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentModelSettings,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentTimeouts,
-	WhatsappCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCesDeployment.GoogleCesDeploymentWhatsappCredentials,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentTimeouts,
+	WhatsappCredentials: github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23.googleCesDeployment.GoogleCesDeploymentWhatsappCredentials,
 }
 ```
 
@@ -1895,7 +1895,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentInstagramCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentInstagramCredentials {
 	AuthCode: *string,
@@ -1979,7 +1979,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentModelSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentModelSettings {
 	Model: *string,
@@ -2052,7 +2052,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentTimeouts {
 	Create: *string,
@@ -2112,7 +2112,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentWhatsappCredentials.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 &googlecesdeployment.GoogleCesDeploymentWhatsappCredentials {
 	BusinessAccountId: *string,
@@ -2296,7 +2296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentChannelProfileOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentChannelProfileOutputReference
 ```
@@ -2787,7 +2787,7 @@ func InternalValue() GoogleCesDeploymentChannelProfile
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentChannelProfilePersonaPropertyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentChannelProfilePersonaPropertyOutputReference
 ```
@@ -3065,7 +3065,7 @@ func InternalValue() GoogleCesDeploymentChannelProfilePersonaProperty
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentChannelProfileWebWidgetConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentChannelProfileWebWidgetConfigOutputReference
 ```
@@ -3443,7 +3443,7 @@ func InternalValue() GoogleCesDeploymentChannelProfileWebWidgetConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySettingsOutputReference
 ```
@@ -3808,7 +3808,7 @@ func InternalValue() GoogleCesDeploymentChannelProfileWebWidgetConfigSecuritySet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentChannelProfileWhatsappConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentChannelProfileWhatsappConfigOutputReference
 ```
@@ -4163,7 +4163,7 @@ func InternalValue() GoogleCesDeploymentChannelProfileWhatsappConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentInstagramCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentInstagramCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentInstagramCredentialsOutputReference
 ```
@@ -4530,7 +4530,7 @@ func InternalValue() GoogleCesDeploymentInstagramCredentials
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentModelSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentModelSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentModelSettingsOutputReference
 ```
@@ -4866,7 +4866,7 @@ func InternalValue() GoogleCesDeploymentModelSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentTimeoutsOutputReference
 ```
@@ -5202,7 +5202,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesDeployment.GoogleCesDeploymentWhatsappCredentialsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecesdeployment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesdeployment"
 
 googlecesdeployment.NewGoogleCesDeploymentWhatsappCredentialsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCesDeploymentWhatsappCredentialsOutputReference
 ```

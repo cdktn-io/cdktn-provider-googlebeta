@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersion.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersion(scope Construct, id *string, config GoogleAppEngineStandardAppVersionConfig) GoogleAppEngineStandardAppVersion
 ```
@@ -719,7 +719,7 @@ func ResetVpcAccessConnector()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersion.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_IsConstruct(x interface{}) *bool
 ```
@@ -751,7 +751,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersion.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_IsTerraformElement(x interface{}) *bool
 ```
@@ -765,7 +765,7 @@ googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_IsTerraformE
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersion.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_IsTerraformResource(x interface{}) *bool
 ```
@@ -779,7 +779,7 @@ googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_IsTerraformR
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersion.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.GoogleAppEngineStandardAppVersion_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1591,7 +1591,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScaling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionAutomaticScaling {
 	MaxConcurrentRequests: *f64,
@@ -1599,7 +1599,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleap
 	MaxPendingLatency: *string,
 	MinIdleInstances: *f64,
 	MinPendingLatency: *string,
-	StandardSchedulerSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettings,
+	StandardSchedulerSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettings,
 }
 ```
 
@@ -1713,7 +1713,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettings {
 	MaxInstances: *f64,
@@ -1801,7 +1801,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionBasicScaling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionBasicScaling {
 	MaxInstances: *f64,
@@ -1853,7 +1853,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionConfig {
 	Connection: interface{},
@@ -1863,14 +1863,14 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleap
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Deployment: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeployment,
-	Entrypoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionEntrypoint,
+	Deployment: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeployment,
+	Entrypoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionEntrypoint,
 	Runtime: *string,
 	Service: *string,
 	AppEngineApis: interface{},
 	AppEngineBundledServices: *[]*string,
-	AutomaticScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScaling,
-	BasicScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionBasicScaling,
+	AutomaticScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScaling,
+	BasicScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionBasicScaling,
 	DeleteServiceOnDestroy: interface{},
 	DeletionPolicy: *string,
 	EnvVariables: *map[string]*string,
@@ -1879,16 +1879,16 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleap
 	InboundServices: *[]*string,
 	InstanceClass: *string,
 	Libraries: interface{},
-	ManualScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionManualScaling,
+	ManualScaling: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionManualScaling,
 	NoopOnDestroy: interface{},
 	Project: *string,
 	RuntimeApiVersion: *string,
 	ServiceAccount: *string,
 	Threadsafe: interface{},
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionTimeouts,
 	VersionId: *string,
-	VpcAccess: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccess,
-	VpcAccessConnector: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessConnector,
+	VpcAccess: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccess,
+	VpcAccessConnector: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessConnector,
 }
 ```
 
@@ -2393,11 +2393,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeployment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionDeployment {
 	Files: interface{},
-	Zip: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentZip,
+	Zip: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentZip,
 }
 ```
 
@@ -2443,7 +2443,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionDeploymentFiles {
 	Name: *string,
@@ -2507,7 +2507,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentZip.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionDeploymentZip {
 	SourceUrl: *string,
@@ -2557,7 +2557,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionEntrypoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionEntrypoint {
 	Shell: *string,
@@ -2591,15 +2591,15 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionHandlers {
 	AuthFailAction: *string,
 	Login: *string,
 	RedirectHttpResponseCode: *string,
-	Script: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersScript,
+	Script: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersScript,
 	SecurityLevel: *string,
-	StaticFiles: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersStaticFiles,
+	StaticFiles: github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersStaticFiles,
 	UrlRegex: *string,
 }
 ```
@@ -2724,7 +2724,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersScript.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionHandlersScript {
 	ScriptPath: *string,
@@ -2758,7 +2758,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersStaticFiles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionHandlersStaticFiles {
 	ApplicationReadable: interface{},
@@ -2898,7 +2898,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionLibraries.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionLibraries {
 	Name: *string,
@@ -2948,7 +2948,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionManualScaling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionManualScaling {
 	Instances: *f64,
@@ -2985,7 +2985,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionTimeouts {
 	Create: *string,
@@ -3045,7 +3045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccess.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionVpcAccess {
 	EgressSetting: *string,
@@ -3113,7 +3113,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessConnector.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionVpcAccessConnector {
 	Name: *string,
@@ -3163,7 +3163,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfaces.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 &googleappenginestandardappversion.GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfaces {
 	Network: *string,
@@ -3235,7 +3235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScalingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionAutomaticScalingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionAutomaticScalingOutputReference
 ```
@@ -3671,7 +3671,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionAutomaticScaling
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionAutomaticScalingStandardSchedulerSettingsOutputReference
 ```
@@ -4036,7 +4036,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionAutomaticScalingStandardSc
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionBasicScalingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionBasicScalingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionBasicScalingOutputReference
 ```
@@ -4336,7 +4336,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionBasicScaling
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentFilesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionDeploymentFilesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleAppEngineStandardAppVersionDeploymentFilesList
 ```
@@ -4496,7 +4496,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionDeploymentFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleAppEngineStandardAppVersionDeploymentFilesOutputReference
 ```
@@ -4836,7 +4836,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionDeploymentOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionDeploymentOutputReference
 ```
@@ -5169,7 +5169,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionDeployment
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionDeploymentZipOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionDeploymentZipOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionDeploymentZipOutputReference
 ```
@@ -5469,7 +5469,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionDeploymentZip
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionEntrypointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionEntrypointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionEntrypointOutputReference
 ```
@@ -5740,7 +5740,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionEntrypoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionHandlersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleAppEngineStandardAppVersionHandlersList
 ```
@@ -5900,7 +5900,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionHandlersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleAppEngineStandardAppVersionHandlersOutputReference
 ```
@@ -6396,7 +6396,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersScriptOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionHandlersScriptOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionHandlersScriptOutputReference
 ```
@@ -6667,7 +6667,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionHandlersScript
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionHandlersStaticFilesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionHandlersStaticFilesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionHandlersStaticFilesOutputReference
 ```
@@ -7119,7 +7119,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionHandlersStaticFiles
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionLibrariesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionLibrariesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleAppEngineStandardAppVersionLibrariesList
 ```
@@ -7279,7 +7279,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionLibrariesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionLibrariesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleAppEngineStandardAppVersionLibrariesOutputReference
 ```
@@ -7604,7 +7604,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionManualScalingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionManualScalingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionManualScalingOutputReference
 ```
@@ -7875,7 +7875,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionManualScaling
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionTimeoutsOutputReference
 ```
@@ -8211,7 +8211,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessConnectorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionVpcAccessConnectorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionVpcAccessConnectorOutputReference
 ```
@@ -8511,7 +8511,7 @@ func InternalValue() GoogleAppEngineStandardAppVersionVpcAccessConnector
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesList
 ```
@@ -8671,7 +8671,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleAppEngineStandardAppVersionVpcAccessNetworkInterfacesOutputReference
 ```
@@ -9025,7 +9025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAppEngineStandardAppVersion.GoogleAppEngineStandardAppVersionVpcAccessOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleappenginestandardappversion"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/appengine/v23/googleappenginestandardappversion"
 
 googleappenginestandardappversion.NewGoogleAppEngineStandardAppVersionVpcAccessOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAppEngineStandardAppVersionVpcAccessOutputReference
 ```

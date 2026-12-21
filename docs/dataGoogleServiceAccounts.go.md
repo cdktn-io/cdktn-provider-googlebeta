@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccounts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.NewDataGoogleServiceAccounts(scope Construct, id *string, config DataGoogleServiceAccountsConfig) DataGoogleServiceAccounts
 ```
@@ -361,7 +361,7 @@ func ResetRegex()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccounts.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.DataGoogleServiceAccounts_IsConstruct(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccounts.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.DataGoogleServiceAccounts_IsTerraformElement(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleserviceaccounts.DataGoogleServiceAccounts_IsTerraformElement(x interfa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccounts.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.DataGoogleServiceAccounts_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -421,7 +421,7 @@ datagoogleserviceaccounts.DataGoogleServiceAccounts_IsTerraformDataSource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccounts.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.DataGoogleServiceAccounts_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -727,7 +727,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccountsAccounts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 &datagoogleserviceaccounts.DataGoogleServiceAccountsAccounts {
 
@@ -740,7 +740,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccountsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 &datagoogleserviceaccounts.DataGoogleServiceAccountsConfig {
 	Connection: interface{},
@@ -903,7 +903,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccountsAccountsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.NewDataGoogleServiceAccountsAccountsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleServiceAccountsAccountsList
 ```
@@ -1052,7 +1052,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleServiceAccounts.DataGoogleServiceAccountsAccountsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleserviceaccounts"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagoogleserviceaccounts"
 
 datagoogleserviceaccounts.NewDataGoogleServiceAccountsAccountsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleServiceAccountsAccountsOutputReference
 ```

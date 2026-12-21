@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.NewGoogleBigtableMemoryLayer(scope Construct, id *string, config GoogleBigtableMemoryLayerConfig) GoogleBigtableMemoryLayer
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.GoogleBigtableMemoryLayer_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.GoogleBigtableMemoryLayer_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlebigtablememorylayer.GoogleBigtableMemoryLayer_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.GoogleBigtableMemoryLayer_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlebigtablememorylayer.GoogleBigtableMemoryLayer_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.GoogleBigtableMemoryLayer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -941,7 +941,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 &googlebigtablememorylayer.GoogleBigtableMemoryLayerConfig {
 	Connection: interface{},
@@ -956,7 +956,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerTimeouts,
 }
 ```
 
@@ -1145,7 +1145,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerMemoryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 &googlebigtablememorylayer.GoogleBigtableMemoryLayerMemoryConfig {
 
@@ -1158,7 +1158,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 &googlebigtablememorylayer.GoogleBigtableMemoryLayerTimeouts {
 	Create: *string,
@@ -1206,7 +1206,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerMemoryConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.NewGoogleBigtableMemoryLayerMemoryConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBigtableMemoryLayerMemoryConfigList
 ```
@@ -1355,7 +1355,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerMemoryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.NewGoogleBigtableMemoryLayerMemoryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBigtableMemoryLayerMemoryConfigOutputReference
 ```
@@ -1633,7 +1633,7 @@ func InternalValue() GoogleBigtableMemoryLayerMemoryConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableMemoryLayer.GoogleBigtableMemoryLayerTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtablememorylayer"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtablememorylayer"
 
 googlebigtablememorylayer.NewGoogleBigtableMemoryLayerTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigtableMemoryLayerTimeoutsOutputReference
 ```

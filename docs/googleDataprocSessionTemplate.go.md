@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplate(scope Construct, id *string, config GoogleDataprocSessionTemplateConfig) GoogleDataprocSessionTemplate
 ```
@@ -570,7 +570,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.GoogleDataprocSessionTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -602,7 +602,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.GoogleDataprocSessionTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -616,7 +616,7 @@ googledataprocsessiontemplate.GoogleDataprocSessionTemplate_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.GoogleDataprocSessionTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -630,7 +630,7 @@ googledataprocsessiontemplate.GoogleDataprocSessionTemplate_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.GoogleDataprocSessionTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1167,7 +1167,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateConfig {
 	Connection: interface{},
@@ -1179,15 +1179,15 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Provisioners: *[]interface{},
 	Name: *string,
 	DeletionPolicy: *string,
-	EnvironmentConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfig,
+	EnvironmentConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfig,
 	Id: *string,
-	JupyterSession: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateJupyterSession,
+	JupyterSession: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateJupyterSession,
 	Labels: *map[string]*string,
 	Location: *string,
 	Project: *string,
-	RuntimeConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateRuntimeConfig,
-	SparkConnectSession: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateSparkConnectSession,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateTimeouts,
+	RuntimeConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateRuntimeConfig,
+	SparkConnectSession: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateSparkConnectSession,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateTimeouts,
 }
 ```
 
@@ -1454,11 +1454,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateEnvironmentConfig {
-	ExecutionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfig,
-	PeripheralsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfig,
+	ExecutionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfig,
+	PeripheralsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfig,
 }
 ```
 
@@ -1504,10 +1504,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfig {
-	AuthenticationConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfig,
+	AuthenticationConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfig,
 	IdleTtl: *string,
 	KmsKey: *string,
 	NetworkTags: *[]*string,
@@ -1668,7 +1668,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfig {
 	UserWorkloadAuthenticationType: *string,
@@ -1702,11 +1702,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfig {
 	MetastoreService: *string,
-	SparkHistoryServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfig,
+	SparkHistoryServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfig,
 }
 ```
 
@@ -1752,7 +1752,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfig {
 	DataprocCluster: *string,
@@ -1786,7 +1786,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateJupyterSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateJupyterSession {
 	DisplayName: *string,
@@ -1836,7 +1836,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateRuntimeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateRuntimeConfig {
 	ContainerImage: *string,
@@ -1902,7 +1902,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateSparkConnectSession.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateSparkConnectSession {
 
@@ -1915,7 +1915,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 &googledataprocsessiontemplate.GoogleDataprocSessionTemplateTimeouts {
 	Create: *string,
@@ -1977,7 +1977,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigAuthenticationConfigOutputReference
 ```
@@ -2255,7 +2255,7 @@ func InternalValue() GoogleDataprocSessionTemplateEnvironmentConfigExecutionConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateEnvironmentConfigExecutionConfigOutputReference
 ```
@@ -2749,7 +2749,7 @@ func InternalValue() GoogleDataprocSessionTemplateEnvironmentConfigExecutionConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateEnvironmentConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateEnvironmentConfigOutputReference
 ```
@@ -3082,7 +3082,7 @@ func InternalValue() GoogleDataprocSessionTemplateEnvironmentConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigOutputReference
 ```
@@ -3402,7 +3402,7 @@ func InternalValue() GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsConfigSparkHistoryServerConfigOutputReference
 ```
@@ -3680,7 +3680,7 @@ func InternalValue() GoogleDataprocSessionTemplateEnvironmentConfigPeripheralsCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateJupyterSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateJupyterSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateJupyterSessionOutputReference
 ```
@@ -3987,7 +3987,7 @@ func InternalValue() GoogleDataprocSessionTemplateJupyterSession
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateRuntimeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateRuntimeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateRuntimeConfigOutputReference
 ```
@@ -4334,7 +4334,7 @@ func InternalValue() GoogleDataprocSessionTemplateRuntimeConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateSparkConnectSessionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateSparkConnectSessionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateSparkConnectSessionOutputReference
 ```
@@ -4583,7 +4583,7 @@ func InternalValue() GoogleDataprocSessionTemplateSparkConnectSession
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocSessionTemplate.GoogleDataprocSessionTemplateTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocsessiontemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataproc/v23/googledataprocsessiontemplate"
 
 googledataprocsessiontemplate.NewGoogleDataprocSessionTemplateTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocSessionTemplateTimeoutsOutputReference
 ```

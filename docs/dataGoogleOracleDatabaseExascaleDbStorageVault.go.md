@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVault.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVault(scope Construct, id *string, config DataGoogleOracleDatabaseExascaleDbStorageVaultConfig) DataGoogleOracleDatabaseExascaleDbStorageVault
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVault.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVault_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVault.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVault_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleD
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVault.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVault_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleD
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVault.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVault_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -834,7 +834,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 &datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVaultConfig {
 	Connection: interface{},
@@ -1004,7 +1004,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 &datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVaultProperties {
 
@@ -1017,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 &datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetails {
 
@@ -1030,7 +1030,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZone.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 &datagoogleoracledatabaseexascaledbstoragevault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZone {
 
@@ -1045,7 +1045,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsList
 ```
@@ -1194,7 +1194,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExascaleDbStorageDetailsOutputReference
 ```
@@ -1483,7 +1483,7 @@ func InternalValue() DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesExa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesList
 ```
@@ -1632,7 +1632,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesOutputReference
 ```
@@ -2009,7 +2009,7 @@ func InternalValue() DataGoogleOracleDatabaseExascaleDbStorageVaultProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneList
 ```
@@ -2158,7 +2158,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOracleDatabaseExascaleDbStorageVault.DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleoracledatabaseexascaledbstoragevault"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/oracledatabase/v23/datagoogleoracledatabaseexascaledbstoragevault"
 
 datagoogleoracledatabaseexascaledbstoragevault.NewDataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleOracleDatabaseExascaleDbStorageVaultPropertiesTimeZoneOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.NewGoogleDnsManagedZoneIamMember(scope Construct, id *string, config GoogleDnsManagedZoneIamMemberConfig) GoogleDnsManagedZoneIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 &googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 &googlednsmanagedzoneiammember.GoogleDnsManagedZoneIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledn
 	ManagedZone: *string,
 	Member: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamMember.GoogleDnsManagedZoneIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiammember"
 
 googlednsmanagedzoneiammember.NewGoogleDnsManagedZoneIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDnsManagedZoneIamMemberConditionOutputReference
 ```

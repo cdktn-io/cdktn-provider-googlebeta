@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.NewGoogleGeminiGibqObservabilitySettingBinding(scope Construct, id *string, config GoogleGeminiGibqObservabilitySettingBindingConfig) GoogleGeminiGibqObservabilitySettingBinding
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBinding_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySetting
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySetting
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1061,7 +1061,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 &googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBindingConfig {
 	Connection: interface{},
@@ -1080,7 +1080,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlege
 	Location: *string,
 	Product: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBindingTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBindingTimeouts,
 }
 ```
 
@@ -1332,7 +1332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBindingTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 &googlegeminigibqobservabilitysettingbinding.GoogleGeminiGibqObservabilitySettingBindingTimeouts {
 	Create: *string,
@@ -1394,7 +1394,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGibqObservabilitySettingBinding.GoogleGeminiGibqObservabilitySettingBindingTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegeminigibqobservabilitysettingbinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gemini/v23/googlegeminigibqobservabilitysettingbinding"
 
 googlegeminigibqobservabilitysettingbinding.NewGoogleGeminiGibqObservabilitySettingBindingTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGeminiGibqObservabilitySettingBindingTimeoutsOutputReference
 ```

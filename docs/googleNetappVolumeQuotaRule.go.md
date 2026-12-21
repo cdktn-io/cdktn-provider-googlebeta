@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.NewGoogleNetappVolumeQuotaRule(scope Construct, id *string, config GoogleNetappVolumeQuotaRuleConfig) GoogleNetappVolumeQuotaRule
 ```
@@ -504,7 +504,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_IsConstruct(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.GoogleNetappVolumeQuotaRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1112,7 +1112,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 &googlenetappvolumequotarule.GoogleNetappVolumeQuotaRuleConfig {
 	Connection: interface{},
@@ -1133,7 +1133,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlene
 	Location: *string,
 	Project: *string,
 	Target: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRuleTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRuleTimeouts,
 }
 ```
 
@@ -1423,7 +1423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRuleTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 &googlenetappvolumequotarule.GoogleNetappVolumeQuotaRuleTimeouts {
 	Create: *string,
@@ -1485,7 +1485,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetappVolumeQuotaRule.GoogleNetappVolumeQuotaRuleTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappvolumequotarule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappvolumequotarule"
 
 googlenetappvolumequotarule.NewGoogleNetappVolumeQuotaRuleTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetappVolumeQuotaRuleTimeoutsOutputReference
 ```

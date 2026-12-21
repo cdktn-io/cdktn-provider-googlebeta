@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 datagoogleiapwebregionforwardingruleserviceiampolicy.NewDataGoogleIapWebRegionForwardingRuleServiceIamPolicy(scope Construct, id *string, config DataGoogleIapWebRegionForwardingRuleServiceIamPolicyConfig) DataGoogleIapWebRegionForwardingRuleServiceIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwa
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwa
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleIapWebRegionForwardingRuleServiceIamPolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebregionforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebregionforwardingruleserviceiampolicy"
 
 &datagoogleiapwebregionforwardingruleserviceiampolicy.DataGoogleIapWebRegionForwardingRuleServiceIamPolicyConfig {
 	Connection: interface{},

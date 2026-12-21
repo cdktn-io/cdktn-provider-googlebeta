@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStream.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.NewGoogleFirestoreChangeStream(scope Construct, id *string, config GoogleFirestoreChangeStreamConfig) GoogleFirestoreChangeStream
 ```
@@ -523,7 +523,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStream.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.GoogleFirestoreChangeStream_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStream.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.GoogleFirestoreChangeStream_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ googlefirestorechangestream.GoogleFirestoreChangeStream_IsTerraformElement(x int
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStream.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.GoogleFirestoreChangeStream_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ googlefirestorechangestream.GoogleFirestoreChangeStream_IsTerraformResource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStream.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.GoogleFirestoreChangeStream_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1054,7 +1054,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamCollectionGroupScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 &googlefirestorechangestream.GoogleFirestoreChangeStreamCollectionGroupScope {
 	CollectionGroupId: *string,
@@ -1088,7 +1088,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 &googlefirestorechangestream.GoogleFirestoreChangeStreamConfig {
 	Connection: interface{},
@@ -1100,13 +1100,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefi
 	Provisioners: *[]interface{},
 	Name: *string,
 	RetentionPeriod: *string,
-	CollectionGroupScope: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirestoreChangeStream.GoogleFirestoreChangeStreamCollectionGroupScope,
+	CollectionGroupScope: github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23.googleFirestoreChangeStream.GoogleFirestoreChangeStreamCollectionGroupScope,
 	Database: *string,
-	DatabaseScope: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirestoreChangeStream.GoogleFirestoreChangeStreamDatabaseScope,
+	DatabaseScope: github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23.googleFirestoreChangeStream.GoogleFirestoreChangeStreamDatabaseScope,
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleFirestoreChangeStream.GoogleFirestoreChangeStreamTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23.googleFirestoreChangeStream.GoogleFirestoreChangeStreamTimeouts,
 }
 ```
 
@@ -1342,7 +1342,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamDatabaseScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 &googlefirestorechangestream.GoogleFirestoreChangeStreamDatabaseScope {
 
@@ -1355,7 +1355,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 &googlefirestorechangestream.GoogleFirestoreChangeStreamTimeouts {
 	Create: *string,
@@ -1417,7 +1417,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamCollectionGroupScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.NewGoogleFirestoreChangeStreamCollectionGroupScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirestoreChangeStreamCollectionGroupScopeOutputReference
 ```
@@ -1688,7 +1688,7 @@ func InternalValue() GoogleFirestoreChangeStreamCollectionGroupScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamDatabaseScopeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.NewGoogleFirestoreChangeStreamDatabaseScopeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirestoreChangeStreamDatabaseScopeOutputReference
 ```
@@ -1937,7 +1937,7 @@ func InternalValue() GoogleFirestoreChangeStreamDatabaseScope
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFirestoreChangeStream.GoogleFirestoreChangeStreamTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlefirestorechangestream"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/firestore/v23/googlefirestorechangestream"
 
 googlefirestorechangestream.NewGoogleFirestoreChangeStreamTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleFirestoreChangeStreamTimeoutsOutputReference
 ```

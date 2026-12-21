@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.NewDataGoogleAccessContextManagerSupportedServices(scope Construct, id *string, config DataGoogleAccessContextManagerSupportedServicesConfig) DataGoogleAccessContextManagerSupportedServices
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServices.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServices_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServices.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServices_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSu
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServices.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServices_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSu
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServices.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServices_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -640,7 +640,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServicesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 &datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServicesConfig {
 	Connection: interface{},
@@ -759,7 +759,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServicesSupportedServices.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 &datagoogleaccesscontextmanagersupportedservices.DataGoogleAccessContextManagerSupportedServicesSupportedServices {
 
@@ -774,7 +774,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServicesSupportedServicesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.NewDataGoogleAccessContextManagerSupportedServicesSupportedServicesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleAccessContextManagerSupportedServicesSupportedServicesList
 ```
@@ -923,7 +923,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleAccessContextManagerSupportedServices.DataGoogleAccessContextManagerSupportedServicesSupportedServicesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleaccesscontextmanagersupportedservices"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/accesscontextmanager/v23/datagoogleaccesscontextmanagersupportedservices"
 
 datagoogleaccesscontextmanagersupportedservices.NewDataGoogleAccessContextManagerSupportedServicesSupportedServicesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleAccessContextManagerSupportedServicesSupportedServicesOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.NewGoogleMigrationCenterGroup(scope Construct, id *string, config GoogleMigrationCenterGroupConfig) GoogleMigrationCenterGroup
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.GoogleMigrationCenterGroup_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.GoogleMigrationCenterGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ googlemigrationcentergroup.GoogleMigrationCenterGroup_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.GoogleMigrationCenterGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ googlemigrationcentergroup.GoogleMigrationCenterGroup_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.GoogleMigrationCenterGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 &googlemigrationcentergroup.GoogleMigrationCenterGroupConfig {
 	Connection: interface{},
@@ -1057,7 +1057,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemi
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleMigrationCenterGroup.GoogleMigrationCenterGroupTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23.googleMigrationCenterGroup.GoogleMigrationCenterGroupTimeouts,
 }
 ```
 
@@ -1296,7 +1296,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroupTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 &googlemigrationcentergroup.GoogleMigrationCenterGroupTimeouts {
 	Create: *string,
@@ -1358,7 +1358,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMigrationCenterGroup.GoogleMigrationCenterGroupTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemigrationcentergroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/migrationcenter/v23/googlemigrationcentergroup"
 
 googlemigrationcentergroup.NewGoogleMigrationCenterGroupTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleMigrationCenterGroupTimeoutsOutputReference
 ```

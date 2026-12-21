@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.NewGoogleChronicleCaseStageDefinition(scope Construct, id *string, config GoogleChronicleCaseStageDefinitionConfig) GoogleChronicleCaseStageDefinition
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinition.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinition.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinition.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinition.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinition_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -963,7 +963,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinitionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 &googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinitionConfig {
 	Connection: interface{},
@@ -980,7 +980,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlech
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinitionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinitionTimeouts,
 }
 ```
 
@@ -1201,7 +1201,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinitionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 &googlechroniclecasestagedefinition.GoogleChronicleCaseStageDefinitionTimeouts {
 	Create: *string,
@@ -1263,7 +1263,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseStageDefinition.GoogleChronicleCaseStageDefinitionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclecasestagedefinition"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclecasestagedefinition"
 
 googlechroniclecasestagedefinition.NewGoogleChronicleCaseStageDefinitionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleChronicleCaseStageDefinitionTimeoutsOutputReference
 ```

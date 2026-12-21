@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExport.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.NewGoogleSccOrganizationSccBigQueryExport(scope Construct, id *string, config GoogleSccOrganizationSccBigQueryExportConfig) GoogleSccOrganizationSccBigQueryExport
 ```
@@ -497,7 +497,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExport.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_IsConstruct(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExport.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_IsTerraformElement(x interface{}) *bool
 ```
@@ -543,7 +543,7 @@ googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_Is
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExport.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_IsTerraformResource(x interface{}) *bool
 ```
@@ -557,7 +557,7 @@ googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExport.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExport_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExportConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 &googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExportConfig {
 	Connection: interface{},
@@ -1057,7 +1057,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesc
 	Description: *string,
 	Filter: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExportTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExportTimeouts,
 }
 ```
 
@@ -1321,7 +1321,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExportTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 &googlesccorganizationsccbigqueryexport.GoogleSccOrganizationSccBigQueryExportTimeouts {
 	Create: *string,
@@ -1383,7 +1383,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSccOrganizationSccBigQueryExport.GoogleSccOrganizationSccBigQueryExportTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlesccorganizationsccbigqueryexport"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/securitycenter/v23/googlesccorganizationsccbigqueryexport"
 
 googlesccorganizationsccbigqueryexport.NewGoogleSccOrganizationSccBigQueryExportTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleSccOrganizationSccBigQueryExportTimeoutsOutputReference
 ```

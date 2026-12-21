@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTable(scope Construct, id *string, config GoogleBigqueryTableConfig) GoogleBigqueryTable
 ```
@@ -767,7 +767,7 @@ func ResetView()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.GoogleBigqueryTable_IsConstruct(x interface{}) *bool
 ```
@@ -799,7 +799,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.GoogleBigqueryTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -813,7 +813,7 @@ googlebigquerytable.GoogleBigqueryTable_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.GoogleBigqueryTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -827,7 +827,7 @@ googlebigquerytable.GoogleBigqueryTable_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.GoogleBigqueryTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1826,7 +1826,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableBiglakeConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableBiglakeConfiguration {
 	ConnectionId: *string,
@@ -1912,7 +1912,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableConfig {
 	Connection: interface{},
@@ -1924,33 +1924,33 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Provisioners: *[]interface{},
 	DatasetId: *string,
 	TableId: *string,
-	BiglakeConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableBiglakeConfiguration,
+	BiglakeConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableBiglakeConfiguration,
 	Clustering: *[]*string,
 	DeletionPolicy: *string,
 	DeletionProtection: interface{},
 	Description: *string,
-	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableEncryptionConfiguration,
+	EncryptionConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableEncryptionConfiguration,
 	ExpirationTime: *f64,
-	ExternalCatalogTableOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptions,
-	ExternalDataConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfiguration,
+	ExternalCatalogTableOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptions,
+	ExternalDataConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfiguration,
 	FriendlyName: *string,
 	Id: *string,
 	IgnoreAutoGeneratedSchema: interface{},
 	IgnoreSchemaChanges: *[]*string,
 	Labels: *map[string]*string,
-	MaterializedView: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableMaterializedView,
+	MaterializedView: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableMaterializedView,
 	MaxStaleness: *string,
 	Project: *string,
-	RangePartitioning: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableRangePartitioning,
+	RangePartitioning: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableRangePartitioning,
 	RequirePartitionFilter: interface{},
 	ResourceTags: *map[string]*string,
 	Schema: *string,
-	SchemaForeignTypeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableSchemaForeignTypeInfo,
-	TableConstraints: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTableConstraints,
+	SchemaForeignTypeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableSchemaForeignTypeInfo,
+	TableConstraints: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTableConstraints,
 	TableMetadataView: *string,
-	TableReplicationInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTableReplicationInfo,
-	TimePartitioning: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTimePartitioning,
-	View: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableView,
+	TableReplicationInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTableReplicationInfo,
+	TimePartitioning: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTimePartitioning,
+	View: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableView,
 }
 ```
 
@@ -2501,7 +2501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableEncryptionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableEncryptionConfiguration {
 	KmsKeyName: *string,
@@ -2537,12 +2537,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalCatalogTableOptions {
 	ConnectionId: *string,
 	Parameters: *map[string]*string,
-	StorageDescriptor: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptor,
+	StorageDescriptor: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptor,
 }
 ```
 
@@ -2607,13 +2607,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptor {
 	InputFormat: *string,
 	LocationUri: *string,
 	OutputFormat: *string,
-	SerdeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfo,
+	SerdeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfo,
 }
 ```
 
@@ -2689,7 +2689,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfo {
 	SerializationLibrary: *string,
@@ -2757,27 +2757,27 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfiguration {
 	Autodetect: interface{},
 	SourceUris: *[]*string,
-	AvroOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationAvroOptions,
-	BigtableOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptions,
+	AvroOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationAvroOptions,
+	BigtableOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptions,
 	Compression: *string,
 	ConnectionId: *string,
-	CsvOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationCsvOptions,
+	CsvOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationCsvOptions,
 	DecimalTargetTypes: *[]*string,
 	FileSetSpecType: *string,
-	GoogleSheetsOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptions,
-	HivePartitioningOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptions,
+	GoogleSheetsOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptions,
+	HivePartitioningOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptions,
 	IgnoreUnknownValues: interface{},
 	JsonExtension: *string,
-	JsonOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationJsonOptions,
+	JsonOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationJsonOptions,
 	MaxBadRecords: *f64,
 	MetadataCacheMode: *string,
 	ObjectMetadata: *string,
-	ParquetOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationParquetOptions,
+	ParquetOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationParquetOptions,
 	ReferenceFileSchemaUri: *string,
 	Schema: *string,
 	SourceFormat: *string,
@@ -3125,7 +3125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationAvroOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationAvroOptions {
 	UseAvroLogicalTypes: interface{},
@@ -3159,7 +3159,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationBigtableOptions {
 	ColumnFamily: interface{},
@@ -3247,7 +3247,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamily.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamily {
 	Column: interface{},
@@ -3351,7 +3351,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumn.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumn {
 	Encoding: *string,
@@ -3473,7 +3473,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationCsvOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationCsvOptions {
 	Quote: *string,
@@ -3609,7 +3609,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptions {
 	Range: *string,
@@ -3663,7 +3663,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptions {
 	Mode: *string,
@@ -3731,7 +3731,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationJsonOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationJsonOptions {
 	Encoding: *string,
@@ -3767,7 +3767,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationParquetOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableExternalDataConfigurationParquetOptions {
 	EnableListInference: interface{},
@@ -3817,7 +3817,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableMaterializedView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableMaterializedView {
 	Query: *string,
@@ -3899,11 +3899,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableRangePartitioning.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableRangePartitioning {
 	Field: *string,
-	Range: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableRangePartitioningRange,
+	Range: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableRangePartitioningRange,
 }
 ```
 
@@ -3949,7 +3949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableRangePartitioningRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableRangePartitioningRange {
 	End: *f64,
@@ -4015,7 +4015,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableSchemaForeignTypeInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableSchemaForeignTypeInfo {
 	TypeSystem: *string,
@@ -4049,11 +4049,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableConstraints {
 	ForeignKeys: interface{},
-	PrimaryKey: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTableConstraintsPrimaryKey,
+	PrimaryKey: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTableConstraintsPrimaryKey,
 }
 ```
 
@@ -4099,11 +4099,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableConstraintsForeignKeys {
-	ColumnReferences: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysColumnReferences,
-	ReferencedTable: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysReferencedTable,
+	ColumnReferences: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysColumnReferences,
+	ReferencedTable: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysReferencedTable,
 	Name: *string,
 }
 ```
@@ -4165,7 +4165,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysColumnReferences.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableConstraintsForeignKeysColumnReferences {
 	ReferencedColumn: *string,
@@ -4215,7 +4215,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysReferencedTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableConstraintsForeignKeysReferencedTable {
 	DatasetId: *string,
@@ -4283,7 +4283,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsPrimaryKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableConstraintsPrimaryKey {
 	Columns: *[]*string,
@@ -4317,7 +4317,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableReplicationInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTableReplicationInfo {
 	SourceDatasetId: *string,
@@ -4399,7 +4399,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTimePartitioning.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableTimePartitioning {
 	Type: *string,
@@ -4483,7 +4483,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableView.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 &googlebigquerytable.GoogleBigqueryTableView {
 	Query: *string,
@@ -4537,7 +4537,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableBiglakeConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableBiglakeConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableBiglakeConfigurationOutputReference
 ```
@@ -4874,7 +4874,7 @@ func InternalValue() GoogleBigqueryTableBiglakeConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableEncryptionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableEncryptionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableEncryptionConfigurationOutputReference
 ```
@@ -5156,7 +5156,7 @@ func InternalValue() GoogleBigqueryTableEncryptionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalCatalogTableOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalCatalogTableOptionsOutputReference
 ```
@@ -5505,7 +5505,7 @@ func InternalValue() GoogleBigqueryTableExternalCatalogTableOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorOutputReference
 ```
@@ -5883,7 +5883,7 @@ func InternalValue() GoogleBigqueryTableExternalCatalogTableOptionsStorageDescri
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalCatalogTableOptionsStorageDescriptorSerdeInfoOutputReference
 ```
@@ -6212,7 +6212,7 @@ func InternalValue() GoogleBigqueryTableExternalCatalogTableOptionsStorageDescri
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationAvroOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationAvroOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationAvroOptionsOutputReference
 ```
@@ -6483,7 +6483,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationAvroOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnList
 ```
@@ -6643,7 +6643,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyColumnOutputReference
 ```
@@ -7084,7 +7084,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyList
 ```
@@ -7244,7 +7244,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBigqueryTableExternalDataConfigurationBigtableOptionsColumnFamilyOutputReference
 ```
@@ -7669,7 +7669,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationBigtableOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationBigtableOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationBigtableOptionsOutputReference
 ```
@@ -8047,7 +8047,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationBigtableOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationCsvOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationCsvOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationCsvOptionsOutputReference
 ```
@@ -8492,7 +8492,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationCsvOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOptionsOutputReference
 ```
@@ -8799,7 +8799,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationGoogleSheetsOpt
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationHivePartitioningOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationHivePartitioningOptionsOutputReference
 ```
@@ -9135,7 +9135,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationHivePartitionin
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationJsonOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationJsonOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationJsonOptionsOutputReference
 ```
@@ -9413,7 +9413,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationJsonOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationOutputReference
 ```
@@ -10348,7 +10348,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableExternalDataConfigurationParquetOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableExternalDataConfigurationParquetOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableExternalDataConfigurationParquetOptionsOutputReference
 ```
@@ -10655,7 +10655,7 @@ func InternalValue() GoogleBigqueryTableExternalDataConfigurationParquetOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableMaterializedViewOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableMaterializedViewOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableMaterializedViewOutputReference
 ```
@@ -11013,7 +11013,7 @@ func InternalValue() GoogleBigqueryTableMaterializedView
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableRangePartitioningOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableRangePartitioningOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableRangePartitioningOutputReference
 ```
@@ -11319,7 +11319,7 @@ func InternalValue() GoogleBigqueryTableRangePartitioning
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableRangePartitioningRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableRangePartitioningRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableRangePartitioningRangeOutputReference
 ```
@@ -11634,7 +11634,7 @@ func InternalValue() GoogleBigqueryTableRangePartitioningRange
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableSchemaForeignTypeInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableSchemaForeignTypeInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableSchemaForeignTypeInfoOutputReference
 ```
@@ -11905,7 +11905,7 @@ func InternalValue() GoogleBigqueryTableSchemaForeignTypeInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysColumnReferencesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsForeignKeysColumnReferencesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTableConstraintsForeignKeysColumnReferencesOutputReference
 ```
@@ -12198,7 +12198,7 @@ func InternalValue() GoogleBigqueryTableTableConstraintsForeignKeysColumnReferen
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsForeignKeysList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBigqueryTableTableConstraintsForeignKeysList
 ```
@@ -12358,7 +12358,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsForeignKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBigqueryTableTableConstraintsForeignKeysOutputReference
 ```
@@ -12724,7 +12724,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsForeignKeysReferencedTableOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsForeignKeysReferencedTableOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTableConstraintsForeignKeysReferencedTableOutputReference
 ```
@@ -13039,7 +13039,7 @@ func InternalValue() GoogleBigqueryTableTableConstraintsForeignKeysReferencedTab
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTableConstraintsOutputReference
 ```
@@ -13372,7 +13372,7 @@ func InternalValue() GoogleBigqueryTableTableConstraints
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableConstraintsPrimaryKeyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableConstraintsPrimaryKeyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTableConstraintsPrimaryKeyOutputReference
 ```
@@ -13643,7 +13643,7 @@ func InternalValue() GoogleBigqueryTableTableConstraintsPrimaryKey
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTableReplicationInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTableReplicationInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTableReplicationInfoOutputReference
 ```
@@ -13987,7 +13987,7 @@ func InternalValue() GoogleBigqueryTableTableReplicationInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableTimePartitioningOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableTimePartitioningOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableTimePartitioningOutputReference
 ```
@@ -14345,7 +14345,7 @@ func InternalValue() GoogleBigqueryTableTimePartitioning
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryTable.GoogleBigqueryTableViewOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigquerytable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/googlebigquerytable"
 
 googlebigquerytable.NewGoogleBigqueryTableViewOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryTableViewOutputReference
 ```

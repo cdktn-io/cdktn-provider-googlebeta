@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.NewGoogleComputeMachineImageIamBinding(scope Construct, id *string, config GoogleComputeMachineImageIamBindingConfig) GoogleComputeMachineImageIamBinding
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 &googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBindingCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 &googlecomputemachineimageiambinding.GoogleComputeMachineImageIamBindingConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	MachineImage: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBindingCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeMachineImageIamBinding.GoogleComputeMachineImageIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputemachineimageiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputemachineimageiambinding"
 
 googlecomputemachineimageiambinding.NewGoogleComputeMachineImageIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeMachineImageIamBindingConditionOutputReference
 ```

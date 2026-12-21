@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.NewGoogleBigtableInstance(scope Construct, id *string, config GoogleBigtableInstanceConfig) GoogleBigtableInstance
 ```
@@ -545,7 +545,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.GoogleBigtableInstance_IsConstruct(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.GoogleBigtableInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ googlebigtableinstance.GoogleBigtableInstance_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.GoogleBigtableInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -605,7 +605,7 @@ googlebigtableinstance.GoogleBigtableInstance_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.GoogleBigtableInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1142,11 +1142,11 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceCluster.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 &googlebigtableinstance.GoogleBigtableInstanceCluster {
 	ClusterId: *string,
-	AutoscalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigtableInstance.GoogleBigtableInstanceClusterAutoscalingConfig,
+	AutoscalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23.googleBigtableInstance.GoogleBigtableInstanceClusterAutoscalingConfig,
 	KmsKeyName: *string,
 	NodeScalingFactor: *string,
 	NumNodes: *f64,
@@ -1280,7 +1280,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceClusterAutoscalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 &googlebigtableinstance.GoogleBigtableInstanceClusterAutoscalingConfig {
 	CpuTarget: *f64,
@@ -1364,7 +1364,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 &googlebigtableinstance.GoogleBigtableInstanceConfig {
 	Connection: interface{},
@@ -1386,7 +1386,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Labels: *map[string]*string,
 	Project: *string,
 	Tags: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigtableInstance.GoogleBigtableInstanceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23.googleBigtableInstance.GoogleBigtableInstanceTimeouts,
 }
 ```
 
@@ -1693,7 +1693,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 &googlebigtableinstance.GoogleBigtableInstanceTimeouts {
 	Create: *string,
@@ -1755,7 +1755,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceClusterAutoscalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.NewGoogleBigtableInstanceClusterAutoscalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigtableInstanceClusterAutoscalingConfigOutputReference
 ```
@@ -2099,7 +2099,7 @@ func InternalValue() GoogleBigtableInstanceClusterAutoscalingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceClusterList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.NewGoogleBigtableInstanceClusterList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleBigtableInstanceClusterList
 ```
@@ -2259,7 +2259,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceClusterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.NewGoogleBigtableInstanceClusterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleBigtableInstanceClusterOutputReference
 ```
@@ -2746,7 +2746,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigtableInstance.GoogleBigtableInstanceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigtableinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigtable/v23/googlebigtableinstance"
 
 googlebigtableinstance.NewGoogleBigtableInstanceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigtableInstanceTimeoutsOutputReference
 ```
