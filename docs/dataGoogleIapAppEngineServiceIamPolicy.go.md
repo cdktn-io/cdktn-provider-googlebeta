@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 datagoogleiapappengineserviceiampolicy.NewDataGoogleIapAppEngineServiceIamPolicy(scope Construct, id *string, config DataGoogleIapAppEngineServiceIamPolicyConfig) DataGoogleIapAppEngineServiceIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_Is
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_Is
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -724,7 +724,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleIapAppEngineServiceIamPolicy.DataGoogleIapAppEngineServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapappengineserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapappengineserviceiampolicy"
 
 &datagoogleiapappengineserviceiampolicy.DataGoogleIapAppEngineServiceIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 datagooglevertexaifeatureonlinestorefeatureviewiampolicy.NewDataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy(scope Construct, id *string, config DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicyConfig) DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatu
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatu
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -753,7 +753,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/datagooglevertexaifeatureonlinestorefeatureviewiampolicy"
 
 &datagooglevertexaifeatureonlinestorefeatureviewiampolicy.DataGoogleVertexAiFeatureOnlineStoreFeatureviewIamPolicyConfig {
 	Connection: interface{},

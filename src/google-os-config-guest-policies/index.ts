@@ -1179,163 +1179,12 @@ export interface GoogleOsConfigGuestPoliciesPackageRepositoriesZypper {
   readonly id: string;
 }
 
-export function googleOsConfigGuestPoliciesPackageRepositoriesZypperToTerraform(struct?: GoogleOsConfigGuestPoliciesPackageRepositoriesZypperOutputReference | GoogleOsConfigGuestPoliciesPackageRepositoriesZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    base_url: cdktn.stringToTerraform(struct!.baseUrl),
-    display_name: cdktn.stringToTerraform(struct!.displayName),
-    gpg_keys: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.gpgKeys),
-    id: cdktn.stringToTerraform(struct!.id),
-  }
+export function googleOsConfigGuestPoliciesPackageRepositoriesZypperToTerraform(struct?: GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference | GoogleOsConfigGuestPoliciesPackageRepositoriesZypper): any {
+  return googleOsConfigGuestPoliciesPackageRepositoriesYumToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesPackageRepositoriesZypperToHclTerraform(struct?: GoogleOsConfigGuestPoliciesPackageRepositoriesZypperOutputReference | GoogleOsConfigGuestPoliciesPackageRepositoriesZypper): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    base_url: {
-      value: cdktn.stringToHclTerraform(struct!.baseUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    display_name: {
-      value: cdktn.stringToHclTerraform(struct!.displayName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gpg_keys: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.gpgKeys),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesPackageRepositoriesZypperOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesPackageRepositoriesZypper | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._baseUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.baseUrl = this._baseUrl;
-    }
-    if (this._displayName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.displayName = this._displayName;
-    }
-    if (this._gpgKeys !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gpgKeys = this._gpgKeys;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesPackageRepositoriesZypper | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._baseUrl = undefined;
-      this._displayName = undefined;
-      this._gpgKeys = undefined;
-      this._id = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._baseUrl = value.baseUrl;
-      this._displayName = value.displayName;
-      this._gpgKeys = value.gpgKeys;
-      this._id = value.id;
-    }
-  }
-
-  // base_url - computed: false, optional: false, required: true
-  private _baseUrl?: string; 
-  public get baseUrl() {
-    return this.getStringAttribute('base_url');
-  }
-  public set baseUrl(value: string) {
-    this._baseUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get baseUrlInput() {
-    return this._baseUrl;
-  }
-
-  // display_name - computed: false, optional: true, required: false
-  private _displayName?: string; 
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-  public set displayName(value: string) {
-    this._displayName = value;
-  }
-  public resetDisplayName() {
-    this._displayName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get displayNameInput() {
-    return this._displayName;
-  }
-
-  // gpg_keys - computed: false, optional: true, required: false
-  private _gpgKeys?: string[]; 
-  public get gpgKeys() {
-    return this.getListAttribute('gpg_keys');
-  }
-  public set gpgKeys(value: string[]) {
-    this._gpgKeys = value;
-  }
-  public resetGpgKeys() {
-    this._gpgKeys = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gpgKeysInput() {
-    return this._gpgKeys;
-  }
-
-  // id - computed: false, optional: false, required: true
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
+export function googleOsConfigGuestPoliciesPackageRepositoriesZypperToHclTerraform(struct?: GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference | GoogleOsConfigGuestPoliciesPackageRepositoriesZypper): any {
+  return googleOsConfigGuestPoliciesPackageRepositoriesYumToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesPackageRepositories {
   /**
@@ -1373,7 +1222,7 @@ export function googleOsConfigGuestPoliciesPackageRepositoriesToTerraform(struct
     apt: googleOsConfigGuestPoliciesPackageRepositoriesAptToTerraform(struct!.apt),
     goo: googleOsConfigGuestPoliciesPackageRepositoriesGooToTerraform(struct!.goo),
     yum: googleOsConfigGuestPoliciesPackageRepositoriesYumToTerraform(struct!.yum),
-    zypper: googleOsConfigGuestPoliciesPackageRepositoriesZypperToTerraform(struct!.zypper),
+    zypper: googleOsConfigGuestPoliciesPackageRepositoriesYumToTerraform(struct!.zypper),
   }
 }
 
@@ -1403,10 +1252,10 @@ export function googleOsConfigGuestPoliciesPackageRepositoriesToHclTerraform(str
       storageClassType: "GoogleOsConfigGuestPoliciesPackageRepositoriesYumList",
     },
     zypper: {
-      value: googleOsConfigGuestPoliciesPackageRepositoriesZypperToHclTerraform(struct!.zypper),
+      value: googleOsConfigGuestPoliciesPackageRepositoriesYumToHclTerraform(struct!.zypper),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesPackageRepositoriesZypperList",
+      storageClassType: "GoogleOsConfigGuestPoliciesPackageRepositoriesYumList",
     },
   };
 
@@ -1525,7 +1374,7 @@ export class GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference exten
   }
 
   // zypper - computed: false, optional: true, required: false
-  private _zypper = new GoogleOsConfigGuestPoliciesPackageRepositoriesZypperOutputReference(this, "zypper");
+  private _zypper = new GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference(this, "zypper");
   public get zypper() {
     return this._zypper;
   }
@@ -1536,7 +1385,7 @@ export class GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference exten
     this._zypper.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get zypperInput() {
+  public get zypperInput(): GoogleOsConfigGuestPoliciesPackageRepositoriesZypper | undefined {
     return this._zypper.internalValue;
   }
 }
@@ -2279,134 +2128,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction
   readonly type: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-    destination: cdktn.stringToTerraform(struct!.destination),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    destination: {
-      value: cdktn.stringToHclTerraform(struct!.destination),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    if (this._destination !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.destination = this._destination;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._artifactId = undefined;
-      this._destination = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._artifactId = value.artifactId;
-      this._destination = value.destination;
-      this._type = value.type;
-    }
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
-
-  // destination - computed: true, optional: true, required: false
-  private _destination?: string; 
-  public get destination() {
-    return this.getStringAttribute('destination');
-  }
-  public set destination(value: string) {
-    this._destination = value;
-  }
-  public resetDestination() {
-    this._destination = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get destinationInput() {
-    return this._destination;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation {
   /**
@@ -2417,79 +2144,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation 
   readonly artifactId: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._artifactId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._artifactId = value.artifactId;
-    }
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy {
   /**
@@ -2525,163 +2185,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy {
   readonly permissions?: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopyOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-    destination: cdktn.stringToTerraform(struct!.destination),
-    overwrite: cdktn.booleanToTerraform(struct!.overwrite),
-    permissions: cdktn.stringToTerraform(struct!.permissions),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopyOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    destination: {
-      value: cdktn.stringToHclTerraform(struct!.destination),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    overwrite: {
-      value: cdktn.booleanToHclTerraform(struct!.overwrite),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    permissions: {
-      value: cdktn.stringToHclTerraform(struct!.permissions),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    if (this._destination !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.destination = this._destination;
-    }
-    if (this._overwrite !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.overwrite = this._overwrite;
-    }
-    if (this._permissions !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.permissions = this._permissions;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._artifactId = undefined;
-      this._destination = undefined;
-      this._overwrite = undefined;
-      this._permissions = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._artifactId = value.artifactId;
-      this._destination = value.destination;
-      this._overwrite = value.overwrite;
-      this._permissions = value.permissions;
-    }
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
-
-  // destination - computed: false, optional: false, required: true
-  private _destination?: string; 
-  public get destination() {
-    return this.getStringAttribute('destination');
-  }
-  public set destination(value: string) {
-    this._destination = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get destinationInput() {
-    return this._destination;
-  }
-
-  // overwrite - computed: false, optional: true, required: false
-  private _overwrite?: boolean | cdktn.IResolvable; 
-  public get overwrite() {
-    return this.getBooleanAttribute('overwrite');
-  }
-  public set overwrite(value: boolean | cdktn.IResolvable) {
-    this._overwrite = value;
-  }
-  public resetOverwrite() {
-    this._overwrite = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get overwriteInput() {
-    return this._overwrite;
-  }
-
-  // permissions - computed: false, optional: true, required: false
-  private _permissions?: string; 
-  public get permissions() {
-    return this.getStringAttribute('permissions');
-  }
-  public set permissions(value: string) {
-    this._permissions = value;
-  }
-  public resetPermissions() {
-    this._permissions = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get permissionsInput() {
-    return this._permissions;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExec {
   /**
@@ -2895,137 +2404,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation {
   readonly flags?: string[];
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_exit_codes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.allowedExitCodes),
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-    flags: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.flags),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_exit_codes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.allowedExitCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    flags: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.flags),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedExitCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedExitCodes = this._allowedExitCodes;
-    }
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    if (this._flags !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.flags = this._flags;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedExitCodes = undefined;
-      this._artifactId = undefined;
-      this._flags = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedExitCodes = value.allowedExitCodes;
-      this._artifactId = value.artifactId;
-      this._flags = value.flags;
-    }
-  }
-
-  // allowed_exit_codes - computed: true, optional: true, required: false
-  private _allowedExitCodes?: number[]; 
-  public get allowedExitCodes() {
-    return this.getNumberListAttribute('allowed_exit_codes');
-  }
-  public set allowedExitCodes(value: number[]) {
-    this._allowedExitCodes = value;
-  }
-  public resetAllowedExitCodes() {
-    this._allowedExitCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedExitCodesInput() {
-    return this._allowedExitCodes;
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
-
-  // flags - computed: true, optional: true, required: false
-  private _flags?: string[]; 
-  public get flags() {
-    return this.getListAttribute('flags');
-  }
-  public set flags(value: string[]) {
-    this._flags = value;
-  }
-  public resetFlags() {
-    this._flags = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get flagsInput() {
-    return this._flags;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation {
   /**
@@ -3036,79 +2420,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation {
   readonly artifactId: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._artifactId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._artifactId = value.artifactId;
-    }
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun {
   /**
@@ -3132,137 +2449,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun {
   readonly script: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRunOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_exit_codes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.allowedExitCodes),
-    interpreter: cdktn.stringToTerraform(struct!.interpreter),
-    script: cdktn.stringToTerraform(struct!.script),
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRunOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_exit_codes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.allowedExitCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    interpreter: {
-      value: cdktn.stringToHclTerraform(struct!.interpreter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    script: {
-      value: cdktn.stringToHclTerraform(struct!.script),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRunOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedExitCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedExitCodes = this._allowedExitCodes;
-    }
-    if (this._interpreter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interpreter = this._interpreter;
-    }
-    if (this._script !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.script = this._script;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedExitCodes = undefined;
-      this._interpreter = undefined;
-      this._script = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedExitCodes = value.allowedExitCodes;
-      this._interpreter = value.interpreter;
-      this._script = value.script;
-    }
-  }
-
-  // allowed_exit_codes - computed: true, optional: true, required: false
-  private _allowedExitCodes?: number[]; 
-  public get allowedExitCodes() {
-    return this.getNumberListAttribute('allowed_exit_codes');
-  }
-  public set allowedExitCodes(value: number[]) {
-    this._allowedExitCodes = value;
-  }
-  public resetAllowedExitCodes() {
-    this._allowedExitCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedExitCodesInput() {
-    return this._allowedExitCodes;
-  }
-
-  // interpreter - computed: false, optional: true, required: false
-  private _interpreter?: string; 
-  public get interpreter() {
-    return this.getStringAttribute('interpreter');
-  }
-  public set interpreter(value: string) {
-    this._interpreter = value;
-  }
-  public resetInterpreter() {
-    this._interpreter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interpreterInput() {
-    return this._interpreter;
-  }
-
-  // script - computed: false, optional: false, required: true
-  private _script?: string; 
-  public get script() {
-    return this.getStringAttribute('script');
-  }
-  public set script(value: string) {
-    this._script = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scriptInput() {
-    return this._script;
-  }
+export function googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference | GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesInstallSteps {
   /**
@@ -3315,13 +2507,13 @@ export function googleOsConfigGuestPoliciesRecipesInstallStepsToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    archive_extraction: googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToTerraform(struct!.archiveExtraction),
-    dpkg_installation: googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToTerraform(struct!.dpkgInstallation),
-    file_copy: googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToTerraform(struct!.fileCopy),
+    archive_extraction: googleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionToTerraform(struct!.archiveExtraction),
+    dpkg_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct!.dpkgInstallation),
+    file_copy: googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToTerraform(struct!.fileCopy),
     file_exec: googleOsConfigGuestPoliciesRecipesInstallStepsFileExecToTerraform(struct!.fileExec),
-    msi_installation: googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToTerraform(struct!.msiInstallation),
-    rpm_installation: googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToTerraform(struct!.rpmInstallation),
-    script_run: googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToTerraform(struct!.scriptRun),
+    msi_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationToTerraform(struct!.msiInstallation),
+    rpm_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct!.rpmInstallation),
+    script_run: googleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunToTerraform(struct!.scriptRun),
   }
 }
 
@@ -3333,22 +2525,22 @@ export function googleOsConfigGuestPoliciesRecipesInstallStepsToHclTerraform(str
   }
   const attrs = {
     archive_extraction: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionToHclTerraform(struct!.archiveExtraction),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionToHclTerraform(struct!.archiveExtraction),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionList",
     },
     dpkg_installation: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationToHclTerraform(struct!.dpkgInstallation),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct!.dpkgInstallation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationList",
     },
     file_copy: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsFileCopyToHclTerraform(struct!.fileCopy),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToHclTerraform(struct!.fileCopy),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopyList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyList",
     },
     file_exec: {
       value: googleOsConfigGuestPoliciesRecipesInstallStepsFileExecToHclTerraform(struct!.fileExec),
@@ -3357,22 +2549,22 @@ export function googleOsConfigGuestPoliciesRecipesInstallStepsToHclTerraform(str
       storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExecList",
     },
     msi_installation: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationToHclTerraform(struct!.msiInstallation),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationToHclTerraform(struct!.msiInstallation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationList",
     },
     rpm_installation: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationToHclTerraform(struct!.rpmInstallation),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct!.rpmInstallation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationList",
     },
     script_run: {
-      value: googleOsConfigGuestPoliciesRecipesInstallStepsScriptRunToHclTerraform(struct!.scriptRun),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunToHclTerraform(struct!.scriptRun),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRunList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunList",
     },
   };
 
@@ -3461,7 +2653,7 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
   }
 
   // archive_extraction - computed: false, optional: true, required: false
-  private _archiveExtraction = new GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtractionOutputReference(this, "archive_extraction");
+  private _archiveExtraction = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference(this, "archive_extraction");
   public get archiveExtraction() {
     return this._archiveExtraction;
   }
@@ -3472,12 +2664,12 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._archiveExtraction.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get archiveExtractionInput() {
+  public get archiveExtractionInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction | undefined {
     return this._archiveExtraction.internalValue;
   }
 
   // dpkg_installation - computed: false, optional: true, required: false
-  private _dpkgInstallation = new GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallationOutputReference(this, "dpkg_installation");
+  private _dpkgInstallation = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference(this, "dpkg_installation");
   public get dpkgInstallation() {
     return this._dpkgInstallation;
   }
@@ -3488,12 +2680,12 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._dpkgInstallation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dpkgInstallationInput() {
+  public get dpkgInstallationInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation | undefined {
     return this._dpkgInstallation.internalValue;
   }
 
   // file_copy - computed: false, optional: true, required: false
-  private _fileCopy = new GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopyOutputReference(this, "file_copy");
+  private _fileCopy = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference(this, "file_copy");
   public get fileCopy() {
     return this._fileCopy;
   }
@@ -3504,7 +2696,7 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._fileCopy.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get fileCopyInput() {
+  public get fileCopyInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy | undefined {
     return this._fileCopy.internalValue;
   }
 
@@ -3525,7 +2717,7 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
   }
 
   // msi_installation - computed: false, optional: true, required: false
-  private _msiInstallation = new GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallationOutputReference(this, "msi_installation");
+  private _msiInstallation = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference(this, "msi_installation");
   public get msiInstallation() {
     return this._msiInstallation;
   }
@@ -3536,12 +2728,12 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._msiInstallation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get msiInstallationInput() {
+  public get msiInstallationInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation | undefined {
     return this._msiInstallation.internalValue;
   }
 
   // rpm_installation - computed: false, optional: true, required: false
-  private _rpmInstallation = new GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallationOutputReference(this, "rpm_installation");
+  private _rpmInstallation = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference(this, "rpm_installation");
   public get rpmInstallation() {
     return this._rpmInstallation;
   }
@@ -3552,12 +2744,12 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._rpmInstallation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rpmInstallationInput() {
+  public get rpmInstallationInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation | undefined {
     return this._rpmInstallation.internalValue;
   }
 
   // script_run - computed: false, optional: true, required: false
-  private _scriptRun = new GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRunOutputReference(this, "script_run");
+  private _scriptRun = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference(this, "script_run");
   public get scriptRun() {
     return this._scriptRun;
   }
@@ -3568,7 +2760,7 @@ export class GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference exten
     this._scriptRun.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scriptRunInput() {
+  public get scriptRunInput(): GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun | undefined {
     return this._scriptRun.internalValue;
   }
 }
@@ -3751,79 +2943,12 @@ export interface GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation {
   readonly artifactId: string;
 }
 
-export function googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    artifact_id: cdktn.stringToTerraform(struct!.artifactId),
-  }
+export function googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct);
 }
 
-
-export function googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    artifact_id: {
-      value: cdktn.stringToHclTerraform(struct!.artifactId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._artifactId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.artifactId = this._artifactId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._artifactId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._artifactId = value.artifactId;
-    }
-  }
-
-  // artifact_id - computed: false, optional: false, required: true
-  private _artifactId?: string; 
-  public get artifactId() {
-    return this.getStringAttribute('artifact_id');
-  }
-  public set artifactId(value: string) {
-    this._artifactId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get artifactIdInput() {
-    return this._artifactId;
-  }
+export function googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToHclTerraform(struct?: GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference | GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation): any {
+  return googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct);
 }
 export interface GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopy {
   /**
@@ -4650,7 +3775,7 @@ export function googleOsConfigGuestPoliciesRecipesUpdateStepsToTerraform(struct?
   }
   return {
     archive_extraction: googleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionToTerraform(struct!.archiveExtraction),
-    dpkg_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToTerraform(struct!.dpkgInstallation),
+    dpkg_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToTerraform(struct!.dpkgInstallation),
     file_copy: googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToTerraform(struct!.fileCopy),
     file_exec: googleOsConfigGuestPoliciesRecipesUpdateStepsFileExecToTerraform(struct!.fileExec),
     msi_installation: googleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationToTerraform(struct!.msiInstallation),
@@ -4673,10 +3798,10 @@ export function googleOsConfigGuestPoliciesRecipesUpdateStepsToHclTerraform(stru
       storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionList",
     },
     dpkg_installation: {
-      value: googleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationToHclTerraform(struct!.dpkgInstallation),
+      value: googleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationToHclTerraform(struct!.dpkgInstallation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationList",
+      storageClassType: "GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationList",
     },
     file_copy: {
       value: googleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyToHclTerraform(struct!.fileCopy),
@@ -4811,7 +3936,7 @@ export class GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference extend
   }
 
   // dpkg_installation - computed: false, optional: true, required: false
-  private _dpkgInstallation = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallationOutputReference(this, "dpkg_installation");
+  private _dpkgInstallation = new GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference(this, "dpkg_installation");
   public get dpkgInstallation() {
     return this._dpkgInstallation;
   }
@@ -4822,7 +3947,7 @@ export class GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference extend
     this._dpkgInstallation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dpkgInstallationInput() {
+  public get dpkgInstallationInput(): GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation | undefined {
     return this._dpkgInstallation.internalValue;
   }
 

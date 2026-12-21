@@ -173,81 +173,11 @@ export interface GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsE
 }
 
 export function googleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorToTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleVertexAiEvaluationItemErrorToTerraform(struct);
 }
-
 
 export function googleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorToHclTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getNumberAttribute('code');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorOutputReference {
-    return new GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleVertexAiEvaluationItemErrorToHclTerraform(struct);
 }
 export interface GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsRubricVerdicts {
 }
@@ -396,7 +326,7 @@ export class GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsOutpu
   }
 
   // error - computed: true, optional: false, required: false
-  private _error = new GoogleVertexAiEvaluationItemEvaluationResponseCandidateResultsErrorList(this, "error", false);
+  private _error = new GoogleVertexAiEvaluationItemErrorList(this, "error", false);
   public get error() {
     return this._error;
   }
@@ -546,81 +476,11 @@ export interface GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponses
 }
 
 export function googleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorToTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleVertexAiEvaluationItemErrorToTerraform(struct);
 }
-
 
 export function googleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorToHclTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getNumberAttribute('code');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorOutputReference {
-    return new GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleVertexAiEvaluationItemErrorToHclTerraform(struct);
 }
 export interface GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponses {
   /**
@@ -797,7 +657,7 @@ export class GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesOutp
   }
 
   // error - computed: true, optional: false, required: false
-  private _error = new GoogleVertexAiEvaluationItemEvaluationRequestCandidateResponsesErrorList(this, "error", false);
+  private _error = new GoogleVertexAiEvaluationItemErrorList(this, "error", false);
   public get error() {
     return this._error;
   }
@@ -858,81 +718,11 @@ export interface GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErro
 }
 
 export function googleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorToTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleVertexAiEvaluationItemErrorToTerraform(struct);
 }
-
 
 export function googleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorToHclTerraform(struct?: GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // code - computed: true, optional: false, required: false
-  public get code() {
-    return this.getNumberAttribute('code');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-}
-
-export class GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorOutputReference {
-    return new GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleVertexAiEvaluationItemErrorToHclTerraform(struct);
 }
 export interface GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponse {
   /**
@@ -1097,7 +887,7 @@ export class GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseOutputRe
   }
 
   // error - computed: true, optional: false, required: false
-  private _error = new GoogleVertexAiEvaluationItemEvaluationRequestGoldenResponseErrorList(this, "error", false);
+  private _error = new GoogleVertexAiEvaluationItemErrorList(this, "error", false);
   public get error() {
     return this._error;
   }

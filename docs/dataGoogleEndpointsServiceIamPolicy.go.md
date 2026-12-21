@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 datagoogleendpointsserviceiampolicy.NewDataGoogleEndpointsServiceIamPolicy(scope Construct, id *string, config DataGoogleEndpointsServiceIamPolicyConfig) DataGoogleEndpointsServiceIamPolicy
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -673,7 +673,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleEndpointsServiceIamPolicy.DataGoogleEndpointsServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleendpointsserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/servicemanagement/v23/datagoogleendpointsserviceiampolicy"
 
 &datagoogleendpointsserviceiampolicy.DataGoogleEndpointsServiceIamPolicyConfig {
 	Connection: interface{},

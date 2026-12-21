@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.NewGoogleComputeOrganizationSecurityPolicy(scope Construct, id *string, config GoogleComputeOrganizationSecurityPolicyConfig) GoogleComputeOrganizationSecurityPolicy
 ```
@@ -517,7 +517,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1026,10 +1026,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 &googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfig {
-	JsonCustomConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfig,
+	JsonCustomConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfig,
 	JsonParsing: *string,
 	LogLevel: *string,
 	RequestBodyInspectionSize: *string,
@@ -1127,7 +1127,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 &googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfig {
 	ContentTypes: *[]*string,
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 &googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicyConfig {
 	Connection: interface{},
@@ -1172,13 +1172,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Parent: *string,
-	AdvancedOptionsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfig,
+	AdvancedOptionsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfig,
 	DeletionPolicy: *string,
 	Description: *string,
 	DisplayName: *string,
 	Id: *string,
 	ShortName: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyTimeouts,
 	Type: *string,
 }
 ```
@@ -1423,7 +1423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 &googlecomputeorganizationsecuritypolicy.GoogleComputeOrganizationSecurityPolicyTimeouts {
 	Create: *string,
@@ -1485,7 +1485,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.NewGoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigJsonCustomConfigOutputReference
 ```
@@ -1756,7 +1756,7 @@ func InternalValue() GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.NewGoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfigOutputReference
 ```
@@ -2163,7 +2163,7 @@ func InternalValue() GoogleComputeOrganizationSecurityPolicyAdvancedOptionsConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeOrganizationSecurityPolicy.GoogleComputeOrganizationSecurityPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeorganizationsecuritypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeorganizationsecuritypolicy"
 
 googlecomputeorganizationsecuritypolicy.NewGoogleComputeOrganizationSecurityPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeOrganizationSecurityPolicyTimeoutsOutputReference
 ```

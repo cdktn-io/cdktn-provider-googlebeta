@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTable.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.NewGoogleBiglakeTable(scope Construct, id *string, config GoogleBiglakeTableConfig) GoogleBiglakeTable
 ```
@@ -503,7 +503,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTable.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.GoogleBiglakeTable_IsConstruct(x interface{}) *bool
 ```
@@ -535,7 +535,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTable.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.GoogleBiglakeTable_IsTerraformElement(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ googlebiglaketable.GoogleBiglakeTable_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTable.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.GoogleBiglakeTable_IsTerraformResource(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googlebiglaketable.GoogleBiglakeTable_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTable.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.GoogleBiglakeTable_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1001,7 +1001,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 &googlebiglaketable.GoogleBiglakeTableConfig {
 	Connection: interface{},
@@ -1014,9 +1014,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Name: *string,
 	Database: *string,
 	DeletionPolicy: *string,
-	HiveOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeTable.GoogleBiglakeTableHiveOptions,
+	HiveOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23.googleBiglakeTable.GoogleBiglakeTableHiveOptions,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeTable.GoogleBiglakeTableTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23.googleBiglakeTable.GoogleBiglakeTableTimeouts,
 	Type: *string,
 }
 ```
@@ -1223,11 +1223,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 &googlebiglaketable.GoogleBiglakeTableHiveOptions {
 	Parameters: *map[string]*string,
-	StorageDescriptor: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptor,
+	StorageDescriptor: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptor,
 	TableType: *string,
 }
 ```
@@ -1293,13 +1293,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 &googlebiglaketable.GoogleBiglakeTableHiveOptionsStorageDescriptor {
 	InputFormat: *string,
 	LocationUri: *string,
 	OutputFormat: *string,
-	SerdeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo,
+	SerdeInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo,
 }
 ```
 
@@ -1375,7 +1375,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 &googlebiglaketable.GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo {
 	SerializationLib: *string,
@@ -1409,7 +1409,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 &googlebiglaketable.GoogleBiglakeTableTimeouts {
 	Create: *string,
@@ -1471,7 +1471,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.NewGoogleBiglakeTableHiveOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeTableHiveOptionsOutputReference
 ```
@@ -1820,7 +1820,7 @@ func InternalValue() GoogleBiglakeTableHiveOptions
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.NewGoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeTableHiveOptionsStorageDescriptorOutputReference
 ```
@@ -2198,7 +2198,7 @@ func InternalValue() GoogleBiglakeTableHiveOptionsStorageDescriptor
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.NewGoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfoOutputReference
 ```
@@ -2476,7 +2476,7 @@ func InternalValue() GoogleBiglakeTableHiveOptionsStorageDescriptorSerdeInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeTable.GoogleBiglakeTableTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglaketable"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglake/v23/googlebiglaketable"
 
 googlebiglaketable.NewGoogleBiglakeTableTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeTableTimeoutsOutputReference
 ```

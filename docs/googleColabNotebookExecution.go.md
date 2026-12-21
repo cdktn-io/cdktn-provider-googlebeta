@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecution.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecution(scope Construct, id *string, config GoogleColabNotebookExecutionConfig) GoogleColabNotebookExecution
 ```
@@ -618,7 +618,7 @@ func ResetWorkbenchRuntime()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecution.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.GoogleColabNotebookExecution_IsConstruct(x interface{}) *bool
 ```
@@ -650,7 +650,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecution.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.GoogleColabNotebookExecution_IsTerraformElement(x interface{}) *bool
 ```
@@ -664,7 +664,7 @@ googlecolabnotebookexecution.GoogleColabNotebookExecution_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecution.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.GoogleColabNotebookExecution_IsTerraformResource(x interface{}) *bool
 ```
@@ -678,7 +678,7 @@ googlecolabnotebookexecution.GoogleColabNotebookExecution_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecution.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.GoogleColabNotebookExecution_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1303,7 +1303,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionConfig {
 	Connection: interface{},
@@ -1316,21 +1316,21 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	DisplayName: *string,
 	GcsOutputUri: *string,
 	Location: *string,
-	CustomEnvironmentSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpec,
-	DataformRepositorySource: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionDataformRepositorySource,
+	CustomEnvironmentSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpec,
+	DataformRepositorySource: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionDataformRepositorySource,
 	DeletionPolicy: *string,
-	DirectNotebookSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionDirectNotebookSource,
+	DirectNotebookSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionDirectNotebookSource,
 	ExecutionTimeout: *string,
 	ExecutionUser: *string,
-	GcsNotebookSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionGcsNotebookSource,
+	GcsNotebookSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionGcsNotebookSource,
 	Id: *string,
 	KernelName: *string,
 	NotebookExecutionJobId: *string,
 	NotebookRuntimeTemplateResourceName: *string,
 	Project: *string,
 	ServiceAccount: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionTimeouts,
-	WorkbenchRuntime: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntime,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionTimeouts,
+	WorkbenchRuntime: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntime,
 }
 ```
 
@@ -1699,13 +1699,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionCustomEnvironmentSpec {
-	MachineSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpec,
-	NetworkSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpec,
-	PersistentDiskSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpec,
-	ShieldedInstanceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfig,
+	MachineSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpec,
+	NetworkSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpec,
+	PersistentDiskSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpec,
+	ShieldedInstanceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfig,
 }
 ```
 
@@ -1781,7 +1781,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpec {
 	AcceleratorCount: *f64,
@@ -1847,7 +1847,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpec {
 	EnableInternetAccess: interface{},
@@ -1913,7 +1913,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpec {
 	DiskSizeGb: *string,
@@ -1965,7 +1965,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfig {
 	EnableIntegrityMonitoring: interface{},
@@ -2035,7 +2035,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionDataformRepositorySource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionDataformRepositorySource {
 	DataformRepositoryResourceName: *string,
@@ -2085,7 +2085,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionDirectNotebookSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionDirectNotebookSource {
 	Content: *string,
@@ -2119,7 +2119,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionGcsNotebookSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionGcsNotebookSource {
 	Uri: *string,
@@ -2171,7 +2171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionTimeouts {
 	Create: *string,
@@ -2217,11 +2217,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntime.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionWorkbenchRuntime {
-	CustomContainerImage: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImage,
-	VmImage: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeVmImage,
+	CustomContainerImage: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImage,
+	VmImage: github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeVmImage,
 }
 ```
 
@@ -2267,7 +2267,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImage {
 	Repository: *string,
@@ -2317,7 +2317,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeVmImage.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 &googlecolabnotebookexecution.GoogleColabNotebookExecutionWorkbenchRuntimeVmImage {
 	Family: *string,
@@ -2385,7 +2385,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpecOutputReference
 ```
@@ -2721,7 +2721,7 @@ func InternalValue() GoogleColabNotebookExecutionCustomEnvironmentSpecMachineSpe
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpecOutputReference
 ```
@@ -3057,7 +3057,7 @@ func InternalValue() GoogleColabNotebookExecutionCustomEnvironmentSpecNetworkSpe
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionCustomEnvironmentSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionCustomEnvironmentSpecOutputReference
 ```
@@ -3474,7 +3474,7 @@ func InternalValue() GoogleColabNotebookExecutionCustomEnvironmentSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionCustomEnvironmentSpecPersistentDiskSpecOutputReference
 ```
@@ -3781,7 +3781,7 @@ func InternalValue() GoogleColabNotebookExecutionCustomEnvironmentSpecPersistent
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedInstanceConfigOutputReference
 ```
@@ -4117,7 +4117,7 @@ func InternalValue() GoogleColabNotebookExecutionCustomEnvironmentSpecShieldedIn
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionDataformRepositorySourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionDataformRepositorySourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionDataformRepositorySourceOutputReference
 ```
@@ -4417,7 +4417,7 @@ func InternalValue() GoogleColabNotebookExecutionDataformRepositorySource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionDirectNotebookSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionDirectNotebookSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionDirectNotebookSourceOutputReference
 ```
@@ -4688,7 +4688,7 @@ func InternalValue() GoogleColabNotebookExecutionDirectNotebookSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionGcsNotebookSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionGcsNotebookSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionGcsNotebookSourceOutputReference
 ```
@@ -4988,7 +4988,7 @@ func InternalValue() GoogleColabNotebookExecutionGcsNotebookSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionTimeoutsOutputReference
 ```
@@ -5295,7 +5295,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainerImageOutputReference
 ```
@@ -5595,7 +5595,7 @@ func InternalValue() GoogleColabNotebookExecutionWorkbenchRuntimeCustomContainer
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionWorkbenchRuntimeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionWorkbenchRuntimeOutputReference
 ```
@@ -5928,7 +5928,7 @@ func InternalValue() GoogleColabNotebookExecutionWorkbenchRuntime
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleColabNotebookExecution.GoogleColabNotebookExecutionWorkbenchRuntimeVmImageOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecolabnotebookexecution"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/colab/v23/googlecolabnotebookexecution"
 
 googlecolabnotebookexecution.NewGoogleColabNotebookExecutionWorkbenchRuntimeVmImageOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleColabNotebookExecutionWorkbenchRuntimeVmImageOutputReference
 ```

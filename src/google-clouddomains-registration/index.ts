@@ -633,253 +633,12 @@ export interface GoogleClouddomainsRegistrationContactSettingsRegistrantContactP
   readonly regionCode: string;
 }
 
-export function googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_lines: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.addressLines),
-    administrative_area: cdktn.stringToTerraform(struct!.administrativeArea),
-    locality: cdktn.stringToTerraform(struct!.locality),
-    organization: cdktn.stringToTerraform(struct!.organization),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    recipients: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.recipients),
-    region_code: cdktn.stringToTerraform(struct!.regionCode),
-  }
+export function googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactPostalAddressToTerraform(struct);
 }
 
-
-export function googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_lines: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.addressLines),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    administrative_area: {
-      value: cdktn.stringToHclTerraform(struct!.administrativeArea),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    locality: {
-      value: cdktn.stringToHclTerraform(struct!.locality),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    organization: {
-      value: cdktn.stringToHclTerraform(struct!.organization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    recipients: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.recipients),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    region_code: {
-      value: cdktn.stringToHclTerraform(struct!.regionCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLines !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLines = this._addressLines;
-    }
-    if (this._administrativeArea !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.administrativeArea = this._administrativeArea;
-    }
-    if (this._locality !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.locality = this._locality;
-    }
-    if (this._organization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.organization = this._organization;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._recipients !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recipients = this._recipients;
-    }
-    if (this._regionCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionCode = this._regionCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._addressLines = undefined;
-      this._administrativeArea = undefined;
-      this._locality = undefined;
-      this._organization = undefined;
-      this._postalCode = undefined;
-      this._recipients = undefined;
-      this._regionCode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._addressLines = value.addressLines;
-      this._administrativeArea = value.administrativeArea;
-      this._locality = value.locality;
-      this._organization = value.organization;
-      this._postalCode = value.postalCode;
-      this._recipients = value.recipients;
-      this._regionCode = value.regionCode;
-    }
-  }
-
-  // address_lines - computed: false, optional: true, required: false
-  private _addressLines?: string[]; 
-  public get addressLines() {
-    return this.getListAttribute('address_lines');
-  }
-  public set addressLines(value: string[]) {
-    this._addressLines = value;
-  }
-  public resetAddressLines() {
-    this._addressLines = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLinesInput() {
-    return this._addressLines;
-  }
-
-  // administrative_area - computed: false, optional: true, required: false
-  private _administrativeArea?: string; 
-  public get administrativeArea() {
-    return this.getStringAttribute('administrative_area');
-  }
-  public set administrativeArea(value: string) {
-    this._administrativeArea = value;
-  }
-  public resetAdministrativeArea() {
-    this._administrativeArea = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get administrativeAreaInput() {
-    return this._administrativeArea;
-  }
-
-  // locality - computed: false, optional: true, required: false
-  private _locality?: string; 
-  public get locality() {
-    return this.getStringAttribute('locality');
-  }
-  public set locality(value: string) {
-    this._locality = value;
-  }
-  public resetLocality() {
-    this._locality = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localityInput() {
-    return this._locality;
-  }
-
-  // organization - computed: false, optional: true, required: false
-  private _organization?: string; 
-  public get organization() {
-    return this.getStringAttribute('organization');
-  }
-  public set organization(value: string) {
-    this._organization = value;
-  }
-  public resetOrganization() {
-    this._organization = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get organizationInput() {
-    return this._organization;
-  }
-
-  // postal_code - computed: false, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // recipients - computed: false, optional: true, required: false
-  private _recipients?: string[]; 
-  public get recipients() {
-    return this.getListAttribute('recipients');
-  }
-  public set recipients(value: string[]) {
-    this._recipients = value;
-  }
-  public resetRecipients() {
-    this._recipients = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recipientsInput() {
-    return this._recipients;
-  }
-
-  // region_code - computed: false, optional: false, required: true
-  private _regionCode?: string; 
-  public get regionCode() {
-    return this.getStringAttribute('region_code');
-  }
-  public set regionCode(value: string) {
-    this._regionCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionCodeInput() {
-    return this._regionCode;
-  }
+export function googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactPostalAddressToHclTerraform(struct);
 }
 export interface GoogleClouddomainsRegistrationContactSettingsRegistrantContact {
   /**
@@ -908,160 +667,12 @@ export interface GoogleClouddomainsRegistrationContactSettingsRegistrantContact 
   readonly postalAddress: GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress;
 }
 
-export function googleClouddomainsRegistrationContactSettingsRegistrantContactToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsRegistrantContactOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    email: cdktn.stringToTerraform(struct!.email),
-    fax_number: cdktn.stringToTerraform(struct!.faxNumber),
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-    postal_address: googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToTerraform(struct!.postalAddress),
-  }
+export function googleClouddomainsRegistrationContactSettingsRegistrantContactToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContact): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactToTerraform(struct);
 }
 
-
-export function googleClouddomainsRegistrationContactSettingsRegistrantContactToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsRegistrantContactOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fax_number: {
-      value: cdktn.stringToHclTerraform(struct!.faxNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_address: {
-      value: googleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressToHclTerraform(struct!.postalAddress),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddomainsRegistrationContactSettingsRegistrantContactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddomainsRegistrationContactSettingsRegistrantContact | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    if (this._faxNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.faxNumber = this._faxNumber;
-    }
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    if (this._postalAddress?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalAddress = this._postalAddress?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddomainsRegistrationContactSettingsRegistrantContact | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._email = undefined;
-      this._faxNumber = undefined;
-      this._phoneNumber = undefined;
-      this._postalAddress.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._email = value.email;
-      this._faxNumber = value.faxNumber;
-      this._phoneNumber = value.phoneNumber;
-      this._postalAddress.internalValue = value.postalAddress;
-    }
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-
-  // fax_number - computed: false, optional: true, required: false
-  private _faxNumber?: string; 
-  public get faxNumber() {
-    return this.getStringAttribute('fax_number');
-  }
-  public set faxNumber(value: string) {
-    this._faxNumber = value;
-  }
-  public resetFaxNumber() {
-    this._faxNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get faxNumberInput() {
-    return this._faxNumber;
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
-
-  // postal_address - computed: false, optional: false, required: true
-  private _postalAddress = new GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddressOutputReference(this, "postal_address");
-  public get postalAddress() {
-    return this._postalAddress;
-  }
-  public putPostalAddress(value: GoogleClouddomainsRegistrationContactSettingsRegistrantContactPostalAddress) {
-    this._postalAddress.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalAddressInput() {
-    return this._postalAddress.internalValue;
-  }
+export function googleClouddomainsRegistrationContactSettingsRegistrantContactToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference | GoogleClouddomainsRegistrationContactSettingsRegistrantContact): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactToHclTerraform(struct);
 }
 export interface GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress {
   /**
@@ -1121,253 +732,12 @@ export interface GoogleClouddomainsRegistrationContactSettingsTechnicalContactPo
   readonly regionCode: string;
 }
 
-export function googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    address_lines: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.addressLines),
-    administrative_area: cdktn.stringToTerraform(struct!.administrativeArea),
-    locality: cdktn.stringToTerraform(struct!.locality),
-    organization: cdktn.stringToTerraform(struct!.organization),
-    postal_code: cdktn.stringToTerraform(struct!.postalCode),
-    recipients: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.recipients),
-    region_code: cdktn.stringToTerraform(struct!.regionCode),
-  }
+export function googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactPostalAddressToTerraform(struct);
 }
 
-
-export function googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    address_lines: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.addressLines),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    administrative_area: {
-      value: cdktn.stringToHclTerraform(struct!.administrativeArea),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    locality: {
-      value: cdktn.stringToHclTerraform(struct!.locality),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    organization: {
-      value: cdktn.stringToHclTerraform(struct!.organization),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_code: {
-      value: cdktn.stringToHclTerraform(struct!.postalCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    recipients: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.recipients),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    region_code: {
-      value: cdktn.stringToHclTerraform(struct!.regionCode),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addressLines !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addressLines = this._addressLines;
-    }
-    if (this._administrativeArea !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.administrativeArea = this._administrativeArea;
-    }
-    if (this._locality !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.locality = this._locality;
-    }
-    if (this._organization !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.organization = this._organization;
-    }
-    if (this._postalCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalCode = this._postalCode;
-    }
-    if (this._recipients !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recipients = this._recipients;
-    }
-    if (this._regionCode !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regionCode = this._regionCode;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._addressLines = undefined;
-      this._administrativeArea = undefined;
-      this._locality = undefined;
-      this._organization = undefined;
-      this._postalCode = undefined;
-      this._recipients = undefined;
-      this._regionCode = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._addressLines = value.addressLines;
-      this._administrativeArea = value.administrativeArea;
-      this._locality = value.locality;
-      this._organization = value.organization;
-      this._postalCode = value.postalCode;
-      this._recipients = value.recipients;
-      this._regionCode = value.regionCode;
-    }
-  }
-
-  // address_lines - computed: false, optional: true, required: false
-  private _addressLines?: string[]; 
-  public get addressLines() {
-    return this.getListAttribute('address_lines');
-  }
-  public set addressLines(value: string[]) {
-    this._addressLines = value;
-  }
-  public resetAddressLines() {
-    this._addressLines = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressLinesInput() {
-    return this._addressLines;
-  }
-
-  // administrative_area - computed: false, optional: true, required: false
-  private _administrativeArea?: string; 
-  public get administrativeArea() {
-    return this.getStringAttribute('administrative_area');
-  }
-  public set administrativeArea(value: string) {
-    this._administrativeArea = value;
-  }
-  public resetAdministrativeArea() {
-    this._administrativeArea = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get administrativeAreaInput() {
-    return this._administrativeArea;
-  }
-
-  // locality - computed: false, optional: true, required: false
-  private _locality?: string; 
-  public get locality() {
-    return this.getStringAttribute('locality');
-  }
-  public set locality(value: string) {
-    this._locality = value;
-  }
-  public resetLocality() {
-    this._locality = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localityInput() {
-    return this._locality;
-  }
-
-  // organization - computed: false, optional: true, required: false
-  private _organization?: string; 
-  public get organization() {
-    return this.getStringAttribute('organization');
-  }
-  public set organization(value: string) {
-    this._organization = value;
-  }
-  public resetOrganization() {
-    this._organization = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get organizationInput() {
-    return this._organization;
-  }
-
-  // postal_code - computed: false, optional: true, required: false
-  private _postalCode?: string; 
-  public get postalCode() {
-    return this.getStringAttribute('postal_code');
-  }
-  public set postalCode(value: string) {
-    this._postalCode = value;
-  }
-  public resetPostalCode() {
-    this._postalCode = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalCodeInput() {
-    return this._postalCode;
-  }
-
-  // recipients - computed: false, optional: true, required: false
-  private _recipients?: string[]; 
-  public get recipients() {
-    return this.getListAttribute('recipients');
-  }
-  public set recipients(value: string[]) {
-    this._recipients = value;
-  }
-  public resetRecipients() {
-    this._recipients = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recipientsInput() {
-    return this._recipients;
-  }
-
-  // region_code - computed: false, optional: false, required: true
-  private _regionCode?: string; 
-  public get regionCode() {
-    return this.getStringAttribute('region_code');
-  }
-  public set regionCode(value: string) {
-    this._regionCode = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionCodeInput() {
-    return this._regionCode;
-  }
+export function googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactPostalAddressOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactPostalAddressToHclTerraform(struct);
 }
 export interface GoogleClouddomainsRegistrationContactSettingsTechnicalContact {
   /**
@@ -1396,160 +766,12 @@ export interface GoogleClouddomainsRegistrationContactSettingsTechnicalContact {
   readonly postalAddress: GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress;
 }
 
-export function googleClouddomainsRegistrationContactSettingsTechnicalContactToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsTechnicalContactOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    email: cdktn.stringToTerraform(struct!.email),
-    fax_number: cdktn.stringToTerraform(struct!.faxNumber),
-    phone_number: cdktn.stringToTerraform(struct!.phoneNumber),
-    postal_address: googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToTerraform(struct!.postalAddress),
-  }
+export function googleClouddomainsRegistrationContactSettingsTechnicalContactToTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContact): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactToTerraform(struct);
 }
 
-
-export function googleClouddomainsRegistrationContactSettingsTechnicalContactToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsTechnicalContactOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContact): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    email: {
-      value: cdktn.stringToHclTerraform(struct!.email),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    fax_number: {
-      value: cdktn.stringToHclTerraform(struct!.faxNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    phone_number: {
-      value: cdktn.stringToHclTerraform(struct!.phoneNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    postal_address: {
-      value: googleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressToHclTerraform(struct!.postalAddress),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleClouddomainsRegistrationContactSettingsTechnicalContactOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleClouddomainsRegistrationContactSettingsTechnicalContact | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._email !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.email = this._email;
-    }
-    if (this._faxNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.faxNumber = this._faxNumber;
-    }
-    if (this._phoneNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.phoneNumber = this._phoneNumber;
-    }
-    if (this._postalAddress?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.postalAddress = this._postalAddress?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleClouddomainsRegistrationContactSettingsTechnicalContact | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._email = undefined;
-      this._faxNumber = undefined;
-      this._phoneNumber = undefined;
-      this._postalAddress.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._email = value.email;
-      this._faxNumber = value.faxNumber;
-      this._phoneNumber = value.phoneNumber;
-      this._postalAddress.internalValue = value.postalAddress;
-    }
-  }
-
-  // email - computed: false, optional: false, required: true
-  private _email?: string; 
-  public get email() {
-    return this.getStringAttribute('email');
-  }
-  public set email(value: string) {
-    this._email = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get emailInput() {
-    return this._email;
-  }
-
-  // fax_number - computed: false, optional: true, required: false
-  private _faxNumber?: string; 
-  public get faxNumber() {
-    return this.getStringAttribute('fax_number');
-  }
-  public set faxNumber(value: string) {
-    this._faxNumber = value;
-  }
-  public resetFaxNumber() {
-    this._faxNumber = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get faxNumberInput() {
-    return this._faxNumber;
-  }
-
-  // phone_number - computed: false, optional: false, required: true
-  private _phoneNumber?: string; 
-  public get phoneNumber() {
-    return this.getStringAttribute('phone_number');
-  }
-  public set phoneNumber(value: string) {
-    this._phoneNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get phoneNumberInput() {
-    return this._phoneNumber;
-  }
-
-  // postal_address - computed: false, optional: false, required: true
-  private _postalAddress = new GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddressOutputReference(this, "postal_address");
-  public get postalAddress() {
-    return this._postalAddress;
-  }
-  public putPostalAddress(value: GoogleClouddomainsRegistrationContactSettingsTechnicalContactPostalAddress) {
-    this._postalAddress.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get postalAddressInput() {
-    return this._postalAddress.internalValue;
-  }
+export function googleClouddomainsRegistrationContactSettingsTechnicalContactToHclTerraform(struct?: GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference | GoogleClouddomainsRegistrationContactSettingsTechnicalContact): any {
+  return googleClouddomainsRegistrationContactSettingsAdminContactToHclTerraform(struct);
 }
 export interface GoogleClouddomainsRegistrationContactSettings {
   /**
@@ -1587,8 +809,8 @@ export function googleClouddomainsRegistrationContactSettingsToTerraform(struct?
   return {
     privacy: cdktn.stringToTerraform(struct!.privacy),
     admin_contact: googleClouddomainsRegistrationContactSettingsAdminContactToTerraform(struct!.adminContact),
-    registrant_contact: googleClouddomainsRegistrationContactSettingsRegistrantContactToTerraform(struct!.registrantContact),
-    technical_contact: googleClouddomainsRegistrationContactSettingsTechnicalContactToTerraform(struct!.technicalContact),
+    registrant_contact: googleClouddomainsRegistrationContactSettingsAdminContactToTerraform(struct!.registrantContact),
+    technical_contact: googleClouddomainsRegistrationContactSettingsAdminContactToTerraform(struct!.technicalContact),
   }
 }
 
@@ -1612,16 +834,16 @@ export function googleClouddomainsRegistrationContactSettingsToHclTerraform(stru
       storageClassType: "GoogleClouddomainsRegistrationContactSettingsAdminContactList",
     },
     registrant_contact: {
-      value: googleClouddomainsRegistrationContactSettingsRegistrantContactToHclTerraform(struct!.registrantContact),
+      value: googleClouddomainsRegistrationContactSettingsAdminContactToHclTerraform(struct!.registrantContact),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleClouddomainsRegistrationContactSettingsRegistrantContactList",
+      storageClassType: "GoogleClouddomainsRegistrationContactSettingsAdminContactList",
     },
     technical_contact: {
-      value: googleClouddomainsRegistrationContactSettingsTechnicalContactToHclTerraform(struct!.technicalContact),
+      value: googleClouddomainsRegistrationContactSettingsAdminContactToHclTerraform(struct!.technicalContact),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleClouddomainsRegistrationContactSettingsTechnicalContactList",
+      storageClassType: "GoogleClouddomainsRegistrationContactSettingsAdminContactList",
     },
   };
 
@@ -1706,7 +928,7 @@ export class GoogleClouddomainsRegistrationContactSettingsOutputReference extend
   }
 
   // registrant_contact - computed: false, optional: false, required: true
-  private _registrantContact = new GoogleClouddomainsRegistrationContactSettingsRegistrantContactOutputReference(this, "registrant_contact");
+  private _registrantContact = new GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference(this, "registrant_contact");
   public get registrantContact() {
     return this._registrantContact;
   }
@@ -1714,12 +936,12 @@ export class GoogleClouddomainsRegistrationContactSettingsOutputReference extend
     this._registrantContact.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get registrantContactInput() {
+  public get registrantContactInput(): GoogleClouddomainsRegistrationContactSettingsRegistrantContact | undefined {
     return this._registrantContact.internalValue;
   }
 
   // technical_contact - computed: false, optional: false, required: true
-  private _technicalContact = new GoogleClouddomainsRegistrationContactSettingsTechnicalContactOutputReference(this, "technical_contact");
+  private _technicalContact = new GoogleClouddomainsRegistrationContactSettingsAdminContactOutputReference(this, "technical_contact");
   public get technicalContact() {
     return this._technicalContact;
   }
@@ -1727,7 +949,7 @@ export class GoogleClouddomainsRegistrationContactSettingsOutputReference extend
     this._technicalContact.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get technicalContactInput() {
+  public get technicalContactInput(): GoogleClouddomainsRegistrationContactSettingsTechnicalContact | undefined {
     return this._technicalContact.internalValue;
   }
 }

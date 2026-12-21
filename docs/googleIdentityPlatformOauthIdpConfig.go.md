@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.NewGoogleIdentityPlatformOauthIdpConfig(scope Construct, id *string, config GoogleIdentityPlatformOauthIdpConfigConfig) GoogleIdentityPlatformOauthIdpConfig
 ```
@@ -517,7 +517,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_IsConstruct(x interface{}) *bool
 ```
@@ -549,7 +549,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfig.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_IsTerraformResource(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1048,7 +1048,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 &googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfigConfig {
 	Connection: interface{},
@@ -1067,8 +1067,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleid
 	Enabled: interface{},
 	Id: *string,
 	Project: *string,
-	ResponseType: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigResponseType,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigTimeouts,
+	ResponseType: github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigResponseType,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigTimeouts,
 }
 ```
 
@@ -1332,7 +1332,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigResponseType.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 &googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfigResponseType {
 	Code: interface{},
@@ -1382,7 +1382,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 &googleidentityplatformoauthidpconfig.GoogleIdentityPlatformOauthIdpConfigTimeouts {
 	Create: *string,
@@ -1444,7 +1444,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigResponseTypeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.NewGoogleIdentityPlatformOauthIdpConfigResponseTypeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIdentityPlatformOauthIdpConfigResponseTypeOutputReference
 ```
@@ -1751,7 +1751,7 @@ func InternalValue() GoogleIdentityPlatformOauthIdpConfigResponseType
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIdentityPlatformOauthIdpConfig.GoogleIdentityPlatformOauthIdpConfigTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleidentityplatformoauthidpconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/identityplatform/v23/googleidentityplatformoauthidpconfig"
 
 googleidentityplatformoauthidpconfig.NewGoogleIdentityPlatformOauthIdpConfigTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIdentityPlatformOauthIdpConfigTimeoutsOutputReference
 ```

@@ -941,139 +941,11 @@ export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionR
 }
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAToTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform(struct);
 }
-
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAToHclTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAOutputReference {
-    return new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA {
   /**
@@ -1098,139 +970,11 @@ export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionR
 }
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAToTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform(struct);
 }
-
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAToHclTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAOutputReference {
-    return new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA {
   /**
@@ -1255,139 +999,11 @@ export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionR
 }
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAToTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform(struct);
 }
-
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAToHclTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAOutputReference {
-    return new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA {
   /**
@@ -1412,139 +1028,11 @@ export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionR
 }
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAToTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    operator: cdktn.stringToTerraform(struct!.operator),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform(struct);
 }
-
 
 export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAToHclTerraform(struct?: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    operator: {
-      value: cdktn.stringToHclTerraform(struct!.operator),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._operator !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.operator = this._operator;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._operator = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._operator = value.operator;
-      this._value = value.value;
-    }
-  }
-
-  // operator - computed: false, optional: false, required: true
-  private _operator?: string; 
-  public get operator() {
-    return this.getStringAttribute('operator');
-  }
-  public set operator(value: string) {
-    this._operator = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get operatorInput() {
-    return this._operator;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAOutputReference {
-    return new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriA {
   /**
@@ -1757,10 +1245,10 @@ export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAT
   return {
     target_rule_ids: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.targetRuleIds),
     target_rule_set: cdktn.stringToTerraform(struct!.targetRuleSet),
-    request_body: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAToTerraform, true)(struct!.requestBody),
-    request_cookie: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAToTerraform, true)(struct!.requestCookie),
-    request_header: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAToTerraform, true)(struct!.requestHeader),
-    request_query_param: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAToTerraform, true)(struct!.requestQueryParam),
+    request_body: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform, true)(struct!.requestBody),
+    request_cookie: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform, true)(struct!.requestCookie),
+    request_header: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform, true)(struct!.requestHeader),
+    request_query_param: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform, true)(struct!.requestQueryParam),
     request_uri: cdktn.listMapper(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToTerraform, true)(struct!.requestUri),
   }
 }
@@ -1785,28 +1273,28 @@ export function googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAT
       storageClassType: "string",
     },
     request_body: {
-      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAToHclTerraform, true)(struct!.requestBody),
+      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform, true)(struct!.requestBody),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAList",
+      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList",
     },
     request_cookie: {
-      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAToHclTerraform, true)(struct!.requestCookie),
+      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform, true)(struct!.requestCookie),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAList",
+      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList",
     },
     request_header: {
-      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAToHclTerraform, true)(struct!.requestHeader),
+      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform, true)(struct!.requestHeader),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAList",
+      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList",
     },
     request_query_param: {
-      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAToHclTerraform, true)(struct!.requestQueryParam),
+      value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform, true)(struct!.requestQueryParam),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAList",
+      storageClassType: "GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList",
     },
     request_uri: {
       value: cdktn.listMapperHcl(googleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAToHclTerraform, true)(struct!.requestUri),
@@ -1930,7 +1418,7 @@ export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAOutp
   }
 
   // request_body - computed: false, optional: true, required: false
-  private _requestBody = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyAList(this, "request_body", false);
+  private _requestBody = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList(this, "request_body", false);
   public get requestBody() {
     return this._requestBody;
   }
@@ -1941,12 +1429,12 @@ export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAOutp
     this._requestBody.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestBodyInput() {
+  public get requestBodyInput(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestBodyA[] | cdktn.IResolvable | undefined {
     return this._requestBody.internalValue;
   }
 
   // request_cookie - computed: false, optional: true, required: false
-  private _requestCookie = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieAList(this, "request_cookie", false);
+  private _requestCookie = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList(this, "request_cookie", false);
   public get requestCookie() {
     return this._requestCookie;
   }
@@ -1957,12 +1445,12 @@ export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAOutp
     this._requestCookie.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestCookieInput() {
+  public get requestCookieInput(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestCookieA[] | cdktn.IResolvable | undefined {
     return this._requestCookie.internalValue;
   }
 
   // request_header - computed: false, optional: true, required: false
-  private _requestHeader = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderAList(this, "request_header", false);
+  private _requestHeader = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList(this, "request_header", false);
   public get requestHeader() {
     return this._requestHeader;
   }
@@ -1973,12 +1461,12 @@ export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAOutp
     this._requestHeader.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestHeaderInput() {
+  public get requestHeaderInput(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestHeaderA[] | cdktn.IResolvable | undefined {
     return this._requestHeader.internalValue;
   }
 
   // request_query_param - computed: false, optional: true, required: false
-  private _requestQueryParam = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamAList(this, "request_query_param", false);
+  private _requestQueryParam = new GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestUriAList(this, "request_query_param", false);
   public get requestQueryParam() {
     return this._requestQueryParam;
   }
@@ -1989,7 +1477,7 @@ export class GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionAOutp
     this._requestQueryParam.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get requestQueryParamInput() {
+  public get requestQueryParamInput(): GoogleComputeSecurityPolicyRulePreconfiguredWafConfigExclusionRequestQueryParamA[] | cdktn.IResolvable | undefined {
     return this._requestQueryParam.internalValue;
   }
 
@@ -2418,111 +1906,12 @@ export interface GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOp
   readonly type?: string;
 }
 
-export function googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target: cdktn.stringToTerraform(struct!.target),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToTerraform(struct?: GoogleComputeSecurityPolicyRuleRedirectOptionsAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA): any {
+  return googleComputeSecurityPolicyRuleRedirectOptionsAToTerraform(struct);
 }
 
-
-export function googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToHclTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target: {
-      value: cdktn.stringToHclTerraform(struct!.target),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._target !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.target = this._target;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._target = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._target = value.target;
-      this._type = value.type;
-    }
-  }
-
-  // target - computed: false, optional: true, required: false
-  private _target?: string; 
-  public get target() {
-    return this.getStringAttribute('target');
-  }
-  public set target(value: string) {
-    this._target = value;
-  }
-  public resetTarget() {
-    this._target = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetInput() {
-    return this._target;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToHclTerraform(struct?: GoogleComputeSecurityPolicyRuleRedirectOptionsAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA): any {
+  return googleComputeSecurityPolicyRuleRedirectOptionsAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA {
   /**
@@ -2539,111 +1928,12 @@ export interface GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresho
   readonly intervalSec?: number;
 }
 
-export function googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    interval_sec: cdktn.numberToTerraform(struct!.intervalSec),
-  }
+export function googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA): any {
+  return googleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAToTerraform(struct);
 }
 
-
-export function googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToHclTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    interval_sec: {
-      value: cdktn.numberToHclTerraform(struct!.intervalSec),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._intervalSec !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intervalSec = this._intervalSec;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._intervalSec = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._intervalSec = value.intervalSec;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // interval_sec - computed: false, optional: true, required: false
-  private _intervalSec?: number; 
-  public get intervalSec() {
-    return this.getNumberAttribute('interval_sec');
-  }
-  public set intervalSec(value: number) {
-    this._intervalSec = value;
-  }
-  public resetIntervalSec() {
-    this._intervalSec = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intervalSecInput() {
-    return this._intervalSec;
-  }
+export function googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToHclTerraform(struct?: GoogleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAOutputReference | GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA): any {
+  return googleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAToHclTerraform(struct);
 }
 export interface GoogleComputeSecurityPolicyRuleRateLimitOptionsA {
   /**
@@ -2732,8 +2022,8 @@ export function googleComputeSecurityPolicyRuleRateLimitOptionsAToTerraform(stru
     exceed_action: cdktn.stringToTerraform(struct!.exceedAction),
     ban_threshold: googleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAToTerraform(struct!.banThreshold),
     enforce_on_key_configs: cdktn.listMapper(googleComputeSecurityPolicyRuleRateLimitOptionsEnforceOnKeyConfigsAToTerraform, true)(struct!.enforceOnKeyConfigs),
-    exceed_redirect_options: googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToTerraform(struct!.exceedRedirectOptions),
-    rate_limit_threshold: googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToTerraform(struct!.rateLimitThreshold),
+    exceed_redirect_options: googleComputeSecurityPolicyRuleRedirectOptionsAToTerraform(struct!.exceedRedirectOptions),
+    rate_limit_threshold: googleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAToTerraform(struct!.rateLimitThreshold),
   }
 }
 
@@ -2787,16 +2077,16 @@ export function googleComputeSecurityPolicyRuleRateLimitOptionsAToHclTerraform(s
       storageClassType: "GoogleComputeSecurityPolicyRuleRateLimitOptionsEnforceOnKeyConfigsAList",
     },
     exceed_redirect_options: {
-      value: googleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAToHclTerraform(struct!.exceedRedirectOptions),
+      value: googleComputeSecurityPolicyRuleRedirectOptionsAToHclTerraform(struct!.exceedRedirectOptions),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAList",
+      storageClassType: "GoogleComputeSecurityPolicyRuleRedirectOptionsAList",
     },
     rate_limit_threshold: {
-      value: googleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAToHclTerraform(struct!.rateLimitThreshold),
+      value: googleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAToHclTerraform(struct!.rateLimitThreshold),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAList",
+      storageClassType: "GoogleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAList",
     },
   };
 
@@ -2997,7 +2287,7 @@ export class GoogleComputeSecurityPolicyRuleRateLimitOptionsAOutputReference ext
   }
 
   // exceed_redirect_options - computed: false, optional: true, required: false
-  private _exceedRedirectOptions = new GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsAOutputReference(this, "exceed_redirect_options");
+  private _exceedRedirectOptions = new GoogleComputeSecurityPolicyRuleRedirectOptionsAOutputReference(this, "exceed_redirect_options");
   public get exceedRedirectOptions() {
     return this._exceedRedirectOptions;
   }
@@ -3008,12 +2298,12 @@ export class GoogleComputeSecurityPolicyRuleRateLimitOptionsAOutputReference ext
     this._exceedRedirectOptions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get exceedRedirectOptionsInput() {
+  public get exceedRedirectOptionsInput(): GoogleComputeSecurityPolicyRuleRateLimitOptionsExceedRedirectOptionsA | undefined {
     return this._exceedRedirectOptions.internalValue;
   }
 
   // rate_limit_threshold - computed: false, optional: true, required: false
-  private _rateLimitThreshold = new GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdAOutputReference(this, "rate_limit_threshold");
+  private _rateLimitThreshold = new GoogleComputeSecurityPolicyRuleRateLimitOptionsBanThresholdAOutputReference(this, "rate_limit_threshold");
   public get rateLimitThreshold() {
     return this._rateLimitThreshold;
   }
@@ -3024,7 +2314,7 @@ export class GoogleComputeSecurityPolicyRuleRateLimitOptionsAOutputReference ext
     this._rateLimitThreshold.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get rateLimitThresholdInput() {
+  public get rateLimitThresholdInput(): GoogleComputeSecurityPolicyRuleRateLimitOptionsRateLimitThresholdA | undefined {
     return this._rateLimitThreshold.internalValue;
   }
 }

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 datagooglespannerinstanceiampolicy.NewDataGoogleSpannerInstanceIamPolicy(scope Construct, id *string, config DataGoogleSpannerInstanceIamPolicyConfig) DataGoogleSpannerInstanceIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_IsTerrafor
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleSpannerInstanceIamPolicy.DataGoogleSpannerInstanceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglespannerinstanceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/spanner/v23/datagooglespannerinstanceiampolicy"
 
 &datagooglespannerinstanceiampolicy.DataGoogleSpannerInstanceIamPolicyConfig {
 	Connection: interface{},

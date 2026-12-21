@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroup(scope Construct, id *string, config GoogleComputeNodeGroupConfig) GoogleComputeNodeGroup
 ```
@@ -571,7 +571,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.GoogleComputeNodeGroup_IsConstruct(x interface{}) *bool
 ```
@@ -603,7 +603,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.GoogleComputeNodeGroup_IsTerraformElement(x interface{}) *bool
 ```
@@ -617,7 +617,7 @@ googlecomputenodegroup.GoogleComputeNodeGroup_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.GoogleComputeNodeGroup_IsTerraformResource(x interface{}) *bool
 ```
@@ -631,7 +631,7 @@ googlecomputenodegroup.GoogleComputeNodeGroup_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.GoogleComputeNodeGroup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1201,7 +1201,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupAutoscalingPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupAutoscalingPolicy {
 	MaxNodes: *f64,
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupConfig {
 	Connection: interface{},
@@ -1290,17 +1290,17 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Provisioners: *[]interface{},
 	Name: *string,
 	NodeTemplate: *string,
-	AutoscalingPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeNodeGroup.GoogleComputeNodeGroupAutoscalingPolicy,
+	AutoscalingPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeNodeGroup.GoogleComputeNodeGroupAutoscalingPolicy,
 	DeletionPolicy: *string,
 	Description: *string,
 	Id: *string,
 	InitialSize: *f64,
 	MaintenanceInterval: *string,
 	MaintenancePolicy: *string,
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeNodeGroup.GoogleComputeNodeGroupMaintenanceWindow,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeNodeGroup.GoogleComputeNodeGroupMaintenanceWindow,
 	Project: *string,
-	ShareSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettings,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeNodeGroup.GoogleComputeNodeGroupTimeouts,
+	ShareSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettings,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeNodeGroup.GoogleComputeNodeGroupTimeouts,
 	Zone: *string,
 }
 ```
@@ -1619,7 +1619,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupMaintenanceWindow {
 	StartTime: *string,
@@ -1653,7 +1653,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupShareSettings {
 	ShareType: *string,
@@ -1703,7 +1703,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettingsProjectMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupShareSettingsProjectMap {
 	Id: *string,
@@ -1754,7 +1754,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 &googlecomputenodegroup.GoogleComputeNodeGroupTimeouts {
 	Create: *string,
@@ -1816,7 +1816,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupAutoscalingPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupAutoscalingPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeNodeGroupAutoscalingPolicyOutputReference
 ```
@@ -2152,7 +2152,7 @@ func InternalValue() GoogleComputeNodeGroupAutoscalingPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeNodeGroupMaintenanceWindowOutputReference
 ```
@@ -2423,7 +2423,7 @@ func InternalValue() GoogleComputeNodeGroupMaintenanceWindow
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupShareSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeNodeGroupShareSettingsOutputReference
 ```
@@ -2736,7 +2736,7 @@ func InternalValue() GoogleComputeNodeGroupShareSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettingsProjectMapList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupShareSettingsProjectMapList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeNodeGroupShareSettingsProjectMapList
 ```
@@ -2896,7 +2896,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupShareSettingsProjectMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupShareSettingsProjectMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeNodeGroupShareSettingsProjectMapOutputReference
 ```
@@ -3207,7 +3207,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeNodeGroup.GoogleComputeNodeGroupTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputenodegroup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputenodegroup"
 
 googlecomputenodegroup.NewGoogleComputeNodeGroupTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeNodeGroupTimeoutsOutputReference
 ```

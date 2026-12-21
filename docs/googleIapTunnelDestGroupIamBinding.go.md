@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.NewGoogleIapTunnelDestGroupIamBinding(scope Construct, id *string, config GoogleIapTunnelDestGroupIamBindingConfig) GoogleIapTunnelDestGroupIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 &googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 &googleiaptunneldestgroupiambinding.GoogleIapTunnelDestGroupIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	DestGroup: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapTunnelDestGroupIamBinding.GoogleIapTunnelDestGroupIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiaptunneldestgroupiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiaptunneldestgroupiambinding"
 
 googleiaptunneldestgroupiambinding.NewGoogleIapTunnelDestGroupIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIapTunnelDestGroupIamBindingConditionOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 googlevertexaifeaturestoreiampolicy.NewGoogleVertexAiFeaturestoreIamPolicy(scope Construct, id *string, config GoogleVertexAiFeaturestoreIamPolicyConfig) GoogleVertexAiFeaturestoreIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiFeaturestoreIamPolicy.GoogleVertexAiFeaturestoreIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaifeaturestoreiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevertexaifeaturestoreiampolicy"
 
 &googlevertexaifeaturestoreiampolicy.GoogleVertexAiFeaturestoreIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTier.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.NewGoogleComputeProjectCloudArmorTier(scope Construct, id *string, config GoogleComputeProjectCloudArmorTierConfig) GoogleComputeProjectCloudArmorTier
 ```
@@ -476,7 +476,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTier.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTier.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_IsTerrafor
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTier.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_IsTerrafor
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTier.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTier_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -875,7 +875,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTierConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 &googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTierConfig {
 	Connection: interface{},
@@ -889,7 +889,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	DeletionPolicy: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTierTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTierTimeouts,
 }
 ```
 
@@ -1063,7 +1063,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTierTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 &googlecomputeprojectcloudarmortier.GoogleComputeProjectCloudArmorTierTimeouts {
 	Create: *string,
@@ -1125,7 +1125,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeProjectCloudArmorTier.GoogleComputeProjectCloudArmorTierTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeprojectcloudarmortier"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeprojectcloudarmortier"
 
 googlecomputeprojectcloudarmortier.NewGoogleComputeProjectCloudArmorTierTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeProjectCloudArmorTierTimeoutsOutputReference
 ```

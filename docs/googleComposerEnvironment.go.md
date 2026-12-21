@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironment.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironment(scope Construct, id *string, config GoogleComposerEnvironmentConfig) GoogleComposerEnvironment
 ```
@@ -530,7 +530,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironment.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.GoogleComposerEnvironment_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironment.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.GoogleComposerEnvironment_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ googlecomposerenvironment.GoogleComposerEnvironment_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironment.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.GoogleComposerEnvironment_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ googlecomposerenvironment.GoogleComposerEnvironment_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironment.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.GoogleComposerEnvironment_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1039,7 +1039,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfig {
 	Connection: interface{},
@@ -1050,14 +1050,14 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	Config: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigA,
+	Config: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigA,
 	DeletionPolicy: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
 	Region: *string,
-	StorageConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentStorageConfig,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentTimeouts,
+	StorageConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentStorageConfig,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentTimeouts,
 }
 ```
 
@@ -1302,26 +1302,26 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigA.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigA {
-	DatabaseConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigDatabaseConfig,
-	DataRetentionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfig,
+	DatabaseConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigDatabaseConfig,
+	DataRetentionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfig,
 	EnablePrivateBuildsOnly: interface{},
 	EnablePrivateEnvironment: interface{},
-	EncryptionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigEncryptionConfig,
+	EncryptionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigEncryptionConfig,
 	EnvironmentSize: *string,
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigMaintenanceWindow,
-	MasterAuthorizedNetworksConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfig,
-	NodeConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfig,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigMaintenanceWindow,
+	MasterAuthorizedNetworksConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfig,
+	NodeConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfig,
 	NodeCount: *f64,
-	PrivateEnvironmentConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigPrivateEnvironmentConfig,
-	RecoveryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfig,
+	PrivateEnvironmentConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigPrivateEnvironmentConfig,
+	RecoveryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfig,
 	ResilienceMode: *string,
-	SoftwareConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfig,
-	WebServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerConfig,
-	WebServerNetworkAccessControl: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControl,
-	WorkloadsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfig,
+	SoftwareConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfig,
+	WebServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerConfig,
+	WebServerNetworkAccessControl: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControl,
+	WorkloadsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfig,
 }
 ```
 
@@ -1600,7 +1600,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDatabaseConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigDatabaseConfig {
 	MachineType: *string,
@@ -1652,7 +1652,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigDataRetentionConfig {
 	AirflowMetadataRetentionConfig: interface{},
@@ -1702,7 +1702,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfig {
 	RetentionDays: *f64,
@@ -1756,7 +1756,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfig {
 	StorageMode: *string,
@@ -1792,7 +1792,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigEncryptionConfig {
 	KmsKeyName: *string,
@@ -1826,7 +1826,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigMaintenanceWindow {
 	EndTime: *string,
@@ -1896,7 +1896,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfig {
 	Enabled: interface{},
@@ -1946,7 +1946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocks.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocks {
 	CidrBlock: *string,
@@ -1996,14 +1996,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigNodeConfig {
 	ComposerInternalIpv4CidrBlock: *string,
 	ComposerNetworkAttachment: *string,
 	DiskSizeGb: *f64,
 	EnableIpMasqAgent: interface{},
-	IpAllocationPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicy,
+	IpAllocationPolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicy,
 	MachineType: *string,
 	MaxPodsPerNode: *f64,
 	Network: *string,
@@ -2011,7 +2011,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	ServiceAccount: *string,
 	Subnetwork: *string,
 	Tags: *[]*string,
-	TrafficRoutingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfig,
+	TrafficRoutingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfig,
 	Zone: *string,
 }
 ```
@@ -2256,7 +2256,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicy {
 	ClusterIpv4CidrBlock: *string,
@@ -2364,7 +2364,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfig {
 	CloudRunFunctionsRouting: *string,
@@ -2398,7 +2398,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigPrivateEnvironmentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigPrivateEnvironmentConfig {
 	CloudComposerConnectionSubnetwork: *string,
@@ -2556,10 +2556,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigRecoveryConfig {
-	ScheduledSnapshotsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfig,
+	ScheduledSnapshotsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfig,
 }
 ```
 
@@ -2590,7 +2590,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfig {
 	Enabled: interface{},
@@ -2674,11 +2674,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigSoftwareConfig {
 	AirflowConfigOverrides: *map[string]*string,
-	CloudDataLineageIntegration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegration,
+	CloudDataLineageIntegration: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegration,
 	EnvVariables: *map[string]*string,
 	ImageVersion: *string,
 	PypiPackages: *map[string]*string,
@@ -2830,7 +2830,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegration {
 	Enabled: interface{},
@@ -2864,7 +2864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWebServerConfig {
 	MachineType: *string,
@@ -2900,7 +2900,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControl.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControl {
 	AllowedIpRange: interface{},
@@ -2934,7 +2934,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRange.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRange {
 	Value: *string,
@@ -2986,14 +2986,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfig {
-	DagProcessor: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor,
-	Scheduler: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigScheduler,
-	Triggerer: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggerer,
-	WebServer: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServer,
-	Worker: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWorker,
+	DagProcessor: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor,
+	Scheduler: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigScheduler,
+	Triggerer: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggerer,
+	WebServer: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServer,
+	Worker: github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWorker,
 }
 ```
 
@@ -3084,7 +3084,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor {
 	Count: *f64,
@@ -3166,7 +3166,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigScheduler.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfigScheduler {
 	Count: *f64,
@@ -3248,7 +3248,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggerer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggerer {
 	Count: *f64,
@@ -3314,7 +3314,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServer {
 	Cpu: *f64,
@@ -3380,7 +3380,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWorker.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWorker {
 	Cpu: *f64,
@@ -3478,7 +3478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentStorageConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentStorageConfig {
 	Bucket: *string,
@@ -3512,7 +3512,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 &googlecomposerenvironment.GoogleComposerEnvironmentTimeouts {
 	Create: *string,
@@ -3574,7 +3574,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigAOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigAOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigAOutputReference
 ```
@@ -4505,7 +4505,7 @@ func InternalValue() GoogleComposerEnvironmentConfigA
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDatabaseConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDatabaseConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigDatabaseConfigOutputReference
 ```
@@ -4812,7 +4812,7 @@ func InternalValue() GoogleComposerEnvironmentConfigDatabaseConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigList
 ```
@@ -4972,7 +4972,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComposerEnvironmentConfigDataRetentionConfigAirflowMetadataRetentionConfigOutputReference
 ```
@@ -5297,7 +5297,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDataRetentionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigDataRetentionConfigOutputReference
 ```
@@ -5630,7 +5630,7 @@ func InternalValue() GoogleComposerEnvironmentConfigDataRetentionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigList
 ```
@@ -5790,7 +5790,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComposerEnvironmentConfigDataRetentionConfigTaskLogsRetentionConfigOutputReference
 ```
@@ -6086,7 +6086,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigEncryptionConfigOutputReference
 ```
@@ -6357,7 +6357,7 @@ func InternalValue() GoogleComposerEnvironmentConfigEncryptionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigMaintenanceWindowOutputReference
 ```
@@ -6672,7 +6672,7 @@ func InternalValue() GoogleComposerEnvironmentConfigMaintenanceWindow
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksList
 ```
@@ -6832,7 +6832,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigCidrBlocksOutputReference
 ```
@@ -7150,7 +7150,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConfigOutputReference
 ```
@@ -7463,7 +7463,7 @@ func InternalValue() GoogleComposerEnvironmentConfigMasterAuthorizedNetworksConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicyOutputReference
 ```
@@ -7857,7 +7857,7 @@ func InternalValue() GoogleComposerEnvironmentConfigNodeConfigIpAllocationPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigNodeConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigNodeConfigOutputReference
 ```
@@ -8538,7 +8538,7 @@ func InternalValue() GoogleComposerEnvironmentConfigNodeConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConfigOutputReference
 ```
@@ -8816,7 +8816,7 @@ func InternalValue() GoogleComposerEnvironmentConfigNodeConfigTrafficRoutingConf
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigPrivateEnvironmentConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigPrivateEnvironmentConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigPrivateEnvironmentConfigOutputReference
 ```
@@ -9297,7 +9297,7 @@ func InternalValue() GoogleComposerEnvironmentConfigPrivateEnvironmentConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigRecoveryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigRecoveryConfigOutputReference
 ```
@@ -9588,7 +9588,7 @@ func InternalValue() GoogleComposerEnvironmentConfigRecoveryConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnapshotsConfigOutputReference
 ```
@@ -9946,7 +9946,7 @@ func InternalValue() GoogleComposerEnvironmentConfigRecoveryConfigScheduledSnaps
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegrationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegrationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLineageIntegrationOutputReference
 ```
@@ -10217,7 +10217,7 @@ func InternalValue() GoogleComposerEnvironmentConfigSoftwareConfigCloudDataLinea
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigSoftwareConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigSoftwareConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigSoftwareConfigOutputReference
 ```
@@ -10711,7 +10711,7 @@ func InternalValue() GoogleComposerEnvironmentConfigSoftwareConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWebServerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWebServerConfigOutputReference
 ```
@@ -10982,7 +10982,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWebServerConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeList
 ```
@@ -11142,7 +11142,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComposerEnvironmentConfigWebServerNetworkAccessControlAllowedIpRangeOutputReference
 ```
@@ -11460,7 +11460,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWebServerNetworkAccessControlOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWebServerNetworkAccessControlOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWebServerNetworkAccessControlOutputReference
 ```
@@ -11746,377 +11746,12 @@ func InternalValue() GoogleComposerEnvironmentConfigWebServerNetworkAccessContro
 ---
 
 
-### GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference <a name="GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
-
-googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetCount">ResetCount</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetCpu">ResetCpu</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetMemoryGb">ResetMemoryGb</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetStorageGb">ResetStorageGb</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetCount` <a name="ResetCount" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetCount"></a>
-
-```go
-func ResetCount()
-```
-
-##### `ResetCpu` <a name="ResetCpu" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetCpu"></a>
-
-```go
-func ResetCpu()
-```
-
-##### `ResetMemoryGb` <a name="ResetMemoryGb" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetMemoryGb"></a>
-
-```go
-func ResetMemoryGb()
-```
-
-##### `ResetStorageGb` <a name="ResetStorageGb" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.resetStorageGb"></a>
-
-```go
-func ResetStorageGb()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.countInput">CountInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.cpuInput">CpuInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.memoryGbInput">MemoryGbInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.storageGbInput">StorageGbInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.count">Count</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.cpu">Cpu</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.memoryGb">MemoryGb</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.storageGb">StorageGb</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor">GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `CountInput`<sup>Optional</sup> <a name="CountInput" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.countInput"></a>
-
-```go
-func CountInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `CpuInput`<sup>Optional</sup> <a name="CpuInput" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.cpuInput"></a>
-
-```go
-func CpuInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `MemoryGbInput`<sup>Optional</sup> <a name="MemoryGbInput" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.memoryGbInput"></a>
-
-```go
-func MemoryGbInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `StorageGbInput`<sup>Optional</sup> <a name="StorageGbInput" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.storageGbInput"></a>
-
-```go
-func StorageGbInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `Count`<sup>Required</sup> <a name="Count" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.count"></a>
-
-```go
-func Count() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `Cpu`<sup>Required</sup> <a name="Cpu" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.cpu"></a>
-
-```go
-func Cpu() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `MemoryGb`<sup>Required</sup> <a name="MemoryGb" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.memoryGb"></a>
-
-```go
-func MemoryGb() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `StorageGb`<sup>Required</sup> <a name="StorageGb" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.storageGb"></a>
-
-```go
-func StorageGb() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor
-```
-
-- *Type:* <a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor">GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor</a>
-
----
-
-
 ### GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference <a name="GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference
 ```
@@ -12421,7 +12056,7 @@ func ResetWorker()
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
 | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.dagProcessor">DagProcessor</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.dagProcessor">DagProcessor</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.scheduler">Scheduler</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.triggerer">Triggerer</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggererOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigTriggererOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.webServer">WebServer</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServerOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigWebServerOutputReference</a></code> | *No description.* |
@@ -12462,10 +12097,10 @@ func Fqn() *string
 ##### `DagProcessor`<sup>Required</sup> <a name="DagProcessor" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference.property.dagProcessor"></a>
 
 ```go
-func DagProcessor() GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference
+func DagProcessor() GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference">GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference</a>
 
 ---
 
@@ -12575,7 +12210,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference
 ```
@@ -12940,7 +12575,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfigScheduler
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigTriggererOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigTriggererOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigTriggererOutputReference
 ```
@@ -13255,7 +12890,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfigTriggerer
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWebServerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigWebServerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigWebServerOutputReference
 ```
@@ -13591,7 +13226,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfigWebServer
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentConfigWorkloadsConfigWorkerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentConfigWorkloadsConfigWorkerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentConfigWorkloadsConfigWorkerOutputReference
 ```
@@ -13985,7 +13620,7 @@ func InternalValue() GoogleComposerEnvironmentConfigWorkloadsConfigWorker
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentStorageConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentStorageConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentStorageConfigOutputReference
 ```
@@ -14256,7 +13891,7 @@ func InternalValue() GoogleComposerEnvironmentStorageConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComposerEnvironment.GoogleComposerEnvironmentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomposerenvironment"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/composer/v23/googlecomposerenvironment"
 
 googlecomposerenvironment.NewGoogleComposerEnvironmentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComposerEnvironmentTimeoutsOutputReference
 ```

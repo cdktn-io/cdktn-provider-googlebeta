@@ -857,82 +857,12 @@ export interface GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings 
   readonly filterEnforcement?: string;
 }
 
-export function googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference | GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    filter_enforcement: cdktn.stringToTerraform(struct!.filterEnforcement),
-  }
+export function googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct?: GoogleModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference | GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
+  return googleModelArmorTemplateFilterConfigSdpSettingsBasicConfigToTerraform(struct);
 }
 
-
-export function googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference | GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    filter_enforcement: {
-      value: cdktn.stringToHclTerraform(struct!.filterEnforcement),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._filterEnforcement !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.filterEnforcement = this._filterEnforcement;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._filterEnforcement = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._filterEnforcement = value.filterEnforcement;
-    }
-  }
-
-  // filter_enforcement - computed: false, optional: true, required: false
-  private _filterEnforcement?: string; 
-  public get filterEnforcement() {
-    return this.getStringAttribute('filter_enforcement');
-  }
-  public set filterEnforcement(value: string) {
-    this._filterEnforcement = value;
-  }
-  public resetFilterEnforcement() {
-    this._filterEnforcement = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get filterEnforcementInput() {
-    return this._filterEnforcement;
-  }
+export function googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct?: GoogleModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference | GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings): any {
+  return googleModelArmorTemplateFilterConfigSdpSettingsBasicConfigToHclTerraform(struct);
 }
 export interface GoogleModelArmorTemplateFilterConfigPiAndJailbreakFilterSettings {
   /**
@@ -1687,7 +1617,7 @@ export function googleModelArmorTemplateFilterConfigToTerraform(struct?: GoogleM
   }
   return {
     filter_rule_settings: googleModelArmorTemplateFilterConfigFilterRuleSettingsToTerraform(struct!.filterRuleSettings),
-    malicious_uri_filter_settings: googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToTerraform(struct!.maliciousUriFilterSettings),
+    malicious_uri_filter_settings: googleModelArmorTemplateFilterConfigSdpSettingsBasicConfigToTerraform(struct!.maliciousUriFilterSettings),
     pi_and_jailbreak_filter_settings: googleModelArmorTemplateFilterConfigPiAndJailbreakFilterSettingsToTerraform(struct!.piAndJailbreakFilterSettings),
     rai_settings: googleModelArmorTemplateFilterConfigRaiSettingsToTerraform(struct!.raiSettings),
     sdp_settings: googleModelArmorTemplateFilterConfigSdpSettingsToTerraform(struct!.sdpSettings),
@@ -1708,10 +1638,10 @@ export function googleModelArmorTemplateFilterConfigToHclTerraform(struct?: Goog
       storageClassType: "GoogleModelArmorTemplateFilterConfigFilterRuleSettingsList",
     },
     malicious_uri_filter_settings: {
-      value: googleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsToHclTerraform(struct!.maliciousUriFilterSettings),
+      value: googleModelArmorTemplateFilterConfigSdpSettingsBasicConfigToHclTerraform(struct!.maliciousUriFilterSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsList",
+      storageClassType: "GoogleModelArmorTemplateFilterConfigSdpSettingsBasicConfigList",
     },
     pi_and_jailbreak_filter_settings: {
       value: googleModelArmorTemplateFilterConfigPiAndJailbreakFilterSettingsToHclTerraform(struct!.piAndJailbreakFilterSettings),
@@ -1810,7 +1740,7 @@ export class GoogleModelArmorTemplateFilterConfigOutputReference extends cdktn.C
   }
 
   // malicious_uri_filter_settings - computed: false, optional: true, required: false
-  private _maliciousUriFilterSettings = new GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettingsOutputReference(this, "malicious_uri_filter_settings");
+  private _maliciousUriFilterSettings = new GoogleModelArmorTemplateFilterConfigSdpSettingsBasicConfigOutputReference(this, "malicious_uri_filter_settings");
   public get maliciousUriFilterSettings() {
     return this._maliciousUriFilterSettings;
   }
@@ -1821,7 +1751,7 @@ export class GoogleModelArmorTemplateFilterConfigOutputReference extends cdktn.C
     this._maliciousUriFilterSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maliciousUriFilterSettingsInput() {
+  public get maliciousUriFilterSettingsInput(): GoogleModelArmorTemplateFilterConfigMaliciousUriFilterSettings | undefined {
     return this._maliciousUriFilterSettings.internalValue;
   }
 

@@ -3306,169 +3306,12 @@ export interface GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor {
   readonly storageGb?: number;
 }
 
-export function googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToTerraform(struct?: GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference | GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    cpu: cdktn.numberToTerraform(struct!.cpu),
-    memory_gb: cdktn.numberToTerraform(struct!.memoryGb),
-    storage_gb: cdktn.numberToTerraform(struct!.storageGb),
-  }
+export function googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToTerraform(struct?: GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference | GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
+  return googleComposerEnvironmentConfigWorkloadsConfigSchedulerToTerraform(struct);
 }
 
-
-export function googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToHclTerraform(struct?: GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference | GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    cpu: {
-      value: cdktn.numberToHclTerraform(struct!.cpu),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    memory_gb: {
-      value: cdktn.numberToHclTerraform(struct!.memoryGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    storage_gb: {
-      value: cdktn.numberToHclTerraform(struct!.storageGb),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._cpu !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.cpu = this._cpu;
-    }
-    if (this._memoryGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.memoryGb = this._memoryGb;
-    }
-    if (this._storageGb !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.storageGb = this._storageGb;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._cpu = undefined;
-      this._memoryGb = undefined;
-      this._storageGb = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._cpu = value.cpu;
-      this._memoryGb = value.memoryGb;
-      this._storageGb = value.storageGb;
-    }
-  }
-
-  // count - computed: true, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // cpu - computed: true, optional: true, required: false
-  private _cpu?: number; 
-  public get cpu() {
-    return this.getNumberAttribute('cpu');
-  }
-  public set cpu(value: number) {
-    this._cpu = value;
-  }
-  public resetCpu() {
-    this._cpu = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get cpuInput() {
-    return this._cpu;
-  }
-
-  // memory_gb - computed: true, optional: true, required: false
-  private _memoryGb?: number; 
-  public get memoryGb() {
-    return this.getNumberAttribute('memory_gb');
-  }
-  public set memoryGb(value: number) {
-    this._memoryGb = value;
-  }
-  public resetMemoryGb() {
-    this._memoryGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get memoryGbInput() {
-    return this._memoryGb;
-  }
-
-  // storage_gb - computed: true, optional: true, required: false
-  private _storageGb?: number; 
-  public get storageGb() {
-    return this.getNumberAttribute('storage_gb');
-  }
-  public set storageGb(value: number) {
-    this._storageGb = value;
-  }
-  public resetStorageGb() {
-    this._storageGb = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get storageGbInput() {
-    return this._storageGb;
-  }
+export function googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToHclTerraform(struct?: GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference | GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor): any {
+  return googleComposerEnvironmentConfigWorkloadsConfigSchedulerToHclTerraform(struct);
 }
 export interface GoogleComposerEnvironmentConfigWorkloadsConfigScheduler {
   /**
@@ -4229,7 +4072,7 @@ export function googleComposerEnvironmentConfigWorkloadsConfigToTerraform(struct
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dag_processor: googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToTerraform(struct!.dagProcessor),
+    dag_processor: googleComposerEnvironmentConfigWorkloadsConfigSchedulerToTerraform(struct!.dagProcessor),
     scheduler: googleComposerEnvironmentConfigWorkloadsConfigSchedulerToTerraform(struct!.scheduler),
     triggerer: googleComposerEnvironmentConfigWorkloadsConfigTriggererToTerraform(struct!.triggerer),
     web_server: googleComposerEnvironmentConfigWorkloadsConfigWebServerToTerraform(struct!.webServer),
@@ -4245,10 +4088,10 @@ export function googleComposerEnvironmentConfigWorkloadsConfigToHclTerraform(str
   }
   const attrs = {
     dag_processor: {
-      value: googleComposerEnvironmentConfigWorkloadsConfigDagProcessorToHclTerraform(struct!.dagProcessor),
+      value: googleComposerEnvironmentConfigWorkloadsConfigSchedulerToHclTerraform(struct!.dagProcessor),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorList",
+      storageClassType: "GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerList",
     },
     scheduler: {
       value: googleComposerEnvironmentConfigWorkloadsConfigSchedulerToHclTerraform(struct!.scheduler),
@@ -4337,7 +4180,7 @@ export class GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference exten
   }
 
   // dag_processor - computed: false, optional: true, required: false
-  private _dagProcessor = new GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessorOutputReference(this, "dag_processor");
+  private _dagProcessor = new GoogleComposerEnvironmentConfigWorkloadsConfigSchedulerOutputReference(this, "dag_processor");
   public get dagProcessor() {
     return this._dagProcessor;
   }
@@ -4348,7 +4191,7 @@ export class GoogleComposerEnvironmentConfigWorkloadsConfigOutputReference exten
     this._dagProcessor.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dagProcessorInput() {
+  public get dagProcessorInput(): GoogleComposerEnvironmentConfigWorkloadsConfigDagProcessor | undefined {
     return this._dagProcessor.internalValue;
   }
 

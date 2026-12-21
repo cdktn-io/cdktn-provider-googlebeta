@@ -776,79 +776,12 @@ export interface GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig {
   readonly pingsCount: number;
 }
 
-export function googleMonitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct?: GoogleMonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference | GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pings_count: cdktn.numberToTerraform(struct!.pingsCount),
-  }
+export function googleMonitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct?: GoogleMonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference | GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig): any {
+  return googleMonitoringUptimeCheckConfigTcpCheckPingConfigToTerraform(struct);
 }
 
-
-export function googleMonitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct?: GoogleMonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference | GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pings_count: {
-      value: cdktn.numberToHclTerraform(struct!.pingsCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pingsCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pingsCount = this._pingsCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pingsCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pingsCount = value.pingsCount;
-    }
-  }
-
-  // pings_count - computed: false, optional: false, required: true
-  private _pingsCount?: number; 
-  public get pingsCount() {
-    return this.getNumberAttribute('pings_count');
-  }
-  public set pingsCount(value: number) {
-    this._pingsCount = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pingsCountInput() {
-    return this._pingsCount;
-  }
+export function googleMonitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct?: GoogleMonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference | GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig): any {
+  return googleMonitoringUptimeCheckConfigTcpCheckPingConfigToHclTerraform(struct);
 }
 export interface GoogleMonitoringUptimeCheckConfigHttpCheckServiceAgentAuthentication {
   /**
@@ -1041,7 +974,7 @@ export function googleMonitoringUptimeCheckConfigHttpCheckToTerraform(struct?: G
     validate_ssl: cdktn.booleanToTerraform(struct!.validateSsl),
     accepted_response_status_codes: cdktn.listMapper(googleMonitoringUptimeCheckConfigHttpCheckAcceptedResponseStatusCodesToTerraform, true)(struct!.acceptedResponseStatusCodes),
     auth_info: googleMonitoringUptimeCheckConfigHttpCheckAuthInfoToTerraform(struct!.authInfo),
-    ping_config: googleMonitoringUptimeCheckConfigHttpCheckPingConfigToTerraform(struct!.pingConfig),
+    ping_config: googleMonitoringUptimeCheckConfigTcpCheckPingConfigToTerraform(struct!.pingConfig),
     service_agent_authentication: googleMonitoringUptimeCheckConfigHttpCheckServiceAgentAuthenticationToTerraform(struct!.serviceAgentAuthentication),
   }
 }
@@ -1126,10 +1059,10 @@ export function googleMonitoringUptimeCheckConfigHttpCheckToHclTerraform(struct?
       storageClassType: "GoogleMonitoringUptimeCheckConfigHttpCheckAuthInfoList",
     },
     ping_config: {
-      value: googleMonitoringUptimeCheckConfigHttpCheckPingConfigToHclTerraform(struct!.pingConfig),
+      value: googleMonitoringUptimeCheckConfigTcpCheckPingConfigToHclTerraform(struct!.pingConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringUptimeCheckConfigHttpCheckPingConfigList",
+      storageClassType: "GoogleMonitoringUptimeCheckConfigTcpCheckPingConfigList",
     },
     service_agent_authentication: {
       value: googleMonitoringUptimeCheckConfigHttpCheckServiceAgentAuthenticationToHclTerraform(struct!.serviceAgentAuthentication),
@@ -1446,7 +1379,7 @@ export class GoogleMonitoringUptimeCheckConfigHttpCheckOutputReference extends c
   }
 
   // ping_config - computed: false, optional: true, required: false
-  private _pingConfig = new GoogleMonitoringUptimeCheckConfigHttpCheckPingConfigOutputReference(this, "ping_config");
+  private _pingConfig = new GoogleMonitoringUptimeCheckConfigTcpCheckPingConfigOutputReference(this, "ping_config");
   public get pingConfig() {
     return this._pingConfig;
   }
@@ -1457,7 +1390,7 @@ export class GoogleMonitoringUptimeCheckConfigHttpCheckOutputReference extends c
     this._pingConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pingConfigInput() {
+  public get pingConfigInput(): GoogleMonitoringUptimeCheckConfigHttpCheckPingConfig | undefined {
     return this._pingConfig.internalValue;
   }
 

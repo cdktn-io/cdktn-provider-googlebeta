@@ -342,111 +342,11 @@ export interface GoogleCloudRunV2WorkerPoolTerminalCondition {
 }
 
 export function googleCloudRunV2WorkerPoolTerminalConditionToTerraform(struct?: GoogleCloudRunV2WorkerPoolTerminalCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleCloudRunV2WorkerPoolConditionsToTerraform(struct);
 }
-
 
 export function googleCloudRunV2WorkerPoolTerminalConditionToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTerminalCondition): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleCloudRunV2WorkerPoolTerminalConditionOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTerminalCondition | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTerminalCondition | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // execution_reason - computed: true, optional: false, required: false
-  public get executionReason() {
-    return this.getStringAttribute('execution_reason');
-  }
-
-  // last_transition_time - computed: true, optional: false, required: false
-  public get lastTransitionTime() {
-    return this.getStringAttribute('last_transition_time');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // reason - computed: true, optional: false, required: false
-  public get reason() {
-    return this.getStringAttribute('reason');
-  }
-
-  // revision_reason - computed: true, optional: false, required: false
-  public get revisionReason() {
-    return this.getStringAttribute('revision_reason');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-
-  // state - computed: true, optional: false, required: false
-  public get state() {
-    return this.getStringAttribute('state');
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-}
-
-export class GoogleCloudRunV2WorkerPoolTerminalConditionList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudRunV2WorkerPoolTerminalConditionOutputReference {
-    return new GoogleCloudRunV2WorkerPoolTerminalConditionOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudRunV2WorkerPoolConditionsToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolBinaryAuthorization {
   /**
@@ -1387,111 +1287,12 @@ export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc {
   readonly service?: string;
 }
 
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    service: cdktn.stringToTerraform(struct!.service),
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeGrpcOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeGrpcToTerraform(struct);
 }
 
-
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    service: {
-      value: cdktn.stringToHclTerraform(struct!.service),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._service !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.service = this._service;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._service = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._service = value.service;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // service - computed: false, optional: true, required: false
-  private _service?: string; 
-  public get service() {
-    return this.getStringAttribute('service');
-  }
-  public set service(value: string) {
-    this._service = value;
-  }
-  public resetService() {
-    this._service = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get serviceInput() {
-    return this._service;
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeGrpcOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeGrpcToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders {
   /**
@@ -1509,139 +1310,11 @@ export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGe
 }
 
 export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeadersToTerraform(struct);
 }
-
 
 export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._value = value.value;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersList extends cdktn.ComplexList {
-  public internalValue? : GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersOutputReference {
-    return new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetHttpHeadersToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet {
   /**
@@ -1664,140 +1337,12 @@ export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGe
   readonly httpHeaders?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders[] | cdktn.IResolvable;
 }
 
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    path: cdktn.stringToTerraform(struct!.path),
-    port: cdktn.numberToTerraform(struct!.port),
-    http_headers: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersToTerraform, true)(struct!.httpHeaders),
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetToTerraform(struct);
 }
 
-
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    http_headers: {
-      value: cdktn.listMapperHcl(googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersToHclTerraform, true)(struct!.httpHeaders),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._httpHeaders?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpHeaders = this._httpHeaders?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._path = undefined;
-      this._port = undefined;
-      this._httpHeaders.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._path = value.path;
-      this._port = value.port;
-      this._httpHeaders.internalValue = value.httpHeaders;
-    }
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // http_headers - computed: false, optional: true, required: false
-  private _httpHeaders = new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeadersList(this, "http_headers", false);
-  public get httpHeaders() {
-    return this._httpHeaders;
-  }
-  public putHttpHeaders(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetHttpHeaders[] | cdktn.IResolvable) {
-    this._httpHeaders.internalValue = value;
-  }
-  public resetHttpHeaders() {
-    this._httpHeaders.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpHeadersInput() {
-    return this._httpHeaders.internalValue;
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeHttpGetToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket {
   /**
@@ -1808,82 +1353,12 @@ export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSoc
   readonly port?: number;
 }
 
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeTcpSocketOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeTcpSocketToTerraform(struct);
 }
 
-
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeTcpSocketOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeTcpSocketToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe {
   /**
@@ -1930,256 +1405,12 @@ export interface GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe {
   readonly tcpSocket?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket;
 }
 
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    failure_threshold: cdktn.numberToTerraform(struct!.failureThreshold),
-    initial_delay_seconds: cdktn.numberToTerraform(struct!.initialDelaySeconds),
-    period_seconds: cdktn.numberToTerraform(struct!.periodSeconds),
-    timeout_seconds: cdktn.numberToTerraform(struct!.timeoutSeconds),
-    grpc: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToTerraform(struct!.grpc),
-    http_get: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToTerraform(struct!.httpGet),
-    tcp_socket: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToTerraform(struct!.tcpSocket),
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeToTerraform(struct);
 }
 
-
-export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    failure_threshold: {
-      value: cdktn.numberToHclTerraform(struct!.failureThreshold),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    initial_delay_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.initialDelaySeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    period_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.periodSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    timeout_seconds: {
-      value: cdktn.numberToHclTerraform(struct!.timeoutSeconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    grpc: {
-      value: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcToHclTerraform(struct!.grpc),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcList",
-    },
-    http_get: {
-      value: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetToHclTerraform(struct!.httpGet),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetList",
-    },
-    tcp_socket: {
-      value: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketToHclTerraform(struct!.tcpSocket),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._failureThreshold !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.failureThreshold = this._failureThreshold;
-    }
-    if (this._initialDelaySeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.initialDelaySeconds = this._initialDelaySeconds;
-    }
-    if (this._periodSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.periodSeconds = this._periodSeconds;
-    }
-    if (this._timeoutSeconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.timeoutSeconds = this._timeoutSeconds;
-    }
-    if (this._grpc?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.grpc = this._grpc?.internalValue;
-    }
-    if (this._httpGet?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.httpGet = this._httpGet?.internalValue;
-    }
-    if (this._tcpSocket?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tcpSocket = this._tcpSocket?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._failureThreshold = undefined;
-      this._initialDelaySeconds = undefined;
-      this._periodSeconds = undefined;
-      this._timeoutSeconds = undefined;
-      this._grpc.internalValue = undefined;
-      this._httpGet.internalValue = undefined;
-      this._tcpSocket.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._failureThreshold = value.failureThreshold;
-      this._initialDelaySeconds = value.initialDelaySeconds;
-      this._periodSeconds = value.periodSeconds;
-      this._timeoutSeconds = value.timeoutSeconds;
-      this._grpc.internalValue = value.grpc;
-      this._httpGet.internalValue = value.httpGet;
-      this._tcpSocket.internalValue = value.tcpSocket;
-    }
-  }
-
-  // failure_threshold - computed: false, optional: true, required: false
-  private _failureThreshold?: number; 
-  public get failureThreshold() {
-    return this.getNumberAttribute('failure_threshold');
-  }
-  public set failureThreshold(value: number) {
-    this._failureThreshold = value;
-  }
-  public resetFailureThreshold() {
-    this._failureThreshold = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get failureThresholdInput() {
-    return this._failureThreshold;
-  }
-
-  // initial_delay_seconds - computed: false, optional: true, required: false
-  private _initialDelaySeconds?: number; 
-  public get initialDelaySeconds() {
-    return this.getNumberAttribute('initial_delay_seconds');
-  }
-  public set initialDelaySeconds(value: number) {
-    this._initialDelaySeconds = value;
-  }
-  public resetInitialDelaySeconds() {
-    this._initialDelaySeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get initialDelaySecondsInput() {
-    return this._initialDelaySeconds;
-  }
-
-  // period_seconds - computed: false, optional: true, required: false
-  private _periodSeconds?: number; 
-  public get periodSeconds() {
-    return this.getNumberAttribute('period_seconds');
-  }
-  public set periodSeconds(value: number) {
-    this._periodSeconds = value;
-  }
-  public resetPeriodSeconds() {
-    this._periodSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get periodSecondsInput() {
-    return this._periodSeconds;
-  }
-
-  // timeout_seconds - computed: false, optional: true, required: false
-  private _timeoutSeconds?: number; 
-  public get timeoutSeconds() {
-    return this.getNumberAttribute('timeout_seconds');
-  }
-  public set timeoutSeconds(value: number) {
-    this._timeoutSeconds = value;
-  }
-  public resetTimeoutSeconds() {
-    this._timeoutSeconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get timeoutSecondsInput() {
-    return this._timeoutSeconds;
-  }
-
-  // grpc - computed: false, optional: true, required: false
-  private _grpc = new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpcOutputReference(this, "grpc");
-  public get grpc() {
-    return this._grpc;
-  }
-  public putGrpc(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeGrpc) {
-    this._grpc.internalValue = value;
-  }
-  public resetGrpc() {
-    this._grpc.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get grpcInput() {
-    return this._grpc.internalValue;
-  }
-
-  // http_get - computed: false, optional: true, required: false
-  private _httpGet = new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGetOutputReference(this, "http_get");
-  public get httpGet() {
-    return this._httpGet;
-  }
-  public putHttpGet(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeHttpGet) {
-    this._httpGet.internalValue = value;
-  }
-  public resetHttpGet() {
-    this._httpGet.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get httpGetInput() {
-    return this._httpGet.internalValue;
-  }
-
-  // tcp_socket - computed: false, optional: true, required: false
-  private _tcpSocket = new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocketOutputReference(this, "tcp_socket");
-  public get tcpSocket() {
-    return this._tcpSocket;
-  }
-  public putTcpSocket(value: GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeTcpSocket) {
-    this._tcpSocket.internalValue = value;
-  }
-  public resetTcpSocket() {
-    this._tcpSocket.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tcpSocketInput() {
-    return this._tcpSocket.internalValue;
-  }
+export function googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeOutputReference | GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe): any {
+  return googleCloudRunV2WorkerPoolTemplateContainersStartupProbeToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateContainersResources {
   /**
@@ -3347,7 +2578,7 @@ export function googleCloudRunV2WorkerPoolTemplateContainersToTerraform(struct?:
     sandbox_launcher: cdktn.booleanToTerraform(struct!.sandboxLauncher),
     working_dir: cdktn.stringToTerraform(struct!.workingDir),
     env: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateContainersEnvToTerraform, true)(struct!.env),
-    liveness_probe: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToTerraform(struct!.livenessProbe),
+    liveness_probe: googleCloudRunV2WorkerPoolTemplateContainersStartupProbeToTerraform(struct!.livenessProbe),
     resources: googleCloudRunV2WorkerPoolTemplateContainersResourcesToTerraform(struct!.resources),
     startup_probe: googleCloudRunV2WorkerPoolTemplateContainersStartupProbeToTerraform(struct!.startupProbe),
     volume_mounts: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateContainersVolumeMountsToTerraform, true)(struct!.volumeMounts),
@@ -3410,10 +2641,10 @@ export function googleCloudRunV2WorkerPoolTemplateContainersToHclTerraform(struc
       storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersEnvList",
     },
     liveness_probe: {
-      value: googleCloudRunV2WorkerPoolTemplateContainersLivenessProbeToHclTerraform(struct!.livenessProbe),
+      value: googleCloudRunV2WorkerPoolTemplateContainersStartupProbeToHclTerraform(struct!.livenessProbe),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeList",
+      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeList",
     },
     resources: {
       value: googleCloudRunV2WorkerPoolTemplateContainersResourcesToHclTerraform(struct!.resources),
@@ -3675,7 +2906,7 @@ export class GoogleCloudRunV2WorkerPoolTemplateContainersOutputReference extends
   }
 
   // liveness_probe - computed: false, optional: true, required: false
-  private _livenessProbe = new GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbeOutputReference(this, "liveness_probe");
+  private _livenessProbe = new GoogleCloudRunV2WorkerPoolTemplateContainersStartupProbeOutputReference(this, "liveness_probe");
   public get livenessProbe() {
     return this._livenessProbe;
   }
@@ -3686,7 +2917,7 @@ export class GoogleCloudRunV2WorkerPoolTemplateContainersOutputReference extends
     this._livenessProbe.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get livenessProbeInput() {
+  public get livenessProbeInput(): GoogleCloudRunV2WorkerPoolTemplateContainersLivenessProbe | undefined {
     return this._livenessProbe.internalValue;
   }
 
@@ -4013,165 +3244,11 @@ export interface GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMount
 }
 
 export function googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsToTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    mount_path: cdktn.stringToTerraform(struct!.mountPath),
-    name: cdktn.stringToTerraform(struct!.name),
-    sub_path: cdktn.stringToTerraform(struct!.subPath),
-  }
+  return googleCloudRunV2WorkerPoolTemplateContainersVolumeMountsToTerraform(struct);
 }
-
 
 export function googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsToHclTerraform(struct?: GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    mount_path: {
-      value: cdktn.stringToHclTerraform(struct!.mountPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    sub_path: {
-      value: cdktn.stringToHclTerraform(struct!.subPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._mountPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mountPath = this._mountPath;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._subPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subPath = this._subPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._mountPath = undefined;
-      this._name = undefined;
-      this._subPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._mountPath = value.mountPath;
-      this._name = value.name;
-      this._subPath = value.subPath;
-    }
-  }
-
-  // mount_path - computed: false, optional: false, required: true
-  private _mountPath?: string; 
-  public get mountPath() {
-    return this.getStringAttribute('mount_path');
-  }
-  public set mountPath(value: string) {
-    this._mountPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mountPathInput() {
-    return this._mountPath;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // sub_path - computed: false, optional: true, required: false
-  private _subPath?: string; 
-  public get subPath() {
-    return this.getStringAttribute('sub_path');
-  }
-  public set subPath(value: string) {
-    this._subPath = value;
-  }
-  public resetSubPath() {
-    this._subPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subPathInput() {
-    return this._subPath;
-  }
-}
-
-export class GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsList extends cdktn.ComplexList {
-  public internalValue? : GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsOutputReference {
-    return new GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudRunV2WorkerPoolTemplateContainersVolumeMountsToHclTerraform(struct);
 }
 export interface GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplates {
   /**
@@ -4230,7 +3307,7 @@ export function googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesToTerraform(
     name: cdktn.stringToTerraform(struct!.name),
     working_dir: cdktn.stringToTerraform(struct!.workingDir),
     env: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesEnvToTerraform, true)(struct!.env),
-    volume_mounts: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsToTerraform, true)(struct!.volumeMounts),
+    volume_mounts: cdktn.listMapper(googleCloudRunV2WorkerPoolTemplateContainersVolumeMountsToTerraform, true)(struct!.volumeMounts),
   }
 }
 
@@ -4278,10 +3355,10 @@ export function googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesToHclTerrafo
       storageClassType: "GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesEnvList",
     },
     volume_mounts: {
-      value: cdktn.listMapperHcl(googleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsToHclTerraform, true)(struct!.volumeMounts),
+      value: cdktn.listMapperHcl(googleCloudRunV2WorkerPoolTemplateContainersVolumeMountsToHclTerraform, true)(struct!.volumeMounts),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsList",
+      storageClassType: "GoogleCloudRunV2WorkerPoolTemplateContainersVolumeMountsList",
     },
   };
 
@@ -4460,7 +3537,7 @@ export class GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesOutputReference
   }
 
   // volume_mounts - computed: false, optional: true, required: false
-  private _volumeMounts = new GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMountsList(this, "volume_mounts", false);
+  private _volumeMounts = new GoogleCloudRunV2WorkerPoolTemplateContainersVolumeMountsList(this, "volume_mounts", false);
   public get volumeMounts() {
     return this._volumeMounts;
   }
@@ -4471,7 +3548,7 @@ export class GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesOutputReference
     this._volumeMounts.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get volumeMountsInput() {
+  public get volumeMountsInput(): GoogleCloudRunV2WorkerPoolTemplateSandboxesTemplatesVolumeMounts[] | cdktn.IResolvable | undefined {
     return this._volumeMounts.internalValue;
   }
 }
@@ -7156,7 +6233,7 @@ export class GoogleCloudRunV2WorkerPool extends cdktn.TerraformResource {
   }
 
   // terminal_condition - computed: true, optional: false, required: false
-  private _terminalCondition = new GoogleCloudRunV2WorkerPoolTerminalConditionList(this, "terminal_condition", false);
+  private _terminalCondition = new GoogleCloudRunV2WorkerPoolConditionsList(this, "terminal_condition", false);
   public get terminalCondition() {
     return this._terminalCondition;
   }

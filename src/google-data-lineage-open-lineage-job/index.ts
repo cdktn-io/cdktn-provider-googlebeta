@@ -632,131 +632,12 @@ export interface GoogleDataLineageOpenLineageJobOutputCatalog {
   readonly type: string;
 }
 
-export function googleDataLineageOpenLineageJobOutputCatalogToTerraform(struct?: GoogleDataLineageOpenLineageJobOutputCatalogOutputReference | GoogleDataLineageOpenLineageJobOutputCatalog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    framework: cdktn.stringToTerraform(struct!.framework),
-    name: cdktn.stringToTerraform(struct!.name),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleDataLineageOpenLineageJobOutputCatalogToTerraform(struct?: GoogleDataLineageOpenLineageJobInputCatalogOutputReference | GoogleDataLineageOpenLineageJobOutputCatalog): any {
+  return googleDataLineageOpenLineageJobInputCatalogToTerraform(struct);
 }
 
-
-export function googleDataLineageOpenLineageJobOutputCatalogToHclTerraform(struct?: GoogleDataLineageOpenLineageJobOutputCatalogOutputReference | GoogleDataLineageOpenLineageJobOutputCatalog): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    framework: {
-      value: cdktn.stringToHclTerraform(struct!.framework),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataLineageOpenLineageJobOutputCatalogOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDataLineageOpenLineageJobOutputCatalog | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._framework !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.framework = this._framework;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataLineageOpenLineageJobOutputCatalog | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._framework = undefined;
-      this._name = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._framework = value.framework;
-      this._name = value.name;
-      this._type = value.type;
-    }
-  }
-
-  // framework - computed: false, optional: false, required: true
-  private _framework?: string; 
-  public get framework() {
-    return this.getStringAttribute('framework');
-  }
-  public set framework(value: string) {
-    this._framework = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get frameworkInput() {
-    return this._framework;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleDataLineageOpenLineageJobOutputCatalogToHclTerraform(struct?: GoogleDataLineageOpenLineageJobInputCatalogOutputReference | GoogleDataLineageOpenLineageJobOutputCatalog): any {
+  return googleDataLineageOpenLineageJobInputCatalogToHclTerraform(struct);
 }
 export interface GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation {
   /**
@@ -774,139 +655,11 @@ export interface GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputT
 }
 
 export function googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationToTerraform(struct?: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    subtype: cdktn.stringToTerraform(struct!.subtype),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataLineageOpenLineageJobOutputColumnLineageFieldInputTransformationToTerraform(struct);
 }
-
 
 export function googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationToHclTerraform(struct?: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    subtype: {
-      value: cdktn.stringToHclTerraform(struct!.subtype),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._subtype !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subtype = this._subtype;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._subtype = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._subtype = value.subtype;
-      this._type = value.type;
-    }
-  }
-
-  // subtype - computed: false, optional: true, required: false
-  private _subtype?: string; 
-  public get subtype() {
-    return this.getStringAttribute('subtype');
-  }
-  public set subtype(value: string) {
-    this._subtype = value;
-  }
-  public resetSubtype() {
-    this._subtype = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subtypeInput() {
-    return this._subtype;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationOutputReference {
-    return new GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataLineageOpenLineageJobOutputColumnLineageFieldInputTransformationToHclTerraform(struct);
 }
 export interface GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput {
   /**
@@ -936,191 +689,11 @@ export interface GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput 
 }
 
 export function googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputToTerraform(struct?: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    field: cdktn.stringToTerraform(struct!.field),
-    name: cdktn.stringToTerraform(struct!.name),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-    transformation: cdktn.listMapper(googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationToTerraform, true)(struct!.transformation),
-  }
+  return googleDataLineageOpenLineageJobOutputColumnLineageFieldInputToTerraform(struct);
 }
-
 
 export function googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputToHclTerraform(struct?: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    field: {
-      value: cdktn.stringToHclTerraform(struct!.field),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    transformation: {
-      value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationToHclTerraform, true)(struct!.transformation),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._field !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.field = this._field;
-    }
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    if (this._transformation?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.transformation = this._transformation?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._field = undefined;
-      this._name = undefined;
-      this._namespace = undefined;
-      this._transformation.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._field = value.field;
-      this._name = value.name;
-      this._namespace = value.namespace;
-      this._transformation.internalValue = value.transformation;
-    }
-  }
-
-  // field - computed: false, optional: false, required: true
-  private _field?: string; 
-  public get field() {
-    return this.getStringAttribute('field');
-  }
-  public set field(value: string) {
-    this._field = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fieldInput() {
-    return this._field;
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // namespace - computed: false, optional: false, required: true
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-
-  // transformation - computed: false, optional: true, required: false
-  private _transformation = new GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformationList(this, "transformation", false);
-  public get transformation() {
-    return this._transformation;
-  }
-  public putTransformation(value: GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputTransformation[] | cdktn.IResolvable) {
-    this._transformation.internalValue = value;
-  }
-  public resetTransformation() {
-    this._transformation.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get transformationInput() {
-    return this._transformation.internalValue;
-  }
-}
-
-export class GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputOutputReference {
-    return new GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataLineageOpenLineageJobOutputColumnLineageFieldInputToHclTerraform(struct);
 }
 export interface GoogleDataLineageOpenLineageJobOutputColumnLineageFieldInputTransformation {
   /**
@@ -1654,7 +1227,7 @@ export function googleDataLineageOpenLineageJobOutputColumnLineageToTerraform(st
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    dataset_input: cdktn.listMapper(googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputToTerraform, true)(struct!.datasetInput),
+    dataset_input: cdktn.listMapper(googleDataLineageOpenLineageJobOutputColumnLineageFieldInputToTerraform, true)(struct!.datasetInput),
     field: cdktn.listMapper(googleDataLineageOpenLineageJobOutputColumnLineageFieldToTerraform, true)(struct!.field),
   }
 }
@@ -1667,10 +1240,10 @@ export function googleDataLineageOpenLineageJobOutputColumnLineageToHclTerraform
   }
   const attrs = {
     dataset_input: {
-      value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobOutputColumnLineageDatasetInputToHclTerraform, true)(struct!.datasetInput),
+      value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobOutputColumnLineageFieldInputToHclTerraform, true)(struct!.datasetInput),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputList",
+      storageClassType: "GoogleDataLineageOpenLineageJobOutputColumnLineageFieldInputList",
     },
     field: {
       value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobOutputColumnLineageFieldToHclTerraform, true)(struct!.field),
@@ -1723,7 +1296,7 @@ export class GoogleDataLineageOpenLineageJobOutputColumnLineageOutputReference e
   }
 
   // dataset_input - computed: false, optional: true, required: false
-  private _datasetInput = new GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInputList(this, "dataset_input", false);
+  private _datasetInput = new GoogleDataLineageOpenLineageJobOutputColumnLineageFieldInputList(this, "dataset_input", false);
   public get datasetInput() {
     return this._datasetInput;
   }
@@ -1734,7 +1307,7 @@ export class GoogleDataLineageOpenLineageJobOutputColumnLineageOutputReference e
     this._datasetInput.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get datasetInputInput() {
+  public get datasetInputInput(): GoogleDataLineageOpenLineageJobOutputColumnLineageDatasetInput[] | cdktn.IResolvable | undefined {
     return this._datasetInput.internalValue;
   }
 
@@ -1773,162 +1346,11 @@ export interface GoogleDataLineageOpenLineageJobOutputSymlink {
 }
 
 export function googleDataLineageOpenLineageJobOutputSymlinkToTerraform(struct?: GoogleDataLineageOpenLineageJobOutputSymlink | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    namespace: cdktn.stringToTerraform(struct!.namespace),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleDataLineageOpenLineageJobInputSymlinkToTerraform(struct);
 }
-
 
 export function googleDataLineageOpenLineageJobOutputSymlinkToHclTerraform(struct?: GoogleDataLineageOpenLineageJobOutputSymlink | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    namespace: {
-      value: cdktn.stringToHclTerraform(struct!.namespace),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDataLineageOpenLineageJobOutputSymlinkOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDataLineageOpenLineageJobOutputSymlink | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._namespace !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.namespace = this._namespace;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDataLineageOpenLineageJobOutputSymlink | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._name = undefined;
-      this._namespace = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._name = value.name;
-      this._namespace = value.namespace;
-      this._type = value.type;
-    }
-  }
-
-  // name - computed: false, optional: false, required: true
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // namespace - computed: false, optional: false, required: true
-  private _namespace?: string; 
-  public get namespace() {
-    return this.getStringAttribute('namespace');
-  }
-  public set namespace(value: string) {
-    this._namespace = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get namespaceInput() {
-    return this._namespace;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleDataLineageOpenLineageJobOutputSymlinkList extends cdktn.ComplexList {
-  public internalValue? : GoogleDataLineageOpenLineageJobOutputSymlink[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDataLineageOpenLineageJobOutputSymlinkOutputReference {
-    return new GoogleDataLineageOpenLineageJobOutputSymlinkOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDataLineageOpenLineageJobInputSymlinkToHclTerraform(struct);
 }
 export interface GoogleDataLineageOpenLineageJobOutput {
   /**
@@ -1971,9 +1393,9 @@ export function googleDataLineageOpenLineageJobOutputToTerraform(struct?: Google
   return {
     name: cdktn.stringToTerraform(struct!.name),
     namespace: cdktn.stringToTerraform(struct!.namespace),
-    catalog: googleDataLineageOpenLineageJobOutputCatalogToTerraform(struct!.catalog),
+    catalog: googleDataLineageOpenLineageJobInputCatalogToTerraform(struct!.catalog),
     column_lineage: googleDataLineageOpenLineageJobOutputColumnLineageToTerraform(struct!.columnLineage),
-    symlink: cdktn.listMapper(googleDataLineageOpenLineageJobOutputSymlinkToTerraform, true)(struct!.symlink),
+    symlink: cdktn.listMapper(googleDataLineageOpenLineageJobInputSymlinkToTerraform, true)(struct!.symlink),
   }
 }
 
@@ -1997,10 +1419,10 @@ export function googleDataLineageOpenLineageJobOutputToHclTerraform(struct?: Goo
       storageClassType: "string",
     },
     catalog: {
-      value: googleDataLineageOpenLineageJobOutputCatalogToHclTerraform(struct!.catalog),
+      value: googleDataLineageOpenLineageJobInputCatalogToHclTerraform(struct!.catalog),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataLineageOpenLineageJobOutputCatalogList",
+      storageClassType: "GoogleDataLineageOpenLineageJobInputCatalogList",
     },
     column_lineage: {
       value: googleDataLineageOpenLineageJobOutputColumnLineageToHclTerraform(struct!.columnLineage),
@@ -2009,10 +1431,10 @@ export function googleDataLineageOpenLineageJobOutputToHclTerraform(struct?: Goo
       storageClassType: "GoogleDataLineageOpenLineageJobOutputColumnLineageList",
     },
     symlink: {
-      value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobOutputSymlinkToHclTerraform, true)(struct!.symlink),
+      value: cdktn.listMapperHcl(googleDataLineageOpenLineageJobInputSymlinkToHclTerraform, true)(struct!.symlink),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDataLineageOpenLineageJobOutputSymlinkList",
+      storageClassType: "GoogleDataLineageOpenLineageJobInputSymlinkList",
     },
   };
 
@@ -2115,7 +1537,7 @@ export class GoogleDataLineageOpenLineageJobOutputOutputReference extends cdktn.
   }
 
   // catalog - computed: false, optional: true, required: false
-  private _catalog = new GoogleDataLineageOpenLineageJobOutputCatalogOutputReference(this, "catalog");
+  private _catalog = new GoogleDataLineageOpenLineageJobInputCatalogOutputReference(this, "catalog");
   public get catalog() {
     return this._catalog;
   }
@@ -2126,7 +1548,7 @@ export class GoogleDataLineageOpenLineageJobOutputOutputReference extends cdktn.
     this._catalog.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get catalogInput() {
+  public get catalogInput(): GoogleDataLineageOpenLineageJobOutputCatalog | undefined {
     return this._catalog.internalValue;
   }
 
@@ -2147,7 +1569,7 @@ export class GoogleDataLineageOpenLineageJobOutputOutputReference extends cdktn.
   }
 
   // symlink - computed: false, optional: true, required: false
-  private _symlink = new GoogleDataLineageOpenLineageJobOutputSymlinkList(this, "symlink", false);
+  private _symlink = new GoogleDataLineageOpenLineageJobInputSymlinkList(this, "symlink", false);
   public get symlink() {
     return this._symlink;
   }
@@ -2158,7 +1580,7 @@ export class GoogleDataLineageOpenLineageJobOutputOutputReference extends cdktn.
     this._symlink.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get symlinkInput() {
+  public get symlinkInput(): GoogleDataLineageOpenLineageJobOutputSymlink[] | cdktn.IResolvable | undefined {
     return this._symlink.internalValue;
   }
 }

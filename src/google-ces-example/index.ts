@@ -785,108 +785,12 @@ export interface GoogleCesExampleMessagesChunksToolResponseToolsetTool {
   readonly toolset: string;
 }
 
-export function googleCesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesExampleMessagesChunksToolResponseToolsetToolOutputReference | GoogleCesExampleMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesExampleMessagesChunksToolCallToolsetToolOutputReference | GoogleCesExampleMessagesChunksToolResponseToolsetTool): any {
+  return googleCesExampleMessagesChunksToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesExampleMessagesChunksToolResponseToolsetToolOutputReference | GoogleCesExampleMessagesChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesExampleMessagesChunksToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesExampleMessagesChunksToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesExampleMessagesChunksToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesExampleMessagesChunksToolCallToolsetToolOutputReference | GoogleCesExampleMessagesChunksToolResponseToolsetTool): any {
+  return googleCesExampleMessagesChunksToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesExampleMessagesChunksToolResponse {
   /**
@@ -931,7 +835,7 @@ export function googleCesExampleMessagesChunksToolResponseToTerraform(struct?: G
     id: cdktn.stringToTerraform(struct!.id),
     response: cdktn.stringToTerraform(struct!.response),
     tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesExampleMessagesChunksToolResponseToolsetToolToTerraform(struct!.toolsetTool),
+    toolset_tool: googleCesExampleMessagesChunksToolCallToolsetToolToTerraform(struct!.toolsetTool),
   }
 }
 
@@ -961,10 +865,10 @@ export function googleCesExampleMessagesChunksToolResponseToHclTerraform(struct?
       storageClassType: "string",
     },
     toolset_tool: {
-      value: googleCesExampleMessagesChunksToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
+      value: googleCesExampleMessagesChunksToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesExampleMessagesChunksToolResponseToolsetToolList",
+      storageClassType: "GoogleCesExampleMessagesChunksToolCallToolsetToolList",
     },
   };
 
@@ -1073,7 +977,7 @@ export class GoogleCesExampleMessagesChunksToolResponseOutputReference extends c
   }
 
   // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesExampleMessagesChunksToolResponseToolsetToolOutputReference(this, "toolset_tool");
+  private _toolsetTool = new GoogleCesExampleMessagesChunksToolCallToolsetToolOutputReference(this, "toolset_tool");
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -1084,7 +988,7 @@ export class GoogleCesExampleMessagesChunksToolResponseOutputReference extends c
     this._toolsetTool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
+  public get toolsetToolInput(): GoogleCesExampleMessagesChunksToolResponseToolsetTool | undefined {
     return this._toolsetTool.internalValue;
   }
 }

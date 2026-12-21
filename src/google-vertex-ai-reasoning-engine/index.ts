@@ -98,79 +98,12 @@ export interface GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimil
   readonly embeddingModel: string;
 }
 
-export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToTerraform(struct?: GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigOutputReference | GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    embedding_model: cdktn.stringToTerraform(struct!.embeddingModel),
-  }
+export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToTerraform(struct?: GoogleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference | GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig): any {
+  return googleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigToTerraform(struct);
 }
 
-
-export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToHclTerraform(struct?: GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigOutputReference | GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    embedding_model: {
-      value: cdktn.stringToHclTerraform(struct!.embeddingModel),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._embeddingModel !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.embeddingModel = this._embeddingModel;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._embeddingModel = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._embeddingModel = value.embeddingModel;
-    }
-  }
-
-  // embedding_model - computed: false, optional: false, required: true
-  private _embeddingModel?: string; 
-  public get embeddingModel() {
-    return this.getStringAttribute('embedding_model');
-  }
-  public set embeddingModel(value: string) {
-    this._embeddingModel = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get embeddingModelInput() {
-    return this._embeddingModel;
-  }
+export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToHclTerraform(struct?: GoogleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference | GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig): any {
+  return googleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigToHclTerraform(struct);
 }
 export interface GoogleVertexAiReasoningEngineContextSpecExampleStoreConfig {
   /**
@@ -187,7 +120,7 @@ export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigToTerr
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    similarity_search_config: googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToTerraform(struct!.similaritySearchConfig),
+    similarity_search_config: googleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigToTerraform(struct!.similaritySearchConfig),
   }
 }
 
@@ -199,10 +132,10 @@ export function googleVertexAiReasoningEngineContextSpecExampleStoreConfigToHclT
   }
   const attrs = {
     similarity_search_config: {
-      value: googleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigToHclTerraform(struct!.similaritySearchConfig),
+      value: googleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigToHclTerraform(struct!.similaritySearchConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigList",
+      storageClassType: "GoogleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigList",
     },
   };
 
@@ -243,7 +176,7 @@ export class GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigOutputRef
   }
 
   // similarity_search_config - computed: false, optional: true, required: false
-  private _similaritySearchConfig = new GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfigOutputReference(this, "similarity_search_config");
+  private _similaritySearchConfig = new GoogleVertexAiReasoningEngineContextSpecMemoryBankConfigSimilaritySearchConfigOutputReference(this, "similarity_search_config");
   public get similaritySearchConfig() {
     return this._similaritySearchConfig;
   }
@@ -254,7 +187,7 @@ export class GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigOutputRef
     this._similaritySearchConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get similaritySearchConfigInput() {
+  public get similaritySearchConfigInput(): GoogleVertexAiReasoningEngineContextSpecExampleStoreConfigSimilaritySearchConfig | undefined {
     return this._similaritySearchConfig.internalValue;
   }
 }
@@ -5492,79 +5425,12 @@ export interface GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConf
   readonly agentGateway: string;
 }
 
-export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct?: GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference | GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent_gateway: cdktn.stringToTerraform(struct!.agentGateway),
-  }
+export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct?: GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference | GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
+  return googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct);
 }
 
-
-export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct?: GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference | GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent_gateway: {
-      value: cdktn.stringToHclTerraform(struct!.agentGateway),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agentGateway !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agentGateway = this._agentGateway;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agentGateway = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agentGateway = value.agentGateway;
-    }
-  }
-
-  // agent_gateway - computed: false, optional: false, required: true
-  private _agentGateway?: string; 
-  public get agentGateway() {
-    return this.getStringAttribute('agent_gateway');
-  }
-  public set agentGateway(value: string) {
-    this._agentGateway = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentGatewayInput() {
-    return this._agentGateway;
-  }
+export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct?: GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference | GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig): any {
+  return googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct);
 }
 export interface GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfig {
   /**
@@ -5670,7 +5536,7 @@ export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfi
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    agent_to_anywhere_config: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToTerraform(struct!.agentToAnywhereConfig),
+    agent_to_anywhere_config: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct!.agentToAnywhereConfig),
     client_to_agent_config: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToTerraform(struct!.clientToAgentConfig),
   }
 }
@@ -5683,10 +5549,10 @@ export function googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfi
   }
   const attrs = {
     agent_to_anywhere_config: {
-      value: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigToHclTerraform(struct!.agentToAnywhereConfig),
+      value: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct!.agentToAnywhereConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigList",
+      storageClassType: "GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigList",
     },
     client_to_agent_config: {
       value: googleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigToHclTerraform(struct!.clientToAgentConfig),
@@ -5739,7 +5605,7 @@ export class GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOu
   }
 
   // agent_to_anywhere_config - computed: false, optional: true, required: false
-  private _agentToAnywhereConfig = new GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfigOutputReference(this, "agent_to_anywhere_config");
+  private _agentToAnywhereConfig = new GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigClientToAgentConfigOutputReference(this, "agent_to_anywhere_config");
   public get agentToAnywhereConfig() {
     return this._agentToAnywhereConfig;
   }
@@ -5750,7 +5616,7 @@ export class GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigOu
     this._agentToAnywhereConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentToAnywhereConfigInput() {
+  public get agentToAnywhereConfigInput(): GoogleVertexAiReasoningEngineSpecDeploymentSpecAgentGatewayConfigAgentToAnywhereConfig | undefined {
     return this._agentToAnywhereConfig.internalValue;
   }
 

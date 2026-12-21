@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservation(scope Construct, id *string, config GoogleComputeFutureReservationConfig) GoogleComputeFutureReservation
 ```
@@ -686,7 +686,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.GoogleComputeFutureReservation_IsConstruct(x interface{}) *bool
 ```
@@ -718,7 +718,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.GoogleComputeFutureReservation_IsTerraformElement(x interface{}) *bool
 ```
@@ -732,7 +732,7 @@ googlecomputefuturereservation.GoogleComputeFutureReservation_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.GoogleComputeFutureReservation_IsTerraformResource(x interface{}) *bool
 ```
@@ -746,7 +746,7 @@ googlecomputefuturereservation.GoogleComputeFutureReservation_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.GoogleComputeFutureReservation_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -806,7 +806,7 @@ Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-bet
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.aggregateReservation">AggregateReservation</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationOutputReference">GoogleComputeFutureReservationAggregateReservationOutputReference</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.autoCreatedReservationsDuration">AutoCreatedReservationsDuration</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference">GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference</a></code> | *No description.* |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.autoCreatedReservationsDuration">AutoCreatedReservationsDuration</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDurationOutputReference">GoogleComputeFutureReservationTimeWindowDurationOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.commitmentInfo">CommitmentInfo</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfoOutputReference">GoogleComputeFutureReservationCommitmentInfoOutputReference</a></code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.creationTimestamp">CreationTimestamp</a></code> | <code>*string</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.params">Params</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationParamsOutputReference">GoogleComputeFutureReservationParamsOutputReference</a></code> | *No description.* |
@@ -1013,10 +1013,10 @@ func AggregateReservation() GoogleComputeFutureReservationAggregateReservationOu
 ##### `AutoCreatedReservationsDuration`<sup>Required</sup> <a name="AutoCreatedReservationsDuration" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservation.property.autoCreatedReservationsDuration"></a>
 
 ```go
-func AutoCreatedReservationsDuration() GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference
+func AutoCreatedReservationsDuration() GoogleComputeFutureReservationTimeWindowDurationOutputReference
 ```
 
-- *Type:* <a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference">GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference</a>
+- *Type:* <a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDurationOutputReference">GoogleComputeFutureReservationTimeWindowDurationOutputReference</a>
 
 ---
 
@@ -1525,7 +1525,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservation.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationAggregateReservation {
 	ReservedResources: interface{},
@@ -1593,10 +1593,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResources.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationAggregateReservationReservedResources {
-	Accelerator: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesAccelerator,
+	Accelerator: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesAccelerator,
 }
 ```
 
@@ -1627,7 +1627,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesAccelerator.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesAccelerator {
 	AcceleratorCount: *f64,
@@ -1677,7 +1677,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration {
 	Nanos: *f64,
@@ -1729,7 +1729,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationCommitmentInfo {
 	CommitmentName: *string,
@@ -1799,7 +1799,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationConfig {
 	Connection: interface{},
@@ -1810,27 +1810,27 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	TimeWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindow,
-	AggregateReservation: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservation,
+	TimeWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindow,
+	AggregateReservation: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservation,
 	AutoCreatedReservationsDeleteTime: *string,
-	AutoCreatedReservationsDuration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration,
+	AutoCreatedReservationsDuration: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration,
 	AutoDeleteAutoCreatedReservations: interface{},
-	CommitmentInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfo,
+	CommitmentInfo: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfo,
 	DeletionPolicy: *string,
 	DeploymentType: *string,
 	Description: *string,
 	Id: *string,
 	NamePrefix: *string,
-	Params: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationParams,
+	Params: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationParams,
 	PlanningStatus: *string,
 	Project: *string,
 	ReservationMode: *string,
 	ReservationName: *string,
 	SchedulingType: *string,
-	ShareSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettings,
+	ShareSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettings,
 	SpecificReservationRequired: interface{},
-	SpecificSkuProperties: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuProperties,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationTimeouts,
+	SpecificSkuProperties: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuProperties,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationTimeouts,
 	Zone: *string,
 }
 ```
@@ -2291,7 +2291,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationParams.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationParams {
 	ResourceManagerTags: *map[string]*string,
@@ -2329,7 +2329,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationShareSettings {
 	ProjectMap: interface{},
@@ -2397,7 +2397,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettingsProjectMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationShareSettingsProjectMap {
 	Id: *string,
@@ -2448,10 +2448,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationSpecificSkuProperties {
-	InstanceProperties: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstanceProperties,
+	InstanceProperties: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstanceProperties,
 	SourceInstanceTemplate: *string,
 	TotalCount: *string,
 }
@@ -2514,7 +2514,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstanceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstanceProperties {
 	GuestAccelerators: interface{},
@@ -2648,7 +2648,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAccelerators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAccelerators {
 	AcceleratorCount: *f64,
@@ -2698,7 +2698,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsds {
 	DiskSizeGb: *string,
@@ -2750,7 +2750,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatus.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatus {
 
@@ -2763,7 +2763,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodState.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodState {
 
@@ -2776,7 +2776,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfo {
 
@@ -2789,7 +2789,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecs {
 
@@ -2802,7 +2802,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettings {
 
@@ -2815,7 +2815,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMap.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMap {
 
@@ -2828,7 +2828,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuProperties {
 
@@ -2841,7 +2841,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstanceProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstanceProperties {
 
@@ -2854,7 +2854,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAccelerators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAccelerators {
 
@@ -2867,7 +2867,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsds.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsds {
 
@@ -2880,7 +2880,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindow {
 
@@ -2893,7 +2893,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDuration {
 
@@ -2906,7 +2906,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusSpecificSkuProperties.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationStatusSpecificSkuProperties {
 
@@ -2919,7 +2919,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationTimeouts {
 	Create: *string,
@@ -2979,11 +2979,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationTimeWindow {
 	StartTime: *string,
-	Duration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDuration,
+	Duration: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDuration,
 	EndTime: *string,
 }
 ```
@@ -3045,7 +3045,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDuration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 &googlecomputefuturereservation.GoogleComputeFutureReservationTimeWindowDuration {
 	Nanos: *f64,
@@ -3097,7 +3097,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationAggregateReservationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationAggregateReservationOutputReference
 ```
@@ -3439,7 +3439,7 @@ func InternalValue() GoogleComputeFutureReservationAggregateReservation
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesAcceleratorOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationAggregateReservationReservedResourcesAcceleratorOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationAggregateReservationReservedResourcesAcceleratorOutputReference
 ```
@@ -3746,7 +3746,7 @@ func InternalValue() GoogleComputeFutureReservationAggregateReservationReservedR
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationAggregateReservationReservedResourcesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationAggregateReservationReservedResourcesList
 ```
@@ -3906,7 +3906,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAggregateReservationReservedResourcesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationAggregateReservationReservedResourcesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationAggregateReservationReservedResourcesOutputReference
 ```
@@ -4210,319 +4210,12 @@ func InternalValue() interface{}
 ---
 
 
-### GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference <a name="GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference"></a>
-
-#### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.Initializer"></a>
-
-```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
-
-googlecomputefuturereservation.NewGoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference
-```
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.Initializer.parameter.terraformResource">terraformResource</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent</code> | The parent resource. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.Initializer.parameter.terraformAttribute">terraformAttribute</a></code> | <code>*string</code> | The attribute on the parent resource this class is referencing. |
-
----
-
-##### `terraformResource`<sup>Required</sup> <a name="terraformResource" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.Initializer.parameter.terraformResource"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
-
-The parent resource.
-
----
-
-##### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.Initializer.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
-The attribute on the parent resource this class is referencing.
-
----
-
-#### Methods <a name="Methods" id="Methods"></a>
-
-| **Name** | **Description** |
-| --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.computeFqn">ComputeFqn</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getAnyMapAttribute">GetAnyMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanAttribute">GetBooleanAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanMapAttribute">GetBooleanMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getListAttribute">GetListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberAttribute">GetNumberAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberListAttribute">GetNumberListAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberMapAttribute">GetNumberMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringAttribute">GetStringAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringMapAttribute">GetStringMapAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.interpolationForAttribute">InterpolationForAttribute</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resolve">Resolve</a></code> | Produce the Token's value at resolution time. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.toString">ToString</a></code> | Return a string representation of this resolvable object. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resetNanos">ResetNanos</a></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resetSeconds">ResetSeconds</a></code> | *No description.* |
-
----
-
-##### `ComputeFqn` <a name="ComputeFqn" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.computeFqn"></a>
-
-```go
-func ComputeFqn() *string
-```
-
-##### `GetAnyMapAttribute` <a name="GetAnyMapAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getAnyMapAttribute"></a>
-
-```go
-func GetAnyMapAttribute(terraformAttribute *string) *map[string]interface{}
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getAnyMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanAttribute` <a name="GetBooleanAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanAttribute"></a>
-
-```go
-func GetBooleanAttribute(terraformAttribute *string) IResolvable
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetBooleanMapAttribute` <a name="GetBooleanMapAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanMapAttribute"></a>
-
-```go
-func GetBooleanMapAttribute(terraformAttribute *string) *map[string]*bool
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getBooleanMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetListAttribute` <a name="GetListAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getListAttribute"></a>
-
-```go
-func GetListAttribute(terraformAttribute *string) *[]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberAttribute` <a name="GetNumberAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberAttribute"></a>
-
-```go
-func GetNumberAttribute(terraformAttribute *string) *f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberListAttribute` <a name="GetNumberListAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberListAttribute"></a>
-
-```go
-func GetNumberListAttribute(terraformAttribute *string) *[]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberListAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetNumberMapAttribute` <a name="GetNumberMapAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberMapAttribute"></a>
-
-```go
-func GetNumberMapAttribute(terraformAttribute *string) *map[string]*f64
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getNumberMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringAttribute` <a name="GetStringAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringAttribute"></a>
-
-```go
-func GetStringAttribute(terraformAttribute *string) *string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `GetStringMapAttribute` <a name="GetStringMapAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringMapAttribute"></a>
-
-```go
-func GetStringMapAttribute(terraformAttribute *string) *map[string]*string
-```
-
-###### `terraformAttribute`<sup>Required</sup> <a name="terraformAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.getStringMapAttribute.parameter.terraformAttribute"></a>
-
-- *Type:* *string
-
----
-
-##### `InterpolationForAttribute` <a name="InterpolationForAttribute" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.interpolationForAttribute"></a>
-
-```go
-func InterpolationForAttribute(property *string) IResolvable
-```
-
-###### `property`<sup>Required</sup> <a name="property" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.interpolationForAttribute.parameter.property"></a>
-
-- *Type:* *string
-
----
-
-##### `Resolve` <a name="Resolve" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resolve"></a>
-
-```go
-func Resolve(_context IResolveContext) interface{}
-```
-
-Produce the Token's value at resolution time.
-
-###### `_context`<sup>Required</sup> <a name="_context" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resolve.parameter._context"></a>
-
-- *Type:* github.com/open-constructs/cdk-terrain-go/cdktn.IResolveContext
-
----
-
-##### `ToString` <a name="ToString" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.toString"></a>
-
-```go
-func ToString() *string
-```
-
-Return a string representation of this resolvable object.
-
-Returns a reversible string representation.
-
-##### `ResetNanos` <a name="ResetNanos" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resetNanos"></a>
-
-```go
-func ResetNanos()
-```
-
-##### `ResetSeconds` <a name="ResetSeconds" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.resetSeconds"></a>
-
-```go
-func ResetSeconds()
-```
-
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.creationStack">CreationStack</a></code> | <code>*[]*string</code> | The creation stack of this resolvable which will be appended to errors thrown during resolution. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.fqn">Fqn</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.nanosInput">NanosInput</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.secondsInput">SecondsInput</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.nanos">Nanos</a></code> | <code>*f64</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.seconds">Seconds</a></code> | <code>*string</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.internalValue">InternalValue</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration">GoogleComputeFutureReservationAutoCreatedReservationsDuration</a></code> | *No description.* |
-
----
-
-##### `CreationStack`<sup>Required</sup> <a name="CreationStack" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.creationStack"></a>
-
-```go
-func CreationStack() *[]*string
-```
-
-- *Type:* *[]*string
-
-The creation stack of this resolvable which will be appended to errors thrown during resolution.
-
-If this returns an empty array the stack will not be attached.
-
----
-
-##### `Fqn`<sup>Required</sup> <a name="Fqn" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.fqn"></a>
-
-```go
-func Fqn() *string
-```
-
-- *Type:* *string
-
----
-
-##### `NanosInput`<sup>Optional</sup> <a name="NanosInput" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.nanosInput"></a>
-
-```go
-func NanosInput() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `SecondsInput`<sup>Optional</sup> <a name="SecondsInput" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.secondsInput"></a>
-
-```go
-func SecondsInput() *string
-```
-
-- *Type:* *string
-
----
-
-##### `Nanos`<sup>Required</sup> <a name="Nanos" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.nanos"></a>
-
-```go
-func Nanos() *f64
-```
-
-- *Type:* *f64
-
----
-
-##### `Seconds`<sup>Required</sup> <a name="Seconds" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.seconds"></a>
-
-```go
-func Seconds() *string
-```
-
-- *Type:* *string
-
----
-
-##### `InternalValue`<sup>Optional</sup> <a name="InternalValue" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDurationOutputReference.property.internalValue"></a>
-
-```go
-func InternalValue() GoogleComputeFutureReservationAutoCreatedReservationsDuration
-```
-
-- *Type:* <a href="#@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationAutoCreatedReservationsDuration">GoogleComputeFutureReservationAutoCreatedReservationsDuration</a>
-
----
-
-
 ### GoogleComputeFutureReservationCommitmentInfoOutputReference <a name="GoogleComputeFutureReservationCommitmentInfoOutputReference" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfoOutputReference"></a>
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationCommitmentInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationCommitmentInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationCommitmentInfoOutputReference
 ```
@@ -4858,7 +4551,7 @@ func InternalValue() GoogleComputeFutureReservationCommitmentInfo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationParamsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationParamsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationParamsOutputReference
 ```
@@ -5136,7 +4829,7 @@ func InternalValue() GoogleComputeFutureReservationParams
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationShareSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationShareSettingsOutputReference
 ```
@@ -5485,7 +5178,7 @@ func InternalValue() GoogleComputeFutureReservationShareSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettingsProjectMapList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationShareSettingsProjectMapList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationShareSettingsProjectMapList
 ```
@@ -5645,7 +5338,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationShareSettingsProjectMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationShareSettingsProjectMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationShareSettingsProjectMapOutputReference
 ```
@@ -5963,7 +5656,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList
 ```
@@ -6123,7 +5816,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference
 ```
@@ -6448,7 +6141,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsList
 ```
@@ -6608,7 +6301,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference
 ```
@@ -6933,7 +6626,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationSpecificSkuPropertiesInstancePropertiesOutputReference
 ```
@@ -7411,7 +7104,7 @@ func InternalValue() GoogleComputeFutureReservationSpecificSkuPropertiesInstance
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationSpecificSkuPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationSpecificSkuPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationSpecificSkuPropertiesOutputReference
 ```
@@ -7760,7 +7453,7 @@ func InternalValue() GoogleComputeFutureReservationSpecificSkuProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoList
 ```
@@ -7909,7 +7602,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateExistingMatchingUsageInfoOutputReference
 ```
@@ -8198,7 +7891,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateExist
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsList
 ```
@@ -8347,7 +8040,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsOutputReference
 ```
@@ -8647,7 +8340,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsList
 ```
@@ -8796,7 +8489,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsOutputReference
 ```
@@ -9096,7 +8789,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapList
 ```
@@ -9245,7 +8938,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsShareSettingsProjectMapOutputReference
 ```
@@ -9534,7 +9227,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsList
 ```
@@ -9683,7 +9376,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesGuestAcceleratorsOutputReference
 ```
@@ -9972,7 +9665,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesList
 ```
@@ -10121,7 +9814,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsList
 ```
@@ -10270,7 +9963,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesLocalSsdsOutputReference
 ```
@@ -10559,7 +10252,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesInstancePropertiesOutputReference
 ```
@@ -10903,7 +10596,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesList
 ```
@@ -11052,7 +10745,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsSpecificSkuPropertiesOutputReference
 ```
@@ -11352,7 +11045,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationList
 ```
@@ -11501,7 +11194,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowDurationOutputReference
 ```
@@ -11790,7 +11483,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowList
 ```
@@ -11939,7 +11632,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateFutureReservationSpecsTimeWindowOutputReference
 ```
@@ -12239,7 +11932,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodStateFutur
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateList
 ```
@@ -12388,7 +12081,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusLastKnownGoodStateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusLastKnownGoodStateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusLastKnownGoodStateOutputReference
 ```
@@ -12721,7 +12414,7 @@ func InternalValue() GoogleComputeFutureReservationStatusLastKnownGoodState
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusList
 ```
@@ -12870,7 +12563,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusOutputReference
 ```
@@ -13214,7 +12907,7 @@ func InternalValue() GoogleComputeFutureReservationStatus
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusSpecificSkuPropertiesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusSpecificSkuPropertiesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeFutureReservationStatusSpecificSkuPropertiesList
 ```
@@ -13363,7 +13056,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationStatusSpecificSkuPropertiesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationStatusSpecificSkuPropertiesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeFutureReservationStatusSpecificSkuPropertiesOutputReference
 ```
@@ -13641,7 +13334,7 @@ func InternalValue() GoogleComputeFutureReservationStatusSpecificSkuProperties
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationTimeoutsOutputReference
 ```
@@ -13977,7 +13670,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowDurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationTimeWindowDurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationTimeWindowDurationOutputReference
 ```
@@ -14284,7 +13977,7 @@ func InternalValue() GoogleComputeFutureReservationTimeWindowDuration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeFutureReservation.GoogleComputeFutureReservationTimeWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputefuturereservation"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputefuturereservation"
 
 googlecomputefuturereservation.NewGoogleComputeFutureReservationTimeWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeFutureReservationTimeWindowOutputReference
 ```

@@ -120,272 +120,11 @@ export interface GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalL
 }
 
 export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets {
   /**
@@ -402,111 +141,12 @@ export interface GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets {
   readonly internalLoadBalancers?: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyGeo {
   /**
@@ -535,7 +175,7 @@ export function googleDnsRecordSetRoutingPolicyGeoToTerraform(struct?: GoogleDns
   return {
     location: cdktn.stringToTerraform(struct!.location),
     rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
-    health_checked_targets: googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
+    health_checked_targets: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.healthCheckedTargets),
   }
 }
 
@@ -559,10 +199,10 @@ export function googleDnsRecordSetRoutingPolicyGeoToHclTerraform(struct?: Google
       storageClassType: "stringList",
     },
     health_checked_targets: {
-      value: googleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
+      value: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.healthCheckedTargets),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsList",
+      storageClassType: "GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryList",
     },
   };
 
@@ -656,7 +296,7 @@ export class GoogleDnsRecordSetRoutingPolicyGeoOutputReference extends cdktn.Com
   }
 
   // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargetsOutputReference(this, "health_checked_targets");
+  private _healthCheckedTargets = new GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference(this, "health_checked_targets");
   public get healthCheckedTargets() {
     return this._healthCheckedTargets;
   }
@@ -667,7 +307,7 @@ export class GoogleDnsRecordSetRoutingPolicyGeoOutputReference extends cdktn.Com
     this._healthCheckedTargets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
+  public get healthCheckedTargetsInput(): GoogleDnsRecordSetRoutingPolicyGeoHealthCheckedTargets | undefined {
     return this._healthCheckedTargets.internalValue;
   }
 }
@@ -737,272 +377,11 @@ export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthChec
 }
 
 export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets {
   /**
@@ -1019,111 +398,12 @@ export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthChec
   readonly internalLoadBalancers?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo {
   /**
@@ -1145,168 +425,11 @@ export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo {
 }
 
 export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    location: cdktn.stringToTerraform(struct!.location),
-    rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
-    health_checked_targets: googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
-  }
+  return googleDnsRecordSetRoutingPolicyGeoToTerraform(struct);
 }
-
 
 export function googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    location: {
-      value: cdktn.stringToHclTerraform(struct!.location),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rrdatas: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.rrdatas),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    health_checked_targets: {
-      value: googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._location !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.location = this._location;
-    }
-    if (this._rrdatas !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rrdatas = this._rrdatas;
-    }
-    if (this._healthCheckedTargets?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.healthCheckedTargets = this._healthCheckedTargets?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._location = undefined;
-      this._rrdatas = undefined;
-      this._healthCheckedTargets.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._location = value.location;
-      this._rrdatas = value.rrdatas;
-      this._healthCheckedTargets.internalValue = value.healthCheckedTargets;
-    }
-  }
-
-  // location - computed: false, optional: false, required: true
-  private _location?: string; 
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-  public set location(value: string) {
-    this._location = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get locationInput() {
-    return this._location;
-  }
-
-  // rrdatas - computed: false, optional: true, required: false
-  private _rrdatas?: string[]; 
-  public get rrdatas() {
-    return this.getListAttribute('rrdatas');
-  }
-  public set rrdatas(value: string[]) {
-    this._rrdatas = value;
-  }
-  public resetRrdatas() {
-    this._rrdatas = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rrdatasInput() {
-    return this._rrdatas;
-  }
-
-  // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargetsOutputReference(this, "health_checked_targets");
-  public get healthCheckedTargets() {
-    return this._healthCheckedTargets;
-  }
-  public putHealthCheckedTargets(value: GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoHealthCheckedTargets) {
-    this._healthCheckedTargets.internalValue = value;
-  }
-  public resetHealthCheckedTargets() {
-    this._healthCheckedTargets.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
-    return this._healthCheckedTargets.internalValue;
-  }
-}
-
-export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList extends cdktn.ComplexList {
-  public internalValue? : GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference {
-    return new GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDnsRecordSetRoutingPolicyGeoToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancers {
   /**
@@ -1777,7 +900,7 @@ export function googleDnsRecordSetRoutingPolicyPrimaryBackupToTerraform(struct?:
   return {
     enable_geo_fencing_for_backups: cdktn.booleanToTerraform(struct!.enableGeoFencingForBackups),
     trickle_ratio: cdktn.numberToTerraform(struct!.trickleRatio),
-    backup_geo: cdktn.listMapper(googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToTerraform, true)(struct!.backupGeo),
+    backup_geo: cdktn.listMapper(googleDnsRecordSetRoutingPolicyGeoToTerraform, true)(struct!.backupGeo),
     primary: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.primary),
   }
 }
@@ -1802,10 +925,10 @@ export function googleDnsRecordSetRoutingPolicyPrimaryBackupToHclTerraform(struc
       storageClassType: "number",
     },
     backup_geo: {
-      value: cdktn.listMapperHcl(googleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoToHclTerraform, true)(struct!.backupGeo),
+      value: cdktn.listMapperHcl(googleDnsRecordSetRoutingPolicyGeoToHclTerraform, true)(struct!.backupGeo),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList",
+      storageClassType: "GoogleDnsRecordSetRoutingPolicyGeoList",
     },
     primary: {
       value: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.primary),
@@ -1902,7 +1025,7 @@ export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupOutputReference extends
   }
 
   // backup_geo - computed: false, optional: false, required: true
-  private _backupGeo = new GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeoList(this, "backup_geo", false);
+  private _backupGeo = new GoogleDnsRecordSetRoutingPolicyGeoList(this, "backup_geo", false);
   public get backupGeo() {
     return this._backupGeo;
   }
@@ -1910,7 +1033,7 @@ export class GoogleDnsRecordSetRoutingPolicyPrimaryBackupOutputReference extends
     this._backupGeo.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get backupGeoInput() {
+  public get backupGeoInput(): GoogleDnsRecordSetRoutingPolicyPrimaryBackupBackupGeo[] | cdktn.IResolvable | undefined {
     return this._backupGeo.internalValue;
   }
 
@@ -1973,272 +1096,11 @@ export interface GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalL
 }
 
 export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_address: cdktn.stringToTerraform(struct!.ipAddress),
-    ip_protocol: cdktn.stringToTerraform(struct!.ipProtocol),
-    load_balancer_type: cdktn.stringToTerraform(struct!.loadBalancerType),
-    network_url: cdktn.stringToTerraform(struct!.networkUrl),
-    port: cdktn.stringToTerraform(struct!.port),
-    project: cdktn.stringToTerraform(struct!.project),
-    region: cdktn.stringToTerraform(struct!.region),
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToTerraform(struct);
 }
-
 
 export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_address: {
-      value: cdktn.stringToHclTerraform(struct!.ipAddress),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ip_protocol: {
-      value: cdktn.stringToHclTerraform(struct!.ipProtocol),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    load_balancer_type: {
-      value: cdktn.stringToHclTerraform(struct!.loadBalancerType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    network_url: {
-      value: cdktn.stringToHclTerraform(struct!.networkUrl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.stringToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project: {
-      value: cdktn.stringToHclTerraform(struct!.project),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    region: {
-      value: cdktn.stringToHclTerraform(struct!.region),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipAddress !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipAddress = this._ipAddress;
-    }
-    if (this._ipProtocol !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipProtocol = this._ipProtocol;
-    }
-    if (this._loadBalancerType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.loadBalancerType = this._loadBalancerType;
-    }
-    if (this._networkUrl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.networkUrl = this._networkUrl;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._project !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.project = this._project;
-    }
-    if (this._region !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.region = this._region;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipAddress = undefined;
-      this._ipProtocol = undefined;
-      this._loadBalancerType = undefined;
-      this._networkUrl = undefined;
-      this._port = undefined;
-      this._project = undefined;
-      this._region = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipAddress = value.ipAddress;
-      this._ipProtocol = value.ipProtocol;
-      this._loadBalancerType = value.loadBalancerType;
-      this._networkUrl = value.networkUrl;
-      this._port = value.port;
-      this._project = value.project;
-      this._region = value.region;
-    }
-  }
-
-  // ip_address - computed: false, optional: false, required: true
-  private _ipAddress?: string; 
-  public get ipAddress() {
-    return this.getStringAttribute('ip_address');
-  }
-  public set ipAddress(value: string) {
-    this._ipAddress = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipAddressInput() {
-    return this._ipAddress;
-  }
-
-  // ip_protocol - computed: false, optional: false, required: true
-  private _ipProtocol?: string; 
-  public get ipProtocol() {
-    return this.getStringAttribute('ip_protocol');
-  }
-  public set ipProtocol(value: string) {
-    this._ipProtocol = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipProtocolInput() {
-    return this._ipProtocol;
-  }
-
-  // load_balancer_type - computed: false, optional: true, required: false
-  private _loadBalancerType?: string; 
-  public get loadBalancerType() {
-    return this.getStringAttribute('load_balancer_type');
-  }
-  public set loadBalancerType(value: string) {
-    this._loadBalancerType = value;
-  }
-  public resetLoadBalancerType() {
-    this._loadBalancerType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get loadBalancerTypeInput() {
-    return this._loadBalancerType;
-  }
-
-  // network_url - computed: false, optional: false, required: true
-  private _networkUrl?: string; 
-  public get networkUrl() {
-    return this.getStringAttribute('network_url');
-  }
-  public set networkUrl(value: string) {
-    this._networkUrl = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get networkUrlInput() {
-    return this._networkUrl;
-  }
-
-  // port - computed: false, optional: false, required: true
-  private _port?: string; 
-  public get port() {
-    return this.getStringAttribute('port');
-  }
-  public set port(value: string) {
-    this._port = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // project - computed: false, optional: false, required: true
-  private _project?: string; 
-  public get project() {
-    return this.getStringAttribute('project');
-  }
-  public set project(value: string) {
-    this._project = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectInput() {
-    return this._project;
-  }
-
-  // region - computed: false, optional: true, required: false
-  private _region?: string; 
-  public get region() {
-    return this.getStringAttribute('region');
-  }
-  public set region(value: string) {
-    this._region = value;
-  }
-  public resetRegion() {
-    this._region = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regionInput() {
-    return this._region;
-  }
-}
-
-export class GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList extends cdktn.ComplexList {
-  public internalValue? : GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference {
-    return new GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryInternalLoadBalancersToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets {
   /**
@@ -2255,111 +1117,12 @@ export interface GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets {
   readonly internalLoadBalancers?: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable;
 }
 
-export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    external_endpoints: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.externalEndpoints),
-    internal_load_balancers: cdktn.listMapper(googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToTerraform, true)(struct!.internalLoadBalancers),
-  }
+export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct);
 }
 
-
-export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference | GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    external_endpoints: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.externalEndpoints),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    internal_load_balancers: {
-      value: cdktn.listMapperHcl(googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersToHclTerraform, true)(struct!.internalLoadBalancers),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._externalEndpoints !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.externalEndpoints = this._externalEndpoints;
-    }
-    if (this._internalLoadBalancers?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.internalLoadBalancers = this._internalLoadBalancers?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._externalEndpoints = undefined;
-      this._internalLoadBalancers.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._externalEndpoints = value.externalEndpoints;
-      this._internalLoadBalancers.internalValue = value.internalLoadBalancers;
-    }
-  }
-
-  // external_endpoints - computed: false, optional: true, required: false
-  private _externalEndpoints?: string[]; 
-  public get externalEndpoints() {
-    return this.getListAttribute('external_endpoints');
-  }
-  public set externalEndpoints(value: string[]) {
-    this._externalEndpoints = value;
-  }
-  public resetExternalEndpoints() {
-    this._externalEndpoints = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get externalEndpointsInput() {
-    return this._externalEndpoints;
-  }
-
-  // internal_load_balancers - computed: false, optional: true, required: false
-  private _internalLoadBalancers = new GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancersList(this, "internal_load_balancers", false);
-  public get internalLoadBalancers() {
-    return this._internalLoadBalancers;
-  }
-  public putInternalLoadBalancers(value: GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsInternalLoadBalancers[] | cdktn.IResolvable) {
-    this._internalLoadBalancers.internalValue = value;
-  }
-  public resetInternalLoadBalancers() {
-    this._internalLoadBalancers.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get internalLoadBalancersInput() {
-    return this._internalLoadBalancers.internalValue;
-  }
+export function googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct?: GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference | GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets): any {
+  return googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct);
 }
 export interface GoogleDnsRecordSetRoutingPolicyWrr {
   /**
@@ -2388,7 +1151,7 @@ export function googleDnsRecordSetRoutingPolicyWrrToTerraform(struct?: GoogleDns
   return {
     rrdatas: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.rrdatas),
     weight: cdktn.numberToTerraform(struct!.weight),
-    health_checked_targets: googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToTerraform(struct!.healthCheckedTargets),
+    health_checked_targets: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToTerraform(struct!.healthCheckedTargets),
   }
 }
 
@@ -2412,10 +1175,10 @@ export function googleDnsRecordSetRoutingPolicyWrrToHclTerraform(struct?: Google
       storageClassType: "number",
     },
     health_checked_targets: {
-      value: googleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsToHclTerraform(struct!.healthCheckedTargets),
+      value: googleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryToHclTerraform(struct!.healthCheckedTargets),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsList",
+      storageClassType: "GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryList",
     },
   };
 
@@ -2509,7 +1272,7 @@ export class GoogleDnsRecordSetRoutingPolicyWrrOutputReference extends cdktn.Com
   }
 
   // health_checked_targets - computed: false, optional: true, required: false
-  private _healthCheckedTargets = new GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargetsOutputReference(this, "health_checked_targets");
+  private _healthCheckedTargets = new GoogleDnsRecordSetRoutingPolicyPrimaryBackupPrimaryOutputReference(this, "health_checked_targets");
   public get healthCheckedTargets() {
     return this._healthCheckedTargets;
   }
@@ -2520,7 +1283,7 @@ export class GoogleDnsRecordSetRoutingPolicyWrrOutputReference extends cdktn.Com
     this._healthCheckedTargets.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get healthCheckedTargetsInput() {
+  public get healthCheckedTargetsInput(): GoogleDnsRecordSetRoutingPolicyWrrHealthCheckedTargets | undefined {
     return this._healthCheckedTargets.internalValue;
   }
 }

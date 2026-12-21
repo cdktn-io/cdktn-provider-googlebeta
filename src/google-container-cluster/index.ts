@@ -42,9 +42,9 @@ googleContainerClusterControlPlaneEndpointsConfigToTerraform,
 googleContainerClusterControlPlaneEndpointsConfigToHclTerraform, 
 GoogleContainerClusterControlPlaneEndpointsConfigOutputReference, 
 GoogleContainerClusterCostManagementConfig, 
-googleContainerClusterCostManagementConfigToTerraform, 
-googleContainerClusterCostManagementConfigToHclTerraform, 
-GoogleContainerClusterCostManagementConfigOutputReference, 
+googleContainerClusterNodeConfigGvnicToTerraform, 
+googleContainerClusterNodeConfigGvnicToHclTerraform, 
+GoogleContainerClusterNodeConfigGvnicOutputReference, 
 GoogleContainerClusterDatabaseEncryption, 
 googleContainerClusterDatabaseEncryptionToTerraform, 
 googleContainerClusterDatabaseEncryptionToHclTerraform, 
@@ -70,9 +70,9 @@ googleContainerClusterFleetToTerraform,
 googleContainerClusterFleetToHclTerraform, 
 GoogleContainerClusterFleetOutputReference, 
 GoogleContainerClusterGatewayApiConfig, 
-googleContainerClusterGatewayApiConfigToTerraform, 
-googleContainerClusterGatewayApiConfigToHclTerraform, 
-GoogleContainerClusterGatewayApiConfigOutputReference, 
+googleContainerClusterReleaseChannelToTerraform, 
+googleContainerClusterReleaseChannelToHclTerraform, 
+GoogleContainerClusterReleaseChannelOutputReference, 
 GoogleContainerClusterGkeAutoUpgradeConfig, 
 googleContainerClusterGkeAutoUpgradeConfigToTerraform, 
 googleContainerClusterGkeAutoUpgradeConfigToHclTerraform, 
@@ -94,9 +94,6 @@ googleContainerClusterMaintenancePolicyToTerraform,
 googleContainerClusterMaintenancePolicyToHclTerraform, 
 GoogleContainerClusterMaintenancePolicyOutputReference, 
 GoogleContainerClusterManagedMachineLearningDiagnosticsConfig, 
-googleContainerClusterManagedMachineLearningDiagnosticsConfigToTerraform, 
-googleContainerClusterManagedMachineLearningDiagnosticsConfigToHclTerraform, 
-GoogleContainerClusterManagedMachineLearningDiagnosticsConfigOutputReference, 
 GoogleContainerClusterManagedOpentelemetryConfig, 
 googleContainerClusterManagedOpentelemetryConfigToTerraform, 
 googleContainerClusterManagedOpentelemetryConfigToHclTerraform, 
@@ -154,9 +151,6 @@ googleContainerClusterPodAutoscalingToTerraform,
 googleContainerClusterPodAutoscalingToHclTerraform, 
 GoogleContainerClusterPodAutoscalingOutputReference, 
 GoogleContainerClusterPodSecurityPolicyConfig, 
-googleContainerClusterPodSecurityPolicyConfigToTerraform, 
-googleContainerClusterPodSecurityPolicyConfigToHclTerraform, 
-GoogleContainerClusterPodSecurityPolicyConfigOutputReference, 
 GoogleContainerClusterPrivateClusterConfig, 
 googleContainerClusterPrivateClusterConfigToTerraform, 
 googleContainerClusterPrivateClusterConfigToHclTerraform, 
@@ -170,9 +164,6 @@ googleContainerClusterRbacBindingConfigToTerraform,
 googleContainerClusterRbacBindingConfigToHclTerraform, 
 GoogleContainerClusterRbacBindingConfigOutputReference, 
 GoogleContainerClusterReleaseChannel, 
-googleContainerClusterReleaseChannelToTerraform, 
-googleContainerClusterReleaseChannelToHclTerraform, 
-GoogleContainerClusterReleaseChannelOutputReference, 
 GoogleContainerClusterResourceUsageExportConfig, 
 googleContainerClusterResourceUsageExportConfigToTerraform, 
 googleContainerClusterResourceUsageExportConfigToHclTerraform, 
@@ -182,25 +173,16 @@ googleContainerClusterRollbackSafeUpgradeToTerraform,
 googleContainerClusterRollbackSafeUpgradeToHclTerraform, 
 GoogleContainerClusterRollbackSafeUpgradeOutputReference, 
 GoogleContainerClusterScheduleUpgradeConfig, 
-googleContainerClusterScheduleUpgradeConfigToTerraform, 
-googleContainerClusterScheduleUpgradeConfigToHclTerraform, 
-GoogleContainerClusterScheduleUpgradeConfigOutputReference, 
 GoogleContainerClusterSecretManagerConfig, 
-googleContainerClusterSecretManagerConfigToTerraform, 
-googleContainerClusterSecretManagerConfigToHclTerraform, 
-GoogleContainerClusterSecretManagerConfigOutputReference, 
-GoogleContainerClusterSecretSyncConfig, 
 googleContainerClusterSecretSyncConfigToTerraform, 
 googleContainerClusterSecretSyncConfigToHclTerraform, 
 GoogleContainerClusterSecretSyncConfigOutputReference, 
+GoogleContainerClusterSecretSyncConfig, 
 GoogleContainerClusterSecurityPostureConfig, 
 googleContainerClusterSecurityPostureConfigToTerraform, 
 googleContainerClusterSecurityPostureConfigToHclTerraform, 
 GoogleContainerClusterSecurityPostureConfigOutputReference, 
 GoogleContainerClusterServiceExternalIpsConfig, 
-googleContainerClusterServiceExternalIpsConfigToTerraform, 
-googleContainerClusterServiceExternalIpsConfigToHclTerraform, 
-GoogleContainerClusterServiceExternalIpsConfigOutputReference, 
 GoogleContainerClusterTimeouts, 
 googleContainerClusterTimeoutsToTerraform, 
 googleContainerClusterTimeoutsToHclTerraform, 
@@ -214,9 +196,6 @@ googleContainerClusterUserManagedKeysConfigToTerraform,
 googleContainerClusterUserManagedKeysConfigToHclTerraform, 
 GoogleContainerClusterUserManagedKeysConfigOutputReference, 
 GoogleContainerClusterVerticalPodAutoscaling, 
-googleContainerClusterVerticalPodAutoscalingToTerraform, 
-googleContainerClusterVerticalPodAutoscalingToHclTerraform, 
-GoogleContainerClusterVerticalPodAutoscalingOutputReference, 
 GoogleContainerClusterWorkloadAltsConfig, 
 googleContainerClusterWorkloadAltsConfigToTerraform, 
 googleContainerClusterWorkloadAltsConfigToHclTerraform, 
@@ -1797,7 +1776,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // cost_management_config - computed: false, optional: true, required: false
-  private _costManagementConfig = new GoogleContainerClusterCostManagementConfigOutputReference(this, "cost_management_config");
+  private _costManagementConfig = new GoogleContainerClusterNodeConfigGvnicOutputReference(this, "cost_management_config");
   public get costManagementConfig() {
     return this._costManagementConfig;
   }
@@ -1808,7 +1787,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._costManagementConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get costManagementConfigInput() {
+  public get costManagementConfigInput(): GoogleContainerClusterCostManagementConfig | undefined {
     return this._costManagementConfig.internalValue;
   }
 
@@ -1909,7 +1888,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // gateway_api_config - computed: false, optional: true, required: false
-  private _gatewayApiConfig = new GoogleContainerClusterGatewayApiConfigOutputReference(this, "gateway_api_config");
+  private _gatewayApiConfig = new GoogleContainerClusterReleaseChannelOutputReference(this, "gateway_api_config");
   public get gatewayApiConfig() {
     return this._gatewayApiConfig;
   }
@@ -1920,7 +1899,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._gatewayApiConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get gatewayApiConfigInput() {
+  public get gatewayApiConfigInput(): GoogleContainerClusterGatewayApiConfig | undefined {
     return this._gatewayApiConfig.internalValue;
   }
 
@@ -2005,7 +1984,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // managed_machine_learning_diagnostics_config - computed: false, optional: true, required: false
-  private _managedMachineLearningDiagnosticsConfig = new GoogleContainerClusterManagedMachineLearningDiagnosticsConfigOutputReference(this, "managed_machine_learning_diagnostics_config");
+  private _managedMachineLearningDiagnosticsConfig = new GoogleContainerClusterIdentityServiceConfigOutputReference(this, "managed_machine_learning_diagnostics_config");
   public get managedMachineLearningDiagnosticsConfig() {
     return this._managedMachineLearningDiagnosticsConfig;
   }
@@ -2016,7 +1995,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._managedMachineLearningDiagnosticsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get managedMachineLearningDiagnosticsConfigInput() {
+  public get managedMachineLearningDiagnosticsConfigInput(): GoogleContainerClusterManagedMachineLearningDiagnosticsConfig | undefined {
     return this._managedMachineLearningDiagnosticsConfig.internalValue;
   }
 
@@ -2245,7 +2224,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // pod_security_policy_config - computed: false, optional: true, required: false
-  private _podSecurityPolicyConfig = new GoogleContainerClusterPodSecurityPolicyConfigOutputReference(this, "pod_security_policy_config");
+  private _podSecurityPolicyConfig = new GoogleContainerClusterNodeConfigGvnicOutputReference(this, "pod_security_policy_config");
   public get podSecurityPolicyConfig() {
     return this._podSecurityPolicyConfig;
   }
@@ -2256,7 +2235,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._podSecurityPolicyConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get podSecurityPolicyConfigInput() {
+  public get podSecurityPolicyConfigInput(): GoogleContainerClusterPodSecurityPolicyConfig | undefined {
     return this._podSecurityPolicyConfig.internalValue;
   }
 
@@ -2357,7 +2336,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // schedule_upgrade_config - computed: false, optional: true, required: false
-  private _scheduleUpgradeConfig = new GoogleContainerClusterScheduleUpgradeConfigOutputReference(this, "schedule_upgrade_config");
+  private _scheduleUpgradeConfig = new GoogleContainerClusterNodeConfigGvnicOutputReference(this, "schedule_upgrade_config");
   public get scheduleUpgradeConfig() {
     return this._scheduleUpgradeConfig;
   }
@@ -2368,12 +2347,12 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._scheduleUpgradeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scheduleUpgradeConfigInput() {
+  public get scheduleUpgradeConfigInput(): GoogleContainerClusterScheduleUpgradeConfig | undefined {
     return this._scheduleUpgradeConfig.internalValue;
   }
 
   // secret_manager_config - computed: false, optional: true, required: false
-  private _secretManagerConfig = new GoogleContainerClusterSecretManagerConfigOutputReference(this, "secret_manager_config");
+  private _secretManagerConfig = new GoogleContainerClusterSecretSyncConfigOutputReference(this, "secret_manager_config");
   public get secretManagerConfig() {
     return this._secretManagerConfig;
   }
@@ -2384,7 +2363,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._secretManagerConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get secretManagerConfigInput() {
+  public get secretManagerConfigInput(): GoogleContainerClusterSecretManagerConfig | undefined {
     return this._secretManagerConfig.internalValue;
   }
 
@@ -2421,7 +2400,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // service_external_ips_config - computed: false, optional: true, required: false
-  private _serviceExternalIpsConfig = new GoogleContainerClusterServiceExternalIpsConfigOutputReference(this, "service_external_ips_config");
+  private _serviceExternalIpsConfig = new GoogleContainerClusterNodeConfigGvnicOutputReference(this, "service_external_ips_config");
   public get serviceExternalIpsConfig() {
     return this._serviceExternalIpsConfig;
   }
@@ -2432,7 +2411,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._serviceExternalIpsConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get serviceExternalIpsConfigInput() {
+  public get serviceExternalIpsConfigInput(): GoogleContainerClusterServiceExternalIpsConfig | undefined {
     return this._serviceExternalIpsConfig.internalValue;
   }
 
@@ -2485,7 +2464,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
   }
 
   // vertical_pod_autoscaling - computed: false, optional: true, required: false
-  private _verticalPodAutoscaling = new GoogleContainerClusterVerticalPodAutoscalingOutputReference(this, "vertical_pod_autoscaling");
+  private _verticalPodAutoscaling = new GoogleContainerClusterNodeConfigGvnicOutputReference(this, "vertical_pod_autoscaling");
   public get verticalPodAutoscaling() {
     return this._verticalPodAutoscaling;
   }
@@ -2496,7 +2475,7 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
     this._verticalPodAutoscaling.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get verticalPodAutoscalingInput() {
+  public get verticalPodAutoscalingInput(): GoogleContainerClusterVerticalPodAutoscaling | undefined {
     return this._verticalPodAutoscaling.internalValue;
   }
 
@@ -2587,20 +2566,20 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
       cluster_telemetry: googleContainerClusterClusterTelemetryToTerraform(this._clusterTelemetry.internalValue),
       confidential_nodes: googleContainerClusterConfidentialNodesToTerraform(this._confidentialNodes.internalValue),
       control_plane_endpoints_config: googleContainerClusterControlPlaneEndpointsConfigToTerraform(this._controlPlaneEndpointsConfig.internalValue),
-      cost_management_config: googleContainerClusterCostManagementConfigToTerraform(this._costManagementConfig.internalValue),
+      cost_management_config: googleContainerClusterNodeConfigGvnicToTerraform(this._costManagementConfig.internalValue),
       database_encryption: googleContainerClusterDatabaseEncryptionToTerraform(this._databaseEncryption.internalValue),
       default_snat_status: googleContainerClusterDefaultSnatStatusToTerraform(this._defaultSnatStatus.internalValue),
       dns_config: googleContainerClusterDnsConfigToTerraform(this._dnsConfig.internalValue),
       enable_k8s_beta_apis: googleContainerClusterEnableK8SBetaApisToTerraform(this._enableK8SBetaApis.internalValue),
       enterprise_config: googleContainerClusterEnterpriseConfigToTerraform(this._enterpriseConfig.internalValue),
       fleet: googleContainerClusterFleetToTerraform(this._fleet.internalValue),
-      gateway_api_config: googleContainerClusterGatewayApiConfigToTerraform(this._gatewayApiConfig.internalValue),
+      gateway_api_config: googleContainerClusterReleaseChannelToTerraform(this._gatewayApiConfig.internalValue),
       gke_auto_upgrade_config: googleContainerClusterGkeAutoUpgradeConfigToTerraform(this._gkeAutoUpgradeConfig.internalValue),
       identity_service_config: googleContainerClusterIdentityServiceConfigToTerraform(this._identityServiceConfig.internalValue),
       ip_allocation_policy: googleContainerClusterIpAllocationPolicyToTerraform(this._ipAllocationPolicy.internalValue),
       logging_config: googleContainerClusterLoggingConfigToTerraform(this._loggingConfig.internalValue),
       maintenance_policy: googleContainerClusterMaintenancePolicyToTerraform(this._maintenancePolicy.internalValue),
-      managed_machine_learning_diagnostics_config: googleContainerClusterManagedMachineLearningDiagnosticsConfigToTerraform(this._managedMachineLearningDiagnosticsConfig.internalValue),
+      managed_machine_learning_diagnostics_config: googleContainerClusterIdentityServiceConfigToTerraform(this._managedMachineLearningDiagnosticsConfig.internalValue),
       managed_opentelemetry_config: googleContainerClusterManagedOpentelemetryConfigToTerraform(this._managedOpentelemetryConfig.internalValue),
       master_auth: googleContainerClusterMasterAuthToTerraform(this._masterAuth.internalValue),
       master_authorized_networks_config: googleContainerClusterMasterAuthorizedNetworksConfigToTerraform(this._masterAuthorizedNetworksConfig.internalValue),
@@ -2615,22 +2594,22 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
       node_pool_defaults: googleContainerClusterNodePoolDefaultsToTerraform(this._nodePoolDefaults.internalValue),
       notification_config: googleContainerClusterNotificationConfigToTerraform(this._notificationConfig.internalValue),
       pod_autoscaling: googleContainerClusterPodAutoscalingToTerraform(this._podAutoscaling.internalValue),
-      pod_security_policy_config: googleContainerClusterPodSecurityPolicyConfigToTerraform(this._podSecurityPolicyConfig.internalValue),
+      pod_security_policy_config: googleContainerClusterNodeConfigGvnicToTerraform(this._podSecurityPolicyConfig.internalValue),
       private_cluster_config: googleContainerClusterPrivateClusterConfigToTerraform(this._privateClusterConfig.internalValue),
       protect_config: googleContainerClusterProtectConfigToTerraform(this._protectConfig.internalValue),
       rbac_binding_config: googleContainerClusterRbacBindingConfigToTerraform(this._rbacBindingConfig.internalValue),
       release_channel: googleContainerClusterReleaseChannelToTerraform(this._releaseChannel.internalValue),
       resource_usage_export_config: googleContainerClusterResourceUsageExportConfigToTerraform(this._resourceUsageExportConfig.internalValue),
       rollback_safe_upgrade: googleContainerClusterRollbackSafeUpgradeToTerraform(this._rollbackSafeUpgrade.internalValue),
-      schedule_upgrade_config: googleContainerClusterScheduleUpgradeConfigToTerraform(this._scheduleUpgradeConfig.internalValue),
-      secret_manager_config: googleContainerClusterSecretManagerConfigToTerraform(this._secretManagerConfig.internalValue),
+      schedule_upgrade_config: googleContainerClusterNodeConfigGvnicToTerraform(this._scheduleUpgradeConfig.internalValue),
+      secret_manager_config: googleContainerClusterSecretSyncConfigToTerraform(this._secretManagerConfig.internalValue),
       secret_sync_config: googleContainerClusterSecretSyncConfigToTerraform(this._secretSyncConfig.internalValue),
       security_posture_config: googleContainerClusterSecurityPostureConfigToTerraform(this._securityPostureConfig.internalValue),
-      service_external_ips_config: googleContainerClusterServiceExternalIpsConfigToTerraform(this._serviceExternalIpsConfig.internalValue),
+      service_external_ips_config: googleContainerClusterNodeConfigGvnicToTerraform(this._serviceExternalIpsConfig.internalValue),
       timeouts: googleContainerClusterTimeoutsToTerraform(this._timeouts.internalValue),
       tpu_config: googleContainerClusterTpuConfigToTerraform(this._tpuConfig.internalValue),
       user_managed_keys_config: googleContainerClusterUserManagedKeysConfigToTerraform(this._userManagedKeysConfig.internalValue),
-      vertical_pod_autoscaling: googleContainerClusterVerticalPodAutoscalingToTerraform(this._verticalPodAutoscaling.internalValue),
+      vertical_pod_autoscaling: googleContainerClusterNodeConfigGvnicToTerraform(this._verticalPodAutoscaling.internalValue),
       workload_alts_config: googleContainerClusterWorkloadAltsConfigToTerraform(this._workloadAltsConfig.internalValue),
       workload_identity_config: googleContainerClusterWorkloadIdentityConfigToTerraform(this._workloadIdentityConfig.internalValue),
     };
@@ -2933,10 +2912,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterControlPlaneEndpointsConfigList",
       },
       cost_management_config: {
-        value: googleContainerClusterCostManagementConfigToHclTerraform(this._costManagementConfig.internalValue),
+        value: googleContainerClusterNodeConfigGvnicToHclTerraform(this._costManagementConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterCostManagementConfigList",
+        storageClassType: "GoogleContainerClusterNodeConfigGvnicList",
       },
       database_encryption: {
         value: googleContainerClusterDatabaseEncryptionToHclTerraform(this._databaseEncryption.internalValue),
@@ -2975,10 +2954,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterFleetList",
       },
       gateway_api_config: {
-        value: googleContainerClusterGatewayApiConfigToHclTerraform(this._gatewayApiConfig.internalValue),
+        value: googleContainerClusterReleaseChannelToHclTerraform(this._gatewayApiConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterGatewayApiConfigList",
+        storageClassType: "GoogleContainerClusterReleaseChannelList",
       },
       gke_auto_upgrade_config: {
         value: googleContainerClusterGkeAutoUpgradeConfigToHclTerraform(this._gkeAutoUpgradeConfig.internalValue),
@@ -3011,10 +2990,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterMaintenancePolicyList",
       },
       managed_machine_learning_diagnostics_config: {
-        value: googleContainerClusterManagedMachineLearningDiagnosticsConfigToHclTerraform(this._managedMachineLearningDiagnosticsConfig.internalValue),
+        value: googleContainerClusterIdentityServiceConfigToHclTerraform(this._managedMachineLearningDiagnosticsConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterManagedMachineLearningDiagnosticsConfigList",
+        storageClassType: "GoogleContainerClusterIdentityServiceConfigList",
       },
       managed_opentelemetry_config: {
         value: googleContainerClusterManagedOpentelemetryConfigToHclTerraform(this._managedOpentelemetryConfig.internalValue),
@@ -3101,10 +3080,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterPodAutoscalingList",
       },
       pod_security_policy_config: {
-        value: googleContainerClusterPodSecurityPolicyConfigToHclTerraform(this._podSecurityPolicyConfig.internalValue),
+        value: googleContainerClusterNodeConfigGvnicToHclTerraform(this._podSecurityPolicyConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterPodSecurityPolicyConfigList",
+        storageClassType: "GoogleContainerClusterNodeConfigGvnicList",
       },
       private_cluster_config: {
         value: googleContainerClusterPrivateClusterConfigToHclTerraform(this._privateClusterConfig.internalValue),
@@ -3143,16 +3122,16 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterRollbackSafeUpgradeList",
       },
       schedule_upgrade_config: {
-        value: googleContainerClusterScheduleUpgradeConfigToHclTerraform(this._scheduleUpgradeConfig.internalValue),
+        value: googleContainerClusterNodeConfigGvnicToHclTerraform(this._scheduleUpgradeConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterScheduleUpgradeConfigList",
+        storageClassType: "GoogleContainerClusterNodeConfigGvnicList",
       },
       secret_manager_config: {
-        value: googleContainerClusterSecretManagerConfigToHclTerraform(this._secretManagerConfig.internalValue),
+        value: googleContainerClusterSecretSyncConfigToHclTerraform(this._secretManagerConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterSecretManagerConfigList",
+        storageClassType: "GoogleContainerClusterSecretSyncConfigList",
       },
       secret_sync_config: {
         value: googleContainerClusterSecretSyncConfigToHclTerraform(this._secretSyncConfig.internalValue),
@@ -3167,10 +3146,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterSecurityPostureConfigList",
       },
       service_external_ips_config: {
-        value: googleContainerClusterServiceExternalIpsConfigToHclTerraform(this._serviceExternalIpsConfig.internalValue),
+        value: googleContainerClusterNodeConfigGvnicToHclTerraform(this._serviceExternalIpsConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterServiceExternalIpsConfigList",
+        storageClassType: "GoogleContainerClusterNodeConfigGvnicList",
       },
       timeouts: {
         value: googleContainerClusterTimeoutsToHclTerraform(this._timeouts.internalValue),
@@ -3191,10 +3170,10 @@ export class GoogleContainerCluster extends cdktn.TerraformResource {
         storageClassType: "GoogleContainerClusterUserManagedKeysConfigList",
       },
       vertical_pod_autoscaling: {
-        value: googleContainerClusterVerticalPodAutoscalingToHclTerraform(this._verticalPodAutoscaling.internalValue),
+        value: googleContainerClusterNodeConfigGvnicToHclTerraform(this._verticalPodAutoscaling.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleContainerClusterVerticalPodAutoscalingList",
+        storageClassType: "GoogleContainerClusterNodeConfigGvnicList",
       },
       workload_alts_config: {
         value: googleContainerClusterWorkloadAltsConfigToHclTerraform(this._workloadAltsConfig.internalValue),

@@ -446,110 +446,11 @@ export interface GooglePrivatecaCertificateTemplatePassthroughExtensionsAddition
 }
 
 export function googlePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsToTerraform(struct?: GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object_id_path: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.objectIdPath),
-  }
+  return googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToTerraform(struct);
 }
-
 
 export function googlePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsToHclTerraform(struct?: GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object_id_path: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.objectIdPath),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._objectIdPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectIdPath = this._objectIdPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._objectIdPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._objectIdPath = value.objectIdPath;
-    }
-  }
-
-  // object_id_path - computed: false, optional: false, required: true
-  private _objectIdPath?: number[]; 
-  public get objectIdPath() {
-    return this.getNumberListAttribute('object_id_path');
-  }
-  public set objectIdPath(value: number[]) {
-    this._objectIdPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectIdPathInput() {
-    return this._objectIdPath;
-  }
-}
-
-export class GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsList extends cdktn.ComplexList {
-  public internalValue? : GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsOutputReference {
-    return new GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToHclTerraform(struct);
 }
 export interface GooglePrivatecaCertificateTemplatePassthroughExtensions {
   /**
@@ -573,7 +474,7 @@ export function googlePrivatecaCertificateTemplatePassthroughExtensionsToTerrafo
   }
   return {
     known_extensions: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.knownExtensions),
-    additional_extensions: cdktn.listMapper(googlePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsToTerraform, true)(struct!.additionalExtensions),
+    additional_extensions: cdktn.listMapper(googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToTerraform, true)(struct!.additionalExtensions),
   }
 }
 
@@ -591,10 +492,10 @@ export function googlePrivatecaCertificateTemplatePassthroughExtensionsToHclTerr
       storageClassType: "stringList",
     },
     additional_extensions: {
-      value: cdktn.listMapperHcl(googlePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsToHclTerraform, true)(struct!.additionalExtensions),
+      value: cdktn.listMapperHcl(googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToHclTerraform, true)(struct!.additionalExtensions),
       isBlock: true,
       type: "list",
-      storageClassType: "GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsList",
+      storageClassType: "GooglePrivatecaCertificateTemplatePredefinedValuesPolicyIdsList",
     },
   };
 
@@ -657,7 +558,7 @@ export class GooglePrivatecaCertificateTemplatePassthroughExtensionsOutputRefere
   }
 
   // additional_extensions - computed: false, optional: true, required: false
-  private _additionalExtensions = new GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensionsList(this, "additional_extensions", false);
+  private _additionalExtensions = new GooglePrivatecaCertificateTemplatePredefinedValuesPolicyIdsList(this, "additional_extensions", false);
   public get additionalExtensions() {
     return this._additionalExtensions;
   }
@@ -668,7 +569,7 @@ export class GooglePrivatecaCertificateTemplatePassthroughExtensionsOutputRefere
     this._additionalExtensions.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get additionalExtensionsInput() {
+  public get additionalExtensionsInput(): GooglePrivatecaCertificateTemplatePassthroughExtensionsAdditionalExtensions[] | cdktn.IResolvable | undefined {
     return this._additionalExtensions.internalValue;
   }
 }
@@ -1770,110 +1671,11 @@ export interface GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnkno
 }
 
 export function googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesToTerraform(struct?: GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    object_id_path: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.objectIdPath),
-  }
+  return googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToTerraform(struct);
 }
-
 
 export function googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesToHclTerraform(struct?: GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    object_id_path: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.objectIdPath),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._objectIdPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.objectIdPath = this._objectIdPath;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._objectIdPath = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._objectIdPath = value.objectIdPath;
-    }
-  }
-
-  // object_id_path - computed: false, optional: false, required: true
-  private _objectIdPath?: number[]; 
-  public get objectIdPath() {
-    return this.getNumberListAttribute('object_id_path');
-  }
-  public set objectIdPath(value: number[]) {
-    this._objectIdPath = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectIdPathInput() {
-    return this._objectIdPath;
-  }
-}
-
-export class GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesList extends cdktn.ComplexList {
-  public internalValue? : GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesOutputReference {
-    return new GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToHclTerraform(struct);
 }
 export interface GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsage {
   /**
@@ -1904,7 +1706,7 @@ export function googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageToTerr
   return {
     base_key_usage: googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageBaseKeyUsageToTerraform(struct!.baseKeyUsage),
     extended_key_usage: googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageExtendedKeyUsageToTerraform(struct!.extendedKeyUsage),
-    unknown_extended_key_usages: cdktn.listMapper(googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesToTerraform, true)(struct!.unknownExtendedKeyUsages),
+    unknown_extended_key_usages: cdktn.listMapper(googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToTerraform, true)(struct!.unknownExtendedKeyUsages),
   }
 }
 
@@ -1928,10 +1730,10 @@ export function googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageToHclT
       storageClassType: "GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageExtendedKeyUsageList",
     },
     unknown_extended_key_usages: {
-      value: cdktn.listMapperHcl(googlePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesToHclTerraform, true)(struct!.unknownExtendedKeyUsages),
+      value: cdktn.listMapperHcl(googlePrivatecaCertificateTemplatePredefinedValuesPolicyIdsToHclTerraform, true)(struct!.unknownExtendedKeyUsages),
       isBlock: true,
       type: "list",
-      storageClassType: "GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesList",
+      storageClassType: "GooglePrivatecaCertificateTemplatePredefinedValuesPolicyIdsList",
     },
   };
 
@@ -2016,7 +1818,7 @@ export class GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageOutputRef
   }
 
   // unknown_extended_key_usages - computed: false, optional: true, required: false
-  private _unknownExtendedKeyUsages = new GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsagesList(this, "unknown_extended_key_usages", false);
+  private _unknownExtendedKeyUsages = new GooglePrivatecaCertificateTemplatePredefinedValuesPolicyIdsList(this, "unknown_extended_key_usages", false);
   public get unknownExtendedKeyUsages() {
     return this._unknownExtendedKeyUsages;
   }
@@ -2027,7 +1829,7 @@ export class GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageOutputRef
     this._unknownExtendedKeyUsages.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unknownExtendedKeyUsagesInput() {
+  public get unknownExtendedKeyUsagesInput(): GooglePrivatecaCertificateTemplatePredefinedValuesKeyUsageUnknownExtendedKeyUsages[] | cdktn.IResolvable | undefined {
     return this._unknownExtendedKeyUsages.internalValue;
   }
 }

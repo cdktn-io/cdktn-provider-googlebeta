@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnection.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnection(scope Construct, id *string, config GoogleBigqueryConnectionConfig) GoogleBigqueryConnection
 ```
@@ -671,7 +671,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnection.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.GoogleBigqueryConnection_IsConstruct(x interface{}) *bool
 ```
@@ -703,7 +703,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnection.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.GoogleBigqueryConnection_IsTerraformElement(x interface{}) *bool
 ```
@@ -717,7 +717,7 @@ googlebigqueryconnection.GoogleBigqueryConnection_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnection.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.GoogleBigqueryConnection_IsTerraformResource(x interface{}) *bool
 ```
@@ -731,7 +731,7 @@ googlebigqueryconnection.GoogleBigqueryConnection_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnection.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.GoogleBigqueryConnection_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1356,10 +1356,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAws.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionAws {
-	AccessRole: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionAwsAccessRole,
+	AccessRole: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionAwsAccessRole,
 }
 ```
 
@@ -1390,7 +1390,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAwsAccessRole.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionAwsAccessRole {
 	IamRoleId: *string,
@@ -1424,7 +1424,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAzure.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionAzure {
 	CustomerTenantId: *string,
@@ -1474,7 +1474,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudResource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionCloudResource {
 
@@ -1487,7 +1487,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSpanner.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionCloudSpanner {
 	Database: *string,
@@ -1609,10 +1609,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSql.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionCloudSql {
-	Credential: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionCloudSqlCredential,
+	Credential: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionCloudSqlCredential,
 	Database: *string,
 	InstanceId: *string,
 	Type: *string,
@@ -1691,7 +1691,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSqlCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionCloudSqlCredential {
 	Username: *string,
@@ -1775,7 +1775,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfig {
 	Connection: interface{},
@@ -1785,12 +1785,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Aws: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionAws,
-	Azure: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionAzure,
-	CloudResource: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionCloudResource,
-	CloudSpanner: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionCloudSpanner,
-	CloudSql: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionCloudSql,
-	Configuration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfiguration,
+	Aws: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionAws,
+	Azure: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionAzure,
+	CloudResource: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionCloudResource,
+	CloudSpanner: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionCloudSpanner,
+	CloudSql: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionCloudSql,
+	Configuration: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfiguration,
 	ConnectionId: *string,
 	DeletionPolicy: *string,
 	Description: *string,
@@ -1799,9 +1799,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	KmsKeyName: *string,
 	Location: *string,
 	Project: *string,
-	SalesforceDataCloud: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloud,
-	Spark: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionSpark,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionTimeouts,
+	SalesforceDataCloud: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloud,
+	Spark: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionSpark,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionTimeouts,
 }
 ```
 
@@ -2164,14 +2164,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfiguration {
-	Asset: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAsset,
+	Asset: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAsset,
 	ConnectorId: *string,
-	Authentication: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthentication,
-	Endpoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationEndpoint,
-	Network: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetwork,
+	Authentication: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthentication,
+	Endpoint: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationEndpoint,
+	Network: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetwork,
 }
 ```
 
@@ -2265,7 +2265,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAsset.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationAsset {
 	Database: *string,
@@ -2315,10 +2315,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthentication.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationAuthentication {
-	UsernamePassword: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePassword,
+	UsernamePassword: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePassword,
 }
 ```
 
@@ -2349,10 +2349,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePassword.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePassword {
-	Password: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPassword,
+	Password: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPassword,
 	Username: *string,
 }
 ```
@@ -2399,7 +2399,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPassword.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPassword {
 	Plaintext: *string,
@@ -2433,7 +2433,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationEndpoint {
 	HostPort: *string,
@@ -2467,10 +2467,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetwork.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationNetwork {
-	PrivateServiceConnect: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnect,
+	PrivateServiceConnect: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnect,
 }
 ```
 
@@ -2501,7 +2501,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnect.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnect {
 	NetworkAttachment: *string,
@@ -2535,10 +2535,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloud.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionSalesforceDataCloud {
-	CrossCloudCacheOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptions,
+	CrossCloudCacheOptions: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptions,
 	InstanceUri: *string,
 	TenantId: *string,
 }
@@ -2601,7 +2601,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptions {
 	Enabled: interface{},
@@ -2638,11 +2638,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSpark.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionSpark {
-	MetastoreServiceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionSparkMetastoreServiceConfig,
-	SparkHistoryServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBigqueryConnection.GoogleBigqueryConnectionSparkSparkHistoryServerConfig,
+	MetastoreServiceConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionSparkMetastoreServiceConfig,
+	SparkHistoryServerConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23.googleBigqueryConnection.GoogleBigqueryConnectionSparkSparkHistoryServerConfig,
 }
 ```
 
@@ -2688,7 +2688,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSparkMetastoreServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionSparkMetastoreServiceConfig {
 	MetastoreService: *string,
@@ -2722,7 +2722,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSparkSparkHistoryServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionSparkSparkHistoryServerConfig {
 	DataprocCluster: *string,
@@ -2756,7 +2756,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 &googlebigqueryconnection.GoogleBigqueryConnectionTimeouts {
 	Create: *string,
@@ -2818,7 +2818,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAwsAccessRoleOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionAwsAccessRoleOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionAwsAccessRoleOutputReference
 ```
@@ -3100,7 +3100,7 @@ func InternalValue() GoogleBigqueryConnectionAwsAccessRole
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAwsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionAwsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionAwsOutputReference
 ```
@@ -3384,7 +3384,7 @@ func InternalValue() GoogleBigqueryConnectionAws
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionAzureOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionAzureOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionAzureOutputReference
 ```
@@ -3739,7 +3739,7 @@ func InternalValue() GoogleBigqueryConnectionAzure
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudResourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionCloudResourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionCloudResourceOutputReference
 ```
@@ -3999,7 +3999,7 @@ func InternalValue() GoogleBigqueryConnectionCloudResource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSpannerOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionCloudSpannerOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionCloudSpannerOutputReference
 ```
@@ -4415,7 +4415,7 @@ func InternalValue() GoogleBigqueryConnectionCloudSpanner
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSqlCredentialOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionCloudSqlCredentialOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionCloudSqlCredentialOutputReference
 ```
@@ -4775,7 +4775,7 @@ func InternalValue() GoogleBigqueryConnectionCloudSqlCredential
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionCloudSqlOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionCloudSqlOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionCloudSqlOutputReference
 ```
@@ -5136,7 +5136,7 @@ func InternalValue() GoogleBigqueryConnectionCloudSql
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAssetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationAssetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationAssetOutputReference
 ```
@@ -5443,7 +5443,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationAsset
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationAuthenticationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationAuthenticationOutputReference
 ```
@@ -5745,7 +5745,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationAuthentication
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordOutputReference
 ```
@@ -6051,7 +6051,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationAuthenticationUsername
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPasswordOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPasswordOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationAuthenticationUsernamePasswordPasswordOutputReference
 ```
@@ -6333,7 +6333,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationAuthenticationUsername
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationEndpointOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationEndpointOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationEndpointOutputReference
 ```
@@ -6611,7 +6611,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationEndpoint
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetworkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationNetworkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationNetworkOutputReference
 ```
@@ -6902,7 +6902,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationNetwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnectOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnectOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationNetworkPrivateServiceConnectOutputReference
 ```
@@ -7173,7 +7173,7 @@ func InternalValue() GoogleBigqueryConnectionConfigurationNetworkPrivateServiceC
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionConfigurationOutputReference
 ```
@@ -7605,7 +7605,7 @@ func InternalValue() GoogleBigqueryConnectionConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheOptionsOutputReference
 ```
@@ -7883,7 +7883,7 @@ func InternalValue() GoogleBigqueryConnectionSalesforceDataCloudCrossCloudCacheO
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSalesforceDataCloudOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionSalesforceDataCloudOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionSalesforceDataCloudOutputReference
 ```
@@ -8222,7 +8222,7 @@ func InternalValue() GoogleBigqueryConnectionSalesforceDataCloud
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSparkMetastoreServiceConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionSparkMetastoreServiceConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionSparkMetastoreServiceConfigOutputReference
 ```
@@ -8500,7 +8500,7 @@ func InternalValue() GoogleBigqueryConnectionSparkMetastoreServiceConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSparkOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionSparkOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionSparkOutputReference
 ```
@@ -8844,7 +8844,7 @@ func InternalValue() GoogleBigqueryConnectionSpark
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionSparkSparkHistoryServerConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionSparkSparkHistoryServerConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionSparkSparkHistoryServerConfigOutputReference
 ```
@@ -9122,7 +9122,7 @@ func InternalValue() GoogleBigqueryConnectionSparkSparkHistoryServerConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryConnection.GoogleBigqueryConnectionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebigqueryconnection"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigqueryconnection/v23/googlebigqueryconnection"
 
 googlebigqueryconnection.NewGoogleBigqueryConnectionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBigqueryConnectionTimeoutsOutputReference
 ```

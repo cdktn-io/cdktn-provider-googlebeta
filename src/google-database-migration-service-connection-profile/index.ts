@@ -3361,79 +3361,12 @@ export interface GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivat
   readonly privateConnection: string;
 }
 
-export function googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    private_connection: cdktn.stringToTerraform(struct!.privateConnection),
-  }
+export function googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
+  return googleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityToTerraform(struct);
 }
 
-
-export function googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    private_connection: {
-      value: cdktn.stringToHclTerraform(struct!.privateConnection),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._privateConnection !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.privateConnection = this._privateConnection;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._privateConnection = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._privateConnection = value.privateConnection;
-    }
-  }
-
-  // private_connection - computed: false, optional: false, required: true
-  private _privateConnection?: string; 
-  public get privateConnection() {
-    return this.getStringAttribute('private_connection');
-  }
-  public set privateConnection(value: string) {
-    this._privateConnection = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get privateConnectionInput() {
-    return this._privateConnection;
-  }
+export function googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity): any {
+  return googleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityToHclTerraform(struct);
 }
 export interface GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl {
   /**
@@ -3465,169 +3398,12 @@ export interface GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl {
   readonly type?: string;
 }
 
-export function googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ca_certificate: cdktn.stringToTerraform(struct!.caCertificate),
-    client_certificate: cdktn.stringToTerraform(struct!.clientCertificate),
-    client_key: cdktn.stringToTerraform(struct!.clientKey),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfileMysqlSslOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
+  return googleDatabaseMigrationServiceConnectionProfileMysqlSslToTerraform(struct);
 }
 
-
-export function googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ca_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.caCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_certificate: {
-      value: cdktn.stringToHclTerraform(struct!.clientCertificate),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    client_key: {
-      value: cdktn.stringToHclTerraform(struct!.clientKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._caCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.caCertificate = this._caCertificate;
-    }
-    if (this._clientCertificate !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientCertificate = this._clientCertificate;
-    }
-    if (this._clientKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.clientKey = this._clientKey;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._caCertificate = undefined;
-      this._clientCertificate = undefined;
-      this._clientKey = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._caCertificate = value.caCertificate;
-      this._clientCertificate = value.clientCertificate;
-      this._clientKey = value.clientKey;
-      this._type = value.type;
-    }
-  }
-
-  // ca_certificate - computed: false, optional: true, required: false
-  private _caCertificate?: string; 
-  public get caCertificate() {
-    return this.getStringAttribute('ca_certificate');
-  }
-  public set caCertificate(value: string) {
-    this._caCertificate = value;
-  }
-  public resetCaCertificate() {
-    this._caCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get caCertificateInput() {
-    return this._caCertificate;
-  }
-
-  // client_certificate - computed: false, optional: true, required: false
-  private _clientCertificate?: string; 
-  public get clientCertificate() {
-    return this.getStringAttribute('client_certificate');
-  }
-  public set clientCertificate(value: string) {
-    this._clientCertificate = value;
-  }
-  public resetClientCertificate() {
-    this._clientCertificate = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientCertificateInput() {
-    return this._clientCertificate;
-  }
-
-  // client_key - computed: false, optional: true, required: false
-  private _clientKey?: string; 
-  public get clientKey() {
-    return this.getStringAttribute('client_key');
-  }
-  public set clientKey(value: string) {
-    this._clientKey = value;
-  }
-  public resetClientKey() {
-    this._clientKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get clientKeyInput() {
-    return this._clientKey;
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct?: GoogleDatabaseMigrationServiceConnectionProfileMysqlSslOutputReference | GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl): any {
+  return googleDatabaseMigrationServiceConnectionProfileMysqlSslToHclTerraform(struct);
 }
 export interface GoogleDatabaseMigrationServiceConnectionProfilePostgresql {
   /**
@@ -3700,8 +3476,8 @@ export function googleDatabaseMigrationServiceConnectionProfilePostgresqlToTerra
     password: cdktn.stringToTerraform(struct!.password),
     port: cdktn.numberToTerraform(struct!.port),
     username: cdktn.stringToTerraform(struct!.username),
-    private_connectivity: googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToTerraform(struct!.privateConnectivity),
-    ssl: googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToTerraform(struct!.ssl),
+    private_connectivity: googleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityToTerraform(struct!.privateConnectivity),
+    ssl: googleDatabaseMigrationServiceConnectionProfileMysqlSslToTerraform(struct!.ssl),
   }
 }
 
@@ -3755,16 +3531,16 @@ export function googleDatabaseMigrationServiceConnectionProfilePostgresqlToHclTe
       storageClassType: "string",
     },
     private_connectivity: {
-      value: googleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityToHclTerraform(struct!.privateConnectivity),
+      value: googleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityToHclTerraform(struct!.privateConnectivity),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityList",
+      storageClassType: "GoogleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityList",
     },
     ssl: {
-      value: googleDatabaseMigrationServiceConnectionProfilePostgresqlSslToHclTerraform(struct!.ssl),
+      value: googleDatabaseMigrationServiceConnectionProfileMysqlSslToHclTerraform(struct!.ssl),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSslList",
+      storageClassType: "GoogleDatabaseMigrationServiceConnectionProfileMysqlSslList",
     },
   };
 
@@ -3975,7 +3751,7 @@ export class GoogleDatabaseMigrationServiceConnectionProfilePostgresqlOutputRefe
   }
 
   // private_connectivity - computed: false, optional: true, required: false
-  private _privateConnectivity = new GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivityOutputReference(this, "private_connectivity");
+  private _privateConnectivity = new GoogleDatabaseMigrationServiceConnectionProfileOraclePrivateConnectivityOutputReference(this, "private_connectivity");
   public get privateConnectivity() {
     return this._privateConnectivity;
   }
@@ -3986,12 +3762,12 @@ export class GoogleDatabaseMigrationServiceConnectionProfilePostgresqlOutputRefe
     this._privateConnectivity.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get privateConnectivityInput() {
+  public get privateConnectivityInput(): GoogleDatabaseMigrationServiceConnectionProfilePostgresqlPrivateConnectivity | undefined {
     return this._privateConnectivity.internalValue;
   }
 
   // ssl - computed: false, optional: true, required: false
-  private _ssl = new GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSslOutputReference(this, "ssl");
+  private _ssl = new GoogleDatabaseMigrationServiceConnectionProfileMysqlSslOutputReference(this, "ssl");
   public get ssl() {
     return this._ssl;
   }
@@ -4002,7 +3778,7 @@ export class GoogleDatabaseMigrationServiceConnectionProfilePostgresqlOutputRefe
     this._ssl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sslInput() {
+  public get sslInput(): GoogleDatabaseMigrationServiceConnectionProfilePostgresqlSsl | undefined {
     return this._ssl.internalValue;
   }
 }

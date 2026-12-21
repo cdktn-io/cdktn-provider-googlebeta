@@ -282,105 +282,12 @@ export interface GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet {
   readonly path: string;
 }
 
-export function googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToTerraform(struct?: GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSetOutputReference | GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contents: cdktn.stringToTerraform(struct!.contents),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+export function googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToTerraform(struct?: GoogleApiGatewayApiConfigOpenapiDocumentsDocumentOutputReference | GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet): any {
+  return googleApiGatewayApiConfigOpenapiDocumentsDocumentToTerraform(struct);
 }
 
-
-export function googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToHclTerraform(struct?: GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSetOutputReference | GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contents: {
-      value: cdktn.stringToHclTerraform(struct!.contents),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSetOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contents !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contents = this._contents;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._contents = undefined;
-      this._path = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._contents = value.contents;
-      this._path = value.path;
-    }
-  }
-
-  // contents - computed: false, optional: false, required: true
-  private _contents?: string; 
-  public get contents() {
-    return this.getStringAttribute('contents');
-  }
-  public set contents(value: string) {
-    this._contents = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentsInput() {
-    return this._contents;
-  }
-
-  // path - computed: false, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
+export function googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToHclTerraform(struct?: GoogleApiGatewayApiConfigOpenapiDocumentsDocumentOutputReference | GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet): any {
+  return googleApiGatewayApiConfigOpenapiDocumentsDocumentToHclTerraform(struct);
 }
 export interface GoogleApiGatewayApiConfigGrpcServicesSource {
   /**
@@ -550,7 +457,7 @@ export function googleApiGatewayApiConfigGrpcServicesToTerraform(struct?: Google
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    file_descriptor_set: googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToTerraform(struct!.fileDescriptorSet),
+    file_descriptor_set: googleApiGatewayApiConfigOpenapiDocumentsDocumentToTerraform(struct!.fileDescriptorSet),
     source: cdktn.listMapper(googleApiGatewayApiConfigGrpcServicesSourceToTerraform, true)(struct!.source),
   }
 }
@@ -563,10 +470,10 @@ export function googleApiGatewayApiConfigGrpcServicesToHclTerraform(struct?: Goo
   }
   const attrs = {
     file_descriptor_set: {
-      value: googleApiGatewayApiConfigGrpcServicesFileDescriptorSetToHclTerraform(struct!.fileDescriptorSet),
+      value: googleApiGatewayApiConfigOpenapiDocumentsDocumentToHclTerraform(struct!.fileDescriptorSet),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSetList",
+      storageClassType: "GoogleApiGatewayApiConfigOpenapiDocumentsDocumentList",
     },
     source: {
       value: cdktn.listMapperHcl(googleApiGatewayApiConfigGrpcServicesSourceToHclTerraform, true)(struct!.source),
@@ -631,7 +538,7 @@ export class GoogleApiGatewayApiConfigGrpcServicesOutputReference extends cdktn.
   }
 
   // file_descriptor_set - computed: false, optional: false, required: true
-  private _fileDescriptorSet = new GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSetOutputReference(this, "file_descriptor_set");
+  private _fileDescriptorSet = new GoogleApiGatewayApiConfigOpenapiDocumentsDocumentOutputReference(this, "file_descriptor_set");
   public get fileDescriptorSet() {
     return this._fileDescriptorSet;
   }
@@ -639,7 +546,7 @@ export class GoogleApiGatewayApiConfigGrpcServicesOutputReference extends cdktn.
     this._fileDescriptorSet.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get fileDescriptorSetInput() {
+  public get fileDescriptorSetInput(): GoogleApiGatewayApiConfigGrpcServicesFileDescriptorSet | undefined {
     return this._fileDescriptorSet.internalValue;
   }
 
@@ -695,136 +602,11 @@ export interface GoogleApiGatewayApiConfigManagedServiceConfigs {
 }
 
 export function googleApiGatewayApiConfigManagedServiceConfigsToTerraform(struct?: GoogleApiGatewayApiConfigManagedServiceConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    contents: cdktn.stringToTerraform(struct!.contents),
-    path: cdktn.stringToTerraform(struct!.path),
-  }
+  return googleApiGatewayApiConfigGrpcServicesSourceToTerraform(struct);
 }
-
 
 export function googleApiGatewayApiConfigManagedServiceConfigsToHclTerraform(struct?: GoogleApiGatewayApiConfigManagedServiceConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    contents: {
-      value: cdktn.stringToHclTerraform(struct!.contents),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleApiGatewayApiConfigManagedServiceConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleApiGatewayApiConfigManagedServiceConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._contents !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.contents = this._contents;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleApiGatewayApiConfigManagedServiceConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._contents = undefined;
-      this._path = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._contents = value.contents;
-      this._path = value.path;
-    }
-  }
-
-  // contents - computed: false, optional: false, required: true
-  private _contents?: string; 
-  public get contents() {
-    return this.getStringAttribute('contents');
-  }
-  public set contents(value: string) {
-    this._contents = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentsInput() {
-    return this._contents;
-  }
-
-  // path - computed: false, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-}
-
-export class GoogleApiGatewayApiConfigManagedServiceConfigsList extends cdktn.ComplexList {
-  public internalValue? : GoogleApiGatewayApiConfigManagedServiceConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleApiGatewayApiConfigManagedServiceConfigsOutputReference {
-    return new GoogleApiGatewayApiConfigManagedServiceConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleApiGatewayApiConfigGrpcServicesSourceToHclTerraform(struct);
 }
 export interface GoogleApiGatewayApiConfigOpenapiDocumentsDocument {
   /**
@@ -1467,7 +1249,7 @@ export class GoogleApiGatewayApiConfigA extends cdktn.TerraformResource {
   }
 
   // managed_service_configs - computed: false, optional: true, required: false
-  private _managedServiceConfigs = new GoogleApiGatewayApiConfigManagedServiceConfigsList(this, "managed_service_configs", false);
+  private _managedServiceConfigs = new GoogleApiGatewayApiConfigGrpcServicesSourceList(this, "managed_service_configs", false);
   public get managedServiceConfigs() {
     return this._managedServiceConfigs;
   }
@@ -1478,7 +1260,7 @@ export class GoogleApiGatewayApiConfigA extends cdktn.TerraformResource {
     this._managedServiceConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get managedServiceConfigsInput() {
+  public get managedServiceConfigsInput(): GoogleApiGatewayApiConfigManagedServiceConfigs[] | cdktn.IResolvable | undefined {
     return this._managedServiceConfigs.internalValue;
   }
 
@@ -1530,7 +1312,7 @@ export class GoogleApiGatewayApiConfigA extends cdktn.TerraformResource {
       project: cdktn.stringToTerraform(this._project),
       gateway_config: googleApiGatewayApiConfigGatewayConfigToTerraform(this._gatewayConfig.internalValue),
       grpc_services: cdktn.listMapper(googleApiGatewayApiConfigGrpcServicesToTerraform, true)(this._grpcServices.internalValue),
-      managed_service_configs: cdktn.listMapper(googleApiGatewayApiConfigManagedServiceConfigsToTerraform, true)(this._managedServiceConfigs.internalValue),
+      managed_service_configs: cdktn.listMapper(googleApiGatewayApiConfigGrpcServicesSourceToTerraform, true)(this._managedServiceConfigs.internalValue),
       openapi_documents: cdktn.listMapper(googleApiGatewayApiConfigOpenapiDocumentsToTerraform, true)(this._openapiDocuments.internalValue),
       timeouts: googleApiGatewayApiConfigTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1599,10 +1381,10 @@ export class GoogleApiGatewayApiConfigA extends cdktn.TerraformResource {
         storageClassType: "GoogleApiGatewayApiConfigGrpcServicesList",
       },
       managed_service_configs: {
-        value: cdktn.listMapperHcl(googleApiGatewayApiConfigManagedServiceConfigsToHclTerraform, true)(this._managedServiceConfigs.internalValue),
+        value: cdktn.listMapperHcl(googleApiGatewayApiConfigGrpcServicesSourceToHclTerraform, true)(this._managedServiceConfigs.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleApiGatewayApiConfigManagedServiceConfigsList",
+        storageClassType: "GoogleApiGatewayApiConfigGrpcServicesSourceList",
       },
       openapi_documents: {
         value: cdktn.listMapperHcl(googleApiGatewayApiConfigOpenapiDocumentsToHclTerraform, true)(this._openapiDocuments.internalValue),

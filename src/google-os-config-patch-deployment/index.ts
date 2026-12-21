@@ -786,131 +786,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepCo
   readonly object: string;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation_number: cdktn.stringToTerraform(struct!.generationNumber),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation_number: {
-      value: cdktn.stringToHclTerraform(struct!.generationNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generationNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generationNumber = this._generationNumber;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generationNumber = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generationNumber = value.generationNumber;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation_number - computed: false, optional: false, required: true
-  private _generationNumber?: string; 
-  public get generationNumber() {
-    return this.getStringAttribute('generation_number');
-  }
-  public set generationNumber(value: string) {
-    this._generationNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationNumberInput() {
-    return this._generationNumber;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig {
   /**
@@ -940,169 +821,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepCo
   readonly gcsObject?: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_success_codes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.allowedSuccessCodes),
-    interpreter: cdktn.stringToTerraform(struct!.interpreter),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs_object: googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToTerraform(struct!.gcsObject),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_success_codes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.allowedSuccessCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    interpreter: {
-      value: cdktn.stringToHclTerraform(struct!.interpreter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs_object: {
-      value: googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectToHclTerraform(struct!.gcsObject),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedSuccessCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedSuccessCodes = this._allowedSuccessCodes;
-    }
-    if (this._interpreter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interpreter = this._interpreter;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcsObject?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcsObject = this._gcsObject?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedSuccessCodes = undefined;
-      this._interpreter = undefined;
-      this._localPath = undefined;
-      this._gcsObject.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedSuccessCodes = value.allowedSuccessCodes;
-      this._interpreter = value.interpreter;
-      this._localPath = value.localPath;
-      this._gcsObject.internalValue = value.gcsObject;
-    }
-  }
-
-  // allowed_success_codes - computed: false, optional: true, required: false
-  private _allowedSuccessCodes?: number[]; 
-  public get allowedSuccessCodes() {
-    return this.getNumberListAttribute('allowed_success_codes');
-  }
-  public set allowedSuccessCodes(value: number[]) {
-    this._allowedSuccessCodes = value;
-  }
-  public resetAllowedSuccessCodes() {
-    this._allowedSuccessCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedSuccessCodesInput() {
-    return this._allowedSuccessCodes;
-  }
-
-  // interpreter - computed: false, optional: true, required: false
-  private _interpreter?: string; 
-  public get interpreter() {
-    return this.getStringAttribute('interpreter');
-  }
-  public set interpreter(value: string) {
-    this._interpreter = value;
-  }
-  public resetInterpreter() {
-    this._interpreter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interpreterInput() {
-    return this._interpreter;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs_object - computed: false, optional: true, required: false
-  private _gcsObject = new GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObjectOutputReference(this, "gcs_object");
-  public get gcsObject() {
-    return this._gcsObject;
-  }
-  public putGcsObject(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigGcsObject) {
-    this._gcsObject.internalValue = value;
-  }
-  public resetGcsObject() {
-    this._gcsObject.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsObjectInput() {
-    return this._gcsObject.internalValue;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject {
   /**
@@ -1125,131 +849,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStep
   readonly object: string;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation_number: cdktn.stringToTerraform(struct!.generationNumber),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation_number: {
-      value: cdktn.stringToHclTerraform(struct!.generationNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generationNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generationNumber = this._generationNumber;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generationNumber = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generationNumber = value.generationNumber;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation_number - computed: false, optional: false, required: true
-  private _generationNumber?: string; 
-  public get generationNumber() {
-    return this.getStringAttribute('generation_number');
-  }
-  public set generationNumber(value: string) {
-    this._generationNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationNumberInput() {
-    return this._generationNumber;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig {
   /**
@@ -1279,169 +884,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStep
   readonly gcsObject?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_success_codes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.allowedSuccessCodes),
-    interpreter: cdktn.stringToTerraform(struct!.interpreter),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs_object: googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToTerraform(struct!.gcsObject),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_success_codes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.allowedSuccessCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    interpreter: {
-      value: cdktn.stringToHclTerraform(struct!.interpreter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs_object: {
-      value: googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectToHclTerraform(struct!.gcsObject),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedSuccessCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedSuccessCodes = this._allowedSuccessCodes;
-    }
-    if (this._interpreter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interpreter = this._interpreter;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcsObject?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcsObject = this._gcsObject?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedSuccessCodes = undefined;
-      this._interpreter = undefined;
-      this._localPath = undefined;
-      this._gcsObject.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedSuccessCodes = value.allowedSuccessCodes;
-      this._interpreter = value.interpreter;
-      this._localPath = value.localPath;
-      this._gcsObject.internalValue = value.gcsObject;
-    }
-  }
-
-  // allowed_success_codes - computed: false, optional: true, required: false
-  private _allowedSuccessCodes?: number[]; 
-  public get allowedSuccessCodes() {
-    return this.getNumberListAttribute('allowed_success_codes');
-  }
-  public set allowedSuccessCodes(value: number[]) {
-    this._allowedSuccessCodes = value;
-  }
-  public resetAllowedSuccessCodes() {
-    this._allowedSuccessCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedSuccessCodesInput() {
-    return this._allowedSuccessCodes;
-  }
-
-  // interpreter - computed: false, optional: true, required: false
-  private _interpreter?: string; 
-  public get interpreter() {
-    return this.getStringAttribute('interpreter');
-  }
-  public set interpreter(value: string) {
-    this._interpreter = value;
-  }
-  public resetInterpreter() {
-    this._interpreter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interpreterInput() {
-    return this._interpreter;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs_object - computed: false, optional: true, required: false
-  private _gcsObject = new GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObjectOutputReference(this, "gcs_object");
-  public get gcsObject() {
-    return this._gcsObject;
-  }
-  public putGcsObject(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigGcsObject) {
-    this._gcsObject.internalValue = value;
-  }
-  public resetGcsObject() {
-    this._gcsObject.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsObjectInput() {
-    return this._gcsObject.internalValue;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPostStep {
   /**
@@ -1458,111 +906,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPostStep {
   readonly windowsExecStepConfig?: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPostStepToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStep): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    linux_exec_step_config: googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToTerraform(struct!.linuxExecStepConfig),
-    windows_exec_step_config: googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToTerraform(struct!.windowsExecStepConfig),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStep): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPostStepToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPostStepOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStep): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    linux_exec_step_config: {
-      value: googleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigToHclTerraform(struct!.linuxExecStepConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigList",
-    },
-    windows_exec_step_config: {
-      value: googleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigToHclTerraform(struct!.windowsExecStepConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPostStepOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPostStep | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._linuxExecStepConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.linuxExecStepConfig = this._linuxExecStepConfig?.internalValue;
-    }
-    if (this._windowsExecStepConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.windowsExecStepConfig = this._windowsExecStepConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPostStep | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._linuxExecStepConfig.internalValue = undefined;
-      this._windowsExecStepConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._linuxExecStepConfig.internalValue = value.linuxExecStepConfig;
-      this._windowsExecStepConfig.internalValue = value.windowsExecStepConfig;
-    }
-  }
-
-  // linux_exec_step_config - computed: false, optional: true, required: false
-  private _linuxExecStepConfig = new GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfigOutputReference(this, "linux_exec_step_config");
-  public get linuxExecStepConfig() {
-    return this._linuxExecStepConfig;
-  }
-  public putLinuxExecStepConfig(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepLinuxExecStepConfig) {
-    this._linuxExecStepConfig.internalValue = value;
-  }
-  public resetLinuxExecStepConfig() {
-    this._linuxExecStepConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get linuxExecStepConfigInput() {
-    return this._linuxExecStepConfig.internalValue;
-  }
-
-  // windows_exec_step_config - computed: false, optional: true, required: false
-  private _windowsExecStepConfig = new GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfigOutputReference(this, "windows_exec_step_config");
-  public get windowsExecStepConfig() {
-    return this._windowsExecStepConfig;
-  }
-  public putWindowsExecStepConfig(value: GoogleOsConfigPatchDeploymentPatchConfigPostStepWindowsExecStepConfig) {
-    this._windowsExecStepConfig.internalValue = value;
-  }
-  public resetWindowsExecStepConfig() {
-    this._windowsExecStepConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get windowsExecStepConfigInput() {
-    return this._windowsExecStepConfig.internalValue;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPostStepToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPostStep): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObject {
   /**
@@ -1924,131 +1273,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepC
   readonly object: string;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bucket: cdktn.stringToTerraform(struct!.bucket),
-    generation_number: cdktn.stringToTerraform(struct!.generationNumber),
-    object: cdktn.stringToTerraform(struct!.object),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bucket: {
-      value: cdktn.stringToHclTerraform(struct!.bucket),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    generation_number: {
-      value: cdktn.stringToHclTerraform(struct!.generationNumber),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    object: {
-      value: cdktn.stringToHclTerraform(struct!.object),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._bucket !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.bucket = this._bucket;
-    }
-    if (this._generationNumber !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.generationNumber = this._generationNumber;
-    }
-    if (this._object !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.object = this._object;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._bucket = undefined;
-      this._generationNumber = undefined;
-      this._object = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._bucket = value.bucket;
-      this._generationNumber = value.generationNumber;
-      this._object = value.object;
-    }
-  }
-
-  // bucket - computed: false, optional: false, required: true
-  private _bucket?: string; 
-  public get bucket() {
-    return this.getStringAttribute('bucket');
-  }
-  public set bucket(value: string) {
-    this._bucket = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get bucketInput() {
-    return this._bucket;
-  }
-
-  // generation_number - computed: false, optional: false, required: true
-  private _generationNumber?: string; 
-  public get generationNumber() {
-    return this.getStringAttribute('generation_number');
-  }
-  public set generationNumber(value: string) {
-    this._generationNumber = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get generationNumberInput() {
-    return this._generationNumber;
-  }
-
-  // object - computed: false, optional: false, required: true
-  private _object?: string; 
-  public get object() {
-    return this.getStringAttribute('object');
-  }
-  public set object(value: string) {
-    this._object = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get objectInput() {
-    return this._object;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigGcsObjectToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig {
   /**
@@ -2078,169 +1308,12 @@ export interface GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepC
   readonly gcsObject?: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject;
 }
 
-export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_success_codes: cdktn.listMapper(cdktn.numberToTerraform, false)(struct!.allowedSuccessCodes),
-    interpreter: cdktn.stringToTerraform(struct!.interpreter),
-    local_path: cdktn.stringToTerraform(struct!.localPath),
-    gcs_object: googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToTerraform(struct!.gcsObject),
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToTerraform(struct);
 }
 
-
-export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_success_codes: {
-      value: cdktn.listMapperHcl(cdktn.numberToHclTerraform, false)(struct!.allowedSuccessCodes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "numberList",
-    },
-    interpreter: {
-      value: cdktn.stringToHclTerraform(struct!.interpreter),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    local_path: {
-      value: cdktn.stringToHclTerraform(struct!.localPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    gcs_object: {
-      value: googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectToHclTerraform(struct!.gcsObject),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedSuccessCodes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedSuccessCodes = this._allowedSuccessCodes;
-    }
-    if (this._interpreter !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.interpreter = this._interpreter;
-    }
-    if (this._localPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.localPath = this._localPath;
-    }
-    if (this._gcsObject?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.gcsObject = this._gcsObject?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedSuccessCodes = undefined;
-      this._interpreter = undefined;
-      this._localPath = undefined;
-      this._gcsObject.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedSuccessCodes = value.allowedSuccessCodes;
-      this._interpreter = value.interpreter;
-      this._localPath = value.localPath;
-      this._gcsObject.internalValue = value.gcsObject;
-    }
-  }
-
-  // allowed_success_codes - computed: false, optional: true, required: false
-  private _allowedSuccessCodes?: number[]; 
-  public get allowedSuccessCodes() {
-    return this.getNumberListAttribute('allowed_success_codes');
-  }
-  public set allowedSuccessCodes(value: number[]) {
-    this._allowedSuccessCodes = value;
-  }
-  public resetAllowedSuccessCodes() {
-    this._allowedSuccessCodes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedSuccessCodesInput() {
-    return this._allowedSuccessCodes;
-  }
-
-  // interpreter - computed: false, optional: true, required: false
-  private _interpreter?: string; 
-  public get interpreter() {
-    return this.getStringAttribute('interpreter');
-  }
-  public set interpreter(value: string) {
-    this._interpreter = value;
-  }
-  public resetInterpreter() {
-    this._interpreter = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get interpreterInput() {
-    return this._interpreter;
-  }
-
-  // local_path - computed: false, optional: true, required: false
-  private _localPath?: string; 
-  public get localPath() {
-    return this.getStringAttribute('local_path');
-  }
-  public set localPath(value: string) {
-    this._localPath = value;
-  }
-  public resetLocalPath() {
-    this._localPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get localPathInput() {
-    return this._localPath;
-  }
-
-  // gcs_object - computed: false, optional: true, required: false
-  private _gcsObject = new GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObjectOutputReference(this, "gcs_object");
-  public get gcsObject() {
-    return this._gcsObject;
-  }
-  public putGcsObject(value: GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigGcsObject) {
-    this._gcsObject.internalValue = value;
-  }
-  public resetGcsObject() {
-    this._gcsObject.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get gcsObjectInput() {
-    return this._gcsObject.internalValue;
-  }
+export function googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToHclTerraform(struct?: GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference | GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig): any {
+  return googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToHclTerraform(struct);
 }
 export interface GoogleOsConfigPatchDeploymentPatchConfigPreStep {
   /**
@@ -2264,7 +1337,7 @@ export function googleOsConfigPatchDeploymentPatchConfigPreStepToTerraform(struc
   }
   return {
     linux_exec_step_config: googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToTerraform(struct!.linuxExecStepConfig),
-    windows_exec_step_config: googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToTerraform(struct!.windowsExecStepConfig),
+    windows_exec_step_config: googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToTerraform(struct!.windowsExecStepConfig),
   }
 }
 
@@ -2282,10 +1355,10 @@ export function googleOsConfigPatchDeploymentPatchConfigPreStepToHclTerraform(st
       storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigList",
     },
     windows_exec_step_config: {
-      value: googleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigToHclTerraform(struct!.windowsExecStepConfig),
+      value: googleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigToHclTerraform(struct!.windowsExecStepConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigList",
+      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigList",
     },
   };
 
@@ -2348,7 +1421,7 @@ export class GoogleOsConfigPatchDeploymentPatchConfigPreStepOutputReference exte
   }
 
   // windows_exec_step_config - computed: false, optional: true, required: false
-  private _windowsExecStepConfig = new GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfigOutputReference(this, "windows_exec_step_config");
+  private _windowsExecStepConfig = new GoogleOsConfigPatchDeploymentPatchConfigPreStepLinuxExecStepConfigOutputReference(this, "windows_exec_step_config");
   public get windowsExecStepConfig() {
     return this._windowsExecStepConfig;
   }
@@ -2359,7 +1432,7 @@ export class GoogleOsConfigPatchDeploymentPatchConfigPreStepOutputReference exte
     this._windowsExecStepConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get windowsExecStepConfigInput() {
+  public get windowsExecStepConfigInput(): GoogleOsConfigPatchDeploymentPatchConfigPreStepWindowsExecStepConfig | undefined {
     return this._windowsExecStepConfig.internalValue;
   }
 }
@@ -3055,7 +2128,7 @@ export function googleOsConfigPatchDeploymentPatchConfigToTerraform(struct?: Goo
     skip_unpatchable_vms: cdktn.booleanToTerraform(struct!.skipUnpatchableVms),
     apt: googleOsConfigPatchDeploymentPatchConfigAptToTerraform(struct!.apt),
     goo: googleOsConfigPatchDeploymentPatchConfigGooToTerraform(struct!.goo),
-    post_step: googleOsConfigPatchDeploymentPatchConfigPostStepToTerraform(struct!.postStep),
+    post_step: googleOsConfigPatchDeploymentPatchConfigPreStepToTerraform(struct!.postStep),
     pre_step: googleOsConfigPatchDeploymentPatchConfigPreStepToTerraform(struct!.preStep),
     windows_update: googleOsConfigPatchDeploymentPatchConfigWindowsUpdateToTerraform(struct!.windowsUpdate),
     yum: googleOsConfigPatchDeploymentPatchConfigYumToTerraform(struct!.yum),
@@ -3101,10 +2174,10 @@ export function googleOsConfigPatchDeploymentPatchConfigToHclTerraform(struct?: 
       storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigGooList",
     },
     post_step: {
-      value: googleOsConfigPatchDeploymentPatchConfigPostStepToHclTerraform(struct!.postStep),
+      value: googleOsConfigPatchDeploymentPatchConfigPreStepToHclTerraform(struct!.postStep),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPostStepList",
+      storageClassType: "GoogleOsConfigPatchDeploymentPatchConfigPreStepList",
     },
     pre_step: {
       value: googleOsConfigPatchDeploymentPatchConfigPreStepToHclTerraform(struct!.preStep),
@@ -3303,7 +2376,7 @@ export class GoogleOsConfigPatchDeploymentPatchConfigOutputReference extends cdk
   }
 
   // post_step - computed: false, optional: true, required: false
-  private _postStep = new GoogleOsConfigPatchDeploymentPatchConfigPostStepOutputReference(this, "post_step");
+  private _postStep = new GoogleOsConfigPatchDeploymentPatchConfigPreStepOutputReference(this, "post_step");
   public get postStep() {
     return this._postStep;
   }
@@ -3314,7 +2387,7 @@ export class GoogleOsConfigPatchDeploymentPatchConfigOutputReference extends cdk
     this._postStep.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get postStepInput() {
+  public get postStepInput(): GoogleOsConfigPatchDeploymentPatchConfigPostStep | undefined {
     return this._postStep.internalValue;
   }
 

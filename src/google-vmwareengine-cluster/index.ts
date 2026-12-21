@@ -85,105 +85,12 @@ export interface GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPolicies
   readonly scaleOut: number;
 }
 
-export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scale_in: cdktn.numberToTerraform(struct!.scaleIn),
-    scale_out: cdktn.numberToTerraform(struct!.scaleOut),
-  }
+export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
+  return googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct);
 }
 
-
-export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scale_in: {
-      value: cdktn.numberToHclTerraform(struct!.scaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOut),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleIn = this._scaleIn;
-    }
-    if (this._scaleOut !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOut = this._scaleOut;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._scaleIn = undefined;
-      this._scaleOut = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._scaleIn = value.scaleIn;
-      this._scaleOut = value.scaleOut;
-    }
-  }
-
-  // scale_in - computed: false, optional: false, required: true
-  private _scaleIn?: number; 
-  public get scaleIn() {
-    return this.getNumberAttribute('scale_in');
-  }
-  public set scaleIn(value: number) {
-    this._scaleIn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInInput() {
-    return this._scaleIn;
-  }
-
-  // scale_out - computed: false, optional: false, required: true
-  private _scaleOut?: number; 
-  public get scaleOut() {
-    return this.getNumberAttribute('scale_out');
-  }
-  public set scaleOut(value: number) {
-    this._scaleOut = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutInput() {
-    return this._scaleOut;
-  }
+export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds): any {
+  return googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct);
 }
 export interface GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholds {
   /**
@@ -315,105 +222,12 @@ export interface GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPolicies
   readonly scaleOut: number;
 }
 
-export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    scale_in: cdktn.numberToTerraform(struct!.scaleIn),
-    scale_out: cdktn.numberToTerraform(struct!.scaleOut),
-  }
+export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
+  return googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct);
 }
 
-
-export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    scale_in: {
-      value: cdktn.numberToHclTerraform(struct!.scaleIn),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    scale_out: {
-      value: cdktn.numberToHclTerraform(struct!.scaleOut),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._scaleIn !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleIn = this._scaleIn;
-    }
-    if (this._scaleOut !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.scaleOut = this._scaleOut;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._scaleIn = undefined;
-      this._scaleOut = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._scaleIn = value.scaleIn;
-      this._scaleOut = value.scaleOut;
-    }
-  }
-
-  // scale_in - computed: false, optional: false, required: true
-  private _scaleIn?: number; 
-  public get scaleIn() {
-    return this.getNumberAttribute('scale_in');
-  }
-  public set scaleIn(value: number) {
-    this._scaleIn = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleInInput() {
-    return this._scaleIn;
-  }
-
-  // scale_out - computed: false, optional: false, required: true
-  private _scaleOut?: number; 
-  public get scaleOut() {
-    return this.getNumberAttribute('scale_out');
-  }
-  public set scaleOut(value: number) {
-    this._scaleOut = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get scaleOutInput() {
-    return this._scaleOut;
-  }
+export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct?: GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference | GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds): any {
+  return googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct);
 }
 export interface GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPolicies {
   /**
@@ -462,9 +276,9 @@ export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesT
     autoscale_policy_id: cdktn.stringToTerraform(struct!.autoscalePolicyId),
     node_type_id: cdktn.stringToTerraform(struct!.nodeTypeId),
     scale_out_size: cdktn.numberToTerraform(struct!.scaleOutSize),
-    consumed_memory_thresholds: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToTerraform(struct!.consumedMemoryThresholds),
+    consumed_memory_thresholds: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.consumedMemoryThresholds),
     cpu_thresholds: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.cpuThresholds),
-    storage_thresholds: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToTerraform(struct!.storageThresholds),
+    storage_thresholds: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToTerraform(struct!.storageThresholds),
   }
 }
 
@@ -494,10 +308,10 @@ export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesT
       storageClassType: "number",
     },
     consumed_memory_thresholds: {
-      value: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsToHclTerraform(struct!.consumedMemoryThresholds),
+      value: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.consumedMemoryThresholds),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsList",
+      storageClassType: "GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
     cpu_thresholds: {
       value: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.cpuThresholds),
@@ -506,10 +320,10 @@ export function googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesT
       storageClassType: "GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
     storage_thresholds: {
-      value: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsToHclTerraform(struct!.storageThresholds),
+      value: googleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsToHclTerraform(struct!.storageThresholds),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsList",
+      storageClassType: "GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsList",
     },
   };
 
@@ -631,7 +445,7 @@ export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesOutp
   }
 
   // consumed_memory_thresholds - computed: false, optional: true, required: false
-  private _consumedMemoryThresholds = new GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholdsOutputReference(this, "consumed_memory_thresholds");
+  private _consumedMemoryThresholds = new GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference(this, "consumed_memory_thresholds");
   public get consumedMemoryThresholds() {
     return this._consumedMemoryThresholds;
   }
@@ -642,7 +456,7 @@ export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesOutp
     this._consumedMemoryThresholds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get consumedMemoryThresholdsInput() {
+  public get consumedMemoryThresholdsInput(): GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesConsumedMemoryThresholds | undefined {
     return this._consumedMemoryThresholds.internalValue;
   }
 
@@ -663,7 +477,7 @@ export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesOutp
   }
 
   // storage_thresholds - computed: false, optional: true, required: false
-  private _storageThresholds = new GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholdsOutputReference(this, "storage_thresholds");
+  private _storageThresholds = new GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesCpuThresholdsOutputReference(this, "storage_thresholds");
   public get storageThresholds() {
     return this._storageThresholds;
   }
@@ -674,7 +488,7 @@ export class GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesOutp
     this._storageThresholds.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get storageThresholdsInput() {
+  public get storageThresholdsInput(): GoogleVmwareengineClusterAutoscalingSettingsAutoscalingPoliciesStorageThresholds | undefined {
     return this._storageThresholds.internalValue;
   }
 }

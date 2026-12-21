@@ -625,111 +625,12 @@ export interface GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlM
   readonly percent?: number;
 }
 
-export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToTerraform(struct?: GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasOutputReference | GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    fixed: cdktn.numberToTerraform(struct!.fixed),
-    percent: cdktn.numberToTerraform(struct!.percent),
-  }
+export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToTerraform(struct?: GoogleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasOutputReference | GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas): any {
+  return googleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasToTerraform(struct);
 }
 
-
-export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToHclTerraform(struct?: GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasOutputReference | GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    fixed: {
-      value: cdktn.numberToHclTerraform(struct!.fixed),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    percent: {
-      value: cdktn.numberToHclTerraform(struct!.percent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._fixed !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.fixed = this._fixed;
-    }
-    if (this._percent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percent = this._percent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._fixed = undefined;
-      this._percent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._fixed = value.fixed;
-      this._percent = value.percent;
-    }
-  }
-
-  // fixed - computed: false, optional: true, required: false
-  private _fixed?: number; 
-  public get fixed() {
-    return this.getNumberAttribute('fixed');
-  }
-  public set fixed(value: number) {
-    this._fixed = value;
-  }
-  public resetFixed() {
-    this._fixed = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get fixedInput() {
-    return this._fixed;
-  }
-
-  // percent - computed: false, optional: true, required: false
-  private _percent?: number; 
-  public get percent() {
-    return this.getNumberAttribute('percent');
-  }
-  public set percent(value: number) {
-    this._percent = value;
-  }
-  public resetPercent() {
-    this._percent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentInput() {
-    return this._percent;
-  }
+export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToHclTerraform(struct?: GoogleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasOutputReference | GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas): any {
+  return googleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasToHclTerraform(struct);
 }
 export interface GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControl {
   /**
@@ -754,7 +655,7 @@ export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlTo
   }
   return {
     time_window_sec: cdktn.numberToTerraform(struct!.timeWindowSec),
-    max_scaled_down_replicas: googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToTerraform(struct!.maxScaledDownReplicas),
+    max_scaled_down_replicas: googleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasToTerraform(struct!.maxScaledDownReplicas),
   }
 }
 
@@ -772,10 +673,10 @@ export function googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlTo
       storageClassType: "number",
     },
     max_scaled_down_replicas: {
-      value: googleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasToHclTerraform(struct!.maxScaledDownReplicas),
+      value: googleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasToHclTerraform(struct!.maxScaledDownReplicas),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasList",
+      storageClassType: "GoogleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasList",
     },
   };
 
@@ -838,7 +739,7 @@ export class GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlOutpu
   }
 
   // max_scaled_down_replicas - computed: false, optional: true, required: false
-  private _maxScaledDownReplicas = new GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicasOutputReference(this, "max_scaled_down_replicas");
+  private _maxScaledDownReplicas = new GoogleComputeRegionAutoscalerAutoscalingPolicyScaleInControlMaxScaledInReplicasOutputReference(this, "max_scaled_down_replicas");
   public get maxScaledDownReplicas() {
     return this._maxScaledDownReplicas;
   }
@@ -849,7 +750,7 @@ export class GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlOutpu
     this._maxScaledDownReplicas.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maxScaledDownReplicasInput() {
+  public get maxScaledDownReplicasInput(): GoogleComputeRegionAutoscalerAutoscalingPolicyScaleDownControlMaxScaledDownReplicas | undefined {
     return this._maxScaledDownReplicas.internalValue;
   }
 }

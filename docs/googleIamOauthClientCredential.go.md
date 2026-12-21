@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredential.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.NewGoogleIamOauthClientCredential(scope Construct, id *string, config GoogleIamOauthClientCredentialConfig) GoogleIamOauthClientCredential
 ```
@@ -490,7 +490,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredential.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.GoogleIamOauthClientCredential_IsConstruct(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredential.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.GoogleIamOauthClientCredential_IsTerraformElement(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googleiamoauthclientcredential.GoogleIamOauthClientCredential_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredential.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.GoogleIamOauthClientCredential_IsTerraformResource(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ googleiamoauthclientcredential.GoogleIamOauthClientCredential_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredential.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.GoogleIamOauthClientCredential_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -999,7 +999,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredentialConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 &googleiamoauthclientcredential.GoogleIamOauthClientCredentialConfig {
 	Connection: interface{},
@@ -1017,7 +1017,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	DisplayName: *string,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIamOauthClientCredential.GoogleIamOauthClientCredentialTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23.googleIamOauthClientCredential.GoogleIamOauthClientCredentialTimeouts,
 }
 ```
 
@@ -1258,7 +1258,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredentialTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 &googleiamoauthclientcredential.GoogleIamOauthClientCredentialTimeouts {
 	Create: *string,
@@ -1320,7 +1320,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIamOauthClientCredential.GoogleIamOauthClientCredentialTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiamoauthclientcredential"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iamworkforcepool/v23/googleiamoauthclientcredential"
 
 googleiamoauthclientcredential.NewGoogleIamOauthClientCredentialTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIamOauthClientCredentialTimeoutsOutputReference
 ```

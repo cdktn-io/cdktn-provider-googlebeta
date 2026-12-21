@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.NewDataGoogleKmsKeyHandles(scope Construct, id *string, config DataGoogleKmsKeyHandlesConfig) DataGoogleKmsKeyHandles
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandles.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.DataGoogleKmsKeyHandles_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandles.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.DataGoogleKmsKeyHandles_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglekmskeyhandles.DataGoogleKmsKeyHandles_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandles.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.DataGoogleKmsKeyHandles_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglekmskeyhandles.DataGoogleKmsKeyHandles_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandles.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.DataGoogleKmsKeyHandles_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -713,7 +713,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandlesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 &datagooglekmskeyhandles.DataGoogleKmsKeyHandlesConfig {
 	Connection: interface{},
@@ -880,7 +880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandlesKeyHandles.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 &datagooglekmskeyhandles.DataGoogleKmsKeyHandlesKeyHandles {
 
@@ -895,7 +895,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandlesKeyHandlesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.NewDataGoogleKmsKeyHandlesKeyHandlesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleKmsKeyHandlesKeyHandlesList
 ```
@@ -1044,7 +1044,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsKeyHandles.DataGoogleKmsKeyHandlesKeyHandlesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmskeyhandles"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmskeyhandles"
 
 datagooglekmskeyhandles.NewDataGoogleKmsKeyHandlesKeyHandlesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleKmsKeyHandlesKeyHandlesOutputReference
 ```

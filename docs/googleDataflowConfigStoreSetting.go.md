@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSetting.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.NewGoogleDataflowConfigStoreSetting(scope Construct, id *string, config GoogleDataflowConfigStoreSettingConfig) GoogleDataflowConfigStoreSetting
 ```
@@ -482,7 +482,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSetting.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_IsConstruct(x interface{}) *bool
 ```
@@ -514,7 +514,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSetting.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_IsTerraformElement(x interface{}) *bool
 ```
@@ -528,7 +528,7 @@ googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSetting.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_IsTerraformResource(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSetting.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.GoogleDataflowConfigStoreSetting_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -936,7 +936,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 &googledataflowconfigstoresetting.GoogleDataflowConfigStoreSettingConfig {
 	Connection: interface{},
@@ -949,10 +949,10 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	ConfigStoreSettingId: *string,
 	Location: *string,
 	Parent: *string,
-	Value: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingValue,
+	Value: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingValue,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingTimeouts,
 }
 ```
 
@@ -1164,7 +1164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 &googledataflowconfigstoresetting.GoogleDataflowConfigStoreSettingTimeouts {
 	Create: *string,
@@ -1224,7 +1224,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingValue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 &googledataflowconfigstoresetting.GoogleDataflowConfigStoreSettingValue {
 	BoolValue: interface{},
@@ -1276,7 +1276,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.NewGoogleDataflowConfigStoreSettingTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataflowConfigStoreSettingTimeoutsOutputReference
 ```
@@ -1612,7 +1612,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataflowConfigStoreSetting.GoogleDataflowConfigStoreSettingValueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataflowconfigstoresetting"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataflow/v23/googledataflowconfigstoresetting"
 
 googledataflowconfigstoresetting.NewGoogleDataflowConfigStoreSettingValueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataflowConfigStoreSettingValueOutputReference
 ```

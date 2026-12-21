@@ -2348,142 +2348,11 @@ export interface GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalan
 }
 
 export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
-    node_ip: cdktn.stringToTerraform(struct!.nodeIp),
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToTerraform(struct);
 }
-
 
 export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    labels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.labels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    node_ip: {
-      value: cdktn.stringToHclTerraform(struct!.nodeIp),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._labels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.labels = this._labels;
-    }
-    if (this._nodeIp !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodeIp = this._nodeIp;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._labels = undefined;
-      this._nodeIp = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._labels = value.labels;
-      this._nodeIp = value.nodeIp;
-    }
-  }
-
-  // labels - computed: false, optional: true, required: false
-  private _labels?: { [key: string]: string }; 
-  public get labels() {
-    return this.getStringMapAttribute('labels');
-  }
-  public set labels(value: { [key: string]: string }) {
-    this._labels = value;
-  }
-  public resetLabels() {
-    this._labels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
-    return this._labels;
-  }
-
-  // node_ip - computed: false, optional: true, required: false
-  private _nodeIp?: string; 
-  public get nodeIp() {
-    return this.getStringAttribute('node_ip');
-  }
-  public set nodeIp(value: string) {
-    this._nodeIp = value;
-  }
-  public resetNodeIp() {
-    this._nodeIp = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodeIpInput() {
-    return this._nodeIp;
-  }
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList extends cdktn.ComplexList {
-  public internalValue? : GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference {
-    return new GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints {
   /**
@@ -2507,171 +2376,11 @@ export interface GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalan
 }
 
 export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    effect: cdktn.stringToTerraform(struct!.effect),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToTerraform(struct);
 }
-
 
 export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    effect: {
-      value: cdktn.stringToHclTerraform(struct!.effect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._effect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.effect = this._effect;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._effect = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._effect = value.effect;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // effect - computed: false, optional: true, required: false
-  private _effect?: string; 
-  public get effect() {
-    return this.getStringAttribute('effect');
-  }
-  public set effect(value: string) {
-    this._effect = value;
-  }
-  public resetEffect() {
-    this._effect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get effectInput() {
-    return this._effect;
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList extends cdktn.ComplexList {
-  public internalValue? : GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference {
-    return new GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfig {
   /**
@@ -2724,8 +2433,8 @@ export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalanc
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     operating_system: cdktn.stringToTerraform(struct!.operatingSystem),
     kubelet_config: googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigKubeletConfigToTerraform(struct!.kubeletConfig),
-    node_configs: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToTerraform, true)(struct!.nodeConfigs),
-    taints: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToTerraform, true)(struct!.taints),
+    node_configs: cdktn.listMapper(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToTerraform, true)(struct!.nodeConfigs),
+    taints: cdktn.listMapper(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToTerraform, true)(struct!.taints),
   }
 }
 
@@ -2755,16 +2464,16 @@ export function googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalanc
       storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigKubeletConfigList",
     },
     node_configs: {
-      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform, true)(struct!.nodeConfigs),
+      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform, true)(struct!.nodeConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsList",
     },
     taints: {
-      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToHclTerraform, true)(struct!.taints),
+      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToHclTerraform, true)(struct!.taints),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsList",
     },
   };
 
@@ -2877,7 +2586,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerN
   }
 
   // node_configs - computed: false, optional: true, required: false
-  private _nodeConfigs = new GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList(this, "node_configs", false);
+  private _nodeConfigs = new GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsList(this, "node_configs", false);
   public get nodeConfigs() {
     return this._nodeConfigs;
   }
@@ -2888,12 +2597,12 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerN
     this._nodeConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeConfigsInput() {
+  public get nodeConfigsInput(): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs[] | cdktn.IResolvable | undefined {
     return this._nodeConfigs.internalValue;
   }
 
   // taints - computed: false, optional: true, required: false
-  private _taints = new GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList(this, "taints", false);
+  private _taints = new GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsList(this, "taints", false);
   public get taints() {
     return this._taints;
   }
@@ -2904,7 +2613,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerN
     this._taints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get taintsInput() {
+  public get taintsInput(): GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints[] | cdktn.IResolvable | undefined {
     return this._taints.internalValue;
   }
 }
@@ -3289,194 +2998,11 @@ export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddress
 }
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsToTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    addresses: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.addresses),
-    avoid_buggy_ips: cdktn.booleanToTerraform(struct!.avoidBuggyIps),
-    manual_assign: cdktn.booleanToTerraform(struct!.manualAssign),
-    pool: cdktn.stringToTerraform(struct!.pool),
-  }
+  return googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsToTerraform(struct);
 }
-
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    addresses: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.addresses),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    avoid_buggy_ips: {
-      value: cdktn.booleanToHclTerraform(struct!.avoidBuggyIps),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    manual_assign: {
-      value: cdktn.booleanToHclTerraform(struct!.manualAssign),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    pool: {
-      value: cdktn.stringToHclTerraform(struct!.pool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._addresses !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.addresses = this._addresses;
-    }
-    if (this._avoidBuggyIps !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.avoidBuggyIps = this._avoidBuggyIps;
-    }
-    if (this._manualAssign !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.manualAssign = this._manualAssign;
-    }
-    if (this._pool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pool = this._pool;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._addresses = undefined;
-      this._avoidBuggyIps = undefined;
-      this._manualAssign = undefined;
-      this._pool = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._addresses = value.addresses;
-      this._avoidBuggyIps = value.avoidBuggyIps;
-      this._manualAssign = value.manualAssign;
-      this._pool = value.pool;
-    }
-  }
-
-  // addresses - computed: false, optional: false, required: true
-  private _addresses?: string[]; 
-  public get addresses() {
-    return this.getListAttribute('addresses');
-  }
-  public set addresses(value: string[]) {
-    this._addresses = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get addressesInput() {
-    return this._addresses;
-  }
-
-  // avoid_buggy_ips - computed: false, optional: true, required: false
-  private _avoidBuggyIps?: boolean | cdktn.IResolvable; 
-  public get avoidBuggyIps() {
-    return this.getBooleanAttribute('avoid_buggy_ips');
-  }
-  public set avoidBuggyIps(value: boolean | cdktn.IResolvable) {
-    this._avoidBuggyIps = value;
-  }
-  public resetAvoidBuggyIps() {
-    this._avoidBuggyIps = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get avoidBuggyIpsInput() {
-    return this._avoidBuggyIps;
-  }
-
-  // manual_assign - computed: false, optional: true, required: false
-  private _manualAssign?: boolean | cdktn.IResolvable; 
-  public get manualAssign() {
-    return this.getBooleanAttribute('manual_assign');
-  }
-  public set manualAssign(value: boolean | cdktn.IResolvable) {
-    this._manualAssign = value;
-  }
-  public resetManualAssign() {
-    this._manualAssign = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get manualAssignInput() {
-    return this._manualAssign;
-  }
-
-  // pool - computed: false, optional: false, required: true
-  private _pool?: string; 
-  public get pool() {
-    return this.getStringAttribute('pool');
-  }
-  public set pool(value: string) {
-    this._pool = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get poolInput() {
-    return this._pool;
-  }
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsList extends cdktn.ComplexList {
-  public internalValue? : GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsOutputReference {
-    return new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs {
   /**
@@ -3504,142 +3030,11 @@ export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBal
 }
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
-    node_ip: cdktn.stringToTerraform(struct!.nodeIp),
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToTerraform(struct);
 }
-
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    labels: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.labels),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    node_ip: {
-      value: cdktn.stringToHclTerraform(struct!.nodeIp),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._labels !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.labels = this._labels;
-    }
-    if (this._nodeIp !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nodeIp = this._nodeIp;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._labels = undefined;
-      this._nodeIp = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._labels = value.labels;
-      this._nodeIp = value.nodeIp;
-    }
-  }
-
-  // labels - computed: false, optional: true, required: false
-  private _labels?: { [key: string]: string }; 
-  public get labels() {
-    return this.getStringMapAttribute('labels');
-  }
-  public set labels(value: { [key: string]: string }) {
-    this._labels = value;
-  }
-  public resetLabels() {
-    this._labels = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get labelsInput() {
-    return this._labels;
-  }
-
-  // node_ip - computed: false, optional: true, required: false
-  private _nodeIp?: string; 
-  public get nodeIp() {
-    return this.getStringAttribute('node_ip');
-  }
-  public set nodeIp(value: string) {
-    this._nodeIp = value;
-  }
-  public resetNodeIp() {
-    this._nodeIp = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nodeIpInput() {
-    return this._nodeIp;
-  }
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList extends cdktn.ComplexList {
-  public internalValue? : GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference {
-    return new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints {
   /**
@@ -3663,171 +3058,11 @@ export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBal
 }
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    effect: cdktn.stringToTerraform(struct!.effect),
-    key: cdktn.stringToTerraform(struct!.key),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToTerraform(struct);
 }
-
 
 export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    effect: {
-      value: cdktn.stringToHclTerraform(struct!.effect),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._effect !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.effect = this._effect;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._effect = undefined;
-      this._key = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._effect = value.effect;
-      this._key = value.key;
-      this._value = value.value;
-    }
-  }
-
-  // effect - computed: false, optional: true, required: false
-  private _effect?: string; 
-  public get effect() {
-    return this.getStringAttribute('effect');
-  }
-  public set effect(value: string) {
-    this._effect = value;
-  }
-  public resetEffect() {
-    this._effect = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get effectInput() {
-    return this._effect;
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList extends cdktn.ComplexList {
-  public internalValue? : GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference {
-    return new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfig {
   /**
@@ -3873,8 +3108,8 @@ export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBala
   return {
     labels: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.labels),
     operating_system: cdktn.stringToTerraform(struct!.operatingSystem),
-    node_configs: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToTerraform, true)(struct!.nodeConfigs),
-    taints: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToTerraform, true)(struct!.taints),
+    node_configs: cdktn.listMapper(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToTerraform, true)(struct!.nodeConfigs),
+    taints: cdktn.listMapper(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToTerraform, true)(struct!.taints),
   }
 }
 
@@ -3898,16 +3133,16 @@ export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBala
       storageClassType: "string",
     },
     node_configs: {
-      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform, true)(struct!.nodeConfigs),
+      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsToHclTerraform, true)(struct!.nodeConfigs),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsList",
     },
     taints: {
-      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsToHclTerraform, true)(struct!.taints),
+      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsToHclTerraform, true)(struct!.taints),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsList",
     },
   };
 
@@ -3998,7 +3233,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalance
   }
 
   // node_configs - computed: false, optional: true, required: false
-  private _nodeConfigs = new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigsList(this, "node_configs", false);
+  private _nodeConfigs = new GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigNodeConfigsList(this, "node_configs", false);
   public get nodeConfigs() {
     return this._nodeConfigs;
   }
@@ -4009,12 +3244,12 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalance
     this._nodeConfigs.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get nodeConfigsInput() {
+  public get nodeConfigsInput(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigNodeConfigs[] | cdktn.IResolvable | undefined {
     return this._nodeConfigs.internalValue;
   }
 
   // taints - computed: false, optional: true, required: false
-  private _taints = new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaintsList(this, "taints", false);
+  private _taints = new GoogleGkeonpremBareMetalClusterControlPlaneControlPlaneNodePoolConfigNodePoolConfigTaintsList(this, "taints", false);
   public get taints() {
     return this._taints;
   }
@@ -4025,7 +3260,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalance
     this._taints.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get taintsInput() {
+  public get taintsInput(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigNodePoolConfigTaints[] | cdktn.IResolvable | undefined {
     return this._taints.internalValue;
   }
 }
@@ -4136,7 +3371,7 @@ export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigToTerraf
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    address_pools: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsToTerraform, true)(struct!.addressPools),
+    address_pools: cdktn.listMapper(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsToTerraform, true)(struct!.addressPools),
     load_balancer_node_pool_config: googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigToTerraform(struct!.loadBalancerNodePoolConfig),
   }
 }
@@ -4149,10 +3384,10 @@ export function googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigToHclTer
   }
   const attrs = {
     address_pools: {
-      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsToHclTerraform, true)(struct!.addressPools),
+      value: cdktn.listMapperHcl(googleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsToHclTerraform, true)(struct!.addressPools),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsList",
     },
     load_balancer_node_pool_config: {
       value: googleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigLoadBalancerNodePoolConfigToHclTerraform(struct!.loadBalancerNodePoolConfig),
@@ -4205,7 +3440,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigOutputRefer
   }
 
   // address_pools - computed: false, optional: false, required: true
-  private _addressPools = new GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPoolsList(this, "address_pools", false);
+  private _addressPools = new GoogleGkeonpremBareMetalClusterLoadBalancerBgpLbConfigAddressPoolsList(this, "address_pools", false);
   public get addressPools() {
     return this._addressPools;
   }
@@ -4213,7 +3448,7 @@ export class GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigOutputRefer
     this._addressPools.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get addressPoolsInput() {
+  public get addressPoolsInput(): GoogleGkeonpremBareMetalClusterLoadBalancerMetalLbConfigAddressPools[] | cdktn.IResolvable | undefined {
     return this._addressPools.internalValue;
   }
 
@@ -4863,82 +4098,12 @@ export interface GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInte
   readonly enabled?: boolean | cdktn.IResolvable;
 }
 
-export function googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToTerraform(struct?: GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigOutputReference | GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToTerraform(struct?: GoogleGkeonpremBareMetalClusterNetworkConfigSrIovConfigOutputReference | GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig): any {
+  return googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToTerraform(struct);
 }
 
-
-export function googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigOutputReference | GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: true, required: false
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  public resetEnabled() {
-    this._enabled = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterNetworkConfigSrIovConfigOutputReference | GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig): any {
+  return googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterNetworkConfigSrIovConfig {
   /**
@@ -5064,7 +4229,7 @@ export function googleGkeonpremBareMetalClusterNetworkConfigToTerraform(struct?:
   return {
     advanced_networking: cdktn.booleanToTerraform(struct!.advancedNetworking),
     island_mode_cidr: googleGkeonpremBareMetalClusterNetworkConfigIslandModeCidrToTerraform(struct!.islandModeCidr),
-    multiple_network_interfaces_config: googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToTerraform(struct!.multipleNetworkInterfacesConfig),
+    multiple_network_interfaces_config: googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToTerraform(struct!.multipleNetworkInterfacesConfig),
     sr_iov_config: googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToTerraform(struct!.srIovConfig),
   }
 }
@@ -5089,10 +4254,10 @@ export function googleGkeonpremBareMetalClusterNetworkConfigToHclTerraform(struc
       storageClassType: "GoogleGkeonpremBareMetalClusterNetworkConfigIslandModeCidrList",
     },
     multiple_network_interfaces_config: {
-      value: googleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigToHclTerraform(struct!.multipleNetworkInterfacesConfig),
+      value: googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToHclTerraform(struct!.multipleNetworkInterfacesConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterNetworkConfigSrIovConfigList",
     },
     sr_iov_config: {
       value: googleGkeonpremBareMetalClusterNetworkConfigSrIovConfigToHclTerraform(struct!.srIovConfig),
@@ -5189,7 +4354,7 @@ export class GoogleGkeonpremBareMetalClusterNetworkConfigOutputReference extends
   }
 
   // multiple_network_interfaces_config - computed: false, optional: true, required: false
-  private _multipleNetworkInterfacesConfig = new GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfigOutputReference(this, "multiple_network_interfaces_config");
+  private _multipleNetworkInterfacesConfig = new GoogleGkeonpremBareMetalClusterNetworkConfigSrIovConfigOutputReference(this, "multiple_network_interfaces_config");
   public get multipleNetworkInterfacesConfig() {
     return this._multipleNetworkInterfacesConfig;
   }
@@ -5200,7 +4365,7 @@ export class GoogleGkeonpremBareMetalClusterNetworkConfigOutputReference extends
     this._multipleNetworkInterfacesConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get multipleNetworkInterfacesConfigInput() {
+  public get multipleNetworkInterfacesConfigInput(): GoogleGkeonpremBareMetalClusterNetworkConfigMultipleNetworkInterfacesConfig | undefined {
     return this._multipleNetworkInterfacesConfig.internalValue;
   }
 
@@ -6049,105 +5214,12 @@ export interface GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig {
   readonly storageClass: string;
 }
 
-export function googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToTerraform(struct?: GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigOutputReference | GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    path: cdktn.stringToTerraform(struct!.path),
-    storage_class: cdktn.stringToTerraform(struct!.storageClass),
-  }
+export function googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToTerraform(struct?: GoogleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigOutputReference | GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig): any {
+  return googleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigToTerraform(struct);
 }
 
-
-export function googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigOutputReference | GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    storage_class: {
-      value: cdktn.stringToHclTerraform(struct!.storageClass),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    if (this._storageClass !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.storageClass = this._storageClass;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._path = undefined;
-      this._storageClass = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._path = value.path;
-      this._storageClass = value.storageClass;
-    }
-  }
-
-  // path - computed: false, optional: false, required: true
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-
-  // storage_class - computed: false, optional: false, required: true
-  private _storageClass?: string; 
-  public get storageClass() {
-    return this.getStringAttribute('storage_class');
-  }
-  public set storageClass(value: string) {
-    this._storageClass = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get storageClassInput() {
-    return this._storageClass;
-  }
+export function googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToHclTerraform(struct?: GoogleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigOutputReference | GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig): any {
+  return googleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigToHclTerraform(struct);
 }
 export interface GoogleGkeonpremBareMetalClusterStorageLvpShareConfig {
   /**
@@ -6171,7 +5243,7 @@ export function googleGkeonpremBareMetalClusterStorageLvpShareConfigToTerraform(
   }
   return {
     shared_path_pv_count: cdktn.numberToTerraform(struct!.sharedPathPvCount),
-    lvp_config: googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToTerraform(struct!.lvpConfig),
+    lvp_config: googleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigToTerraform(struct!.lvpConfig),
   }
 }
 
@@ -6189,10 +5261,10 @@ export function googleGkeonpremBareMetalClusterStorageLvpShareConfigToHclTerrafo
       storageClassType: "number",
     },
     lvp_config: {
-      value: googleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigToHclTerraform(struct!.lvpConfig),
+      value: googleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigToHclTerraform(struct!.lvpConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigList",
+      storageClassType: "GoogleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigList",
     },
   };
 
@@ -6255,7 +5327,7 @@ export class GoogleGkeonpremBareMetalClusterStorageLvpShareConfigOutputReference
   }
 
   // lvp_config - computed: false, optional: false, required: true
-  private _lvpConfig = new GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfigOutputReference(this, "lvp_config");
+  private _lvpConfig = new GoogleGkeonpremBareMetalClusterStorageLvpNodeMountsConfigOutputReference(this, "lvp_config");
   public get lvpConfig() {
     return this._lvpConfig;
   }
@@ -6263,7 +5335,7 @@ export class GoogleGkeonpremBareMetalClusterStorageLvpShareConfigOutputReference
     this._lvpConfig.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get lvpConfigInput() {
+  public get lvpConfigInput(): GoogleGkeonpremBareMetalClusterStorageLvpShareConfigLvpConfig | undefined {
     return this._lvpConfig.internalValue;
   }
 }

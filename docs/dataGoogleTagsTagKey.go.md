@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKey.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 datagoogletagstagkey.NewDataGoogleTagsTagKey(scope Construct, id *string, config DataGoogleTagsTagKeyConfig) DataGoogleTagsTagKey
 ```
@@ -333,7 +333,7 @@ func InterpolationForAttribute(terraformAttribute *string) IResolvable
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKey.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 datagoogletagstagkey.DataGoogleTagsTagKey_IsConstruct(x interface{}) *bool
 ```
@@ -365,7 +365,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKey.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 datagoogletagstagkey.DataGoogleTagsTagKey_IsTerraformElement(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ datagoogletagstagkey.DataGoogleTagsTagKey_IsTerraformElement(x interface{}) *boo
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKey.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 datagoogletagstagkey.DataGoogleTagsTagKey_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogletagstagkey.DataGoogleTagsTagKey_IsTerraformDataSource(x interface{}) *
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKey.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 datagoogletagstagkey.DataGoogleTagsTagKey_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -721,7 +721,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleTagsTagKey.DataGoogleTagsTagKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletagstagkey"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tags/v23/datagoogletagstagkey"
 
 &datagoogletagstagkey.DataGoogleTagsTagKeyConfig {
 	Connection: interface{},

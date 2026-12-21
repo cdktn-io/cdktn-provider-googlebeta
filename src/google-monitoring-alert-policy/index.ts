@@ -1389,111 +1389,12 @@ export interface GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLa
   readonly percent?: number;
 }
 
-export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    percent: cdktn.numberToTerraform(struct!.percent),
-  }
+export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger): any {
+  return googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToTerraform(struct);
 }
 
-
-export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    percent: {
-      value: cdktn.numberToHclTerraform(struct!.percent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._percent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percent = this._percent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._percent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._percent = value.percent;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // percent - computed: false, optional: true, required: false
-  private _percent?: number; 
-  public get percent() {
-    return this.getNumberAttribute('percent');
-  }
-  public set percent(value: number) {
-    this._percent = value;
-  }
-  public resetPercent() {
-    this._percent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentInput() {
-    return this._percent;
-  }
+export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger): any {
+  return googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToHclTerraform(struct);
 }
 export interface GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguage {
   /**
@@ -1547,7 +1448,7 @@ export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLan
     duration: cdktn.stringToTerraform(struct!.duration),
     evaluation_missing_data: cdktn.stringToTerraform(struct!.evaluationMissingData),
     query: cdktn.stringToTerraform(struct!.query),
-    trigger: googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToTerraform(struct!.trigger),
+    trigger: googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToTerraform(struct!.trigger),
   }
 }
 
@@ -1577,10 +1478,10 @@ export function googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLan
       storageClassType: "string",
     },
     trigger: {
-      value: googleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerToHclTerraform(struct!.trigger),
+      value: googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToHclTerraform(struct!.trigger),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerList",
+      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerList",
     },
   };
 
@@ -1681,7 +1582,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLangua
   }
 
   // trigger - computed: false, optional: true, required: false
-  private _trigger = new GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTriggerOutputReference(this, "trigger");
+  private _trigger = new GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference(this, "trigger");
   public get trigger() {
     return this._trigger;
   }
@@ -1692,7 +1593,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLangua
     this._trigger.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get triggerInput() {
+  public get triggerInput(): GoogleMonitoringAlertPolicyConditionsConditionMonitoringQueryLanguageTrigger | undefined {
     return this._trigger.internalValue;
   }
 }
@@ -3122,200 +3023,11 @@ export interface GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregat
 }
 
 export function googleMonitoringAlertPolicyConditionsConditionThresholdAggregationsToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alignment_period: cdktn.stringToTerraform(struct!.alignmentPeriod),
-    cross_series_reducer: cdktn.stringToTerraform(struct!.crossSeriesReducer),
-    group_by_fields: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.groupByFields),
-    per_series_aligner: cdktn.stringToTerraform(struct!.perSeriesAligner),
-  }
+  return googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToTerraform(struct);
 }
-
 
 export function googleMonitoringAlertPolicyConditionsConditionThresholdAggregationsToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alignment_period: {
-      value: cdktn.stringToHclTerraform(struct!.alignmentPeriod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_series_reducer: {
-      value: cdktn.stringToHclTerraform(struct!.crossSeriesReducer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_by_fields: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.groupByFields),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    per_series_aligner: {
-      value: cdktn.stringToHclTerraform(struct!.perSeriesAligner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alignmentPeriod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alignmentPeriod = this._alignmentPeriod;
-    }
-    if (this._crossSeriesReducer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossSeriesReducer = this._crossSeriesReducer;
-    }
-    if (this._groupByFields !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupByFields = this._groupByFields;
-    }
-    if (this._perSeriesAligner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.perSeriesAligner = this._perSeriesAligner;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alignmentPeriod = undefined;
-      this._crossSeriesReducer = undefined;
-      this._groupByFields = undefined;
-      this._perSeriesAligner = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alignmentPeriod = value.alignmentPeriod;
-      this._crossSeriesReducer = value.crossSeriesReducer;
-      this._groupByFields = value.groupByFields;
-      this._perSeriesAligner = value.perSeriesAligner;
-    }
-  }
-
-  // alignment_period - computed: false, optional: true, required: false
-  private _alignmentPeriod?: string; 
-  public get alignmentPeriod() {
-    return this.getStringAttribute('alignment_period');
-  }
-  public set alignmentPeriod(value: string) {
-    this._alignmentPeriod = value;
-  }
-  public resetAlignmentPeriod() {
-    this._alignmentPeriod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get alignmentPeriodInput() {
-    return this._alignmentPeriod;
-  }
-
-  // cross_series_reducer - computed: false, optional: true, required: false
-  private _crossSeriesReducer?: string; 
-  public get crossSeriesReducer() {
-    return this.getStringAttribute('cross_series_reducer');
-  }
-  public set crossSeriesReducer(value: string) {
-    this._crossSeriesReducer = value;
-  }
-  public resetCrossSeriesReducer() {
-    this._crossSeriesReducer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossSeriesReducerInput() {
-    return this._crossSeriesReducer;
-  }
-
-  // group_by_fields - computed: false, optional: true, required: false
-  private _groupByFields?: string[]; 
-  public get groupByFields() {
-    return this.getListAttribute('group_by_fields');
-  }
-  public set groupByFields(value: string[]) {
-    this._groupByFields = value;
-  }
-  public resetGroupByFields() {
-    this._groupByFields = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupByFieldsInput() {
-    return this._groupByFields;
-  }
-
-  // per_series_aligner - computed: false, optional: true, required: false
-  private _perSeriesAligner?: string; 
-  public get perSeriesAligner() {
-    return this.getStringAttribute('per_series_aligner');
-  }
-  public set perSeriesAligner(value: string) {
-    this._perSeriesAligner = value;
-  }
-  public resetPerSeriesAligner() {
-    this._perSeriesAligner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get perSeriesAlignerInput() {
-    return this._perSeriesAligner;
-  }
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsList extends cdktn.ComplexList {
-  public internalValue? : GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsOutputReference {
-    return new GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToHclTerraform(struct);
 }
 export interface GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations {
   /**
@@ -3414,200 +3126,11 @@ export interface GoogleMonitoringAlertPolicyConditionsConditionThresholdDenomina
 }
 
 export function googleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    alignment_period: cdktn.stringToTerraform(struct!.alignmentPeriod),
-    cross_series_reducer: cdktn.stringToTerraform(struct!.crossSeriesReducer),
-    group_by_fields: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.groupByFields),
-    per_series_aligner: cdktn.stringToTerraform(struct!.perSeriesAligner),
-  }
+  return googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToTerraform(struct);
 }
-
 
 export function googleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    alignment_period: {
-      value: cdktn.stringToHclTerraform(struct!.alignmentPeriod),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    cross_series_reducer: {
-      value: cdktn.stringToHclTerraform(struct!.crossSeriesReducer),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    group_by_fields: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.groupByFields),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-    per_series_aligner: {
-      value: cdktn.stringToHclTerraform(struct!.perSeriesAligner),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._alignmentPeriod !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.alignmentPeriod = this._alignmentPeriod;
-    }
-    if (this._crossSeriesReducer !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.crossSeriesReducer = this._crossSeriesReducer;
-    }
-    if (this._groupByFields !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.groupByFields = this._groupByFields;
-    }
-    if (this._perSeriesAligner !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.perSeriesAligner = this._perSeriesAligner;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._alignmentPeriod = undefined;
-      this._crossSeriesReducer = undefined;
-      this._groupByFields = undefined;
-      this._perSeriesAligner = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._alignmentPeriod = value.alignmentPeriod;
-      this._crossSeriesReducer = value.crossSeriesReducer;
-      this._groupByFields = value.groupByFields;
-      this._perSeriesAligner = value.perSeriesAligner;
-    }
-  }
-
-  // alignment_period - computed: false, optional: true, required: false
-  private _alignmentPeriod?: string; 
-  public get alignmentPeriod() {
-    return this.getStringAttribute('alignment_period');
-  }
-  public set alignmentPeriod(value: string) {
-    this._alignmentPeriod = value;
-  }
-  public resetAlignmentPeriod() {
-    this._alignmentPeriod = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get alignmentPeriodInput() {
-    return this._alignmentPeriod;
-  }
-
-  // cross_series_reducer - computed: false, optional: true, required: false
-  private _crossSeriesReducer?: string; 
-  public get crossSeriesReducer() {
-    return this.getStringAttribute('cross_series_reducer');
-  }
-  public set crossSeriesReducer(value: string) {
-    this._crossSeriesReducer = value;
-  }
-  public resetCrossSeriesReducer() {
-    this._crossSeriesReducer = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get crossSeriesReducerInput() {
-    return this._crossSeriesReducer;
-  }
-
-  // group_by_fields - computed: false, optional: true, required: false
-  private _groupByFields?: string[]; 
-  public get groupByFields() {
-    return this.getListAttribute('group_by_fields');
-  }
-  public set groupByFields(value: string[]) {
-    this._groupByFields = value;
-  }
-  public resetGroupByFields() {
-    this._groupByFields = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get groupByFieldsInput() {
-    return this._groupByFields;
-  }
-
-  // per_series_aligner - computed: false, optional: true, required: false
-  private _perSeriesAligner?: string; 
-  public get perSeriesAligner() {
-    return this.getStringAttribute('per_series_aligner');
-  }
-  public set perSeriesAligner(value: string) {
-    this._perSeriesAligner = value;
-  }
-  public resetPerSeriesAligner() {
-    this._perSeriesAligner = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get perSeriesAlignerInput() {
-    return this._perSeriesAligner;
-  }
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsList extends cdktn.ComplexList {
-  public internalValue? : GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsOutputReference {
-    return new GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToHclTerraform(struct);
 }
 export interface GoogleMonitoringAlertPolicyConditionsConditionThresholdForecastOptions {
   /**
@@ -3716,111 +3239,12 @@ export interface GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger 
   readonly percent?: number;
 }
 
-export function googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    percent: cdktn.numberToTerraform(struct!.percent),
-  }
+export function googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger): any {
+  return googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToTerraform(struct);
 }
 
-
-export function googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionThresholdTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    percent: {
-      value: cdktn.numberToHclTerraform(struct!.percent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleMonitoringAlertPolicyConditionsConditionThresholdTriggerOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._percent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.percent = this._percent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._count = undefined;
-      this._percent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._count = value.count;
-      this._percent = value.percent;
-    }
-  }
-
-  // count - computed: false, optional: true, required: false
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  public resetCount() {
-    this._count = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // percent - computed: false, optional: true, required: false
-  private _percent?: number; 
-  public get percent() {
-    return this.getNumberAttribute('percent');
-  }
-  public set percent(value: number) {
-    this._percent = value;
-  }
-  public resetPercent() {
-    this._percent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get percentInput() {
-    return this._percent;
-  }
+export function googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToHclTerraform(struct?: GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference | GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger): any {
+  return googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToHclTerraform(struct);
 }
 export interface GoogleMonitoringAlertPolicyConditionsConditionThreshold {
   /**
@@ -3951,10 +3375,10 @@ export function googleMonitoringAlertPolicyConditionsConditionThresholdToTerrafo
     evaluation_missing_data: cdktn.stringToTerraform(struct!.evaluationMissingData),
     filter: cdktn.stringToTerraform(struct!.filter),
     threshold_value: cdktn.numberToTerraform(struct!.thresholdValue),
-    aggregations: cdktn.listMapper(googleMonitoringAlertPolicyConditionsConditionThresholdAggregationsToTerraform, true)(struct!.aggregations),
-    denominator_aggregations: cdktn.listMapper(googleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsToTerraform, true)(struct!.denominatorAggregations),
+    aggregations: cdktn.listMapper(googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToTerraform, true)(struct!.aggregations),
+    denominator_aggregations: cdktn.listMapper(googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToTerraform, true)(struct!.denominatorAggregations),
     forecast_options: googleMonitoringAlertPolicyConditionsConditionThresholdForecastOptionsToTerraform(struct!.forecastOptions),
-    trigger: googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToTerraform(struct!.trigger),
+    trigger: googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToTerraform(struct!.trigger),
   }
 }
 
@@ -4002,16 +3426,16 @@ export function googleMonitoringAlertPolicyConditionsConditionThresholdToHclTerr
       storageClassType: "number",
     },
     aggregations: {
-      value: cdktn.listMapperHcl(googleMonitoringAlertPolicyConditionsConditionThresholdAggregationsToHclTerraform, true)(struct!.aggregations),
+      value: cdktn.listMapperHcl(googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToHclTerraform, true)(struct!.aggregations),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsList",
+      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionAbsentAggregationsList",
     },
     denominator_aggregations: {
-      value: cdktn.listMapperHcl(googleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsToHclTerraform, true)(struct!.denominatorAggregations),
+      value: cdktn.listMapperHcl(googleMonitoringAlertPolicyConditionsConditionAbsentAggregationsToHclTerraform, true)(struct!.denominatorAggregations),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsList",
+      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionAbsentAggregationsList",
     },
     forecast_options: {
       value: googleMonitoringAlertPolicyConditionsConditionThresholdForecastOptionsToHclTerraform(struct!.forecastOptions),
@@ -4020,10 +3444,10 @@ export function googleMonitoringAlertPolicyConditionsConditionThresholdToHclTerr
       storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionThresholdForecastOptionsList",
     },
     trigger: {
-      value: googleMonitoringAlertPolicyConditionsConditionThresholdTriggerToHclTerraform(struct!.trigger),
+      value: googleMonitoringAlertPolicyConditionsConditionAbsentTriggerToHclTerraform(struct!.trigger),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionThresholdTriggerList",
+      storageClassType: "GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerList",
     },
   };
 
@@ -4208,7 +3632,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionThresholdOutputRefere
   }
 
   // aggregations - computed: false, optional: true, required: false
-  private _aggregations = new GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregationsList(this, "aggregations", false);
+  private _aggregations = new GoogleMonitoringAlertPolicyConditionsConditionAbsentAggregationsList(this, "aggregations", false);
   public get aggregations() {
     return this._aggregations;
   }
@@ -4219,12 +3643,12 @@ export class GoogleMonitoringAlertPolicyConditionsConditionThresholdOutputRefere
     this._aggregations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get aggregationsInput() {
+  public get aggregationsInput(): GoogleMonitoringAlertPolicyConditionsConditionThresholdAggregations[] | cdktn.IResolvable | undefined {
     return this._aggregations.internalValue;
   }
 
   // denominator_aggregations - computed: false, optional: true, required: false
-  private _denominatorAggregations = new GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregationsList(this, "denominator_aggregations", false);
+  private _denominatorAggregations = new GoogleMonitoringAlertPolicyConditionsConditionAbsentAggregationsList(this, "denominator_aggregations", false);
   public get denominatorAggregations() {
     return this._denominatorAggregations;
   }
@@ -4235,7 +3659,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionThresholdOutputRefere
     this._denominatorAggregations.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get denominatorAggregationsInput() {
+  public get denominatorAggregationsInput(): GoogleMonitoringAlertPolicyConditionsConditionThresholdDenominatorAggregations[] | cdktn.IResolvable | undefined {
     return this._denominatorAggregations.internalValue;
   }
 
@@ -4256,7 +3680,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionThresholdOutputRefere
   }
 
   // trigger - computed: false, optional: true, required: false
-  private _trigger = new GoogleMonitoringAlertPolicyConditionsConditionThresholdTriggerOutputReference(this, "trigger");
+  private _trigger = new GoogleMonitoringAlertPolicyConditionsConditionAbsentTriggerOutputReference(this, "trigger");
   public get trigger() {
     return this._trigger;
   }
@@ -4267,7 +3691,7 @@ export class GoogleMonitoringAlertPolicyConditionsConditionThresholdOutputRefere
     this._trigger.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get triggerInput() {
+  public get triggerInput(): GoogleMonitoringAlertPolicyConditionsConditionThresholdTrigger | undefined {
     return this._trigger.internalValue;
   }
 }

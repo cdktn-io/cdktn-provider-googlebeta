@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProject.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.NewGoogleMonitoringMonitoredProject(scope Construct, id *string, config GoogleMonitoringMonitoredProjectConfig) GoogleMonitoringMonitoredProject
 ```
@@ -469,7 +469,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProject.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProject.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProject.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProject.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProject_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -879,7 +879,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProjectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 &googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProjectConfig {
 	Connection: interface{},
@@ -893,7 +893,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemo
 	Name: *string,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProjectTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProjectTimeouts,
 }
 ```
 
@@ -1071,7 +1071,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProjectTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 &googlemonitoringmonitoredproject.GoogleMonitoringMonitoredProjectTimeouts {
 	Create: *string,
@@ -1119,7 +1119,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleMonitoringMonitoredProject.GoogleMonitoringMonitoredProjectTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlemonitoringmonitoredproject"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/monitoring/v23/googlemonitoringmonitoredproject"
 
 googlemonitoringmonitoredproject.NewGoogleMonitoringMonitoredProjectTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleMonitoringMonitoredProjectTimeoutsOutputReference
 ```

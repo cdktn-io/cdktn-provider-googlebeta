@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.NewGoogleIapWebRegionBackendServiceIamBinding(scope Construct, id *string, config GoogleIapWebRegionBackendServiceIamBindingConfig) GoogleIapWebRegionBackendServiceIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBi
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBi
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 &googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 &googleiapwebregionbackendserviceiambinding.GoogleIapWebRegionBackendServiceIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	Members: *[]*string,
 	Role: *string,
 	WebRegionBackendService: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBindingCondition,
 	Id: *string,
 	Project: *string,
 	Region: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebRegionBackendServiceIamBinding.GoogleIapWebRegionBackendServiceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebregionbackendserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebregionbackendserviceiambinding"
 
 googleiapwebregionbackendserviceiambinding.NewGoogleIapWebRegionBackendServiceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIapWebRegionBackendServiceIamBindingConditionOutputReference
 ```

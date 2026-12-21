@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeys(scope Construct, id *string, config DataGoogleKmsCryptoKeysConfig) DataGoogleKmsCryptoKeys
 ```
@@ -347,7 +347,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeys.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeys.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_IsTerraformElement(x interface{}
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeys.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_IsTerraformDataSource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeys.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.DataGoogleKmsCryptoKeys_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -691,7 +691,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 &datagooglekmscryptokeys.DataGoogleKmsCryptoKeysConfig {
 	Connection: interface{},
@@ -847,7 +847,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeys.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 &datagooglekmscryptokeys.DataGoogleKmsCryptoKeysKeys {
 
@@ -860,7 +860,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 &datagooglekmscryptokeys.DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicy {
 
@@ -873,7 +873,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysPrimary.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 &datagooglekmscryptokeys.DataGoogleKmsCryptoKeysKeysPrimary {
 
@@ -886,7 +886,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysVersionTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 &datagooglekmscryptokeys.DataGoogleKmsCryptoKeysKeysVersionTemplate {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyList
 ```
@@ -1050,7 +1050,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicyOutputReference
 ```
@@ -1328,7 +1328,7 @@ func InternalValue() DataGoogleKmsCryptoKeysKeysKeyAccessJustificationsPolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleKmsCryptoKeysKeysList
 ```
@@ -1477,7 +1477,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleKmsCryptoKeysKeysOutputReference
 ```
@@ -1920,7 +1920,7 @@ func InternalValue() DataGoogleKmsCryptoKeysKeys
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysPrimaryList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysPrimaryList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleKmsCryptoKeysKeysPrimaryList
 ```
@@ -2069,7 +2069,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysPrimaryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysPrimaryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleKmsCryptoKeysKeysPrimaryOutputReference
 ```
@@ -2358,7 +2358,7 @@ func InternalValue() DataGoogleKmsCryptoKeysKeysPrimary
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysVersionTemplateList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysVersionTemplateList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleKmsCryptoKeysKeysVersionTemplateList
 ```
@@ -2507,7 +2507,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleKmsCryptoKeys.DataGoogleKmsCryptoKeysKeysVersionTemplateOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglekmscryptokeys"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/kms/v23/datagooglekmscryptokeys"
 
 datagooglekmscryptokeys.NewDataGoogleKmsCryptoKeysKeysVersionTemplateOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleKmsCryptoKeysKeysVersionTemplateOutputReference
 ```

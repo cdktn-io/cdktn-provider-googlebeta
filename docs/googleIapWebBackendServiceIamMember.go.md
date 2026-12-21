@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.NewGoogleIapWebBackendServiceIamMember(scope Construct, id *string, config GoogleIapWebBackendServiceIamMemberConfig) GoogleIapWebBackendServiceIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 &googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 &googleiapwebbackendserviceiammember.GoogleIapWebBackendServiceIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	Member: *string,
 	Role: *string,
 	WebBackendService: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebBackendServiceIamMember.GoogleIapWebBackendServiceIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebbackendserviceiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebbackendserviceiammember"
 
 googleiapwebbackendserviceiammember.NewGoogleIapWebBackendServiceIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIapWebBackendServiceIamMemberConditionOutputReference
 ```

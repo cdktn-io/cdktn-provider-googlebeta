@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolder.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 datagooglefolder.NewDataGoogleFolder(scope Construct, id *string, config DataGoogleFolderConfig) DataGoogleFolder
 ```
@@ -347,7 +347,7 @@ func ResetLookupOrganization()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolder.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 datagooglefolder.DataGoogleFolder_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolder.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 datagooglefolder.DataGoogleFolder_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglefolder.DataGoogleFolder_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolder.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 datagooglefolder.DataGoogleFolder_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglefolder.DataGoogleFolder_IsTerraformDataSource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolder.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 datagooglefolder.DataGoogleFolder_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -801,7 +801,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleFolder.DataGoogleFolderConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglefolder"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/datagooglefolder"
 
 &datagooglefolder.DataGoogleFolderConfig {
 	Connection: interface{},

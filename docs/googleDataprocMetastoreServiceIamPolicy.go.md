@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 googledataprocmetastoreserviceiampolicy.NewGoogleDataprocMetastoreServiceIamPolicy(scope Construct, id *string, config GoogleDataprocMetastoreServiceIamPolicyConfig) GoogleDataprocMetastoreServiceIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreServiceIamPolicy.GoogleDataprocMetastoreServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreserviceiampolicy"
 
 &googledataprocmetastoreserviceiampolicy.GoogleDataprocMetastoreServiceIamPolicyConfig {
 	Connection: interface{},

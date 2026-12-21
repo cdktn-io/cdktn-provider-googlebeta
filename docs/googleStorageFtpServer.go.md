@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServer.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServer(scope Construct, id *string, config GoogleStorageFtpServerConfig) GoogleStorageFtpServer
 ```
@@ -530,7 +530,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServer.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.GoogleStorageFtpServer_IsConstruct(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServer.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.GoogleStorageFtpServer_IsTerraformElement(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ googlestorageftpserver.GoogleStorageFtpServer_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServer.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.GoogleStorageFtpServer_IsTerraformResource(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ googlestorageftpserver.GoogleStorageFtpServer_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServer.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.GoogleStorageFtpServer_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1105,7 +1105,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerConfig {
 	Connection: interface{},
@@ -1120,12 +1120,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlest
 	ServerId: *string,
 	DeletionPolicy: *string,
 	DisplayName: *string,
-	ExternalConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleStorageFtpServer.GoogleStorageFtpServerExternalConfig,
+	ExternalConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23.googleStorageFtpServer.GoogleStorageFtpServerExternalConfig,
 	Id: *string,
-	InternalConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleStorageFtpServer.GoogleStorageFtpServerInternalConfig,
+	InternalConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23.googleStorageFtpServer.GoogleStorageFtpServerInternalConfig,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleStorageFtpServer.GoogleStorageFtpServerTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23.googleStorageFtpServer.GoogleStorageFtpServerTimeouts,
 }
 ```
 
@@ -1394,7 +1394,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerExternalConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerExternalConfig {
 	AllowedCidrBlocks: *[]*string,
@@ -1428,7 +1428,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerInternalConfig {
 	ConsumerAcceptList: interface{},
@@ -1478,7 +1478,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerAcceptListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerInternalConfigConsumerAcceptListStruct {
 	ConnectionLimit: *f64,
@@ -1528,7 +1528,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerRejectListStruct.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerInternalConfigConsumerRejectListStruct {
 	Project: *string,
@@ -1562,7 +1562,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 &googlestorageftpserver.GoogleStorageFtpServerTimeouts {
 	Create: *string,
@@ -1624,7 +1624,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerExternalConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerExternalConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleStorageFtpServerExternalConfigOutputReference
 ```
@@ -1913,7 +1913,7 @@ func InternalValue() GoogleStorageFtpServerExternalConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerAcceptListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerInternalConfigConsumerAcceptListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleStorageFtpServerInternalConfigConsumerAcceptListStructList
 ```
@@ -2073,7 +2073,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerAcceptListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerInternalConfigConsumerAcceptListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleStorageFtpServerInternalConfigConsumerAcceptListStructOutputReference
 ```
@@ -2384,7 +2384,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerRejectListStructList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerInternalConfigConsumerRejectListStructList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleStorageFtpServerInternalConfigConsumerRejectListStructList
 ```
@@ -2544,7 +2544,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigConsumerRejectListStructOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerInternalConfigConsumerRejectListStructOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleStorageFtpServerInternalConfigConsumerRejectListStructOutputReference
 ```
@@ -2833,7 +2833,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerInternalConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerInternalConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleStorageFtpServerInternalConfigOutputReference
 ```
@@ -3177,7 +3177,7 @@ func InternalValue() GoogleStorageFtpServerInternalConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageFtpServer.GoogleStorageFtpServerTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlestorageftpserver"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storageftp/v23/googlestorageftpserver"
 
 googlestorageftpserver.NewGoogleStorageFtpServerTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleStorageFtpServerTimeoutsOutputReference
 ```

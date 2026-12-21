@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 googledesigncenterspaceiampolicy.NewGoogleDesignCenterSpaceIamPolicy(scope Construct, id *string, config GoogleDesignCenterSpaceIamPolicyConfig) GoogleDesignCenterSpaceIamPolicy
 ```
@@ -456,7 +456,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -516,7 +516,7 @@ googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -866,7 +866,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamPolicy.GoogleDesignCenterSpaceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledesigncenterspaceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/designcenter/v23/googledesigncenterspaceiampolicy"
 
 &googledesigncenterspaceiampolicy.GoogleDesignCenterSpaceIamPolicyConfig {
 	Connection: interface{},

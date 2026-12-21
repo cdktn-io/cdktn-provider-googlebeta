@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboard.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboard(scope Construct, id *string, config GoogleChronicleNativeDashboardConfig) GoogleChronicleNativeDashboard
 ```
@@ -544,7 +544,7 @@ func ResetType()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboard.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.GoogleChronicleNativeDashboard_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboard.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.GoogleChronicleNativeDashboard_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ googlechroniclenativedashboard.GoogleChronicleNativeDashboard_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboard.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.GoogleChronicleNativeDashboard_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ googlechroniclenativedashboard.GoogleChronicleNativeDashboard_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboard.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.GoogleChronicleNativeDashboard_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1218,10 +1218,10 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardCharts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardCharts {
-	ChartLayout: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsChartLayout,
+	ChartLayout: github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsChartLayout,
 	DashboardChart: *string,
 	FiltersIds: *[]*string,
 }
@@ -1284,7 +1284,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsChartLayout.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardChartsChartLayout {
 	SpanX: *f64,
@@ -1366,7 +1366,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardConfig {
 	Connection: interface{},
@@ -1387,7 +1387,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlech
 	Id: *string,
 	IsPinned: interface{},
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardTimeouts,
 	Type: *string,
 }
 ```
@@ -1682,7 +1682,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFilters.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardFilters {
 	ChartIds: *[]*string,
@@ -1847,7 +1847,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValues.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValues {
 	FieldValues: *[]*string,
@@ -1899,7 +1899,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 &googlechroniclenativedashboard.GoogleChronicleNativeDashboardTimeouts {
 	Create: *string,
@@ -1961,7 +1961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsChartLayoutOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardChartsChartLayoutOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleChronicleNativeDashboardChartsChartLayoutOutputReference
 ```
@@ -2312,7 +2312,7 @@ func InternalValue() GoogleChronicleNativeDashboardChartsChartLayout
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardChartsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleChronicleNativeDashboardChartsList
 ```
@@ -2472,7 +2472,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardChartsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardChartsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleChronicleNativeDashboardChartsOutputReference
 ```
@@ -2839,7 +2839,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesList
 ```
@@ -2999,7 +2999,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleChronicleNativeDashboardFiltersFilterOperatorAndFieldValuesOutputReference
 ```
@@ -3324,7 +3324,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFiltersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardFiltersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleChronicleNativeDashboardFiltersList
 ```
@@ -3484,7 +3484,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardFiltersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardFiltersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleChronicleNativeDashboardFiltersOutputReference
 ```
@@ -4025,7 +4025,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleNativeDashboard.GoogleChronicleNativeDashboardTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlechroniclenativedashboard"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/chronicle/v23/googlechroniclenativedashboard"
 
 googlechroniclenativedashboard.NewGoogleChronicleNativeDashboardTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleChronicleNativeDashboardTimeoutsOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 googlednsmanagedzoneiampolicy.NewGoogleDnsManagedZoneIamPolicy(scope Construct, id *string, config GoogleDnsManagedZoneIamPolicyConfig) GoogleDnsManagedZoneIamPolicy
 ```
@@ -449,7 +449,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -481,7 +481,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -495,7 +495,7 @@ googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_IsTerraformElement(x
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -509,7 +509,7 @@ googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_IsTerraformResource(
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -837,7 +837,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDnsManagedZoneIamPolicy.GoogleDnsManagedZoneIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsmanagedzoneiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsmanagedzoneiampolicy"
 
 &googlednsmanagedzoneiampolicy.GoogleDnsManagedZoneIamPolicyConfig {
 	Connection: interface{},

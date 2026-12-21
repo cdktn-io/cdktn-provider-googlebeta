@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachments(scope Construct, id *string, config DataGoogleComputeServiceAttachmentsConfig) DataGoogleComputeServiceAttachments
 ```
@@ -361,7 +361,7 @@ func ResetRegion()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachments.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_IsConstruct(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachments.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_IsTerraformElement(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachments.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -421,7 +421,7 @@ datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachments.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachments_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -727,7 +727,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsConfig {
 	Connection: interface{},
@@ -888,7 +888,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachments.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsServiceAttachments {
 
@@ -901,7 +901,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpoints.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpoints {
 
@@ -914,7 +914,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptLists.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptLists {
 
@@ -927,7 +927,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentId.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentId {
 
@@ -940,7 +940,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 &datagooglecomputeserviceattachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfig {
 
@@ -955,7 +955,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsList
 ```
@@ -1104,7 +1104,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsConnectedEndpointsOutputReference
 ```
@@ -1437,7 +1437,7 @@ func InternalValue() DataGoogleComputeServiceAttachmentsServiceAttachmentsConnec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsList
 ```
@@ -1586,7 +1586,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsConsumerAcceptListsOutputReference
 ```
@@ -1897,7 +1897,7 @@ func InternalValue() DataGoogleComputeServiceAttachmentsServiceAttachmentsConsum
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsList
 ```
@@ -2046,7 +2046,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsOutputReference
 ```
@@ -2566,7 +2566,7 @@ func InternalValue() DataGoogleComputeServiceAttachmentsServiceAttachments
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdList
 ```
@@ -2715,7 +2715,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsPscServiceAttachmentIdOutputReference
 ```
@@ -3004,7 +3004,7 @@ func InternalValue() DataGoogleComputeServiceAttachmentsServiceAttachmentsPscSer
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigList
 ```
@@ -3153,7 +3153,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleComputeServiceAttachments.DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecomputeserviceattachments"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/datagooglecomputeserviceattachments"
 
 datagooglecomputeserviceattachments.NewDataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleComputeServiceAttachmentsServiceAttachmentsTunnelingConfigOutputReference
 ```

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicy(scope Construct, id *string, config GoogleNetworkServicesTelemetryPolicyConfig) GoogleNetworkServicesTelemetryPolicy
 ```
@@ -550,7 +550,7 @@ func ResetTracingConfiguration()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -582,7 +582,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1136,7 +1136,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyConfig {
 	Connection: interface{},
@@ -1147,16 +1147,16 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlene
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
 	Name: *string,
-	TelemetryTarget: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTelemetryTarget,
+	TelemetryTarget: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTelemetryTarget,
 	DeletionPolicy: *string,
 	DisplayName: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Location: *string,
-	MetricsConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyMetricsConfiguration,
+	MetricsConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyMetricsConfiguration,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTimeouts,
-	TracingConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfiguration,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTimeouts,
+	TracingConfiguration: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfiguration,
 }
 ```
 
@@ -1423,7 +1423,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyMetricsConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyMetricsConfiguration {
 	Enabled: interface{},
@@ -1457,7 +1457,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTelemetryTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyTelemetryTarget {
 	Resources: *[]*string,
@@ -1498,7 +1498,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyTimeouts {
 	Create: *string,
@@ -1558,11 +1558,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfiguration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyTracingConfiguration {
 	CustomSpanAttributes: interface{},
-	ParentBasedSampling: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSampling,
+	ParentBasedSampling: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSampling,
 	SamplingRate: *f64,
 }
 ```
@@ -1626,7 +1626,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributes {
 	AttributeName: *string,
@@ -1696,7 +1696,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSampling.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 &googlenetworkservicestelemetrypolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSampling {
 	Enabled: interface{},
@@ -1748,7 +1748,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyMetricsConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyMetricsConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesTelemetryPolicyMetricsConfigurationOutputReference
 ```
@@ -2026,7 +2026,7 @@ func InternalValue() GoogleNetworkServicesTelemetryPolicyMetricsConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTelemetryTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTelemetryTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesTelemetryPolicyTelemetryTargetOutputReference
 ```
@@ -2297,7 +2297,7 @@ func InternalValue() GoogleNetworkServicesTelemetryPolicyTelemetryTarget
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesTelemetryPolicyTimeoutsOutputReference
 ```
@@ -2633,7 +2633,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesList
 ```
@@ -2793,7 +2793,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleNetworkServicesTelemetryPolicyTracingConfigurationCustomSpanAttributesOutputReference
 ```
@@ -3140,7 +3140,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTracingConfigurationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesTelemetryPolicyTracingConfigurationOutputReference
 ```
@@ -3502,7 +3502,7 @@ func InternalValue() GoogleNetworkServicesTelemetryPolicyTracingConfiguration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesTelemetryPolicy.GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSamplingOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicestelemetrypolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicestelemetrypolicy"
 
 googlenetworkservicestelemetrypolicy.NewGoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSamplingOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesTelemetryPolicyTracingConfigurationParentBasedSamplingOutputReference
 ```

@@ -2118,108 +2118,12 @@ export interface GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout 
   readonly seconds: number;
 }
 
-export function googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToTerraform(struct?: GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeoutOutputReference | GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToHclTerraform(struct?: GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeoutOutputReference | GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeoutOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToHclTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceCircuitBreakers {
   /**
@@ -2278,7 +2182,7 @@ export function googleComputeRegionBackendServiceCircuitBreakersToTerraform(stru
     max_requests: cdktn.numberToTerraform(struct!.maxRequests),
     max_requests_per_connection: cdktn.numberToTerraform(struct!.maxRequestsPerConnection),
     max_retries: cdktn.numberToTerraform(struct!.maxRetries),
-    connect_timeout: googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToTerraform(struct!.connectTimeout),
+    connect_timeout: googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct!.connectTimeout),
   }
 }
 
@@ -2320,10 +2224,10 @@ export function googleComputeRegionBackendServiceCircuitBreakersToHclTerraform(s
       storageClassType: "number",
     },
     connect_timeout: {
-      value: googleComputeRegionBackendServiceCircuitBreakersConnectTimeoutToHclTerraform(struct!.connectTimeout),
+      value: googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.connectTimeout),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeoutList",
+      storageClassType: "GoogleComputeRegionBackendServiceOutlierDetectionIntervalList",
     },
   };
 
@@ -2474,7 +2378,7 @@ export class GoogleComputeRegionBackendServiceCircuitBreakersOutputReference ext
   }
 
   // connect_timeout - computed: false, optional: true, required: false
-  private _connectTimeout = new GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeoutOutputReference(this, "connect_timeout");
+  private _connectTimeout = new GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference(this, "connect_timeout");
   public get connectTimeout() {
     return this._connectTimeout;
   }
@@ -2485,7 +2389,7 @@ export class GoogleComputeRegionBackendServiceCircuitBreakersOutputReference ext
     this._connectTimeout.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get connectTimeoutInput() {
+  public get connectTimeoutInput(): GoogleComputeRegionBackendServiceCircuitBreakersConnectTimeout | undefined {
     return this._connectTimeout.internalValue;
   }
 }
@@ -2724,108 +2628,12 @@ export interface GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl {
   readonly seconds: number;
 }
 
-export function googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToTerraform(struct?: GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtlOutputReference | GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct?: GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtlOutputReference | GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceConsistentHashHttpCookie {
   /**
@@ -2856,7 +2664,7 @@ export function googleComputeRegionBackendServiceConsistentHashHttpCookieToTerra
   return {
     name: cdktn.stringToTerraform(struct!.name),
     path: cdktn.stringToTerraform(struct!.path),
-    ttl: googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToTerraform(struct!.ttl),
+    ttl: googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct!.ttl),
   }
 }
 
@@ -2880,10 +2688,10 @@ export function googleComputeRegionBackendServiceConsistentHashHttpCookieToHclTe
       storageClassType: "string",
     },
     ttl: {
-      value: googleComputeRegionBackendServiceConsistentHashHttpCookieTtlToHclTerraform(struct!.ttl),
+      value: googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.ttl),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtlList",
+      storageClassType: "GoogleComputeRegionBackendServiceOutlierDetectionIntervalList",
     },
   };
 
@@ -2968,7 +2776,7 @@ export class GoogleComputeRegionBackendServiceConsistentHashHttpCookieOutputRefe
   }
 
   // ttl - computed: false, optional: true, required: false
-  private _ttl = new GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtlOutputReference(this, "ttl");
+  private _ttl = new GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference(this, "ttl");
   public get ttl() {
     return this._ttl;
   }
@@ -2979,7 +2787,7 @@ export class GoogleComputeRegionBackendServiceConsistentHashHttpCookieOutputRefe
     this._ttl.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get ttlInput() {
+  public get ttlInput(): GoogleComputeRegionBackendServiceConsistentHashHttpCookieTtl | undefined {
     return this._ttl.internalValue;
   }
 }
@@ -4421,110 +4229,11 @@ export interface GoogleComputeRegionBackendServiceLogConfigResponseHeaders {
 }
 
 export function googleComputeRegionBackendServiceLogConfigResponseHeadersToTerraform(struct?: GoogleComputeRegionBackendServiceLogConfigResponseHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    header_name: cdktn.stringToTerraform(struct!.headerName),
-  }
+  return googleComputeRegionBackendServiceLogConfigRequestHeadersToTerraform(struct);
 }
-
 
 export function googleComputeRegionBackendServiceLogConfigResponseHeadersToHclTerraform(struct?: GoogleComputeRegionBackendServiceLogConfigResponseHeaders | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    header_name: {
-      value: cdktn.stringToHclTerraform(struct!.headerName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceLogConfigResponseHeadersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceLogConfigResponseHeaders | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._headerName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.headerName = this._headerName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceLogConfigResponseHeaders | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._headerName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._headerName = value.headerName;
-    }
-  }
-
-  // header_name - computed: false, optional: false, required: true
-  private _headerName?: string; 
-  public get headerName() {
-    return this.getStringAttribute('header_name');
-  }
-  public set headerName(value: string) {
-    this._headerName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get headerNameInput() {
-    return this._headerName;
-  }
-}
-
-export class GoogleComputeRegionBackendServiceLogConfigResponseHeadersList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeRegionBackendServiceLogConfigResponseHeaders[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeRegionBackendServiceLogConfigResponseHeadersOutputReference {
-    return new GoogleComputeRegionBackendServiceLogConfigResponseHeadersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeRegionBackendServiceLogConfigRequestHeadersToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceLogConfig {
   /**
@@ -4580,7 +4289,7 @@ export function googleComputeRegionBackendServiceLogConfigToTerraform(struct?: G
     optional_mode: cdktn.stringToTerraform(struct!.optionalMode),
     sample_rate: cdktn.numberToTerraform(struct!.sampleRate),
     request_headers: cdktn.listMapper(googleComputeRegionBackendServiceLogConfigRequestHeadersToTerraform, true)(struct!.requestHeaders),
-    response_headers: cdktn.listMapper(googleComputeRegionBackendServiceLogConfigResponseHeadersToTerraform, true)(struct!.responseHeaders),
+    response_headers: cdktn.listMapper(googleComputeRegionBackendServiceLogConfigRequestHeadersToTerraform, true)(struct!.responseHeaders),
   }
 }
 
@@ -4622,10 +4331,10 @@ export function googleComputeRegionBackendServiceLogConfigToHclTerraform(struct?
       storageClassType: "GoogleComputeRegionBackendServiceLogConfigRequestHeadersList",
     },
     response_headers: {
-      value: cdktn.listMapperHcl(googleComputeRegionBackendServiceLogConfigResponseHeadersToHclTerraform, true)(struct!.responseHeaders),
+      value: cdktn.listMapperHcl(googleComputeRegionBackendServiceLogConfigRequestHeadersToHclTerraform, true)(struct!.responseHeaders),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeRegionBackendServiceLogConfigResponseHeadersList",
+      storageClassType: "GoogleComputeRegionBackendServiceLogConfigRequestHeadersList",
     },
   };
 
@@ -4776,7 +4485,7 @@ export class GoogleComputeRegionBackendServiceLogConfigOutputReference extends c
   }
 
   // response_headers - computed: false, optional: true, required: false
-  private _responseHeaders = new GoogleComputeRegionBackendServiceLogConfigResponseHeadersList(this, "response_headers", false);
+  private _responseHeaders = new GoogleComputeRegionBackendServiceLogConfigRequestHeadersList(this, "response_headers", false);
   public get responseHeaders() {
     return this._responseHeaders;
   }
@@ -4787,7 +4496,7 @@ export class GoogleComputeRegionBackendServiceLogConfigOutputReference extends c
     this._responseHeaders.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get responseHeadersInput() {
+  public get responseHeadersInput(): GoogleComputeRegionBackendServiceLogConfigResponseHeaders[] | cdktn.IResolvable | undefined {
     return this._responseHeaders.internalValue;
   }
 }
@@ -5020,108 +4729,12 @@ export interface GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTi
   readonly seconds: number;
 }
 
-export function googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeOutputReference | GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeOutputReference | GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceOutlierDetectionInterval {
   /**
@@ -5351,7 +4964,7 @@ export function googleComputeRegionBackendServiceOutlierDetectionToTerraform(str
     success_rate_minimum_hosts: cdktn.numberToTerraform(struct!.successRateMinimumHosts),
     success_rate_request_volume: cdktn.numberToTerraform(struct!.successRateRequestVolume),
     success_rate_stdev_factor: cdktn.numberToTerraform(struct!.successRateStdevFactor),
-    base_ejection_time: googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToTerraform(struct!.baseEjectionTime),
+    base_ejection_time: googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct!.baseEjectionTime),
     interval: googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct!.interval),
   }
 }
@@ -5418,10 +5031,10 @@ export function googleComputeRegionBackendServiceOutlierDetectionToHclTerraform(
       storageClassType: "number",
     },
     base_ejection_time: {
-      value: googleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeToHclTerraform(struct!.baseEjectionTime),
+      value: googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.baseEjectionTime),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeList",
+      storageClassType: "GoogleComputeRegionBackendServiceOutlierDetectionIntervalList",
     },
     interval: {
       value: googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct!.interval),
@@ -5672,7 +5285,7 @@ export class GoogleComputeRegionBackendServiceOutlierDetectionOutputReference ex
   }
 
   // base_ejection_time - computed: false, optional: true, required: false
-  private _baseEjectionTime = new GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTimeOutputReference(this, "base_ejection_time");
+  private _baseEjectionTime = new GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference(this, "base_ejection_time");
   public get baseEjectionTime() {
     return this._baseEjectionTime;
   }
@@ -5683,7 +5296,7 @@ export class GoogleComputeRegionBackendServiceOutlierDetectionOutputReference ex
     this._baseEjectionTime.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get baseEjectionTimeInput() {
+  public get baseEjectionTimeInput(): GoogleComputeRegionBackendServiceOutlierDetectionBaseEjectionTime | undefined {
     return this._baseEjectionTime.internalValue;
   }
 
@@ -5810,108 +5423,12 @@ export interface GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl
   readonly seconds: number;
 }
 
-export function googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct?: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtlOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToTerraform(struct);
 }
 
-
-export function googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct?: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtlOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtlOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct?: GoogleComputeRegionBackendServiceOutlierDetectionIntervalOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl): any {
+  return googleComputeRegionBackendServiceOutlierDetectionIntervalToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceStrongSessionAffinityCookie {
   /**
@@ -5934,140 +5451,12 @@ export interface GoogleComputeRegionBackendServiceStrongSessionAffinityCookie {
   readonly ttl?: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl;
 }
 
-export function googleComputeRegionBackendServiceStrongSessionAffinityCookieToTerraform(struct?: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    path: cdktn.stringToTerraform(struct!.path),
-    ttl: googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToTerraform(struct!.ttl),
-  }
+export function googleComputeRegionBackendServiceStrongSessionAffinityCookieToTerraform(struct?: GoogleComputeRegionBackendServiceConsistentHashHttpCookieOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookie): any {
+  return googleComputeRegionBackendServiceConsistentHashHttpCookieToTerraform(struct);
 }
 
-
-export function googleComputeRegionBackendServiceStrongSessionAffinityCookieToHclTerraform(struct?: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookie): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    path: {
-      value: cdktn.stringToHclTerraform(struct!.path),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    ttl: {
-      value: googleComputeRegionBackendServiceStrongSessionAffinityCookieTtlToHclTerraform(struct!.ttl),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtlList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionBackendServiceStrongSessionAffinityCookieOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionBackendServiceStrongSessionAffinityCookie | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._path !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.path = this._path;
-    }
-    if (this._ttl?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ttl = this._ttl?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionBackendServiceStrongSessionAffinityCookie | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._path = undefined;
-      this._ttl.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._path = value.path;
-      this._ttl.internalValue = value.ttl;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // path - computed: false, optional: true, required: false
-  private _path?: string; 
-  public get path() {
-    return this.getStringAttribute('path');
-  }
-  public set path(value: string) {
-    this._path = value;
-  }
-  public resetPath() {
-    this._path = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get pathInput() {
-    return this._path;
-  }
-
-  // ttl - computed: false, optional: true, required: false
-  private _ttl = new GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtlOutputReference(this, "ttl");
-  public get ttl() {
-    return this._ttl;
-  }
-  public putTtl(value: GoogleComputeRegionBackendServiceStrongSessionAffinityCookieTtl) {
-    this._ttl.internalValue = value;
-  }
-  public resetTtl() {
-    this._ttl.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ttlInput() {
-    return this._ttl.internalValue;
-  }
+export function googleComputeRegionBackendServiceStrongSessionAffinityCookieToHclTerraform(struct?: GoogleComputeRegionBackendServiceConsistentHashHttpCookieOutputReference | GoogleComputeRegionBackendServiceStrongSessionAffinityCookie): any {
+  return googleComputeRegionBackendServiceConsistentHashHttpCookieToHclTerraform(struct);
 }
 export interface GoogleComputeRegionBackendServiceSubsetting {
   /**
@@ -7363,7 +6752,7 @@ export class GoogleComputeRegionBackendService extends cdktn.TerraformResource {
   }
 
   // strong_session_affinity_cookie - computed: false, optional: true, required: false
-  private _strongSessionAffinityCookie = new GoogleComputeRegionBackendServiceStrongSessionAffinityCookieOutputReference(this, "strong_session_affinity_cookie");
+  private _strongSessionAffinityCookie = new GoogleComputeRegionBackendServiceConsistentHashHttpCookieOutputReference(this, "strong_session_affinity_cookie");
   public get strongSessionAffinityCookie() {
     return this._strongSessionAffinityCookie;
   }
@@ -7374,7 +6763,7 @@ export class GoogleComputeRegionBackendService extends cdktn.TerraformResource {
     this._strongSessionAffinityCookie.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get strongSessionAffinityCookieInput() {
+  public get strongSessionAffinityCookieInput(): GoogleComputeRegionBackendServiceStrongSessionAffinityCookie | undefined {
     return this._strongSessionAffinityCookie.internalValue;
   }
 
@@ -7466,7 +6855,7 @@ export class GoogleComputeRegionBackendService extends cdktn.TerraformResource {
       network_pass_through_lb_traffic_policy: googleComputeRegionBackendServiceNetworkPassThroughLbTrafficPolicyToTerraform(this._networkPassThroughLbTrafficPolicy.internalValue),
       outlier_detection: googleComputeRegionBackendServiceOutlierDetectionToTerraform(this._outlierDetection.internalValue),
       params: googleComputeRegionBackendServiceParamsToTerraform(this._params.internalValue),
-      strong_session_affinity_cookie: googleComputeRegionBackendServiceStrongSessionAffinityCookieToTerraform(this._strongSessionAffinityCookie.internalValue),
+      strong_session_affinity_cookie: googleComputeRegionBackendServiceConsistentHashHttpCookieToTerraform(this._strongSessionAffinityCookie.internalValue),
       subsetting: googleComputeRegionBackendServiceSubsettingToTerraform(this._subsetting.internalValue),
       timeouts: googleComputeRegionBackendServiceTimeoutsToTerraform(this._timeouts.internalValue),
       tls_settings: googleComputeRegionBackendServiceTlsSettingsToTerraform(this._tlsSettings.internalValue),
@@ -7680,10 +7069,10 @@ export class GoogleComputeRegionBackendService extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeRegionBackendServiceParamsList",
       },
       strong_session_affinity_cookie: {
-        value: googleComputeRegionBackendServiceStrongSessionAffinityCookieToHclTerraform(this._strongSessionAffinityCookie.internalValue),
+        value: googleComputeRegionBackendServiceConsistentHashHttpCookieToHclTerraform(this._strongSessionAffinityCookie.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeRegionBackendServiceStrongSessionAffinityCookieList",
+        storageClassType: "GoogleComputeRegionBackendServiceConsistentHashHttpCookieList",
       },
       subsetting: {
         value: googleComputeRegionBackendServiceSubsettingToHclTerraform(this._subsetting.internalValue),

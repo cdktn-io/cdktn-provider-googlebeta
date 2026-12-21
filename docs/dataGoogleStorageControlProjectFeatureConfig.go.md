@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfig(scope Construct, id *string, config DataGoogleStorageControlProjectFeatureConfigConfig) DataGoogleStorageControlProjectFeatureConfig
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfig.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfig_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfig.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfig_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeat
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfig.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfig_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeat
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfig.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfig_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -768,7 +768,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 &datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfig {
 
@@ -781,7 +781,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModels.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 &datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModels {
 
@@ -794,7 +794,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 &datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfigConfig {
 	Connection: interface{},
@@ -946,7 +946,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilter.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 &datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfigFilter {
 
@@ -959,7 +959,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBuckets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 &datagooglestoragecontrolprojectfeatureconfig.DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBuckets {
 
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigList
 ```
@@ -1123,7 +1123,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsList
 ```
@@ -1272,7 +1272,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigModelsOutputReference
 ```
@@ -1550,7 +1550,7 @@ func InternalValue() DataGoogleStorageControlProjectFeatureConfigAutoAnnotateCon
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleStorageControlProjectFeatureConfigAutoAnnotateConfigOutputReference
 ```
@@ -1839,7 +1839,7 @@ func InternalValue() DataGoogleStorageControlProjectFeatureConfigAutoAnnotateCon
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsList
 ```
@@ -1988,7 +1988,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleStorageControlProjectFeatureConfigFilterIncludedCloudStorageBucketsOutputReference
 ```
@@ -2266,7 +2266,7 @@ func InternalValue() DataGoogleStorageControlProjectFeatureConfigFilterIncludedC
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilterList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigFilterList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleStorageControlProjectFeatureConfigFilterList
 ```
@@ -2415,7 +2415,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleStorageControlProjectFeatureConfig.DataGoogleStorageControlProjectFeatureConfigFilterOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglestoragecontrolprojectfeatureconfig"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/storagecontrol/v23/datagooglestoragecontrolprojectfeatureconfig"
 
 datagooglestoragecontrolprojectfeatureconfig.NewDataGoogleStorageControlProjectFeatureConfigFilterOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleStorageControlProjectFeatureConfigFilterOutputReference
 ```

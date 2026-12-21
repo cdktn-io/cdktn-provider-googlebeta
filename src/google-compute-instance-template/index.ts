@@ -937,169 +937,12 @@ export interface GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey {
   readonly rsaEncryptedKey?: string;
 }
 
-export function googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference | GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_self_link: cdktn.stringToTerraform(struct!.kmsKeySelfLink),
-    kms_key_service_account: cdktn.stringToTerraform(struct!.kmsKeyServiceAccount),
-    raw_key: cdktn.stringToTerraform(struct!.rawKey),
-    rsa_encrypted_key: cdktn.stringToTerraform(struct!.rsaEncryptedKey),
-  }
+export function googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct?: GoogleComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference | GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
+  return googleComputeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct);
 }
 
-
-export function googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference | GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_self_link: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeySelfLink),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    kms_key_service_account: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyServiceAccount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    raw_key: {
-      value: cdktn.stringToHclTerraform(struct!.rawKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    rsa_encrypted_key: {
-      value: cdktn.stringToHclTerraform(struct!.rsaEncryptedKey),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeySelfLink !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeySelfLink = this._kmsKeySelfLink;
-    }
-    if (this._kmsKeyServiceAccount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyServiceAccount = this._kmsKeyServiceAccount;
-    }
-    if (this._rawKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rawKey = this._rawKey;
-    }
-    if (this._rsaEncryptedKey !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.rsaEncryptedKey = this._rsaEncryptedKey;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeySelfLink = undefined;
-      this._kmsKeyServiceAccount = undefined;
-      this._rawKey = undefined;
-      this._rsaEncryptedKey = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeySelfLink = value.kmsKeySelfLink;
-      this._kmsKeyServiceAccount = value.kmsKeyServiceAccount;
-      this._rawKey = value.rawKey;
-      this._rsaEncryptedKey = value.rsaEncryptedKey;
-    }
-  }
-
-  // kms_key_self_link - computed: false, optional: true, required: false
-  private _kmsKeySelfLink?: string; 
-  public get kmsKeySelfLink() {
-    return this.getStringAttribute('kms_key_self_link');
-  }
-  public set kmsKeySelfLink(value: string) {
-    this._kmsKeySelfLink = value;
-  }
-  public resetKmsKeySelfLink() {
-    this._kmsKeySelfLink = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeySelfLinkInput() {
-    return this._kmsKeySelfLink;
-  }
-
-  // kms_key_service_account - computed: false, optional: true, required: false
-  private _kmsKeyServiceAccount?: string; 
-  public get kmsKeyServiceAccount() {
-    return this.getStringAttribute('kms_key_service_account');
-  }
-  public set kmsKeyServiceAccount(value: string) {
-    this._kmsKeyServiceAccount = value;
-  }
-  public resetKmsKeyServiceAccount() {
-    this._kmsKeyServiceAccount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyServiceAccountInput() {
-    return this._kmsKeyServiceAccount;
-  }
-
-  // raw_key - computed: false, optional: true, required: false
-  private _rawKey?: string; 
-  public get rawKey() {
-    return this.getStringAttribute('raw_key');
-  }
-  public set rawKey(value: string) {
-    this._rawKey = value;
-  }
-  public resetRawKey() {
-    this._rawKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rawKeyInput() {
-    return this._rawKey;
-  }
-
-  // rsa_encrypted_key - computed: false, optional: true, required: false
-  private _rsaEncryptedKey?: string; 
-  public get rsaEncryptedKey() {
-    return this.getStringAttribute('rsa_encrypted_key');
-  }
-  public set rsaEncryptedKey(value: string) {
-    this._rsaEncryptedKey = value;
-  }
-  public resetRsaEncryptedKey() {
-    this._rsaEncryptedKey = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get rsaEncryptedKeyInput() {
-    return this._rsaEncryptedKey;
-  }
+export function googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct?: GoogleComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference | GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey): any {
+  return googleComputeInstanceTemplateDiskSourceImageEncryptionKeyToHclTerraform(struct);
 }
 export interface GoogleComputeInstanceTemplateDisk {
   /**
@@ -1273,7 +1116,7 @@ export function googleComputeInstanceTemplateDiskToTerraform(struct?: GoogleComp
     type: cdktn.stringToTerraform(struct!.type),
     disk_encryption_key: googleComputeInstanceTemplateDiskDiskEncryptionKeyToTerraform(struct!.diskEncryptionKey),
     source_image_encryption_key: googleComputeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct!.sourceImageEncryptionKey),
-    source_snapshot_encryption_key: googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToTerraform(struct!.sourceSnapshotEncryptionKey),
+    source_snapshot_encryption_key: googleComputeInstanceTemplateDiskSourceImageEncryptionKeyToTerraform(struct!.sourceSnapshotEncryptionKey),
   }
 }
 
@@ -1417,10 +1260,10 @@ export function googleComputeInstanceTemplateDiskToHclTerraform(struct?: GoogleC
       storageClassType: "GoogleComputeInstanceTemplateDiskSourceImageEncryptionKeyList",
     },
     source_snapshot_encryption_key: {
-      value: googleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyToHclTerraform(struct!.sourceSnapshotEncryptionKey),
+      value: googleComputeInstanceTemplateDiskSourceImageEncryptionKeyToHclTerraform(struct!.sourceSnapshotEncryptionKey),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyList",
+      storageClassType: "GoogleComputeInstanceTemplateDiskSourceImageEncryptionKeyList",
     },
   };
 
@@ -1957,7 +1800,7 @@ export class GoogleComputeInstanceTemplateDiskOutputReference extends cdktn.Comp
   }
 
   // source_snapshot_encryption_key - computed: false, optional: true, required: false
-  private _sourceSnapshotEncryptionKey = new GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
+  private _sourceSnapshotEncryptionKey = new GoogleComputeInstanceTemplateDiskSourceImageEncryptionKeyOutputReference(this, "source_snapshot_encryption_key");
   public get sourceSnapshotEncryptionKey() {
     return this._sourceSnapshotEncryptionKey;
   }
@@ -1968,7 +1811,7 @@ export class GoogleComputeInstanceTemplateDiskOutputReference extends cdktn.Comp
     this._sourceSnapshotEncryptionKey.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sourceSnapshotEncryptionKeyInput() {
+  public get sourceSnapshotEncryptionKeyInput(): GoogleComputeInstanceTemplateDiskSourceSnapshotEncryptionKey | undefined {
     return this._sourceSnapshotEncryptionKey.internalValue;
   }
 }
@@ -2463,139 +2306,11 @@ export interface GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range {
 }
 
 export function googleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeToTerraform(struct?: GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    ip_cidr_range: cdktn.stringToTerraform(struct!.ipCidrRange),
-    subnetwork_range_name: cdktn.stringToTerraform(struct!.subnetworkRangeName),
-  }
+  return googleComputeInstanceTemplateNetworkInterfaceAliasIpRangeToTerraform(struct);
 }
-
 
 export function googleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeToHclTerraform(struct?: GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    ip_cidr_range: {
-      value: cdktn.stringToHclTerraform(struct!.ipCidrRange),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    subnetwork_range_name: {
-      value: cdktn.stringToHclTerraform(struct!.subnetworkRangeName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._ipCidrRange !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.ipCidrRange = this._ipCidrRange;
-    }
-    if (this._subnetworkRangeName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.subnetworkRangeName = this._subnetworkRangeName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._ipCidrRange = undefined;
-      this._subnetworkRangeName = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._ipCidrRange = value.ipCidrRange;
-      this._subnetworkRangeName = value.subnetworkRangeName;
-    }
-  }
-
-  // ip_cidr_range - computed: false, optional: false, required: true
-  private _ipCidrRange?: string; 
-  public get ipCidrRange() {
-    return this.getStringAttribute('ip_cidr_range');
-  }
-  public set ipCidrRange(value: string) {
-    this._ipCidrRange = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get ipCidrRangeInput() {
-    return this._ipCidrRange;
-  }
-
-  // subnetwork_range_name - computed: false, optional: true, required: false
-  private _subnetworkRangeName?: string; 
-  public get subnetworkRangeName() {
-    return this.getStringAttribute('subnetwork_range_name');
-  }
-  public set subnetworkRangeName(value: string) {
-    this._subnetworkRangeName = value;
-  }
-  public resetSubnetworkRangeName() {
-    this._subnetworkRangeName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get subnetworkRangeNameInput() {
-    return this._subnetworkRangeName;
-  }
-}
-
-export class GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeList extends cdktn.ComplexList {
-  public internalValue? : GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeOutputReference {
-    return new GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleComputeInstanceTemplateNetworkInterfaceAliasIpRangeToHclTerraform(struct);
 }
 export interface GoogleComputeInstanceTemplateNetworkInterfaceIpv6AccessConfig {
   /**
@@ -2865,7 +2580,7 @@ export function googleComputeInstanceTemplateNetworkInterfaceToTerraform(struct?
     vlan: cdktn.numberToTerraform(struct!.vlan),
     access_config: cdktn.listMapper(googleComputeInstanceTemplateNetworkInterfaceAccessConfigToTerraform, true)(struct!.accessConfig),
     alias_ip_range: cdktn.listMapper(googleComputeInstanceTemplateNetworkInterfaceAliasIpRangeToTerraform, true)(struct!.aliasIpRange),
-    alias_ipv6_range: cdktn.listMapper(googleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeToTerraform, true)(struct!.aliasIpv6Range),
+    alias_ipv6_range: cdktn.listMapper(googleComputeInstanceTemplateNetworkInterfaceAliasIpRangeToTerraform, true)(struct!.aliasIpv6Range),
     ipv6_access_config: cdktn.listMapper(googleComputeInstanceTemplateNetworkInterfaceIpv6AccessConfigToTerraform, true)(struct!.ipv6AccessConfig),
   }
 }
@@ -2974,10 +2689,10 @@ export function googleComputeInstanceTemplateNetworkInterfaceToHclTerraform(stru
       storageClassType: "GoogleComputeInstanceTemplateNetworkInterfaceAliasIpRangeList",
     },
     alias_ipv6_range: {
-      value: cdktn.listMapperHcl(googleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeToHclTerraform, true)(struct!.aliasIpv6Range),
+      value: cdktn.listMapperHcl(googleComputeInstanceTemplateNetworkInterfaceAliasIpRangeToHclTerraform, true)(struct!.aliasIpv6Range),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeList",
+      storageClassType: "GoogleComputeInstanceTemplateNetworkInterfaceAliasIpRangeList",
     },
     ipv6_access_config: {
       value: cdktn.listMapperHcl(googleComputeInstanceTemplateNetworkInterfaceIpv6AccessConfigToHclTerraform, true)(struct!.ipv6AccessConfig),
@@ -3409,7 +3124,7 @@ export class GoogleComputeInstanceTemplateNetworkInterfaceOutputReference extend
   }
 
   // alias_ipv6_range - computed: false, optional: true, required: false
-  private _aliasIpv6Range = new GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6RangeList(this, "alias_ipv6_range", false);
+  private _aliasIpv6Range = new GoogleComputeInstanceTemplateNetworkInterfaceAliasIpRangeList(this, "alias_ipv6_range", false);
   public get aliasIpv6Range() {
     return this._aliasIpv6Range;
   }
@@ -3420,7 +3135,7 @@ export class GoogleComputeInstanceTemplateNetworkInterfaceOutputReference extend
     this._aliasIpv6Range.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get aliasIpv6RangeInput() {
+  public get aliasIpv6RangeInput(): GoogleComputeInstanceTemplateNetworkInterfaceAliasIpv6Range[] | cdktn.IResolvable | undefined {
     return this._aliasIpv6Range.internalValue;
   }
 
@@ -3795,108 +3510,12 @@ export interface GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurat
   readonly seconds: number;
 }
 
-export function googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToTerraform(struct?: GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationOutputReference | GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToTerraform(struct?: GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration): any {
+  return googleComputeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct);
 }
 
-
-export function googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToHclTerraform(struct?: GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationOutputReference | GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToHclTerraform(struct?: GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration): any {
+  return googleComputeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface GoogleComputeInstanceTemplateSchedulingGracefulShutdown {
   /**
@@ -3920,7 +3539,7 @@ export function googleComputeInstanceTemplateSchedulingGracefulShutdownToTerrafo
   }
   return {
     enabled: cdktn.booleanToTerraform(struct!.enabled),
-    max_duration: googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToTerraform(struct!.maxDuration),
+    max_duration: googleComputeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct!.maxDuration),
   }
 }
 
@@ -3938,10 +3557,10 @@ export function googleComputeInstanceTemplateSchedulingGracefulShutdownToHclTerr
       storageClassType: "boolean",
     },
     max_duration: {
-      value: googleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationToHclTerraform(struct!.maxDuration),
+      value: googleComputeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct!.maxDuration),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationList",
+      storageClassType: "GoogleComputeInstanceTemplateSchedulingMaxRunDurationList",
     },
   };
 
@@ -4001,7 +3620,7 @@ export class GoogleComputeInstanceTemplateSchedulingGracefulShutdownOutputRefere
   }
 
   // max_duration - computed: false, optional: true, required: false
-  private _maxDuration = new GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDurationOutputReference(this, "max_duration");
+  private _maxDuration = new GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference(this, "max_duration");
   public get maxDuration() {
     return this._maxDuration;
   }
@@ -4012,7 +3631,7 @@ export class GoogleComputeInstanceTemplateSchedulingGracefulShutdownOutputRefere
     this._maxDuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get maxDurationInput() {
+  public get maxDurationInput(): GoogleComputeInstanceTemplateSchedulingGracefulShutdownMaxDuration | undefined {
     return this._maxDuration.internalValue;
   }
 }
@@ -4566,108 +4185,12 @@ export interface GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration
   readonly seconds: number;
 }
 
-export function googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct?: GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference | GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct?: GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
+  return googleComputeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct);
 }
 
-
-export function googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct?: GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference | GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: false, required: true
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct?: GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference | GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration): any {
+  return googleComputeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct);
 }
 export interface GoogleComputeInstanceTemplateScheduling {
   /**
@@ -4798,7 +4321,7 @@ export function googleComputeInstanceTemplateSchedulingToTerraform(struct?: Goog
     max_run_duration: googleComputeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct!.maxRunDuration),
     node_affinities: cdktn.listMapper(googleComputeInstanceTemplateSchedulingNodeAffinitiesToTerraform, true)(struct!.nodeAffinities),
     on_instance_stop_action: googleComputeInstanceTemplateSchedulingOnInstanceStopActionToTerraform(struct!.onInstanceStopAction),
-    preemption_notice_duration: googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToTerraform(struct!.preemptionNoticeDuration),
+    preemption_notice_duration: googleComputeInstanceTemplateSchedulingMaxRunDurationToTerraform(struct!.preemptionNoticeDuration),
   }
 }
 
@@ -4906,10 +4429,10 @@ export function googleComputeInstanceTemplateSchedulingToHclTerraform(struct?: G
       storageClassType: "GoogleComputeInstanceTemplateSchedulingOnInstanceStopActionList",
     },
     preemption_notice_duration: {
-      value: googleComputeInstanceTemplateSchedulingPreemptionNoticeDurationToHclTerraform(struct!.preemptionNoticeDuration),
+      value: googleComputeInstanceTemplateSchedulingMaxRunDurationToHclTerraform(struct!.preemptionNoticeDuration),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDurationList",
+      storageClassType: "GoogleComputeInstanceTemplateSchedulingMaxRunDurationList",
     },
   };
 
@@ -5302,7 +4825,7 @@ export class GoogleComputeInstanceTemplateSchedulingOutputReference extends cdkt
   }
 
   // preemption_notice_duration - computed: false, optional: true, required: false
-  private _preemptionNoticeDuration = new GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDurationOutputReference(this, "preemption_notice_duration");
+  private _preemptionNoticeDuration = new GoogleComputeInstanceTemplateSchedulingMaxRunDurationOutputReference(this, "preemption_notice_duration");
   public get preemptionNoticeDuration() {
     return this._preemptionNoticeDuration;
   }
@@ -5313,7 +4836,7 @@ export class GoogleComputeInstanceTemplateSchedulingOutputReference extends cdkt
     this._preemptionNoticeDuration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get preemptionNoticeDurationInput() {
+  public get preemptionNoticeDurationInput(): GoogleComputeInstanceTemplateSchedulingPreemptionNoticeDuration | undefined {
     return this._preemptionNoticeDuration.internalValue;
   }
 }

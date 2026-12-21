@@ -93,86 +93,11 @@ export interface GoogleBigqueryJobStatusErrorResult {
 }
 
 export function googleBigqueryJobStatusErrorResultToTerraform(struct?: GoogleBigqueryJobStatusErrorResult): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleBigqueryJobStatusErrorsToTerraform(struct);
 }
-
 
 export function googleBigqueryJobStatusErrorResultToHclTerraform(struct?: GoogleBigqueryJobStatusErrorResult): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleBigqueryJobStatusErrorResultOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleBigqueryJobStatusErrorResult | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobStatusErrorResult | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // location - computed: true, optional: false, required: false
-  public get location() {
-    return this.getStringAttribute('location');
-  }
-
-  // message - computed: true, optional: false, required: false
-  public get message() {
-    return this.getStringAttribute('message');
-  }
-
-  // reason - computed: true, optional: false, required: false
-  public get reason() {
-    return this.getStringAttribute('reason');
-  }
-}
-
-export class GoogleBigqueryJobStatusErrorResultList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleBigqueryJobStatusErrorResultOutputReference {
-    return new GoogleBigqueryJobStatusErrorResultOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleBigqueryJobStatusErrorsToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobStatusErrors {
 }
@@ -311,7 +236,7 @@ export class GoogleBigqueryJobStatusOutputReference extends cdktn.ComplexObject 
   }
 
   // error_result - computed: true, optional: false, required: false
-  private _errorResult = new GoogleBigqueryJobStatusErrorResultList(this, "error_result", false);
+  private _errorResult = new GoogleBigqueryJobStatusErrorsList(this, "error_result", false);
   public get errorResult() {
     return this._errorResult;
   }
@@ -457,137 +382,12 @@ export interface GoogleBigqueryJobCopyDestinationTable {
   readonly tableId: string;
 }
 
-export function googleBigqueryJobCopyDestinationTableToTerraform(struct?: GoogleBigqueryJobCopyDestinationTableOutputReference | GoogleBigqueryJobCopyDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_id: cdktn.stringToTerraform(struct!.datasetId),
-    project_id: cdktn.stringToTerraform(struct!.projectId),
-    table_id: cdktn.stringToTerraform(struct!.tableId),
-  }
+export function googleBigqueryJobCopyDestinationTableToTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobCopyDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToTerraform(struct);
 }
 
-
-export function googleBigqueryJobCopyDestinationTableToHclTerraform(struct?: GoogleBigqueryJobCopyDestinationTableOutputReference | GoogleBigqueryJobCopyDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_id: {
-      value: cdktn.stringToHclTerraform(struct!.datasetId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project_id: {
-      value: cdktn.stringToHclTerraform(struct!.projectId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    table_id: {
-      value: cdktn.stringToHclTerraform(struct!.tableId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleBigqueryJobCopyDestinationTableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleBigqueryJobCopyDestinationTable | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetId = this._datasetId;
-    }
-    if (this._projectId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectId = this._projectId;
-    }
-    if (this._tableId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableId = this._tableId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobCopyDestinationTable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._datasetId = undefined;
-      this._projectId = undefined;
-      this._tableId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._datasetId = value.datasetId;
-      this._projectId = value.projectId;
-      this._tableId = value.tableId;
-    }
-  }
-
-  // dataset_id - computed: true, optional: true, required: false
-  private _datasetId?: string; 
-  public get datasetId() {
-    return this.getStringAttribute('dataset_id');
-  }
-  public set datasetId(value: string) {
-    this._datasetId = value;
-  }
-  public resetDatasetId() {
-    this._datasetId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetIdInput() {
-    return this._datasetId;
-  }
-
-  // project_id - computed: true, optional: true, required: false
-  private _projectId?: string; 
-  public get projectId() {
-    return this.getStringAttribute('project_id');
-  }
-  public set projectId(value: string) {
-    this._projectId = value;
-  }
-  public resetProjectId() {
-    this._projectId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectIdInput() {
-    return this._projectId;
-  }
-
-  // table_id - computed: false, optional: false, required: true
-  private _tableId?: string; 
-  public get tableId() {
-    return this.getStringAttribute('table_id');
-  }
-  public set tableId(value: string) {
-    this._tableId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableIdInput() {
-    return this._tableId;
-  }
+export function googleBigqueryJobCopyDestinationTableToHclTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobCopyDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobCopySourceTables {
   /**
@@ -825,7 +625,7 @@ export function googleBigqueryJobCopyToTerraform(struct?: GoogleBigqueryJobCopyO
     create_disposition: cdktn.stringToTerraform(struct!.createDisposition),
     write_disposition: cdktn.stringToTerraform(struct!.writeDisposition),
     destination_encryption_configuration: googleBigqueryJobCopyDestinationEncryptionConfigurationToTerraform(struct!.destinationEncryptionConfiguration),
-    destination_table: googleBigqueryJobCopyDestinationTableToTerraform(struct!.destinationTable),
+    destination_table: googleBigqueryJobExtractSourceTableToTerraform(struct!.destinationTable),
     source_tables: cdktn.listMapper(googleBigqueryJobCopySourceTablesToTerraform, true)(struct!.sourceTables),
   }
 }
@@ -856,10 +656,10 @@ export function googleBigqueryJobCopyToHclTerraform(struct?: GoogleBigqueryJobCo
       storageClassType: "GoogleBigqueryJobCopyDestinationEncryptionConfigurationList",
     },
     destination_table: {
-      value: googleBigqueryJobCopyDestinationTableToHclTerraform(struct!.destinationTable),
+      value: googleBigqueryJobExtractSourceTableToHclTerraform(struct!.destinationTable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleBigqueryJobCopyDestinationTableList",
+      storageClassType: "GoogleBigqueryJobExtractSourceTableList",
     },
     source_tables: {
       value: cdktn.listMapperHcl(googleBigqueryJobCopySourceTablesToHclTerraform, true)(struct!.sourceTables),
@@ -978,7 +778,7 @@ export class GoogleBigqueryJobCopyOutputReference extends cdktn.ComplexObject {
   }
 
   // destination_table - computed: false, optional: true, required: false
-  private _destinationTable = new GoogleBigqueryJobCopyDestinationTableOutputReference(this, "destination_table");
+  private _destinationTable = new GoogleBigqueryJobExtractSourceTableOutputReference(this, "destination_table");
   public get destinationTable() {
     return this._destinationTable;
   }
@@ -989,7 +789,7 @@ export class GoogleBigqueryJobCopyOutputReference extends cdktn.ComplexObject {
     this._destinationTable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationTableInput() {
+  public get destinationTableInput(): GoogleBigqueryJobCopyDestinationTable | undefined {
     return this._destinationTable.internalValue;
   }
 
@@ -1649,84 +1449,12 @@ export interface GoogleBigqueryJobLoadDestinationEncryptionConfiguration {
   readonly kmsKeyName: string;
 }
 
-export function googleBigqueryJobLoadDestinationEncryptionConfigurationToTerraform(struct?: GoogleBigqueryJobLoadDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobLoadDestinationEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function googleBigqueryJobLoadDestinationEncryptionConfigurationToTerraform(struct?: GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobLoadDestinationEncryptionConfiguration): any {
+  return googleBigqueryJobCopyDestinationEncryptionConfigurationToTerraform(struct);
 }
 
-
-export function googleBigqueryJobLoadDestinationEncryptionConfigurationToHclTerraform(struct?: GoogleBigqueryJobLoadDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobLoadDestinationEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleBigqueryJobLoadDestinationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleBigqueryJobLoadDestinationEncryptionConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobLoadDestinationEncryptionConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: false, required: true
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // kms_key_version - computed: true, optional: false, required: false
-  public get kmsKeyVersion() {
-    return this.getStringAttribute('kms_key_version');
-  }
+export function googleBigqueryJobLoadDestinationEncryptionConfigurationToHclTerraform(struct?: GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobLoadDestinationEncryptionConfiguration): any {
+  return googleBigqueryJobCopyDestinationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobLoadDestinationTable {
   /**
@@ -1750,137 +1478,12 @@ export interface GoogleBigqueryJobLoadDestinationTable {
   readonly tableId: string;
 }
 
-export function googleBigqueryJobLoadDestinationTableToTerraform(struct?: GoogleBigqueryJobLoadDestinationTableOutputReference | GoogleBigqueryJobLoadDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_id: cdktn.stringToTerraform(struct!.datasetId),
-    project_id: cdktn.stringToTerraform(struct!.projectId),
-    table_id: cdktn.stringToTerraform(struct!.tableId),
-  }
+export function googleBigqueryJobLoadDestinationTableToTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobLoadDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToTerraform(struct);
 }
 
-
-export function googleBigqueryJobLoadDestinationTableToHclTerraform(struct?: GoogleBigqueryJobLoadDestinationTableOutputReference | GoogleBigqueryJobLoadDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_id: {
-      value: cdktn.stringToHclTerraform(struct!.datasetId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project_id: {
-      value: cdktn.stringToHclTerraform(struct!.projectId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    table_id: {
-      value: cdktn.stringToHclTerraform(struct!.tableId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleBigqueryJobLoadDestinationTableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleBigqueryJobLoadDestinationTable | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetId = this._datasetId;
-    }
-    if (this._projectId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectId = this._projectId;
-    }
-    if (this._tableId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableId = this._tableId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobLoadDestinationTable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._datasetId = undefined;
-      this._projectId = undefined;
-      this._tableId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._datasetId = value.datasetId;
-      this._projectId = value.projectId;
-      this._tableId = value.tableId;
-    }
-  }
-
-  // dataset_id - computed: true, optional: true, required: false
-  private _datasetId?: string; 
-  public get datasetId() {
-    return this.getStringAttribute('dataset_id');
-  }
-  public set datasetId(value: string) {
-    this._datasetId = value;
-  }
-  public resetDatasetId() {
-    this._datasetId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetIdInput() {
-    return this._datasetId;
-  }
-
-  // project_id - computed: true, optional: true, required: false
-  private _projectId?: string; 
-  public get projectId() {
-    return this.getStringAttribute('project_id');
-  }
-  public set projectId(value: string) {
-    this._projectId = value;
-  }
-  public resetProjectId() {
-    this._projectId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectIdInput() {
-    return this._projectId;
-  }
-
-  // table_id - computed: false, optional: false, required: true
-  private _tableId?: string; 
-  public get tableId() {
-    return this.getStringAttribute('table_id');
-  }
-  public set tableId(value: string) {
-    this._tableId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableIdInput() {
-    return this._tableId;
-  }
+export function googleBigqueryJobLoadDestinationTableToHclTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobLoadDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobLoadParquetOptions {
   /**
@@ -2364,8 +1967,8 @@ export function googleBigqueryJobLoadToTerraform(struct?: GoogleBigqueryJobLoadO
     source_format: cdktn.stringToTerraform(struct!.sourceFormat),
     source_uris: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sourceUris),
     write_disposition: cdktn.stringToTerraform(struct!.writeDisposition),
-    destination_encryption_configuration: googleBigqueryJobLoadDestinationEncryptionConfigurationToTerraform(struct!.destinationEncryptionConfiguration),
-    destination_table: googleBigqueryJobLoadDestinationTableToTerraform(struct!.destinationTable),
+    destination_encryption_configuration: googleBigqueryJobCopyDestinationEncryptionConfigurationToTerraform(struct!.destinationEncryptionConfiguration),
+    destination_table: googleBigqueryJobExtractSourceTableToTerraform(struct!.destinationTable),
     parquet_options: googleBigqueryJobLoadParquetOptionsToTerraform(struct!.parquetOptions),
     time_partitioning: googleBigqueryJobLoadTimePartitioningToTerraform(struct!.timePartitioning),
   }
@@ -2481,16 +2084,16 @@ export function googleBigqueryJobLoadToHclTerraform(struct?: GoogleBigqueryJobLo
       storageClassType: "string",
     },
     destination_encryption_configuration: {
-      value: googleBigqueryJobLoadDestinationEncryptionConfigurationToHclTerraform(struct!.destinationEncryptionConfiguration),
+      value: googleBigqueryJobCopyDestinationEncryptionConfigurationToHclTerraform(struct!.destinationEncryptionConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleBigqueryJobLoadDestinationEncryptionConfigurationList",
+      storageClassType: "GoogleBigqueryJobCopyDestinationEncryptionConfigurationList",
     },
     destination_table: {
-      value: googleBigqueryJobLoadDestinationTableToHclTerraform(struct!.destinationTable),
+      value: googleBigqueryJobExtractSourceTableToHclTerraform(struct!.destinationTable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleBigqueryJobLoadDestinationTableList",
+      storageClassType: "GoogleBigqueryJobExtractSourceTableList",
     },
     parquet_options: {
       value: googleBigqueryJobLoadParquetOptionsToHclTerraform(struct!.parquetOptions),
@@ -2932,7 +2535,7 @@ export class GoogleBigqueryJobLoadOutputReference extends cdktn.ComplexObject {
   }
 
   // destination_encryption_configuration - computed: false, optional: true, required: false
-  private _destinationEncryptionConfiguration = new GoogleBigqueryJobLoadDestinationEncryptionConfigurationOutputReference(this, "destination_encryption_configuration");
+  private _destinationEncryptionConfiguration = new GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference(this, "destination_encryption_configuration");
   public get destinationEncryptionConfiguration() {
     return this._destinationEncryptionConfiguration;
   }
@@ -2943,12 +2546,12 @@ export class GoogleBigqueryJobLoadOutputReference extends cdktn.ComplexObject {
     this._destinationEncryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationEncryptionConfigurationInput() {
+  public get destinationEncryptionConfigurationInput(): GoogleBigqueryJobLoadDestinationEncryptionConfiguration | undefined {
     return this._destinationEncryptionConfiguration.internalValue;
   }
 
   // destination_table - computed: false, optional: false, required: true
-  private _destinationTable = new GoogleBigqueryJobLoadDestinationTableOutputReference(this, "destination_table");
+  private _destinationTable = new GoogleBigqueryJobExtractSourceTableOutputReference(this, "destination_table");
   public get destinationTable() {
     return this._destinationTable;
   }
@@ -2956,7 +2559,7 @@ export class GoogleBigqueryJobLoadOutputReference extends cdktn.ComplexObject {
     this._destinationTable.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationTableInput() {
+  public get destinationTableInput(): GoogleBigqueryJobLoadDestinationTable | undefined {
     return this._destinationTable.internalValue;
   }
 
@@ -3273,84 +2876,12 @@ export interface GoogleBigqueryJobQueryDestinationEncryptionConfiguration {
   readonly kmsKeyName: string;
 }
 
-export function googleBigqueryJobQueryDestinationEncryptionConfigurationToTerraform(struct?: GoogleBigqueryJobQueryDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobQueryDestinationEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    kms_key_name: cdktn.stringToTerraform(struct!.kmsKeyName),
-  }
+export function googleBigqueryJobQueryDestinationEncryptionConfigurationToTerraform(struct?: GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobQueryDestinationEncryptionConfiguration): any {
+  return googleBigqueryJobCopyDestinationEncryptionConfigurationToTerraform(struct);
 }
 
-
-export function googleBigqueryJobQueryDestinationEncryptionConfigurationToHclTerraform(struct?: GoogleBigqueryJobQueryDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobQueryDestinationEncryptionConfiguration): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    kms_key_name: {
-      value: cdktn.stringToHclTerraform(struct!.kmsKeyName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleBigqueryJobQueryDestinationEncryptionConfigurationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleBigqueryJobQueryDestinationEncryptionConfiguration | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._kmsKeyName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.kmsKeyName = this._kmsKeyName;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobQueryDestinationEncryptionConfiguration | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._kmsKeyName = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._kmsKeyName = value.kmsKeyName;
-    }
-  }
-
-  // kms_key_name - computed: false, optional: false, required: true
-  private _kmsKeyName?: string; 
-  public get kmsKeyName() {
-    return this.getStringAttribute('kms_key_name');
-  }
-  public set kmsKeyName(value: string) {
-    this._kmsKeyName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get kmsKeyNameInput() {
-    return this._kmsKeyName;
-  }
-
-  // kms_key_version - computed: true, optional: false, required: false
-  public get kmsKeyVersion() {
-    return this.getStringAttribute('kms_key_version');
-  }
+export function googleBigqueryJobQueryDestinationEncryptionConfigurationToHclTerraform(struct?: GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference | GoogleBigqueryJobQueryDestinationEncryptionConfiguration): any {
+  return googleBigqueryJobCopyDestinationEncryptionConfigurationToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobQueryDestinationTable {
   /**
@@ -3374,137 +2905,12 @@ export interface GoogleBigqueryJobQueryDestinationTable {
   readonly tableId: string;
 }
 
-export function googleBigqueryJobQueryDestinationTableToTerraform(struct?: GoogleBigqueryJobQueryDestinationTableOutputReference | GoogleBigqueryJobQueryDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    dataset_id: cdktn.stringToTerraform(struct!.datasetId),
-    project_id: cdktn.stringToTerraform(struct!.projectId),
-    table_id: cdktn.stringToTerraform(struct!.tableId),
-  }
+export function googleBigqueryJobQueryDestinationTableToTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobQueryDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToTerraform(struct);
 }
 
-
-export function googleBigqueryJobQueryDestinationTableToHclTerraform(struct?: GoogleBigqueryJobQueryDestinationTableOutputReference | GoogleBigqueryJobQueryDestinationTable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    dataset_id: {
-      value: cdktn.stringToHclTerraform(struct!.datasetId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    project_id: {
-      value: cdktn.stringToHclTerraform(struct!.projectId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    table_id: {
-      value: cdktn.stringToHclTerraform(struct!.tableId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleBigqueryJobQueryDestinationTableOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleBigqueryJobQueryDestinationTable | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._datasetId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.datasetId = this._datasetId;
-    }
-    if (this._projectId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.projectId = this._projectId;
-    }
-    if (this._tableId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tableId = this._tableId;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleBigqueryJobQueryDestinationTable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._datasetId = undefined;
-      this._projectId = undefined;
-      this._tableId = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._datasetId = value.datasetId;
-      this._projectId = value.projectId;
-      this._tableId = value.tableId;
-    }
-  }
-
-  // dataset_id - computed: true, optional: true, required: false
-  private _datasetId?: string; 
-  public get datasetId() {
-    return this.getStringAttribute('dataset_id');
-  }
-  public set datasetId(value: string) {
-    this._datasetId = value;
-  }
-  public resetDatasetId() {
-    this._datasetId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get datasetIdInput() {
-    return this._datasetId;
-  }
-
-  // project_id - computed: true, optional: true, required: false
-  private _projectId?: string; 
-  public get projectId() {
-    return this.getStringAttribute('project_id');
-  }
-  public set projectId(value: string) {
-    this._projectId = value;
-  }
-  public resetProjectId() {
-    this._projectId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get projectIdInput() {
-    return this._projectId;
-  }
-
-  // table_id - computed: false, optional: false, required: true
-  private _tableId?: string; 
-  public get tableId() {
-    return this.getStringAttribute('table_id');
-  }
-  public set tableId(value: string) {
-    this._tableId = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tableIdInput() {
-    return this._tableId;
-  }
+export function googleBigqueryJobQueryDestinationTableToHclTerraform(struct?: GoogleBigqueryJobExtractSourceTableOutputReference | GoogleBigqueryJobQueryDestinationTable): any {
+  return googleBigqueryJobExtractSourceTableToHclTerraform(struct);
 }
 export interface GoogleBigqueryJobQueryScriptOptions {
   /**
@@ -3979,8 +3385,8 @@ export function googleBigqueryJobQueryToTerraform(struct?: GoogleBigqueryJobQuer
     write_disposition: cdktn.stringToTerraform(struct!.writeDisposition),
     connection_properties: cdktn.listMapper(googleBigqueryJobQueryConnectionPropertiesToTerraform, true)(struct!.connectionProperties),
     default_dataset: googleBigqueryJobQueryDefaultDatasetToTerraform(struct!.defaultDataset),
-    destination_encryption_configuration: googleBigqueryJobQueryDestinationEncryptionConfigurationToTerraform(struct!.destinationEncryptionConfiguration),
-    destination_table: googleBigqueryJobQueryDestinationTableToTerraform(struct!.destinationTable),
+    destination_encryption_configuration: googleBigqueryJobCopyDestinationEncryptionConfigurationToTerraform(struct!.destinationEncryptionConfiguration),
+    destination_table: googleBigqueryJobExtractSourceTableToTerraform(struct!.destinationTable),
     script_options: googleBigqueryJobQueryScriptOptionsToTerraform(struct!.scriptOptions),
     user_defined_function_resources: cdktn.listMapper(googleBigqueryJobQueryUserDefinedFunctionResourcesToTerraform, true)(struct!.userDefinedFunctionResources),
   }
@@ -4084,16 +3490,16 @@ export function googleBigqueryJobQueryToHclTerraform(struct?: GoogleBigqueryJobQ
       storageClassType: "GoogleBigqueryJobQueryDefaultDatasetList",
     },
     destination_encryption_configuration: {
-      value: googleBigqueryJobQueryDestinationEncryptionConfigurationToHclTerraform(struct!.destinationEncryptionConfiguration),
+      value: googleBigqueryJobCopyDestinationEncryptionConfigurationToHclTerraform(struct!.destinationEncryptionConfiguration),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleBigqueryJobQueryDestinationEncryptionConfigurationList",
+      storageClassType: "GoogleBigqueryJobCopyDestinationEncryptionConfigurationList",
     },
     destination_table: {
-      value: googleBigqueryJobQueryDestinationTableToHclTerraform(struct!.destinationTable),
+      value: googleBigqueryJobExtractSourceTableToHclTerraform(struct!.destinationTable),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleBigqueryJobQueryDestinationTableList",
+      storageClassType: "GoogleBigqueryJobExtractSourceTableList",
     },
     script_options: {
       value: googleBigqueryJobQueryScriptOptionsToHclTerraform(struct!.scriptOptions),
@@ -4491,7 +3897,7 @@ export class GoogleBigqueryJobQueryOutputReference extends cdktn.ComplexObject {
   }
 
   // destination_encryption_configuration - computed: false, optional: true, required: false
-  private _destinationEncryptionConfiguration = new GoogleBigqueryJobQueryDestinationEncryptionConfigurationOutputReference(this, "destination_encryption_configuration");
+  private _destinationEncryptionConfiguration = new GoogleBigqueryJobCopyDestinationEncryptionConfigurationOutputReference(this, "destination_encryption_configuration");
   public get destinationEncryptionConfiguration() {
     return this._destinationEncryptionConfiguration;
   }
@@ -4502,12 +3908,12 @@ export class GoogleBigqueryJobQueryOutputReference extends cdktn.ComplexObject {
     this._destinationEncryptionConfiguration.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationEncryptionConfigurationInput() {
+  public get destinationEncryptionConfigurationInput(): GoogleBigqueryJobQueryDestinationEncryptionConfiguration | undefined {
     return this._destinationEncryptionConfiguration.internalValue;
   }
 
   // destination_table - computed: false, optional: true, required: false
-  private _destinationTable = new GoogleBigqueryJobQueryDestinationTableOutputReference(this, "destination_table");
+  private _destinationTable = new GoogleBigqueryJobExtractSourceTableOutputReference(this, "destination_table");
   public get destinationTable() {
     return this._destinationTable;
   }
@@ -4518,7 +3924,7 @@ export class GoogleBigqueryJobQueryOutputReference extends cdktn.ComplexObject {
     this._destinationTable.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get destinationTableInput() {
+  public get destinationTableInput(): GoogleBigqueryJobQueryDestinationTable | undefined {
     return this._destinationTable.internalValue;
   }
 

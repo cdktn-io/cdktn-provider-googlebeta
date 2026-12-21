@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstance(scope Construct, id *string, config GoogleDataFusionInstanceConfig) GoogleDataFusionInstance
 ```
@@ -674,7 +674,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.GoogleDataFusionInstance_IsConstruct(x interface{}) *bool
 ```
@@ -706,7 +706,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.GoogleDataFusionInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -720,7 +720,7 @@ googledatafusioninstance.GoogleDataFusionInstance_IsTerraformElement(x interface
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstance.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.GoogleDataFusionInstance_IsTerraformResource(x interface{}) *bool
 ```
@@ -734,7 +734,7 @@ googledatafusioninstance.GoogleDataFusionInstance_IsTerraformResource(x interfac
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.GoogleDataFusionInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1656,7 +1656,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceAccelerators.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceAccelerators {
 	AcceleratorType: *string,
@@ -1706,7 +1706,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceConfig {
 	Connection: interface{},
@@ -1719,7 +1719,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	Name: *string,
 	Type: *string,
 	Accelerators: interface{},
-	CryptoKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceCryptoKeyConfig,
+	CryptoKeyConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceCryptoKeyConfig,
 	DataprocServiceAccount: *string,
 	DeletionPolicy: *string,
 	Description: *string,
@@ -1727,18 +1727,18 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	EnableRbac: interface{},
 	EnableStackdriverLogging: interface{},
 	EnableStackdriverMonitoring: interface{},
-	EventPublishConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceEventPublishConfig,
+	EventPublishConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceEventPublishConfig,
 	Id: *string,
 	Labels: *map[string]*string,
-	MaintenancePolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicy,
-	NetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfig,
+	MaintenancePolicy: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicy,
+	NetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfig,
 	Options: *map[string]*string,
 	PatchRevision: *string,
 	PrivateInstance: interface{},
 	Project: *string,
 	Region: *string,
 	Tags: *map[string]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceTimeouts,
 	Version: *string,
 	Zone: *string,
 }
@@ -2237,7 +2237,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceCryptoKeyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceCryptoKeyConfig {
 	KeyReference: *string,
@@ -2275,7 +2275,7 @@ Note: The above comment contained a comment block ending sequence (* followed by
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceEventPublishConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceEventPublishConfig {
 	Enabled: interface{},
@@ -2325,7 +2325,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenanceEvents.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceMaintenanceEvents {
 
@@ -2338,10 +2338,10 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceMaintenancePolicy {
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindow,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindow,
 }
 ```
 
@@ -2372,10 +2372,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindow {
-	RecurringTimeWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindow,
+	RecurringTimeWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindow,
 }
 ```
 
@@ -2406,11 +2406,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindow {
 	Recurrence: *string,
-	Window: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindow,
+	Window: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindow,
 }
 ```
 
@@ -2458,7 +2458,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindow {
 	EndTime: *string,
@@ -2508,13 +2508,13 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceNetworkConfig {
 	ConnectionType: *string,
 	IpAllocation: *string,
 	Network: *string,
-	PrivateServiceConnectConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfig,
+	PrivateServiceConnectConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfig,
 }
 ```
 
@@ -2599,7 +2599,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfig {
 	NetworkAttachment: *string,
@@ -2658,7 +2658,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 &googledatafusioninstance.GoogleDataFusionInstanceTimeouts {
 	Create: *string,
@@ -2720,7 +2720,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceAcceleratorsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceAcceleratorsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDataFusionInstanceAcceleratorsList
 ```
@@ -2880,7 +2880,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceAcceleratorsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceAcceleratorsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDataFusionInstanceAcceleratorsOutputReference
 ```
@@ -3191,7 +3191,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceCryptoKeyConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceCryptoKeyConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceCryptoKeyConfigOutputReference
 ```
@@ -3462,7 +3462,7 @@ func InternalValue() GoogleDataFusionInstanceCryptoKeyConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceEventPublishConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceEventPublishConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceEventPublishConfigOutputReference
 ```
@@ -3755,7 +3755,7 @@ func InternalValue() GoogleDataFusionInstanceEventPublishConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenanceEventsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenanceEventsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDataFusionInstanceMaintenanceEventsList
 ```
@@ -3904,7 +3904,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenanceEventsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenanceEventsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDataFusionInstanceMaintenanceEventsOutputReference
 ```
@@ -4204,7 +4204,7 @@ func InternalValue() GoogleDataFusionInstanceMaintenanceEvents
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowOutputReference
 ```
@@ -4488,7 +4488,7 @@ func InternalValue() GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindow
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowOutputReference
 ```
@@ -4794,7 +4794,7 @@ func InternalValue() GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowR
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowRecurringTimeWindowWindowOutputReference
 ```
@@ -5087,7 +5087,7 @@ func InternalValue() GoogleDataFusionInstanceMaintenancePolicyMaintenanceWindowR
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceMaintenancePolicyOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceMaintenancePolicyOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceMaintenancePolicyOutputReference
 ```
@@ -5378,7 +5378,7 @@ func InternalValue() GoogleDataFusionInstanceMaintenancePolicy
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceNetworkConfigOutputReference
 ```
@@ -5756,7 +5756,7 @@ func InternalValue() GoogleDataFusionInstanceNetworkConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectConfigOutputReference
 ```
@@ -6074,7 +6074,7 @@ func InternalValue() GoogleDataFusionInstanceNetworkConfigPrivateServiceConnectC
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataFusionInstance.GoogleDataFusionInstanceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledatafusioninstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/datafusion/v23/googledatafusioninstance"
 
 googledatafusioninstance.NewGoogleDataFusionInstanceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataFusionInstanceTimeoutsOutputReference
 ```

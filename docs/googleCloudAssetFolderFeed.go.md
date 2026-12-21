@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeed.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.NewGoogleCloudAssetFolderFeed(scope Construct, id *string, config GoogleCloudAssetFolderFeedConfig) GoogleCloudAssetFolderFeed
 ```
@@ -523,7 +523,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeed.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_IsConstruct(x interface{}) *bool
 ```
@@ -555,7 +555,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeed.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_IsTerraformElement(x interface{}) *bool
 ```
@@ -569,7 +569,7 @@ googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_IsTerraformElement(x inter
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeed.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_IsTerraformResource(x interface{}) *bool
 ```
@@ -583,7 +583,7 @@ googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_IsTerraformResource(x inte
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeed.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.GoogleCloudAssetFolderFeed_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1076,7 +1076,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 &googlecloudassetfolderfeed.GoogleCloudAssetFolderFeedCondition {
 	Expression: *string,
@@ -1161,7 +1161,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 &googlecloudassetfolderfeed.GoogleCloudAssetFolderFeedConfig {
 	Connection: interface{},
@@ -1173,15 +1173,15 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecl
 	Provisioners: *[]interface{},
 	BillingProject: *string,
 	FeedId: *string,
-	FeedOutputConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfig,
+	FeedOutputConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfig,
 	Folder: *string,
 	AssetNames: *[]*string,
 	AssetTypes: *[]*string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedCondition,
 	ContentType: *string,
 	DeletionPolicy: *string,
 	Id: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedTimeouts,
 }
 ```
 
@@ -1463,10 +1463,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 &googlecloudassetfolderfeed.GoogleCloudAssetFolderFeedFeedOutputConfig {
-	PubsubDestination: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestination,
+	PubsubDestination: github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestination,
 }
 ```
 
@@ -1497,7 +1497,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 &googlecloudassetfolderfeed.GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestination {
 	Topic: *string,
@@ -1531,7 +1531,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 &googlecloudassetfolderfeed.GoogleCloudAssetFolderFeedTimeouts {
 	Create: *string,
@@ -1593,7 +1593,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.NewGoogleCloudAssetFolderFeedConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCloudAssetFolderFeedConditionOutputReference
 ```
@@ -1951,7 +1951,7 @@ func InternalValue() GoogleCloudAssetFolderFeedCondition
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.NewGoogleCloudAssetFolderFeedFeedOutputConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCloudAssetFolderFeedFeedOutputConfigOutputReference
 ```
@@ -2235,7 +2235,7 @@ func InternalValue() GoogleCloudAssetFolderFeedFeedOutputConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.NewGoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestinationOutputReference
 ```
@@ -2506,7 +2506,7 @@ func InternalValue() GoogleCloudAssetFolderFeedFeedOutputConfigPubsubDestination
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCloudAssetFolderFeed.GoogleCloudAssetFolderFeedTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecloudassetfolderfeed"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudasset/v23/googlecloudassetfolderfeed"
 
 googlecloudassetfolderfeed.NewGoogleCloudAssetFolderFeedTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCloudAssetFolderFeedTimeoutsOutputReference
 ```

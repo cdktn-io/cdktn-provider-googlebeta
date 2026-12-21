@@ -448,168 +448,11 @@ export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters
 }
 
 export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesToTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    condition_name: cdktn.stringToTerraform(struct!.conditionName),
-    use_in_app_default: cdktn.booleanToTerraform(struct!.useInAppDefault),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+  return googleFirebaseRemoteConfigRemoteConfigParametersConditionalValuesToTerraform(struct);
 }
-
 
 export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesToHclTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    condition_name: {
-      value: cdktn.stringToHclTerraform(struct!.conditionName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    use_in_app_default: {
-      value: cdktn.booleanToHclTerraform(struct!.useInAppDefault),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._conditionName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionName = this._conditionName;
-    }
-    if (this._useInAppDefault !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useInAppDefault = this._useInAppDefault;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._conditionName = undefined;
-      this._useInAppDefault = undefined;
-      this._value = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._conditionName = value.conditionName;
-      this._useInAppDefault = value.useInAppDefault;
-      this._value = value.value;
-    }
-  }
-
-  // condition_name - computed: false, optional: false, required: true
-  private _conditionName?: string; 
-  public get conditionName() {
-    return this.getStringAttribute('condition_name');
-  }
-  public set conditionName(value: string) {
-    this._conditionName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionNameInput() {
-    return this._conditionName;
-  }
-
-  // use_in_app_default - computed: false, optional: true, required: false
-  private _useInAppDefault?: boolean | cdktn.IResolvable; 
-  public get useInAppDefault() {
-    return this.getBooleanAttribute('use_in_app_default');
-  }
-  public set useInAppDefault(value: boolean | cdktn.IResolvable) {
-    this._useInAppDefault = value;
-  }
-  public resetUseInAppDefault() {
-    this._useInAppDefault = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useInAppDefaultInput() {
-    return this._useInAppDefault;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
-}
-
-export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesList extends cdktn.ComplexList {
-  public internalValue? : GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesOutputReference {
-    return new GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleFirebaseRemoteConfigRemoteConfigParametersConditionalValuesToHclTerraform(struct);
 }
 export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue {
   /**
@@ -627,111 +470,12 @@ export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters
   readonly value?: string;
 }
 
-export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueOutputReference | GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    use_in_app_default: cdktn.booleanToTerraform(struct!.useInAppDefault),
-    value: cdktn.stringToTerraform(struct!.value),
-  }
+export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParametersDefaultValueOutputReference | GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue): any {
+  return googleFirebaseRemoteConfigRemoteConfigParametersDefaultValueToTerraform(struct);
 }
 
-
-export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToHclTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueOutputReference | GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    use_in_app_default: {
-      value: cdktn.booleanToHclTerraform(struct!.useInAppDefault),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    value: {
-      value: cdktn.stringToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._useInAppDefault !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.useInAppDefault = this._useInAppDefault;
-    }
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._useInAppDefault = undefined;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._useInAppDefault = value.useInAppDefault;
-      this._value = value.value;
-    }
-  }
-
-  // use_in_app_default - computed: false, optional: true, required: false
-  private _useInAppDefault?: boolean | cdktn.IResolvable; 
-  public get useInAppDefault() {
-    return this.getBooleanAttribute('use_in_app_default');
-  }
-  public set useInAppDefault(value: boolean | cdktn.IResolvable) {
-    this._useInAppDefault = value;
-  }
-  public resetUseInAppDefault() {
-    this._useInAppDefault = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get useInAppDefaultInput() {
-    return this._useInAppDefault;
-  }
-
-  // value - computed: false, optional: true, required: false
-  private _value?: string; 
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-  public set value(value: string) {
-    this._value = value;
-  }
-  public resetValue() {
-    this._value = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToHclTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParametersDefaultValueOutputReference | GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue): any {
+  return googleFirebaseRemoteConfigRemoteConfigParametersDefaultValueToHclTerraform(struct);
 }
 export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters {
   /**
@@ -767,226 +511,11 @@ export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters
 }
 
 export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersToTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    description: cdktn.stringToTerraform(struct!.description),
-    parameter_name: cdktn.stringToTerraform(struct!.parameterName),
-    value_type: cdktn.stringToTerraform(struct!.valueType),
-    conditional_values: cdktn.listMapper(googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesToTerraform, true)(struct!.conditionalValues),
-    default_value: googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToTerraform(struct!.defaultValue),
-  }
+  return googleFirebaseRemoteConfigRemoteConfigParametersToTerraform(struct);
 }
-
 
 export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersToHclTerraform(struct?: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    description: {
-      value: cdktn.stringToHclTerraform(struct!.description),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_name: {
-      value: cdktn.stringToHclTerraform(struct!.parameterName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    value_type: {
-      value: cdktn.stringToHclTerraform(struct!.valueType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    conditional_values: {
-      value: cdktn.listMapperHcl(googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesToHclTerraform, true)(struct!.conditionalValues),
-      isBlock: true,
-      type: "set",
-      storageClassType: "GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesList",
-    },
-    default_value: {
-      value: googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueToHclTerraform(struct!.defaultValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._description !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.description = this._description;
-    }
-    if (this._parameterName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterName = this._parameterName;
-    }
-    if (this._valueType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.valueType = this._valueType;
-    }
-    if (this._conditionalValues?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.conditionalValues = this._conditionalValues?.internalValue;
-    }
-    if (this._defaultValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.defaultValue = this._defaultValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._description = undefined;
-      this._parameterName = undefined;
-      this._valueType = undefined;
-      this._conditionalValues.internalValue = undefined;
-      this._defaultValue.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._description = value.description;
-      this._parameterName = value.parameterName;
-      this._valueType = value.valueType;
-      this._conditionalValues.internalValue = value.conditionalValues;
-      this._defaultValue.internalValue = value.defaultValue;
-    }
-  }
-
-  // description - computed: false, optional: true, required: false
-  private _description?: string; 
-  public get description() {
-    return this.getStringAttribute('description');
-  }
-  public set description(value: string) {
-    this._description = value;
-  }
-  public resetDescription() {
-    this._description = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get descriptionInput() {
-    return this._description;
-  }
-
-  // parameter_name - computed: false, optional: false, required: true
-  private _parameterName?: string; 
-  public get parameterName() {
-    return this.getStringAttribute('parameter_name');
-  }
-  public set parameterName(value: string) {
-    this._parameterName = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterNameInput() {
-    return this._parameterName;
-  }
-
-  // value_type - computed: false, optional: true, required: false
-  private _valueType?: string; 
-  public get valueType() {
-    return this.getStringAttribute('value_type');
-  }
-  public set valueType(value: string) {
-    this._valueType = value;
-  }
-  public resetValueType() {
-    this._valueType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueTypeInput() {
-    return this._valueType;
-  }
-
-  // conditional_values - computed: false, optional: true, required: false
-  private _conditionalValues = new GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValuesList(this, "conditional_values", true);
-  public get conditionalValues() {
-    return this._conditionalValues;
-  }
-  public putConditionalValues(value: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersConditionalValues[] | cdktn.IResolvable) {
-    this._conditionalValues.internalValue = value;
-  }
-  public resetConditionalValues() {
-    this._conditionalValues.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get conditionalValuesInput() {
-    return this._conditionalValues.internalValue;
-  }
-
-  // default_value - computed: false, optional: true, required: false
-  private _defaultValue = new GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValueOutputReference(this, "default_value");
-  public get defaultValue() {
-    return this._defaultValue;
-  }
-  public putDefaultValue(value: GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersDefaultValue) {
-    this._defaultValue.internalValue = value;
-  }
-  public resetDefaultValue() {
-    this._defaultValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
-    return this._defaultValue.internalValue;
-  }
-}
-
-export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersList extends cdktn.ComplexList {
-  public internalValue? : GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersOutputReference {
-    return new GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleFirebaseRemoteConfigRemoteConfigParametersToHclTerraform(struct);
 }
 export interface GoogleFirebaseRemoteConfigRemoteConfigParameterGroups {
   /**
@@ -1016,7 +545,7 @@ export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsToTerraform
   return {
     description: cdktn.stringToTerraform(struct!.description),
     parameter_group_name: cdktn.stringToTerraform(struct!.parameterGroupName),
-    parameters: cdktn.listMapper(googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersToTerraform, true)(struct!.parameters),
+    parameters: cdktn.listMapper(googleFirebaseRemoteConfigRemoteConfigParametersToTerraform, true)(struct!.parameters),
   }
 }
 
@@ -1040,10 +569,10 @@ export function googleFirebaseRemoteConfigRemoteConfigParameterGroupsToHclTerraf
       storageClassType: "string",
     },
     parameters: {
-      value: cdktn.listMapperHcl(googleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersToHclTerraform, true)(struct!.parameters),
+      value: cdktn.listMapperHcl(googleFirebaseRemoteConfigRemoteConfigParametersToHclTerraform, true)(struct!.parameters),
       isBlock: true,
       type: "set",
-      storageClassType: "GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersList",
+      storageClassType: "GoogleFirebaseRemoteConfigRemoteConfigParametersList",
     },
   };
 
@@ -1137,7 +666,7 @@ export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsOutputReferenc
   }
 
   // parameters - computed: false, optional: true, required: false
-  private _parameters = new GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParametersList(this, "parameters", true);
+  private _parameters = new GoogleFirebaseRemoteConfigRemoteConfigParametersList(this, "parameters", true);
   public get parameters() {
     return this._parameters;
   }
@@ -1148,7 +677,7 @@ export class GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsOutputReferenc
     this._parameters.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get parametersInput() {
+  public get parametersInput(): GoogleFirebaseRemoteConfigRemoteConfigParameterGroupsParameters[] | cdktn.IResolvable | undefined {
     return this._parameters.internalValue;
   }
 }

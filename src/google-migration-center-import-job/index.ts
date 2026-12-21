@@ -79,840 +79,101 @@ export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFil
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_details - computed: true, optional: false, required: false
-  public get errorDetails() {
-    return this.getStringAttribute('error_details');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvError {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // row_number - computed: true, optional: false, required: false
-  public get rowNumber() {
-    return this.getNumberAttribute('row_number');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveError {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // csv_error - computed: true, optional: false, required: false
-  private _csvError = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorCsvErrorList(this, "csv_error", false);
-  public get csvError() {
-    return this._csvError;
-  }
-
-  // file_path - computed: true, optional: false, required: false
-  public get filePath() {
-    return this.getStringAttribute('file_path');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvError {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // row_number - computed: true, optional: false, required: false
-  public get rowNumber() {
-    return this.getNumberAttribute('row_number');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_details - computed: true, optional: false, required: false
-  public get errorDetails() {
-    return this.getStringAttribute('error_details');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxError {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsXlsxErrorToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // row_number - computed: true, optional: false, required: false
-  public get rowNumber() {
-    return this.getNumberAttribute('row_number');
-  }
-
-  // sheet - computed: true, optional: false, required: false
-  public get sheet() {
-    return this.getStringAttribute('sheet');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsXlsxErrorToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrors {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // archive_error - computed: true, optional: false, required: false
-  private _archiveError = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsArchiveErrorList(this, "archive_error", false);
-  public get archiveError() {
-    return this._archiveError;
-  }
-
-  // asset_title - computed: true, optional: false, required: false
-  public get assetTitle() {
-    return this.getStringAttribute('asset_title');
-  }
-
-  // csv_error - computed: true, optional: false, required: false
-  private _csvError = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsCsvErrorList(this, "csv_error", false);
-  public get csvError() {
-    return this._csvError;
-  }
-
-  // errors - computed: true, optional: false, required: false
-  private _errors = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsErrorsList(this, "errors", false);
-  public get errors() {
-    return this._errors;
-  }
-
-  // row_number - computed: true, optional: false, required: false
-  public get rowNumber() {
-    return this.getNumberAttribute('row_number');
-  }
-
-  // vm_name - computed: true, optional: false, required: false
-  public get vmName() {
-    return this.getStringAttribute('vm_name');
-  }
-
-  // vm_uuid - computed: true, optional: false, required: false
-  public get vmUuid() {
-    return this.getStringAttribute('vm_uuid');
-  }
-
-  // xlsx_error - computed: true, optional: false, required: false
-  private _xlsxError = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsXlsxErrorList(this, "xlsx_error", false);
-  public get xlsxError() {
-    return this._xlsxError;
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidations {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidations): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidations | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidations | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_errors - computed: true, optional: false, required: false
-  private _fileErrors = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsFileErrorsList(this, "file_errors", false);
-  public get fileErrors() {
-    return this._fileErrors;
-  }
-
-  // file_name - computed: true, optional: false, required: false
-  public get fileName() {
-    return this.getStringAttribute('file_name');
-  }
-
-  // partial_report - computed: true, optional: false, required: false
-  public get partialReport() {
-    return this.getBooleanAttribute('partial_report');
-  }
-
-  // row_errors - computed: true, optional: false, required: false
-  private _rowErrors = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsRowErrorsList(this, "row_errors", false);
-  public get rowErrors() {
-    return this._rowErrors;
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrors {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_details - computed: true, optional: false, required: false
-  public get errorDetails() {
-    return this.getStringAttribute('error_details');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReportExecutionErrors {
 }
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsToTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobExecutionReportExecutionErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobExecutionReportExecutionErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobExecutionReportExecutionErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobExecutionReportExecutionErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // file_validations - computed: true, optional: false, required: false
-  private _fileValidations = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsFileValidationsList(this, "file_validations", false);
-  public get fileValidations() {
-    return this._fileValidations;
-  }
-
-  // job_errors - computed: true, optional: false, required: false
-  private _jobErrors = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsJobErrorsList(this, "job_errors", false);
-  public get jobErrors() {
-    return this._jobErrors;
-  }
-}
-
-export class GoogleMigrationCenterImportJobExecutionReportExecutionErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobExecutionReportExecutionErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobExecutionReport {
 }
@@ -966,7 +227,7 @@ export class GoogleMigrationCenterImportJobExecutionReportOutputReference extend
   }
 
   // execution_errors - computed: true, optional: false, required: false
-  private _executionErrors = new GoogleMigrationCenterImportJobExecutionReportExecutionErrorsList(this, "execution_errors", false);
+  private _executionErrors = new GoogleMigrationCenterImportJobValidationReportList(this, "execution_errors", false);
   public get executionErrors() {
     return this._executionErrors;
   }
@@ -1004,156 +265,21 @@ export interface GoogleMigrationCenterImportJobValidationReportFileValidationsFi
 }
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsFileErrorsToTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsFileErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_details - computed: true, optional: false, required: false
-  public get errorDetails() {
-    return this.getStringAttribute('error_details');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvError {
 }
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorToTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorToHclTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvError): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvError | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvError | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // row_number - computed: true, optional: false, required: false
-  public get rowNumber() {
-    return this.getNumberAttribute('row_number');
-  }
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference {
-    return new GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveError {
 }
@@ -1207,7 +333,7 @@ export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErr
   }
 
   // csv_error - computed: true, optional: false, required: false
-  private _csvError = new GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsArchiveErrorCsvErrorList(this, "csv_error", false);
+  private _csvError = new GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsCsvErrorList(this, "csv_error", false);
   public get csvError() {
     return this._csvError;
   }
@@ -1315,81 +441,11 @@ export interface GoogleMigrationCenterImportJobValidationReportFileValidationsRo
 }
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsToTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToTerraform(struct);
 }
-
 
 export function googleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsToHclTerraform(struct?: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrors): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrors | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrors | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // error_details - computed: true, optional: false, required: false
-  public get errorDetails() {
-    return this.getStringAttribute('error_details');
-  }
-
-  // severity - computed: true, optional: false, required: false
-  public get severity() {
-    return this.getStringAttribute('severity');
-  }
-}
-
-export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsOutputReference {
-    return new GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleMigrationCenterImportJobValidationReportJobErrorsToHclTerraform(struct);
 }
 export interface GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsXlsxError {
 }
@@ -1540,7 +596,7 @@ export class GoogleMigrationCenterImportJobValidationReportFileValidationsRowErr
   }
 
   // errors - computed: true, optional: false, required: false
-  private _errors = new GoogleMigrationCenterImportJobValidationReportFileValidationsRowErrorsErrorsList(this, "errors", false);
+  private _errors = new GoogleMigrationCenterImportJobValidationReportJobErrorsList(this, "errors", false);
   public get errors() {
     return this._errors;
   }
@@ -1637,7 +693,7 @@ export class GoogleMigrationCenterImportJobValidationReportFileValidationsOutput
   }
 
   // file_errors - computed: true, optional: false, required: false
-  private _fileErrors = new GoogleMigrationCenterImportJobValidationReportFileValidationsFileErrorsList(this, "file_errors", false);
+  private _fileErrors = new GoogleMigrationCenterImportJobValidationReportJobErrorsList(this, "file_errors", false);
   public get fileErrors() {
     return this._fileErrors;
   }

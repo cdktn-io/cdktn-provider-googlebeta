@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgent.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgent(scope Construct, id *string, config GoogleDialogflowCxAgentConfig) GoogleDialogflowCxAgent
 ```
@@ -706,7 +706,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgent.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.GoogleDialogflowCxAgent_IsConstruct(x interface{}) *bool
 ```
@@ -738,7 +738,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgent.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.GoogleDialogflowCxAgent_IsTerraformElement(x interface{}) *bool
 ```
@@ -752,7 +752,7 @@ googledialogflowcxagent.GoogleDialogflowCxAgent_IsTerraformElement(x interface{}
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgent.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.GoogleDialogflowCxAgent_IsTerraformResource(x interface{}) *bool
 ```
@@ -766,7 +766,7 @@ googledialogflowcxagent.GoogleDialogflowCxAgent_IsTerraformResource(x interface{
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgent.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.GoogleDialogflowCxAgent_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1611,13 +1611,13 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAdvancedSettings {
-	AudioExportGcsDestination: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestination,
-	DtmfSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsDtmfSettings,
-	LoggingSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsLoggingSettings,
-	SpeechSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsSpeechSettings,
+	AudioExportGcsDestination: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestination,
+	DtmfSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsDtmfSettings,
+	LoggingSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsLoggingSettings,
+	SpeechSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsSpeechSettings,
 }
 ```
 
@@ -1693,7 +1693,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestination.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestination {
 	Uri: *string,
@@ -1730,7 +1730,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsDtmfSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAdvancedSettingsDtmfSettings {
 	Enabled: interface{},
@@ -1798,7 +1798,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsLoggingSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAdvancedSettingsLoggingSettings {
 	EnableConsentBasedRedaction: interface{},
@@ -1864,7 +1864,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsSpeechSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAdvancedSettingsSpeechSettings {
 	EndpointerSensitivity: *f64,
@@ -1949,7 +1949,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAnswerFeedbackSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentAnswerFeedbackSettings {
 	EnableAnswerFeedback: interface{},
@@ -1983,7 +1983,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentClientCertificateSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentClientCertificateSettings {
 	PrivateKey: *string,
@@ -2051,7 +2051,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentConfig {
 	Connection: interface{},
@@ -2065,28 +2065,28 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledi
 	DisplayName: *string,
 	Location: *string,
 	TimeZone: *string,
-	AdvancedSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettings,
-	AnswerFeedbackSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentAnswerFeedbackSettings,
+	AdvancedSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettings,
+	AnswerFeedbackSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentAnswerFeedbackSettings,
 	AvatarUri: *string,
-	ClientCertificateSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentClientCertificateSettings,
+	ClientCertificateSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentClientCertificateSettings,
 	DeleteChatEngineOnDestroy: interface{},
 	DeletionPolicy: *string,
 	Description: *string,
 	EnableMultiLanguageTraining: interface{},
 	EnableSpellCorrection: interface{},
 	EnableStackdriverLogging: interface{},
-	GenAppBuilderSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentGenAppBuilderSettings,
-	GitIntegrationSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettings,
+	GenAppBuilderSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentGenAppBuilderSettings,
+	GitIntegrationSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettings,
 	Id: *string,
 	Locked: interface{},
-	PersonalizationSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentPersonalizationSettings,
+	PersonalizationSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentPersonalizationSettings,
 	Project: *string,
 	SecuritySettings: *string,
-	SpeechToTextSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentSpeechToTextSettings,
+	SpeechToTextSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentSpeechToTextSettings,
 	StartPlaybook: *string,
 	SupportedLanguageCodes: *[]*string,
-	TextToSpeechSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentTextToSpeechSettings,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentTimeouts,
+	TextToSpeechSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentTextToSpeechSettings,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentTimeouts,
 }
 ```
 
@@ -2604,7 +2604,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGenAppBuilderSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentGenAppBuilderSettings {
 	Engine: *string,
@@ -2640,10 +2640,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentGitIntegrationSettings {
-	GithubSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettings,
+	GithubSettings: github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettings,
 }
 ```
 
@@ -2674,7 +2674,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettings {
 	AccessToken: *string,
@@ -2772,7 +2772,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentPersonalizationSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentPersonalizationSettings {
 	DefaultEndUserMetadata: *string,
@@ -2812,7 +2812,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentSpeechToTextSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentSpeechToTextSettings {
 	EnableSpeechAdaptation: interface{},
@@ -2846,7 +2846,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentTextToSpeechSettings.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentTextToSpeechSettings {
 	SynthesizeSpeechConfigs: *string,
@@ -2880,7 +2880,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 &googledialogflowcxagent.GoogleDialogflowCxAgentTimeouts {
 	Create: *string,
@@ -2942,7 +2942,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestinationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestinationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestinationOutputReference
 ```
@@ -3220,7 +3220,7 @@ func InternalValue() GoogleDialogflowCxAgentAdvancedSettingsAudioExportGcsDestin
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsDtmfSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAdvancedSettingsDtmfSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAdvancedSettingsDtmfSettingsOutputReference
 ```
@@ -3556,7 +3556,7 @@ func InternalValue() GoogleDialogflowCxAgentAdvancedSettingsDtmfSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsLoggingSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAdvancedSettingsLoggingSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAdvancedSettingsLoggingSettingsOutputReference
 ```
@@ -3892,7 +3892,7 @@ func InternalValue() GoogleDialogflowCxAgentAdvancedSettingsLoggingSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAdvancedSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAdvancedSettingsOutputReference
 ```
@@ -4309,7 +4309,7 @@ func InternalValue() GoogleDialogflowCxAgentAdvancedSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAdvancedSettingsSpeechSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAdvancedSettingsSpeechSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAdvancedSettingsSpeechSettingsOutputReference
 ```
@@ -4674,7 +4674,7 @@ func InternalValue() GoogleDialogflowCxAgentAdvancedSettingsSpeechSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentAnswerFeedbackSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentAnswerFeedbackSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentAnswerFeedbackSettingsOutputReference
 ```
@@ -4952,7 +4952,7 @@ func InternalValue() GoogleDialogflowCxAgentAnswerFeedbackSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentClientCertificateSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentClientCertificateSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentClientCertificateSettingsOutputReference
 ```
@@ -5274,7 +5274,7 @@ func InternalValue() GoogleDialogflowCxAgentClientCertificateSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGenAppBuilderSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentGenAppBuilderSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentGenAppBuilderSettingsOutputReference
 ```
@@ -5545,7 +5545,7 @@ func InternalValue() GoogleDialogflowCxAgentGenAppBuilderSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentGitIntegrationSettingsGithubSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettingsOutputReference
 ```
@@ -5939,7 +5939,7 @@ func InternalValue() GoogleDialogflowCxAgentGitIntegrationSettingsGithubSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentGitIntegrationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentGitIntegrationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentGitIntegrationSettingsOutputReference
 ```
@@ -6230,7 +6230,7 @@ func InternalValue() GoogleDialogflowCxAgentGitIntegrationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentPersonalizationSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentPersonalizationSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentPersonalizationSettingsOutputReference
 ```
@@ -6508,7 +6508,7 @@ func InternalValue() GoogleDialogflowCxAgentPersonalizationSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentSpeechToTextSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentSpeechToTextSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentSpeechToTextSettingsOutputReference
 ```
@@ -6786,7 +6786,7 @@ func InternalValue() GoogleDialogflowCxAgentSpeechToTextSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentTextToSpeechSettingsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentTextToSpeechSettingsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentTextToSpeechSettingsOutputReference
 ```
@@ -7064,7 +7064,7 @@ func InternalValue() GoogleDialogflowCxAgentTextToSpeechSettings
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowCxAgent.GoogleDialogflowCxAgentTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledialogflowcxagent"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflowcx/v23/googledialogflowcxagent"
 
 googledialogflowcxagent.NewGoogleDialogflowCxAgentTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDialogflowCxAgentTimeoutsOutputReference
 ```

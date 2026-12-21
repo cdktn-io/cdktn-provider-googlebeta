@@ -1302,136 +1302,11 @@ export interface GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsA
 }
 
 export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    count: cdktn.numberToTerraform(struct!.count),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+  return googleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsToTerraform(struct);
 }
-
 
 export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToHclTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    count: {
-      value: cdktn.numberToHclTerraform(struct!.count),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._count !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.count = this._count;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._count = undefined;
-      this._type = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._count = value.count;
-      this._type = value.type;
-    }
-  }
-
-  // count - computed: false, optional: false, required: true
-  private _count?: number; 
-  public get count() {
-    return this.getNumberAttribute('count');
-  }
-  public set count(value: number) {
-    this._count = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get countInput() {
-    return this._count;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
-}
-
-export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList extends cdktn.ComplexList {
-  public internalValue? : GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference {
-    return new GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsToHclTerraform(struct);
 }
 export interface GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity {
   /**
@@ -1457,140 +1332,12 @@ export interface GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsR
   readonly values?: string[];
 }
 
-export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityOutputReference | GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    consume_reservation_type: cdktn.stringToTerraform(struct!.consumeReservationType),
-    key: cdktn.stringToTerraform(struct!.key),
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityOutputReference | GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity): any {
+  return googleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityToTerraform(struct);
 }
 
-
-export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToHclTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityOutputReference | GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    consume_reservation_type: {
-      value: cdktn.stringToHclTerraform(struct!.consumeReservationType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    key: {
-      value: cdktn.stringToHclTerraform(struct!.key),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._consumeReservationType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.consumeReservationType = this._consumeReservationType;
-    }
-    if (this._key !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.key = this._key;
-    }
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._consumeReservationType = undefined;
-      this._key = undefined;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._consumeReservationType = value.consumeReservationType;
-      this._key = value.key;
-      this._values = value.values;
-    }
-  }
-
-  // consume_reservation_type - computed: true, optional: true, required: false
-  private _consumeReservationType?: string; 
-  public get consumeReservationType() {
-    return this.getStringAttribute('consume_reservation_type');
-  }
-  public set consumeReservationType(value: string) {
-    this._consumeReservationType = value;
-  }
-  public resetConsumeReservationType() {
-    this._consumeReservationType = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get consumeReservationTypeInput() {
-    return this._consumeReservationType;
-  }
-
-  // key - computed: false, optional: true, required: false
-  private _key?: string; 
-  public get key() {
-    return this.getStringAttribute('key');
-  }
-  public set key(value: string) {
-    this._key = value;
-  }
-  public resetKey() {
-    this._key = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get keyInput() {
-    return this._key;
-  }
-
-  // values - computed: false, optional: true, required: false
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  public resetValues() {
-    this._values = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToHclTerraform(struct?: GoogleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityOutputReference | GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity): any {
+  return googleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityToHclTerraform(struct);
 }
 export interface GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigs {
   /**
@@ -1660,8 +1407,8 @@ export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsTo
     id: cdktn.stringToTerraform(struct!.id),
     machine_type: cdktn.stringToTerraform(struct!.machineType),
     pool_size: cdktn.numberToTerraform(struct!.poolSize),
-    accelerators: cdktn.listMapper(googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToTerraform, true)(struct!.accelerators),
-    reservation_affinity: googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToTerraform(struct!.reservationAffinity),
+    accelerators: cdktn.listMapper(googleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsToTerraform, true)(struct!.accelerators),
+    reservation_affinity: googleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityToTerraform(struct!.reservationAffinity),
   }
 }
 
@@ -1709,16 +1456,16 @@ export function googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsTo
       storageClassType: "number",
     },
     accelerators: {
-      value: cdktn.listMapperHcl(googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsToHclTerraform, true)(struct!.accelerators),
+      value: cdktn.listMapperHcl(googleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsToHclTerraform, true)(struct!.accelerators),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList",
+      storageClassType: "GoogleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsList",
     },
     reservation_affinity: {
-      value: googleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityToHclTerraform(struct!.reservationAffinity),
+      value: googleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityToHclTerraform(struct!.reservationAffinity),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityList",
+      storageClassType: "GoogleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityList",
     },
   };
 
@@ -1906,7 +1653,7 @@ export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsOutpu
   }
 
   // accelerators - computed: false, optional: true, required: false
-  private _accelerators = new GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAcceleratorsList(this, "accelerators", false);
+  private _accelerators = new GoogleWorkstationsWorkstationConfigHostGceInstanceAcceleratorsList(this, "accelerators", false);
   public get accelerators() {
     return this._accelerators;
   }
@@ -1917,12 +1664,12 @@ export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsOutpu
     this._accelerators.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get acceleratorsInput() {
+  public get acceleratorsInput(): GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsAccelerators[] | cdktn.IResolvable | undefined {
     return this._accelerators.internalValue;
   }
 
   // reservation_affinity - computed: false, optional: true, required: false
-  private _reservationAffinity = new GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinityOutputReference(this, "reservation_affinity");
+  private _reservationAffinity = new GoogleWorkstationsWorkstationConfigHostGceInstanceReservationAffinityOutputReference(this, "reservation_affinity");
   public get reservationAffinity() {
     return this._reservationAffinity;
   }
@@ -1933,7 +1680,7 @@ export class GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsOutpu
     this._reservationAffinity.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get reservationAffinityInput() {
+  public get reservationAffinityInput(): GoogleWorkstationsWorkstationConfigHostGceInstanceBoostConfigsReservationAffinity | undefined {
     return this._reservationAffinity.internalValue;
   }
 }

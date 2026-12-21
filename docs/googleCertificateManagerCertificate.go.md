@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificate(scope Construct, id *string, config GoogleCertificateManagerCertificateConfig) GoogleCertificateManagerCertificate
 ```
@@ -544,7 +544,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_IsConstruct(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_IsTerraformElement(x interface{}) *bool
 ```
@@ -590,7 +590,7 @@ googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_IsTerraformResource(x interface{}) *bool
 ```
@@ -604,7 +604,7 @@ googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.GoogleCertificateManagerCertificate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1108,7 +1108,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateConfig {
 	Connection: interface{},
@@ -1124,11 +1124,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlece
 	Id: *string,
 	Labels: *map[string]*string,
 	Location: *string,
-	Managed: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManaged,
+	Managed: github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManaged,
 	Project: *string,
 	Scope: *string,
-	SelfManaged: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateSelfManaged,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateTimeouts,
+	SelfManaged: github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateSelfManaged,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateTimeouts,
 }
 ```
 
@@ -1411,7 +1411,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateManaged {
 	DnsAuthorizations: *[]*string,
@@ -1482,7 +1482,7 @@ Note: The above comment contained a comment block ending sequence (* followed by
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfo.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfo {
 
@@ -1495,7 +1495,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlece
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedProvisioningIssue.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateManagedProvisioningIssue {
 
@@ -1508,7 +1508,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlece
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateSelfManaged.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateSelfManaged {
 	CertificatePem: *string,
@@ -1628,7 +1628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 &googlecertificatemanagercertificate.GoogleCertificateManagerCertificateTimeouts {
 	Create: *string,
@@ -1690,7 +1690,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoList
 ```
@@ -1839,7 +1839,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleCertificateManagerCertificateManagedAuthorizationAttemptInfoOutputReference
 ```
@@ -2150,7 +2150,7 @@ func InternalValue() GoogleCertificateManagerCertificateManagedAuthorizationAtte
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCertificateManagerCertificateManagedOutputReference
 ```
@@ -2519,7 +2519,7 @@ func InternalValue() GoogleCertificateManagerCertificateManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedProvisioningIssueList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateManagedProvisioningIssueList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleCertificateManagerCertificateManagedProvisioningIssueList
 ```
@@ -2668,7 +2668,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateManagedProvisioningIssueOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateManagedProvisioningIssueOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleCertificateManagerCertificateManagedProvisioningIssueOutputReference
 ```
@@ -2957,7 +2957,7 @@ func InternalValue() GoogleCertificateManagerCertificateManagedProvisioningIssue
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateSelfManagedOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateSelfManagedOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCertificateManagerCertificateSelfManagedOutputReference
 ```
@@ -3382,7 +3382,7 @@ func InternalValue() GoogleCertificateManagerCertificateSelfManaged
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCertificateManagerCertificate.GoogleCertificateManagerCertificateTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecertificatemanagercertificate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/certificatemanager/v23/googlecertificatemanagercertificate"
 
 googlecertificatemanagercertificate.NewGoogleCertificateManagerCertificateTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleCertificateManagerCertificateTimeoutsOutputReference
 ```

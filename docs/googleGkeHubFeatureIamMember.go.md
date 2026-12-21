@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.NewGoogleGkeHubFeatureIamMember(scope Construct, id *string, config GoogleGkeHubFeatureIamMemberConfig) GoogleGkeHubFeatureIamMember
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_IsTerraformElement(x i
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_IsTerraformResource(x 
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 &googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMemberCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 &googlegkehubfeatureiammember.GoogleGkeHubFeatureIamMemberConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegk
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMemberCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGkeHubFeatureIamMember.GoogleGkeHubFeatureIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlegkehubfeatureiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/gkehub2/v23/googlegkehubfeatureiammember"
 
 googlegkehubfeatureiammember.NewGoogleGkeHubFeatureIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleGkeHubFeatureIamMemberConditionOutputReference
 ```

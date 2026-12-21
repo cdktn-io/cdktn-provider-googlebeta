@@ -599,256 +599,12 @@ export interface GoogleComputeRegionHealthCheckHttp2HealthCheck {
   readonly response?: string;
 }
 
-export function googleComputeRegionHealthCheckHttp2HealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckHttp2HealthCheckOutputReference | GoogleComputeRegionHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request_path: cdktn.stringToTerraform(struct!.requestPath),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function googleComputeRegionHealthCheckHttp2HealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttp2HealthCheck): any {
+  return googleComputeRegionHealthCheckHttpHealthCheckToTerraform(struct);
 }
 
-
-export function googleComputeRegionHealthCheckHttp2HealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckHttp2HealthCheckOutputReference | GoogleComputeRegionHealthCheckHttp2HealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_path: {
-      value: cdktn.stringToHclTerraform(struct!.requestPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionHealthCheckHttp2HealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionHealthCheckHttp2HealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._requestPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestPath = this._requestPath;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionHealthCheckHttp2HealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._host = undefined;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._requestPath = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._host = value.host;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._requestPath = value.requestPath;
-      this._response = value.response;
-    }
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request_path - computed: false, optional: true, required: false
-  private _requestPath?: string; 
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-  public set requestPath(value: string) {
-    this._requestPath = value;
-  }
-  public resetRequestPath() {
-    this._requestPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestPathInput() {
-    return this._requestPath;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function googleComputeRegionHealthCheckHttp2HealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttp2HealthCheck): any {
+  return googleComputeRegionHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface GoogleComputeRegionHealthCheckHttpHealthCheck {
   /**
@@ -1233,256 +989,12 @@ export interface GoogleComputeRegionHealthCheckHttpsHealthCheck {
   readonly response?: string;
 }
 
-export function googleComputeRegionHealthCheckHttpsHealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckHttpsHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    host: cdktn.stringToTerraform(struct!.host),
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request_path: cdktn.stringToTerraform(struct!.requestPath),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function googleComputeRegionHealthCheckHttpsHealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttpsHealthCheck): any {
+  return googleComputeRegionHealthCheckHttpHealthCheckToTerraform(struct);
 }
 
-
-export function googleComputeRegionHealthCheckHttpsHealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckHttpsHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttpsHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    host: {
-      value: cdktn.stringToHclTerraform(struct!.host),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request_path: {
-      value: cdktn.stringToHclTerraform(struct!.requestPath),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionHealthCheckHttpsHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionHealthCheckHttpsHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._host !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.host = this._host;
-    }
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._requestPath !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.requestPath = this._requestPath;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionHealthCheckHttpsHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._host = undefined;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._requestPath = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._host = value.host;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._requestPath = value.requestPath;
-      this._response = value.response;
-    }
-  }
-
-  // host - computed: false, optional: true, required: false
-  private _host?: string; 
-  public get host() {
-    return this.getStringAttribute('host');
-  }
-  public set host(value: string) {
-    this._host = value;
-  }
-  public resetHost() {
-    this._host = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hostInput() {
-    return this._host;
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request_path - computed: false, optional: true, required: false
-  private _requestPath?: string; 
-  public get requestPath() {
-    return this.getStringAttribute('request_path');
-  }
-  public set requestPath(value: string) {
-    this._requestPath = value;
-  }
-  public resetRequestPath() {
-    this._requestPath = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestPathInput() {
-    return this._requestPath;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function googleComputeRegionHealthCheckHttpsHealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference | GoogleComputeRegionHealthCheckHttpsHealthCheck): any {
+  return googleComputeRegionHealthCheckHttpHealthCheckToHclTerraform(struct);
 }
 export interface GoogleComputeRegionHealthCheckLogConfig {
   /**
@@ -1913,227 +1425,12 @@ export interface GoogleComputeRegionHealthCheckTcpHealthCheck {
   readonly response?: string;
 }
 
-export function googleComputeRegionHealthCheckTcpHealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckTcpHealthCheckOutputReference | GoogleComputeRegionHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    port: cdktn.numberToTerraform(struct!.port),
-    port_name: cdktn.stringToTerraform(struct!.portName),
-    port_specification: cdktn.stringToTerraform(struct!.portSpecification),
-    proxy_header: cdktn.stringToTerraform(struct!.proxyHeader),
-    request: cdktn.stringToTerraform(struct!.request),
-    response: cdktn.stringToTerraform(struct!.response),
-  }
+export function googleComputeRegionHealthCheckTcpHealthCheckToTerraform(struct?: GoogleComputeRegionHealthCheckSslHealthCheckOutputReference | GoogleComputeRegionHealthCheckTcpHealthCheck): any {
+  return googleComputeRegionHealthCheckSslHealthCheckToTerraform(struct);
 }
 
-
-export function googleComputeRegionHealthCheckTcpHealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckTcpHealthCheckOutputReference | GoogleComputeRegionHealthCheckTcpHealthCheck): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    port: {
-      value: cdktn.numberToHclTerraform(struct!.port),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    port_name: {
-      value: cdktn.stringToHclTerraform(struct!.portName),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    port_specification: {
-      value: cdktn.stringToHclTerraform(struct!.portSpecification),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    proxy_header: {
-      value: cdktn.stringToHclTerraform(struct!.proxyHeader),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    request: {
-      value: cdktn.stringToHclTerraform(struct!.request),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.stringToHclTerraform(struct!.response),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleComputeRegionHealthCheckTcpHealthCheckOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleComputeRegionHealthCheckTcpHealthCheck | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._port !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.port = this._port;
-    }
-    if (this._portName !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portName = this._portName;
-    }
-    if (this._portSpecification !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.portSpecification = this._portSpecification;
-    }
-    if (this._proxyHeader !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.proxyHeader = this._proxyHeader;
-    }
-    if (this._request !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.request = this._request;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleComputeRegionHealthCheckTcpHealthCheck | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._port = undefined;
-      this._portName = undefined;
-      this._portSpecification = undefined;
-      this._proxyHeader = undefined;
-      this._request = undefined;
-      this._response = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._port = value.port;
-      this._portName = value.portName;
-      this._portSpecification = value.portSpecification;
-      this._proxyHeader = value.proxyHeader;
-      this._request = value.request;
-      this._response = value.response;
-    }
-  }
-
-  // port - computed: false, optional: true, required: false
-  private _port?: number; 
-  public get port() {
-    return this.getNumberAttribute('port');
-  }
-  public set port(value: number) {
-    this._port = value;
-  }
-  public resetPort() {
-    this._port = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portInput() {
-    return this._port;
-  }
-
-  // port_name - computed: false, optional: true, required: false
-  private _portName?: string; 
-  public get portName() {
-    return this.getStringAttribute('port_name');
-  }
-  public set portName(value: string) {
-    this._portName = value;
-  }
-  public resetPortName() {
-    this._portName = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portNameInput() {
-    return this._portName;
-  }
-
-  // port_specification - computed: false, optional: true, required: false
-  private _portSpecification?: string; 
-  public get portSpecification() {
-    return this.getStringAttribute('port_specification');
-  }
-  public set portSpecification(value: string) {
-    this._portSpecification = value;
-  }
-  public resetPortSpecification() {
-    this._portSpecification = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get portSpecificationInput() {
-    return this._portSpecification;
-  }
-
-  // proxy_header - computed: false, optional: true, required: false
-  private _proxyHeader?: string; 
-  public get proxyHeader() {
-    return this.getStringAttribute('proxy_header');
-  }
-  public set proxyHeader(value: string) {
-    this._proxyHeader = value;
-  }
-  public resetProxyHeader() {
-    this._proxyHeader = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get proxyHeaderInput() {
-    return this._proxyHeader;
-  }
-
-  // request - computed: false, optional: true, required: false
-  private _request?: string; 
-  public get request() {
-    return this.getStringAttribute('request');
-  }
-  public set request(value: string) {
-    this._request = value;
-  }
-  public resetRequest() {
-    this._request = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get requestInput() {
-    return this._request;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: string; 
-  public get response() {
-    return this.getStringAttribute('response');
-  }
-  public set response(value: string) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
+export function googleComputeRegionHealthCheckTcpHealthCheckToHclTerraform(struct?: GoogleComputeRegionHealthCheckSslHealthCheckOutputReference | GoogleComputeRegionHealthCheckTcpHealthCheck): any {
+  return googleComputeRegionHealthCheckSslHealthCheckToHclTerraform(struct);
 }
 export interface GoogleComputeRegionHealthCheckTimeouts {
   /**
@@ -2582,7 +1879,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
   }
 
   // http2_health_check - computed: false, optional: true, required: false
-  private _http2HealthCheck = new GoogleComputeRegionHealthCheckHttp2HealthCheckOutputReference(this, "http2_health_check");
+  private _http2HealthCheck = new GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference(this, "http2_health_check");
   public get http2HealthCheck() {
     return this._http2HealthCheck;
   }
@@ -2593,7 +1890,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
     this._http2HealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get http2HealthCheckInput() {
+  public get http2HealthCheckInput(): GoogleComputeRegionHealthCheckHttp2HealthCheck | undefined {
     return this._http2HealthCheck.internalValue;
   }
 
@@ -2614,7 +1911,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
   }
 
   // https_health_check - computed: false, optional: true, required: false
-  private _httpsHealthCheck = new GoogleComputeRegionHealthCheckHttpsHealthCheckOutputReference(this, "https_health_check");
+  private _httpsHealthCheck = new GoogleComputeRegionHealthCheckHttpHealthCheckOutputReference(this, "https_health_check");
   public get httpsHealthCheck() {
     return this._httpsHealthCheck;
   }
@@ -2625,7 +1922,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
     this._httpsHealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get httpsHealthCheckInput() {
+  public get httpsHealthCheckInput(): GoogleComputeRegionHealthCheckHttpsHealthCheck | undefined {
     return this._httpsHealthCheck.internalValue;
   }
 
@@ -2662,7 +1959,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
   }
 
   // tcp_health_check - computed: false, optional: true, required: false
-  private _tcpHealthCheck = new GoogleComputeRegionHealthCheckTcpHealthCheckOutputReference(this, "tcp_health_check");
+  private _tcpHealthCheck = new GoogleComputeRegionHealthCheckSslHealthCheckOutputReference(this, "tcp_health_check");
   public get tcpHealthCheck() {
     return this._tcpHealthCheck;
   }
@@ -2673,7 +1970,7 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
     this._tcpHealthCheck.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get tcpHealthCheckInput() {
+  public get tcpHealthCheckInput(): GoogleComputeRegionHealthCheckTcpHealthCheck | undefined {
     return this._tcpHealthCheck.internalValue;
   }
 
@@ -2711,12 +2008,12 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
       unhealthy_threshold: cdktn.numberToTerraform(this._unhealthyThreshold),
       grpc_health_check: googleComputeRegionHealthCheckGrpcHealthCheckToTerraform(this._grpcHealthCheck.internalValue),
       grpc_tls_health_check: googleComputeRegionHealthCheckGrpcTlsHealthCheckToTerraform(this._grpcTlsHealthCheck.internalValue),
-      http2_health_check: googleComputeRegionHealthCheckHttp2HealthCheckToTerraform(this._http2HealthCheck.internalValue),
+      http2_health_check: googleComputeRegionHealthCheckHttpHealthCheckToTerraform(this._http2HealthCheck.internalValue),
       http_health_check: googleComputeRegionHealthCheckHttpHealthCheckToTerraform(this._httpHealthCheck.internalValue),
-      https_health_check: googleComputeRegionHealthCheckHttpsHealthCheckToTerraform(this._httpsHealthCheck.internalValue),
+      https_health_check: googleComputeRegionHealthCheckHttpHealthCheckToTerraform(this._httpsHealthCheck.internalValue),
       log_config: googleComputeRegionHealthCheckLogConfigToTerraform(this._logConfig.internalValue),
       ssl_health_check: googleComputeRegionHealthCheckSslHealthCheckToTerraform(this._sslHealthCheck.internalValue),
-      tcp_health_check: googleComputeRegionHealthCheckTcpHealthCheckToTerraform(this._tcpHealthCheck.internalValue),
+      tcp_health_check: googleComputeRegionHealthCheckSslHealthCheckToTerraform(this._tcpHealthCheck.internalValue),
       timeouts: googleComputeRegionHealthCheckTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -2796,10 +2093,10 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeRegionHealthCheckGrpcTlsHealthCheckList",
       },
       http2_health_check: {
-        value: googleComputeRegionHealthCheckHttp2HealthCheckToHclTerraform(this._http2HealthCheck.internalValue),
+        value: googleComputeRegionHealthCheckHttpHealthCheckToHclTerraform(this._http2HealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeRegionHealthCheckHttp2HealthCheckList",
+        storageClassType: "GoogleComputeRegionHealthCheckHttpHealthCheckList",
       },
       http_health_check: {
         value: googleComputeRegionHealthCheckHttpHealthCheckToHclTerraform(this._httpHealthCheck.internalValue),
@@ -2808,10 +2105,10 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeRegionHealthCheckHttpHealthCheckList",
       },
       https_health_check: {
-        value: googleComputeRegionHealthCheckHttpsHealthCheckToHclTerraform(this._httpsHealthCheck.internalValue),
+        value: googleComputeRegionHealthCheckHttpHealthCheckToHclTerraform(this._httpsHealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeRegionHealthCheckHttpsHealthCheckList",
+        storageClassType: "GoogleComputeRegionHealthCheckHttpHealthCheckList",
       },
       log_config: {
         value: googleComputeRegionHealthCheckLogConfigToHclTerraform(this._logConfig.internalValue),
@@ -2826,10 +2123,10 @@ export class GoogleComputeRegionHealthCheck extends cdktn.TerraformResource {
         storageClassType: "GoogleComputeRegionHealthCheckSslHealthCheckList",
       },
       tcp_health_check: {
-        value: googleComputeRegionHealthCheckTcpHealthCheckToHclTerraform(this._tcpHealthCheck.internalValue),
+        value: googleComputeRegionHealthCheckSslHealthCheckToHclTerraform(this._tcpHealthCheck.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleComputeRegionHealthCheckTcpHealthCheckList",
+        storageClassType: "GoogleComputeRegionHealthCheckSslHealthCheckList",
       },
       timeouts: {
         value: googleComputeRegionHealthCheckTimeoutsToHclTerraform(this._timeouts.internalValue),

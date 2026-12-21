@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.NewGoogleHealthcareFhirStoreIamBinding(scope Construct, id *string, config GoogleHealthcareFhirStoreIamBindingConfig) GoogleHealthcareFhirStoreIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_IsTerraf
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 &googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 &googlehealthcarefhirstoreiambinding.GoogleHealthcareFhirStoreIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehe
 	FhirStoreId: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHealthcareFhirStoreIamBinding.GoogleHealthcareFhirStoreIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlehealthcarefhirstoreiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/healthcare/v23/googlehealthcarefhirstoreiambinding"
 
 googlehealthcarefhirstoreiambinding.NewGoogleHealthcareFhirStoreIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleHealthcareFhirStoreIamBindingConditionOutputReference
 ```

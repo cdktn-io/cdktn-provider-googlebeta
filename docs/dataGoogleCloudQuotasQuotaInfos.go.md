@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfos.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfos(scope Construct, id *string, config DataGoogleCloudQuotasQuotaInfosConfig) DataGoogleCloudQuotasQuotaInfos
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfos.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfos.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfos.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfos.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfos_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -684,7 +684,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 &datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfosConfig {
 	Connection: interface{},
@@ -831,7 +831,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfos.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 &datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfosQuotaInfos {
 
@@ -844,7 +844,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfos.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 &datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfos {
 
@@ -857,7 +857,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetails.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 &datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetails {
 
@@ -870,7 +870,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibility.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 &datagooglecloudquotasquotainfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibility {
 
@@ -885,7 +885,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsList
 ```
@@ -1034,7 +1034,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDetailsOutputReference
 ```
@@ -1312,7 +1312,7 @@ func InternalValue() DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosDet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosList
 ```
@@ -1461,7 +1461,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfosOutputReference
 ```
@@ -1761,7 +1761,7 @@ func InternalValue() DataGoogleCloudQuotasQuotaInfosQuotaInfosDimensionsInfos
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosList
 ```
@@ -1910,7 +1910,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosOutputReference
 ```
@@ -2353,7 +2353,7 @@ func InternalValue() DataGoogleCloudQuotasQuotaInfosQuotaInfos
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityList
 ```
@@ -2502,7 +2502,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudQuotasQuotaInfos.DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudquotasquotainfos"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudquotas/v23/datagooglecloudquotasquotainfos"
 
 datagooglecloudquotasquotainfos.NewDataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudQuotasQuotaInfosQuotaInfosQuotaIncreaseEligibilityOutputReference
 ```

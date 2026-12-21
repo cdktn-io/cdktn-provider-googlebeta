@@ -1247,51 +1247,12 @@ export class GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfi
 export interface GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured {
 }
 
-export function googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct?: GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference | GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct?: GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference | GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
+  return googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct);
 }
 
-
-export function googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct?: GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference | GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct?: GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference | GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured): any {
+  return googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToHclTerraform(struct);
 }
 export interface GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfig {
   /**
@@ -1315,7 +1276,7 @@ export function googlePrivilegedAccessManagerEntitlementRequesterJustificationCo
   }
   return {
     not_mandatory: googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct!.notMandatory),
-    unstructured: googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToTerraform(struct!.unstructured),
+    unstructured: googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToTerraform(struct!.unstructured),
   }
 }
 
@@ -1333,10 +1294,10 @@ export function googlePrivilegedAccessManagerEntitlementRequesterJustificationCo
       storageClassType: "GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryList",
     },
     unstructured: {
-      value: googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredToHclTerraform(struct!.unstructured),
+      value: googlePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryToHclTerraform(struct!.unstructured),
       isBlock: true,
       type: "list",
-      storageClassType: "GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredList",
+      storageClassType: "GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryList",
     },
   };
 
@@ -1399,7 +1360,7 @@ export class GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfi
   }
 
   // unstructured - computed: false, optional: true, required: false
-  private _unstructured = new GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructuredOutputReference(this, "unstructured");
+  private _unstructured = new GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigNotMandatoryOutputReference(this, "unstructured");
   public get unstructured() {
     return this._unstructured;
   }
@@ -1410,7 +1371,7 @@ export class GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfi
     this._unstructured.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unstructuredInput() {
+  public get unstructuredInput(): GooglePrivilegedAccessManagerEntitlementRequesterJustificationConfigUnstructured | undefined {
     return this._unstructured.internalValue;
   }
 }

@@ -318,137 +318,12 @@ export interface GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest 
   readonly invertRegex?: boolean | cdktn.IResolvable;
 }
 
-export function googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToTerraform(struct?: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    branch: cdktn.stringToTerraform(struct!.branch),
-    comment_control: cdktn.stringToTerraform(struct!.commentControl),
-    invert_regex: cdktn.booleanToTerraform(struct!.invertRegex),
-  }
+export function googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToTerraform(struct?: GoogleCloudbuildTriggerGithubPullRequestOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
+  return googleCloudbuildTriggerGithubPullRequestToTerraform(struct);
 }
 
-
-export function googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToHclTerraform(struct?: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    branch: {
-      value: cdktn.stringToHclTerraform(struct!.branch),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    comment_control: {
-      value: cdktn.stringToHclTerraform(struct!.commentControl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_regex: {
-      value: cdktn.booleanToHclTerraform(struct!.invertRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._branch !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.branch = this._branch;
-    }
-    if (this._commentControl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commentControl = this._commentControl;
-    }
-    if (this._invertRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertRegex = this._invertRegex;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._branch = undefined;
-      this._commentControl = undefined;
-      this._invertRegex = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._branch = value.branch;
-      this._commentControl = value.commentControl;
-      this._invertRegex = value.invertRegex;
-    }
-  }
-
-  // branch - computed: false, optional: false, required: true
-  private _branch?: string; 
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-  public set branch(value: string) {
-    this._branch = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get branchInput() {
-    return this._branch;
-  }
-
-  // comment_control - computed: false, optional: true, required: false
-  private _commentControl?: string; 
-  public get commentControl() {
-    return this.getStringAttribute('comment_control');
-  }
-  public set commentControl(value: string) {
-    this._commentControl = value;
-  }
-  public resetCommentControl() {
-    this._commentControl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commentControlInput() {
-    return this._commentControl;
-  }
-
-  // invert_regex - computed: false, optional: true, required: false
-  private _invertRegex?: boolean | cdktn.IResolvable; 
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-  public set invertRegex(value: boolean | cdktn.IResolvable) {
-    this._invertRegex = value;
-  }
-  public resetInvertRegex() {
-    this._invertRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertRegexInput() {
-    return this._invertRegex;
-  }
+export function googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToHclTerraform(struct?: GoogleCloudbuildTriggerGithubPullRequestOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest): any {
+  return googleCloudbuildTriggerGithubPullRequestToHclTerraform(struct);
 }
 export interface GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush {
   /**
@@ -471,140 +346,12 @@ export interface GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush {
   readonly tag?: string;
 }
 
-export function googleCloudbuildTriggerBitbucketServerTriggerConfigPushToTerraform(struct?: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    branch: cdktn.stringToTerraform(struct!.branch),
-    invert_regex: cdktn.booleanToTerraform(struct!.invertRegex),
-    tag: cdktn.stringToTerraform(struct!.tag),
-  }
+export function googleCloudbuildTriggerBitbucketServerTriggerConfigPushToTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToTerraform(struct);
 }
 
-
-export function googleCloudbuildTriggerBitbucketServerTriggerConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    branch: {
-      value: cdktn.stringToHclTerraform(struct!.branch),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_regex: {
-      value: cdktn.booleanToHclTerraform(struct!.invertRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._branch !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.branch = this._branch;
-    }
-    if (this._invertRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertRegex = this._invertRegex;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._branch = undefined;
-      this._invertRegex = undefined;
-      this._tag = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._branch = value.branch;
-      this._invertRegex = value.invertRegex;
-      this._tag = value.tag;
-    }
-  }
-
-  // branch - computed: false, optional: true, required: false
-  private _branch?: string; 
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-  public set branch(value: string) {
-    this._branch = value;
-  }
-  public resetBranch() {
-    this._branch = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get branchInput() {
-    return this._branch;
-  }
-
-  // invert_regex - computed: false, optional: true, required: false
-  private _invertRegex?: boolean | cdktn.IResolvable; 
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-  public set invertRegex(value: boolean | cdktn.IResolvable) {
-    this._invertRegex = value;
-  }
-  public resetInvertRegex() {
-    this._invertRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertRegexInput() {
-    return this._invertRegex;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
+export function googleCloudbuildTriggerBitbucketServerTriggerConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface GoogleCloudbuildTriggerBitbucketServerTriggerConfig {
   /**
@@ -649,8 +396,8 @@ export function googleCloudbuildTriggerBitbucketServerTriggerConfigToTerraform(s
     bitbucket_server_config_resource: cdktn.stringToTerraform(struct!.bitbucketServerConfigResource),
     project_key: cdktn.stringToTerraform(struct!.projectKey),
     repo_slug: cdktn.stringToTerraform(struct!.repoSlug),
-    pull_request: googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToTerraform(struct!.pullRequest),
-    push: googleCloudbuildTriggerBitbucketServerTriggerConfigPushToTerraform(struct!.push),
+    pull_request: googleCloudbuildTriggerGithubPullRequestToTerraform(struct!.pullRequest),
+    push: googleCloudbuildTriggerGithubPushToTerraform(struct!.push),
   }
 }
 
@@ -680,16 +427,16 @@ export function googleCloudbuildTriggerBitbucketServerTriggerConfigToHclTerrafor
       storageClassType: "string",
     },
     pull_request: {
-      value: googleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestToHclTerraform(struct!.pullRequest),
+      value: googleCloudbuildTriggerGithubPullRequestToHclTerraform(struct!.pullRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestList",
+      storageClassType: "GoogleCloudbuildTriggerGithubPullRequestList",
     },
     push: {
-      value: googleCloudbuildTriggerBitbucketServerTriggerConfigPushToHclTerraform(struct!.push),
+      value: googleCloudbuildTriggerGithubPushToHclTerraform(struct!.push),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudbuildTriggerBitbucketServerTriggerConfigPushList",
+      storageClassType: "GoogleCloudbuildTriggerGithubPushList",
     },
   };
 
@@ -793,7 +540,7 @@ export class GoogleCloudbuildTriggerBitbucketServerTriggerConfigOutputReference 
   }
 
   // pull_request - computed: false, optional: true, required: false
-  private _pullRequest = new GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequestOutputReference(this, "pull_request");
+  private _pullRequest = new GoogleCloudbuildTriggerGithubPullRequestOutputReference(this, "pull_request");
   public get pullRequest() {
     return this._pullRequest;
   }
@@ -804,12 +551,12 @@ export class GoogleCloudbuildTriggerBitbucketServerTriggerConfigOutputReference 
     this._pullRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pullRequestInput() {
+  public get pullRequestInput(): GoogleCloudbuildTriggerBitbucketServerTriggerConfigPullRequest | undefined {
     return this._pullRequest.internalValue;
   }
 
   // push - computed: false, optional: true, required: false
-  private _push = new GoogleCloudbuildTriggerBitbucketServerTriggerConfigPushOutputReference(this, "push");
+  private _push = new GoogleCloudbuildTriggerGithubPushOutputReference(this, "push");
   public get push() {
     return this._push;
   }
@@ -820,7 +567,7 @@ export class GoogleCloudbuildTriggerBitbucketServerTriggerConfigOutputReference 
     this._push.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pushInput() {
+  public get pushInput(): GoogleCloudbuildTriggerBitbucketServerTriggerConfigPush | undefined {
     return this._push.internalValue;
   }
 }
@@ -4799,140 +4546,12 @@ export interface GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest {
   readonly invertRegex?: boolean | cdktn.IResolvable;
 }
 
-export function googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToTerraform(struct?: GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    branch: cdktn.stringToTerraform(struct!.branch),
-    comment_control: cdktn.stringToTerraform(struct!.commentControl),
-    invert_regex: cdktn.booleanToTerraform(struct!.invertRegex),
-  }
+export function googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToTerraform(struct?: GoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
+  return googleCloudbuildTriggerRepositoryEventConfigPullRequestToTerraform(struct);
 }
 
-
-export function googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToHclTerraform(struct?: GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    branch: {
-      value: cdktn.stringToHclTerraform(struct!.branch),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    comment_control: {
-      value: cdktn.stringToHclTerraform(struct!.commentControl),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_regex: {
-      value: cdktn.booleanToHclTerraform(struct!.invertRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._branch !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.branch = this._branch;
-    }
-    if (this._commentControl !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.commentControl = this._commentControl;
-    }
-    if (this._invertRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertRegex = this._invertRegex;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._branch = undefined;
-      this._commentControl = undefined;
-      this._invertRegex = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._branch = value.branch;
-      this._commentControl = value.commentControl;
-      this._invertRegex = value.invertRegex;
-    }
-  }
-
-  // branch - computed: false, optional: true, required: false
-  private _branch?: string; 
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-  public set branch(value: string) {
-    this._branch = value;
-  }
-  public resetBranch() {
-    this._branch = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get branchInput() {
-    return this._branch;
-  }
-
-  // comment_control - computed: false, optional: true, required: false
-  private _commentControl?: string; 
-  public get commentControl() {
-    return this.getStringAttribute('comment_control');
-  }
-  public set commentControl(value: string) {
-    this._commentControl = value;
-  }
-  public resetCommentControl() {
-    this._commentControl = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get commentControlInput() {
-    return this._commentControl;
-  }
-
-  // invert_regex - computed: false, optional: true, required: false
-  private _invertRegex?: boolean | cdktn.IResolvable; 
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-  public set invertRegex(value: boolean | cdktn.IResolvable) {
-    this._invertRegex = value;
-  }
-  public resetInvertRegex() {
-    this._invertRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertRegexInput() {
-    return this._invertRegex;
-  }
+export function googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToHclTerraform(struct?: GoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest): any {
+  return googleCloudbuildTriggerRepositoryEventConfigPullRequestToHclTerraform(struct);
 }
 export interface GoogleCloudbuildTriggerDeveloperConnectEventConfigPush {
   /**
@@ -4955,140 +4574,12 @@ export interface GoogleCloudbuildTriggerDeveloperConnectEventConfigPush {
   readonly tag?: string;
 }
 
-export function googleCloudbuildTriggerDeveloperConnectEventConfigPushToTerraform(struct?: GoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    branch: cdktn.stringToTerraform(struct!.branch),
-    invert_regex: cdktn.booleanToTerraform(struct!.invertRegex),
-    tag: cdktn.stringToTerraform(struct!.tag),
-  }
+export function googleCloudbuildTriggerDeveloperConnectEventConfigPushToTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToTerraform(struct);
 }
 
-
-export function googleCloudbuildTriggerDeveloperConnectEventConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    branch: {
-      value: cdktn.stringToHclTerraform(struct!.branch),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_regex: {
-      value: cdktn.booleanToHclTerraform(struct!.invertRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudbuildTriggerDeveloperConnectEventConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._branch !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.branch = this._branch;
-    }
-    if (this._invertRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertRegex = this._invertRegex;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudbuildTriggerDeveloperConnectEventConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._branch = undefined;
-      this._invertRegex = undefined;
-      this._tag = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._branch = value.branch;
-      this._invertRegex = value.invertRegex;
-      this._tag = value.tag;
-    }
-  }
-
-  // branch - computed: false, optional: true, required: false
-  private _branch?: string; 
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-  public set branch(value: string) {
-    this._branch = value;
-  }
-  public resetBranch() {
-    this._branch = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get branchInput() {
-    return this._branch;
-  }
-
-  // invert_regex - computed: false, optional: true, required: false
-  private _invertRegex?: boolean | cdktn.IResolvable; 
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-  public set invertRegex(value: boolean | cdktn.IResolvable) {
-    this._invertRegex = value;
-  }
-  public resetInvertRegex() {
-    this._invertRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertRegexInput() {
-    return this._invertRegex;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
+export function googleCloudbuildTriggerDeveloperConnectEventConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerDeveloperConnectEventConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface GoogleCloudbuildTriggerDeveloperConnectEventConfig {
   /**
@@ -5120,8 +4611,8 @@ export function googleCloudbuildTriggerDeveloperConnectEventConfigToTerraform(st
   }
   return {
     git_repository_link: cdktn.stringToTerraform(struct!.gitRepositoryLink),
-    pull_request: googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToTerraform(struct!.pullRequest),
-    push: googleCloudbuildTriggerDeveloperConnectEventConfigPushToTerraform(struct!.push),
+    pull_request: googleCloudbuildTriggerRepositoryEventConfigPullRequestToTerraform(struct!.pullRequest),
+    push: googleCloudbuildTriggerGithubPushToTerraform(struct!.push),
   }
 }
 
@@ -5139,16 +4630,16 @@ export function googleCloudbuildTriggerDeveloperConnectEventConfigToHclTerraform
       storageClassType: "string",
     },
     pull_request: {
-      value: googleCloudbuildTriggerDeveloperConnectEventConfigPullRequestToHclTerraform(struct!.pullRequest),
+      value: googleCloudbuildTriggerRepositoryEventConfigPullRequestToHclTerraform(struct!.pullRequest),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestList",
+      storageClassType: "GoogleCloudbuildTriggerRepositoryEventConfigPullRequestList",
     },
     push: {
-      value: googleCloudbuildTriggerDeveloperConnectEventConfigPushToHclTerraform(struct!.push),
+      value: googleCloudbuildTriggerGithubPushToHclTerraform(struct!.push),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudbuildTriggerDeveloperConnectEventConfigPushList",
+      storageClassType: "GoogleCloudbuildTriggerGithubPushList",
     },
   };
 
@@ -5219,7 +4710,7 @@ export class GoogleCloudbuildTriggerDeveloperConnectEventConfigOutputReference e
   }
 
   // pull_request - computed: false, optional: true, required: false
-  private _pullRequest = new GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequestOutputReference(this, "pull_request");
+  private _pullRequest = new GoogleCloudbuildTriggerRepositoryEventConfigPullRequestOutputReference(this, "pull_request");
   public get pullRequest() {
     return this._pullRequest;
   }
@@ -5230,12 +4721,12 @@ export class GoogleCloudbuildTriggerDeveloperConnectEventConfigOutputReference e
     this._pullRequest.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pullRequestInput() {
+  public get pullRequestInput(): GoogleCloudbuildTriggerDeveloperConnectEventConfigPullRequest | undefined {
     return this._pullRequest.internalValue;
   }
 
   // push - computed: false, optional: true, required: false
-  private _push = new GoogleCloudbuildTriggerDeveloperConnectEventConfigPushOutputReference(this, "push");
+  private _push = new GoogleCloudbuildTriggerGithubPushOutputReference(this, "push");
   public get push() {
     return this._push;
   }
@@ -5246,7 +4737,7 @@ export class GoogleCloudbuildTriggerDeveloperConnectEventConfigOutputReference e
     this._push.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pushInput() {
+  public get pushInput(): GoogleCloudbuildTriggerDeveloperConnectEventConfigPush | undefined {
     return this._push.internalValue;
   }
 }
@@ -6399,140 +5890,12 @@ export interface GoogleCloudbuildTriggerRepositoryEventConfigPush {
   readonly tag?: string;
 }
 
-export function googleCloudbuildTriggerRepositoryEventConfigPushToTerraform(struct?: GoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference | GoogleCloudbuildTriggerRepositoryEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    branch: cdktn.stringToTerraform(struct!.branch),
-    invert_regex: cdktn.booleanToTerraform(struct!.invertRegex),
-    tag: cdktn.stringToTerraform(struct!.tag),
-  }
+export function googleCloudbuildTriggerRepositoryEventConfigPushToTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerRepositoryEventConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToTerraform(struct);
 }
 
-
-export function googleCloudbuildTriggerRepositoryEventConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference | GoogleCloudbuildTriggerRepositoryEventConfigPush): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    branch: {
-      value: cdktn.stringToHclTerraform(struct!.branch),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    invert_regex: {
-      value: cdktn.booleanToHclTerraform(struct!.invertRegex),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    tag: {
-      value: cdktn.stringToHclTerraform(struct!.tag),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudbuildTriggerRepositoryEventConfigPush | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._branch !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.branch = this._branch;
-    }
-    if (this._invertRegex !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.invertRegex = this._invertRegex;
-    }
-    if (this._tag !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tag = this._tag;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudbuildTriggerRepositoryEventConfigPush | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._branch = undefined;
-      this._invertRegex = undefined;
-      this._tag = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._branch = value.branch;
-      this._invertRegex = value.invertRegex;
-      this._tag = value.tag;
-    }
-  }
-
-  // branch - computed: false, optional: true, required: false
-  private _branch?: string; 
-  public get branch() {
-    return this.getStringAttribute('branch');
-  }
-  public set branch(value: string) {
-    this._branch = value;
-  }
-  public resetBranch() {
-    this._branch = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get branchInput() {
-    return this._branch;
-  }
-
-  // invert_regex - computed: false, optional: true, required: false
-  private _invertRegex?: boolean | cdktn.IResolvable; 
-  public get invertRegex() {
-    return this.getBooleanAttribute('invert_regex');
-  }
-  public set invertRegex(value: boolean | cdktn.IResolvable) {
-    this._invertRegex = value;
-  }
-  public resetInvertRegex() {
-    this._invertRegex = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get invertRegexInput() {
-    return this._invertRegex;
-  }
-
-  // tag - computed: false, optional: true, required: false
-  private _tag?: string; 
-  public get tag() {
-    return this.getStringAttribute('tag');
-  }
-  public set tag(value: string) {
-    this._tag = value;
-  }
-  public resetTag() {
-    this._tag = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get tagInput() {
-    return this._tag;
-  }
+export function googleCloudbuildTriggerRepositoryEventConfigPushToHclTerraform(struct?: GoogleCloudbuildTriggerGithubPushOutputReference | GoogleCloudbuildTriggerRepositoryEventConfigPush): any {
+  return googleCloudbuildTriggerGithubPushToHclTerraform(struct);
 }
 export interface GoogleCloudbuildTriggerRepositoryEventConfig {
   /**
@@ -6563,7 +5926,7 @@ export function googleCloudbuildTriggerRepositoryEventConfigToTerraform(struct?:
   return {
     repository: cdktn.stringToTerraform(struct!.repository),
     pull_request: googleCloudbuildTriggerRepositoryEventConfigPullRequestToTerraform(struct!.pullRequest),
-    push: googleCloudbuildTriggerRepositoryEventConfigPushToTerraform(struct!.push),
+    push: googleCloudbuildTriggerGithubPushToTerraform(struct!.push),
   }
 }
 
@@ -6587,10 +5950,10 @@ export function googleCloudbuildTriggerRepositoryEventConfigToHclTerraform(struc
       storageClassType: "GoogleCloudbuildTriggerRepositoryEventConfigPullRequestList",
     },
     push: {
-      value: googleCloudbuildTriggerRepositoryEventConfigPushToHclTerraform(struct!.push),
+      value: googleCloudbuildTriggerGithubPushToHclTerraform(struct!.push),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudbuildTriggerRepositoryEventConfigPushList",
+      storageClassType: "GoogleCloudbuildTriggerGithubPushList",
     },
   };
 
@@ -6675,7 +6038,7 @@ export class GoogleCloudbuildTriggerRepositoryEventConfigOutputReference extends
   }
 
   // push - computed: false, optional: true, required: false
-  private _push = new GoogleCloudbuildTriggerRepositoryEventConfigPushOutputReference(this, "push");
+  private _push = new GoogleCloudbuildTriggerGithubPushOutputReference(this, "push");
   public get push() {
     return this._push;
   }
@@ -6686,7 +6049,7 @@ export class GoogleCloudbuildTriggerRepositoryEventConfigOutputReference extends
     this._push.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get pushInput() {
+  public get pushInput(): GoogleCloudbuildTriggerRepositoryEventConfigPush | undefined {
     return this._push.internalValue;
   }
 }

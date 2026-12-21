@@ -2227,111 +2227,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly model?: string;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    baseline_model_version: cdktn.stringToTerraform(struct!.baselineModelVersion),
-    model: cdktn.stringToTerraform(struct!.model),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    baseline_model_version: {
-      value: cdktn.stringToHclTerraform(struct!.baselineModelVersion),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    model: {
-      value: cdktn.stringToHclTerraform(struct!.model),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._baselineModelVersion !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.baselineModelVersion = this._baselineModelVersion;
-    }
-    if (this._model !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.model = this._model;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._baselineModelVersion = undefined;
-      this._model = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._baselineModelVersion = value.baselineModelVersion;
-      this._model = value.model;
-    }
-  }
-
-  // baseline_model_version - computed: false, optional: true, required: false
-  private _baselineModelVersion?: string; 
-  public get baselineModelVersion() {
-    return this.getStringAttribute('baseline_model_version');
-  }
-  public set baselineModelVersion(value: string) {
-    this._baselineModelVersion = value;
-  }
-  public resetBaselineModelVersion() {
-    this._baselineModelVersion = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get baselineModelVersionInput() {
-    return this._baselineModelVersion;
-  }
-
-  // model - computed: false, optional: true, required: false
-  private _model?: string; 
-  public get model() {
-    return this.getStringAttribute('model');
-  }
-  public set model(value: string) {
-    this._model = value;
-  }
-  public resetModel() {
-    this._model = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get modelInput() {
-    return this._model;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig {
   /**
@@ -2342,82 +2243,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly recentSentencesCount?: number;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    recent_sentences_count: cdktn.numberToTerraform(struct!.recentSentencesCount),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    recent_sentences_count: {
-      value: cdktn.numberToHclTerraform(struct!.recentSentencesCount),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._recentSentencesCount !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.recentSentencesCount = this._recentSentencesCount;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._recentSentencesCount = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._recentSentencesCount = value.recentSentencesCount;
-    }
-  }
-
-  // recent_sentences_count - computed: false, optional: true, required: false
-  private _recentSentencesCount?: number; 
-  public get recentSentencesCount() {
-    return this.getNumberAttribute('recent_sentences_count');
-  }
-  public set recentSentencesCount(value: number) {
-    this._recentSentencesCount = value;
-  }
-  public resetRecentSentencesCount() {
-    this._recentSentencesCount = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get recentSentencesCountInput() {
-    return this._recentSentencesCount;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings {
   /**
@@ -2440,140 +2271,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly dropVirtualAgentMessages?: boolean | cdktn.IResolvable;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    drop_handoff_messages: cdktn.booleanToTerraform(struct!.dropHandoffMessages),
-    drop_ivr_messages: cdktn.booleanToTerraform(struct!.dropIvrMessages),
-    drop_virtual_agent_messages: cdktn.booleanToTerraform(struct!.dropVirtualAgentMessages),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    drop_handoff_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropHandoffMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    drop_ivr_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropIvrMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    drop_virtual_agent_messages: {
-      value: cdktn.booleanToHclTerraform(struct!.dropVirtualAgentMessages),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._dropHandoffMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropHandoffMessages = this._dropHandoffMessages;
-    }
-    if (this._dropIvrMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropIvrMessages = this._dropIvrMessages;
-    }
-    if (this._dropVirtualAgentMessages !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.dropVirtualAgentMessages = this._dropVirtualAgentMessages;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._dropHandoffMessages = undefined;
-      this._dropIvrMessages = undefined;
-      this._dropVirtualAgentMessages = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._dropHandoffMessages = value.dropHandoffMessages;
-      this._dropIvrMessages = value.dropIvrMessages;
-      this._dropVirtualAgentMessages = value.dropVirtualAgentMessages;
-    }
-  }
-
-  // drop_handoff_messages - computed: false, optional: true, required: false
-  private _dropHandoffMessages?: boolean | cdktn.IResolvable; 
-  public get dropHandoffMessages() {
-    return this.getBooleanAttribute('drop_handoff_messages');
-  }
-  public set dropHandoffMessages(value: boolean | cdktn.IResolvable) {
-    this._dropHandoffMessages = value;
-  }
-  public resetDropHandoffMessages() {
-    this._dropHandoffMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropHandoffMessagesInput() {
-    return this._dropHandoffMessages;
-  }
-
-  // drop_ivr_messages - computed: false, optional: true, required: false
-  private _dropIvrMessages?: boolean | cdktn.IResolvable; 
-  public get dropIvrMessages() {
-    return this.getBooleanAttribute('drop_ivr_messages');
-  }
-  public set dropIvrMessages(value: boolean | cdktn.IResolvable) {
-    this._dropIvrMessages = value;
-  }
-  public resetDropIvrMessages() {
-    this._dropIvrMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropIvrMessagesInput() {
-    return this._dropIvrMessages;
-  }
-
-  // drop_virtual_agent_messages - computed: false, optional: true, required: false
-  private _dropVirtualAgentMessages?: boolean | cdktn.IResolvable; 
-  public get dropVirtualAgentMessages() {
-    return this.getBooleanAttribute('drop_virtual_agent_messages');
-  }
-  public set dropVirtualAgentMessages(value: boolean | cdktn.IResolvable) {
-    this._dropVirtualAgentMessages = value;
-  }
-  public resetDropVirtualAgentMessages() {
-    this._dropVirtualAgentMessages = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dropVirtualAgentMessagesInput() {
-    return this._dropVirtualAgentMessages;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig {
   /**
@@ -2584,82 +2287,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly agent?: string;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent: cdktn.stringToTerraform(struct!.agent),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent: {
-      value: cdktn.stringToHclTerraform(struct!.agent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agent = this._agent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agent = value.agent;
-    }
-  }
-
-  // agent - computed: false, optional: true, required: false
-  private _agent?: string; 
-  public get agent() {
-    return this.getStringAttribute('agent');
-  }
-  public set agent(value: string) {
-    this._agent = value;
-  }
-  public resetAgent() {
-    this._agent = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentInput() {
-    return this._agent;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource {
   /**
@@ -2676,108 +2309,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly humanAgentSideConfig?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    agent: cdktn.stringToTerraform(struct!.agent),
-    human_agent_side_config: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToTerraform(struct!.humanAgentSideConfig),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    agent: {
-      value: cdktn.stringToHclTerraform(struct!.agent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    human_agent_side_config: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigToHclTerraform(struct!.humanAgentSideConfig),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._agent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agent = this._agent;
-    }
-    if (this._humanAgentSideConfig?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.humanAgentSideConfig = this._humanAgentSideConfig?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._agent = undefined;
-      this._humanAgentSideConfig.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._agent = value.agent;
-      this._humanAgentSideConfig.internalValue = value.humanAgentSideConfig;
-    }
-  }
-
-  // agent - computed: false, optional: false, required: true
-  private _agent?: string; 
-  public get agent() {
-    return this.getStringAttribute('agent');
-  }
-  public set agent(value: string) {
-    this._agent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentInput() {
-    return this._agent;
-  }
-
-  // human_agent_side_config - computed: false, optional: true, required: false
-  private _humanAgentSideConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfigOutputReference(this, "human_agent_side_config");
-  public get humanAgentSideConfig() {
-    return this._humanAgentSideConfig;
-  }
-  public putHumanAgentSideConfig(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceHumanAgentSideConfig) {
-    this._humanAgentSideConfig.internalValue = value;
-  }
-  public resetHumanAgentSideConfig() {
-    this._humanAgentSideConfig.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get humanAgentSideConfigInput() {
-    return this._humanAgentSideConfig.internalValue;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections {
   /**
@@ -2789,82 +2326,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly sectionTypes?: string[];
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    section_types: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.sectionTypes),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    section_types: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.sectionTypes),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._sectionTypes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.sectionTypes = this._sectionTypes;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._sectionTypes = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._sectionTypes = value.sectionTypes;
-    }
-  }
-
-  // section_types - computed: false, optional: true, required: false
-  private _sectionTypes?: string[]; 
-  public get sectionTypes() {
-    return this.getListAttribute('section_types');
-  }
-  public set sectionTypes(value: string[]) {
-    this._sectionTypes = value;
-  }
-  public resetSectionTypes() {
-    this._sectionTypes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get sectionTypesInput() {
-    return this._sectionTypes;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfig {
   /**
@@ -2908,9 +2375,9 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigHuma
   return {
     confidence_threshold: cdktn.numberToTerraform(struct!.confidenceThreshold),
     max_results: cdktn.numberToTerraform(struct!.maxResults),
-    context_filter_settings: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct!.contextFilterSettings),
-    dialogflow_query_source: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct!.dialogflowQuerySource),
-    sections: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct!.sections),
+    context_filter_settings: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToTerraform(struct!.contextFilterSettings),
+    dialogflow_query_source: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToTerraform(struct!.dialogflowQuerySource),
+    sections: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToTerraform(struct!.sections),
   }
 }
 
@@ -2934,22 +2401,22 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigHuma
       storageClassType: "number",
     },
     context_filter_settings: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct!.contextFilterSettings),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsToHclTerraform(struct!.contextFilterSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsList",
     },
     dialogflow_query_source: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct!.dialogflowQuerySource),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceToHclTerraform(struct!.dialogflowQuerySource),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceList",
     },
     sections: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct!.sections),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsToHclTerraform(struct!.sections),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsList",
     },
   };
 
@@ -3046,7 +2513,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
   }
 
   // context_filter_settings - computed: false, optional: true, required: false
-  private _contextFilterSettings = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference(this, "context_filter_settings");
+  private _contextFilterSettings = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigContextFilterSettingsOutputReference(this, "context_filter_settings");
   public get contextFilterSettings() {
     return this._contextFilterSettings;
   }
@@ -3057,12 +2524,12 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._contextFilterSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get contextFilterSettingsInput() {
+  public get contextFilterSettingsInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigContextFilterSettings | undefined {
     return this._contextFilterSettings.internalValue;
   }
 
   // dialogflow_query_source - computed: false, optional: true, required: false
-  private _dialogflowQuerySource = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference(this, "dialogflow_query_source");
+  private _dialogflowQuerySource = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySourceOutputReference(this, "dialogflow_query_source");
   public get dialogflowQuerySource() {
     return this._dialogflowQuerySource;
   }
@@ -3073,12 +2540,12 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._dialogflowQuerySource.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dialogflowQuerySourceInput() {
+  public get dialogflowQuerySourceInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigDialogflowQuerySource | undefined {
     return this._dialogflowQuerySource.internalValue;
   }
 
   // sections - computed: false, optional: true, required: false
-  private _sections = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference(this, "sections");
+  private _sections = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsQueryConfigSectionsOutputReference(this, "sections");
   public get sections() {
     return this._sections;
   }
@@ -3089,7 +2556,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._sections.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get sectionsInput() {
+  public get sectionsInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigSections | undefined {
     return this._sections.internalValue;
   }
 }
@@ -3102,82 +2569,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly type?: string;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._type = value.type;
-    }
-  }
-
-  // type - computed: false, optional: true, required: false
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  public resetType() {
-    this._type = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings {
   /**
@@ -3194,111 +2591,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHum
   readonly onlyEndUser?: boolean | cdktn.IResolvable;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    no_small_talk: cdktn.booleanToTerraform(struct!.noSmallTalk),
-    only_end_user: cdktn.booleanToTerraform(struct!.onlyEndUser),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    no_small_talk: {
-      value: cdktn.booleanToHclTerraform(struct!.noSmallTalk),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    only_end_user: {
-      value: cdktn.booleanToHclTerraform(struct!.onlyEndUser),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._noSmallTalk !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.noSmallTalk = this._noSmallTalk;
-    }
-    if (this._onlyEndUser !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.onlyEndUser = this._onlyEndUser;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._noSmallTalk = undefined;
-      this._onlyEndUser = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._noSmallTalk = value.noSmallTalk;
-      this._onlyEndUser = value.onlyEndUser;
-    }
-  }
-
-  // no_small_talk - computed: false, optional: true, required: false
-  private _noSmallTalk?: boolean | cdktn.IResolvable; 
-  public get noSmallTalk() {
-    return this.getBooleanAttribute('no_small_talk');
-  }
-  public set noSmallTalk(value: boolean | cdktn.IResolvable) {
-    this._noSmallTalk = value;
-  }
-  public resetNoSmallTalk() {
-    this._noSmallTalk = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get noSmallTalkInput() {
-    return this._noSmallTalk;
-  }
-
-  // only_end_user - computed: false, optional: true, required: false
-  private _onlyEndUser?: boolean | cdktn.IResolvable; 
-  public get onlyEndUser() {
-    return this.getBooleanAttribute('only_end_user');
-  }
-  public set onlyEndUser(value: boolean | cdktn.IResolvable) {
-    this._onlyEndUser = value;
-  }
-  public resetOnlyEndUser() {
-    this._onlyEndUser = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get onlyEndUserInput() {
-    return this._onlyEndUser;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings): any {
+  return googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigs {
   /**
@@ -3379,11 +2677,11 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigHuma
     enable_event_based_suggestion: cdktn.booleanToTerraform(struct!.enableEventBasedSuggestion),
     enable_query_suggestion_only: cdktn.booleanToTerraform(struct!.enableQuerySuggestionOnly),
     enable_query_suggestion_when_no_answer: cdktn.booleanToTerraform(struct!.enableQuerySuggestionWhenNoAnswer),
-    conversation_model_config: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct!.conversationModelConfig),
-    conversation_process_config: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct!.conversationProcessConfig),
+    conversation_model_config: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToTerraform(struct!.conversationModelConfig),
+    conversation_process_config: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToTerraform(struct!.conversationProcessConfig),
     query_config: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigToTerraform(struct!.queryConfig),
-    suggestion_feature: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct!.suggestionFeature),
-    suggestion_trigger_settings: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct!.suggestionTriggerSettings),
+    suggestion_feature: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToTerraform(struct!.suggestionFeature),
+    suggestion_trigger_settings: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToTerraform(struct!.suggestionTriggerSettings),
   }
 }
 
@@ -3425,16 +2723,16 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigHuma
       storageClassType: "boolean",
     },
     conversation_model_config: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct!.conversationModelConfig),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigToHclTerraform(struct!.conversationModelConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigList",
     },
     conversation_process_config: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct!.conversationProcessConfig),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigToHclTerraform(struct!.conversationProcessConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigList",
     },
     query_config: {
       value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigToHclTerraform(struct!.queryConfig),
@@ -3443,16 +2741,16 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigHuma
       storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsQueryConfigList",
     },
     suggestion_feature: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct!.suggestionFeature),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureToHclTerraform(struct!.suggestionFeature),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureList",
     },
     suggestion_trigger_settings: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct!.suggestionTriggerSettings),
+      value: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsToHclTerraform(struct!.suggestionTriggerSettings),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsList",
+      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsList",
     },
   };
 
@@ -3639,7 +2937,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
   }
 
   // conversation_model_config - computed: false, optional: true, required: false
-  private _conversationModelConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfigOutputReference(this, "conversation_model_config");
+  private _conversationModelConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationModelConfigOutputReference(this, "conversation_model_config");
   public get conversationModelConfig() {
     return this._conversationModelConfig;
   }
@@ -3650,12 +2948,12 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._conversationModelConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationModelConfigInput() {
+  public get conversationModelConfigInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationModelConfig | undefined {
     return this._conversationModelConfig.internalValue;
   }
 
   // conversation_process_config - computed: false, optional: true, required: false
-  private _conversationProcessConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference(this, "conversation_process_config");
+  private _conversationProcessConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsConversationProcessConfigOutputReference(this, "conversation_process_config");
   public get conversationProcessConfig() {
     return this._conversationProcessConfig;
   }
@@ -3666,7 +2964,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._conversationProcessConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get conversationProcessConfigInput() {
+  public get conversationProcessConfigInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsConversationProcessConfig | undefined {
     return this._conversationProcessConfig.internalValue;
   }
 
@@ -3687,7 +2985,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
   }
 
   // suggestion_feature - computed: false, optional: true, required: false
-  private _suggestionFeature = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference(this, "suggestion_feature");
+  private _suggestionFeature = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionFeatureOutputReference(this, "suggestion_feature");
   public get suggestionFeature() {
     return this._suggestionFeature;
   }
@@ -3698,12 +2996,12 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._suggestionFeature.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get suggestionFeatureInput() {
+  public get suggestionFeatureInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionFeature | undefined {
     return this._suggestionFeature.internalValue;
   }
 
   // suggestion_trigger_settings - computed: false, optional: true, required: false
-  private _suggestionTriggerSettings = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference(this, "suggestion_trigger_settings");
+  private _suggestionTriggerSettings = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigFeatureConfigsSuggestionTriggerSettingsOutputReference(this, "suggestion_trigger_settings");
   public get suggestionTriggerSettings() {
     return this._suggestionTriggerSettings;
   }
@@ -3714,7 +3012,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAg
     this._suggestionTriggerSettings.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get suggestionTriggerSettingsInput() {
+  public get suggestionTriggerSettingsInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigFeatureConfigsSuggestionTriggerSettings | undefined {
     return this._suggestionTriggerSettings.internalValue;
   }
 }
@@ -4067,111 +3365,12 @@ export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfigNot
   readonly topic?: string;
 }
 
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileHumanAgentAssistantConfig {
   /**
@@ -4209,7 +3408,7 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigToTe
     end_user_suggestion_config: googleDialogflowConversationProfileHumanAgentAssistantConfigEndUserSuggestionConfigToTerraform(struct!.endUserSuggestionConfig),
     human_agent_suggestion_config: googleDialogflowConversationProfileHumanAgentAssistantConfigHumanAgentSuggestionConfigToTerraform(struct!.humanAgentSuggestionConfig),
     message_analysis_config: googleDialogflowConversationProfileHumanAgentAssistantConfigMessageAnalysisConfigToTerraform(struct!.messageAnalysisConfig),
-    notification_config: googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToTerraform(struct!.notificationConfig),
+    notification_config: googleDialogflowConversationProfileNotificationConfigToTerraform(struct!.notificationConfig),
   }
 }
 
@@ -4239,10 +3438,10 @@ export function googleDialogflowConversationProfileHumanAgentAssistantConfigToHc
       storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigMessageAnalysisConfigList",
     },
     notification_config: {
-      value: googleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigToHclTerraform(struct!.notificationConfig),
+      value: googleDialogflowConversationProfileNotificationConfigToHclTerraform(struct!.notificationConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigList",
+      storageClassType: "GoogleDialogflowConversationProfileNotificationConfigList",
     },
   };
 
@@ -4349,7 +3548,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigOutputR
   }
 
   // notification_config - computed: false, optional: true, required: false
-  private _notificationConfig = new GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfigOutputReference(this, "notification_config");
+  private _notificationConfig = new GoogleDialogflowConversationProfileNotificationConfigOutputReference(this, "notification_config");
   public get notificationConfig() {
     return this._notificationConfig;
   }
@@ -4360,7 +3559,7 @@ export class GoogleDialogflowConversationProfileHumanAgentAssistantConfigOutputR
     this._notificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get notificationConfigInput() {
+  public get notificationConfigInput(): GoogleDialogflowConversationProfileHumanAgentAssistantConfigNotificationConfig | undefined {
     return this._notificationConfig.internalValue;
   }
 }
@@ -4634,111 +3833,12 @@ export interface GoogleDialogflowConversationProfileNewMessageEventNotificationC
   readonly topic?: string;
 }
 
-export function googleDialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileNewMessageEventNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewMessageEventNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function googleDialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewMessageEventNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileNewMessageEventNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewMessageEventNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileNewMessageEventNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileNewMessageEventNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileNewMessageEventNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function googleDialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewMessageEventNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig {
   /**
@@ -4758,111 +3858,12 @@ export interface GoogleDialogflowConversationProfileNewRecognitionResultNotifica
   readonly topic?: string;
 }
 
-export function googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    message_format: cdktn.stringToTerraform(struct!.messageFormat),
-    topic: cdktn.stringToTerraform(struct!.topic),
-  }
+export function googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToTerraform(struct);
 }
 
-
-export function googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    message_format: {
-      value: cdktn.stringToHclTerraform(struct!.messageFormat),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    topic: {
-      value: cdktn.stringToHclTerraform(struct!.topic),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._messageFormat !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.messageFormat = this._messageFormat;
-    }
-    if (this._topic !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.topic = this._topic;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._messageFormat = undefined;
-      this._topic = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._messageFormat = value.messageFormat;
-      this._topic = value.topic;
-    }
-  }
-
-  // message_format - computed: false, optional: true, required: false
-  private _messageFormat?: string; 
-  public get messageFormat() {
-    return this.getStringAttribute('message_format');
-  }
-  public set messageFormat(value: string) {
-    this._messageFormat = value;
-  }
-  public resetMessageFormat() {
-    this._messageFormat = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get messageFormatInput() {
-    return this._messageFormat;
-  }
-
-  // topic - computed: false, optional: true, required: false
-  private _topic?: string; 
-  public get topic() {
-    return this.getStringAttribute('topic');
-  }
-  public set topic(value: string) {
-    this._topic = value;
-  }
-  public resetTopic() {
-    this._topic = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get topicInput() {
-    return this._topic;
-  }
+export function googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(struct?: GoogleDialogflowConversationProfileNotificationConfigOutputReference | GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig): any {
+  return googleDialogflowConversationProfileNotificationConfigToHclTerraform(struct);
 }
 export interface GoogleDialogflowConversationProfileNotificationConfig {
   /**
@@ -6667,7 +5668,7 @@ export class GoogleDialogflowConversationProfile extends cdktn.TerraformResource
   }
 
   // new_message_event_notification_config - computed: false, optional: true, required: false
-  private _newMessageEventNotificationConfig = new GoogleDialogflowConversationProfileNewMessageEventNotificationConfigOutputReference(this, "new_message_event_notification_config");
+  private _newMessageEventNotificationConfig = new GoogleDialogflowConversationProfileNotificationConfigOutputReference(this, "new_message_event_notification_config");
   public get newMessageEventNotificationConfig() {
     return this._newMessageEventNotificationConfig;
   }
@@ -6678,12 +5679,12 @@ export class GoogleDialogflowConversationProfile extends cdktn.TerraformResource
     this._newMessageEventNotificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get newMessageEventNotificationConfigInput() {
+  public get newMessageEventNotificationConfigInput(): GoogleDialogflowConversationProfileNewMessageEventNotificationConfig | undefined {
     return this._newMessageEventNotificationConfig.internalValue;
   }
 
   // new_recognition_result_notification_config - computed: false, optional: true, required: false
-  private _newRecognitionResultNotificationConfig = new GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfigOutputReference(this, "new_recognition_result_notification_config");
+  private _newRecognitionResultNotificationConfig = new GoogleDialogflowConversationProfileNotificationConfigOutputReference(this, "new_recognition_result_notification_config");
   public get newRecognitionResultNotificationConfig() {
     return this._newRecognitionResultNotificationConfig;
   }
@@ -6694,7 +5695,7 @@ export class GoogleDialogflowConversationProfile extends cdktn.TerraformResource
     this._newRecognitionResultNotificationConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get newRecognitionResultNotificationConfigInput() {
+  public get newRecognitionResultNotificationConfigInput(): GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfig | undefined {
     return this._newRecognitionResultNotificationConfig.internalValue;
   }
 
@@ -6797,8 +5798,8 @@ export class GoogleDialogflowConversationProfile extends cdktn.TerraformResource
       human_agent_assistant_config: googleDialogflowConversationProfileHumanAgentAssistantConfigToTerraform(this._humanAgentAssistantConfig.internalValue),
       human_agent_handoff_config: googleDialogflowConversationProfileHumanAgentHandoffConfigToTerraform(this._humanAgentHandoffConfig.internalValue),
       logging_config: googleDialogflowConversationProfileLoggingConfigToTerraform(this._loggingConfig.internalValue),
-      new_message_event_notification_config: googleDialogflowConversationProfileNewMessageEventNotificationConfigToTerraform(this._newMessageEventNotificationConfig.internalValue),
-      new_recognition_result_notification_config: googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToTerraform(this._newRecognitionResultNotificationConfig.internalValue),
+      new_message_event_notification_config: googleDialogflowConversationProfileNotificationConfigToTerraform(this._newMessageEventNotificationConfig.internalValue),
+      new_recognition_result_notification_config: googleDialogflowConversationProfileNotificationConfigToTerraform(this._newRecognitionResultNotificationConfig.internalValue),
       notification_config: googleDialogflowConversationProfileNotificationConfigToTerraform(this._notificationConfig.internalValue),
       sip_config: googleDialogflowConversationProfileSipConfigToTerraform(this._sipConfig.internalValue),
       stt_config: googleDialogflowConversationProfileSttConfigToTerraform(this._sttConfig.internalValue),
@@ -6888,16 +5889,16 @@ export class GoogleDialogflowConversationProfile extends cdktn.TerraformResource
         storageClassType: "GoogleDialogflowConversationProfileLoggingConfigList",
       },
       new_message_event_notification_config: {
-        value: googleDialogflowConversationProfileNewMessageEventNotificationConfigToHclTerraform(this._newMessageEventNotificationConfig.internalValue),
+        value: googleDialogflowConversationProfileNotificationConfigToHclTerraform(this._newMessageEventNotificationConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleDialogflowConversationProfileNewMessageEventNotificationConfigList",
+        storageClassType: "GoogleDialogflowConversationProfileNotificationConfigList",
       },
       new_recognition_result_notification_config: {
-        value: googleDialogflowConversationProfileNewRecognitionResultNotificationConfigToHclTerraform(this._newRecognitionResultNotificationConfig.internalValue),
+        value: googleDialogflowConversationProfileNotificationConfigToHclTerraform(this._newRecognitionResultNotificationConfig.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleDialogflowConversationProfileNewRecognitionResultNotificationConfigList",
+        storageClassType: "GoogleDialogflowConversationProfileNotificationConfigList",
       },
       notification_config: {
         value: googleDialogflowConversationProfileNotificationConfigToHclTerraform(this._notificationConfig.internalValue),

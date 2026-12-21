@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.NewDataGoogleCloudIdentityPolicies(scope Construct, id *string, config DataGoogleCloudIdentityPoliciesConfig) DataGoogleCloudIdentityPolicies
 ```
@@ -347,7 +347,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPolicies.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPolicies.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPolicies.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPolicies.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.DataGoogleCloudIdentityPolicies_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -669,7 +669,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 &datagooglecloudidentitypolicies.DataGoogleCloudIdentityPoliciesConfig {
 	Connection: interface{},
@@ -804,7 +804,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPolicies.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 &datagooglecloudidentitypolicies.DataGoogleCloudIdentityPoliciesPolicies {
 
@@ -817,7 +817,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPoliciesPolicyQuery.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 &datagooglecloudidentitypolicies.DataGoogleCloudIdentityPoliciesPoliciesPolicyQuery {
 
@@ -832,7 +832,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPoliciesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.NewDataGoogleCloudIdentityPoliciesPoliciesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudIdentityPoliciesPoliciesList
 ```
@@ -981,7 +981,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPoliciesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.NewDataGoogleCloudIdentityPoliciesPoliciesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudIdentityPoliciesPoliciesOutputReference
 ```
@@ -1303,7 +1303,7 @@ func InternalValue() DataGoogleCloudIdentityPoliciesPolicies
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPoliciesPolicyQueryList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.NewDataGoogleCloudIdentityPoliciesPoliciesPolicyQueryList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleCloudIdentityPoliciesPoliciesPolicyQueryList
 ```
@@ -1452,7 +1452,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleCloudIdentityPolicies.DataGoogleCloudIdentityPoliciesPoliciesPolicyQueryOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglecloudidentitypolicies"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudidentity/v23/datagooglecloudidentitypolicies"
 
 datagooglecloudidentitypolicies.NewDataGoogleCloudIdentityPoliciesPoliciesPolicyQueryOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleCloudIdentityPoliciesPoliciesPolicyQueryOutputReference
 ```

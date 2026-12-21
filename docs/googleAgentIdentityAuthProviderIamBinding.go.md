@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.NewGoogleAgentIdentityAuthProviderIamBinding(scope Construct, id *string, config GoogleAgentIdentityAuthProviderIamBindingConfig) GoogleAgentIdentityAuthProviderIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBind
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBind
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 &googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 &googleagentidentityauthprovideriambinding.GoogleAgentIdentityAuthProviderIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleag
 	AuthProviderId: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamBinding.GoogleAgentIdentityAuthProviderIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleagentidentityauthprovideriambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/agentidentity/v23/googleagentidentityauthprovideriambinding"
 
 googleagentidentityauthprovideriambinding.NewGoogleAgentIdentityAuthProviderIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleAgentIdentityAuthProviderIamBindingConditionOutputReference
 ```

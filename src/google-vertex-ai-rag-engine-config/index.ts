@@ -106,100 +106,22 @@ export class GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference
 export interface GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled {
 }
 
-export function googleVertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleVertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled): any {
+  return googleVertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct);
 }
 
-
-export function googleVertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleVertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled): any {
+  return googleVertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct);
 }
 export interface GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned {
 }
 
-export function googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
+  return googleVertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct);
 }
 
-
-export function googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct?: GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference | GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned): any {
+  return googleVertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct);
 }
 export interface GoogleVertexAiRagEngineConfigRagManagedDbConfig {
   /**
@@ -229,8 +151,8 @@ export function googleVertexAiRagEngineConfigRagManagedDbConfigToTerraform(struc
   }
   return {
     basic: googleVertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.basic),
-    scaled: googleVertexAiRagEngineConfigRagManagedDbConfigScaledToTerraform(struct!.scaled),
-    unprovisioned: googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToTerraform(struct!.unprovisioned),
+    scaled: googleVertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.scaled),
+    unprovisioned: googleVertexAiRagEngineConfigRagManagedDbConfigBasicToTerraform(struct!.unprovisioned),
   }
 }
 
@@ -248,16 +170,16 @@ export function googleVertexAiRagEngineConfigRagManagedDbConfigToHclTerraform(st
       storageClassType: "GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
     scaled: {
-      value: googleVertexAiRagEngineConfigRagManagedDbConfigScaledToHclTerraform(struct!.scaled),
+      value: googleVertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct!.scaled),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVertexAiRagEngineConfigRagManagedDbConfigScaledList",
+      storageClassType: "GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
     unprovisioned: {
-      value: googleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedToHclTerraform(struct!.unprovisioned),
+      value: googleVertexAiRagEngineConfigRagManagedDbConfigBasicToHclTerraform(struct!.unprovisioned),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedList",
+      storageClassType: "GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicList",
     },
   };
 
@@ -326,7 +248,7 @@ export class GoogleVertexAiRagEngineConfigRagManagedDbConfigOutputReference exte
   }
 
   // scaled - computed: false, optional: true, required: false
-  private _scaled = new GoogleVertexAiRagEngineConfigRagManagedDbConfigScaledOutputReference(this, "scaled");
+  private _scaled = new GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference(this, "scaled");
   public get scaled() {
     return this._scaled;
   }
@@ -337,12 +259,12 @@ export class GoogleVertexAiRagEngineConfigRagManagedDbConfigOutputReference exte
     this._scaled.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get scaledInput() {
+  public get scaledInput(): GoogleVertexAiRagEngineConfigRagManagedDbConfigScaled | undefined {
     return this._scaled.internalValue;
   }
 
   // unprovisioned - computed: false, optional: true, required: false
-  private _unprovisioned = new GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisionedOutputReference(this, "unprovisioned");
+  private _unprovisioned = new GoogleVertexAiRagEngineConfigRagManagedDbConfigBasicOutputReference(this, "unprovisioned");
   public get unprovisioned() {
     return this._unprovisioned;
   }
@@ -353,7 +275,7 @@ export class GoogleVertexAiRagEngineConfigRagManagedDbConfigOutputReference exte
     this._unprovisioned.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get unprovisionedInput() {
+  public get unprovisionedInput(): GoogleVertexAiRagEngineConfigRagManagedDbConfigUnprovisioned | undefined {
     return this._unprovisioned.internalValue;
   }
 }

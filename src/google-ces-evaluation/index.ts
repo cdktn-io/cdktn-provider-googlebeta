@@ -285,84 +285,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly targetAgent: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target_agent: cdktn.stringToTerraform(struct!.targetAgent),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsAgentTransferOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer): any {
+  return googleCesEvaluationGoldenTurnsStepsAgentTransferToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target_agent: {
-      value: cdktn.stringToHclTerraform(struct!.targetAgent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._targetAgent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetAgent = this._targetAgent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._targetAgent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._targetAgent = value.targetAgent;
-    }
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // target_agent - computed: false, optional: false, required: true
-  private _targetAgent?: string; 
-  public get targetAgent() {
-    return this.getStringAttribute('target_agent');
-  }
-  public set targetAgent(value: string) {
-    this._targetAgent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetAgentInput() {
-    return this._targetAgent;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsAgentTransferOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer): any {
+  return googleCesEvaluationGoldenTurnsStepsAgentTransferToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob {
   /**
@@ -379,105 +307,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly mimeType: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data: cdktn.stringToTerraform(struct!.data),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data: {
-      value: cdktn.stringToHclTerraform(struct!.data),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._data !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.data = this._data;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._data = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._data = value.data;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // data - computed: false, optional: false, required: true
-  private _data?: string; 
-  public get data() {
-    return this.getStringAttribute('data');
-  }
-  public set data(value: string) {
-    this._data = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataInput() {
-    return this._data;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage {
   /**
@@ -494,105 +329,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly mimeType: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data: cdktn.stringToTerraform(struct!.data),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data: {
-      value: cdktn.stringToHclTerraform(struct!.data),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._data !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.data = this._data;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._data = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._data = value.data;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // data - computed: false, optional: false, required: true
-  private _data?: string; 
-  public get data() {
-    return this.getStringAttribute('data');
-  }
-  public set data(value: string) {
-    this._data = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataInput() {
-    return this._data;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool {
   /**
@@ -609,108 +351,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly toolset: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall {
   /**
@@ -742,174 +388,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly toolsetTool?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    args: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.args),
-    id: cdktn.stringToTerraform(struct!.id),
-    tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToTerraform(struct!.toolsetTool),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    args: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.args),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tool: {
-      value: cdktn.stringToHclTerraform(struct!.tool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset_tool: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._tool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tool = this._tool;
-    }
-    if (this._toolsetTool?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolsetTool = this._toolsetTool?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._args = undefined;
-      this._id = undefined;
-      this._tool = undefined;
-      this._toolsetTool.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._args = value.args;
-      this._id = value.id;
-      this._tool = value.tool;
-      this._toolsetTool.internalValue = value.toolsetTool;
-    }
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: { [key: string]: string }; 
-  public get args() {
-    return this.getStringMapAttribute('args');
-  }
-  public set args(value: { [key: string]: string }) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // tool - computed: false, optional: true, required: false
-  private _tool?: string; 
-  public get tool() {
-    return this.getStringAttribute('tool');
-  }
-  public set tool(value: string) {
-    this._tool = value;
-  }
-  public resetTool() {
-    this._tool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolInput() {
-    return this._tool;
-  }
-
-  // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetToolOutputReference(this, "toolset_tool");
-  public get toolsetTool() {
-    return this._toolsetTool;
-  }
-  public putToolsetTool(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToolsetTool) {
-    this._toolsetTool.internalValue = value;
-  }
-  public resetToolsetTool() {
-    this._toolsetTool.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
-    return this._toolsetTool.internalValue;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool {
   /**
@@ -926,108 +410,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly toolset: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse {
   /**
@@ -1059,174 +447,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChun
   readonly toolsetTool?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
-    tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToTerraform(struct!.toolsetTool),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.response),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    tool: {
-      value: cdktn.stringToHclTerraform(struct!.tool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset_tool: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    if (this._tool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tool = this._tool;
-    }
-    if (this._toolsetTool?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolsetTool = this._toolsetTool?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._response = undefined;
-      this._tool = undefined;
-      this._toolsetTool.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._response = value.response;
-      this._tool = value.tool;
-      this._toolsetTool.internalValue = value.toolsetTool;
-    }
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: { [key: string]: string }; 
-  public get response() {
-    return this.getStringMapAttribute('response');
-  }
-  public set response(value: { [key: string]: string }) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
-
-  // tool - computed: false, optional: true, required: false
-  private _tool?: string; 
-  public get tool() {
-    return this.getStringAttribute('tool');
-  }
-  public set tool(value: string) {
-    this._tool = value;
-  }
-  public resetTool() {
-    this._tool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolInput() {
-    return this._tool;
-  }
-
-  // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetToolOutputReference(this, "toolset_tool");
-  public get toolsetTool() {
-    return this._toolsetTool;
-  }
-  public putToolsetTool(value: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToolsetTool) {
-    this._toolsetTool.internalValue = value;
-  }
-  public resetToolsetTool() {
-    this._toolsetTool.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
-    return this._toolsetTool.internalValue;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunks {
   /**
@@ -1281,11 +507,11 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunk
   return {
     text: cdktn.stringToTerraform(struct!.text),
     updated_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.updatedVariables),
-    agent_transfer: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToTerraform(struct!.agentTransfer),
-    blob: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToTerraform(struct!.blob),
-    image: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToTerraform(struct!.image),
-    tool_call: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToTerraform(struct!.toolCall),
-    tool_response: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToTerraform(struct!.toolResponse),
+    agent_transfer: googleCesEvaluationGoldenTurnsStepsAgentTransferToTerraform(struct!.agentTransfer),
+    blob: googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct!.blob),
+    image: googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct!.image),
+    tool_call: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToTerraform(struct!.toolCall),
+    tool_response: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct!.toolResponse),
   }
 }
 
@@ -1309,34 +535,34 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunk
       storageClassType: "stringMap",
     },
     agent_transfer: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferToHclTerraform(struct!.agentTransfer),
+      value: googleCesEvaluationGoldenTurnsStepsAgentTransferToHclTerraform(struct!.agentTransfer),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsAgentTransferList",
     },
     blob: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobToHclTerraform(struct!.blob),
+      value: googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct!.blob),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputBlobList",
     },
     image: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageToHclTerraform(struct!.image),
+      value: googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct!.image),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputBlobList",
     },
     tool_call: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallToHclTerraform(struct!.toolCall),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToHclTerraform(struct!.toolCall),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallList",
     },
     tool_response: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseToHclTerraform(struct!.toolResponse),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclTerraform(struct!.toolResponse),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseList",
     },
   };
 
@@ -1457,7 +683,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
   }
 
   // agent_transfer - computed: false, optional: true, required: false
-  private _agentTransfer = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransferOutputReference(this, "agent_transfer");
+  private _agentTransfer = new GoogleCesEvaluationGoldenTurnsStepsAgentTransferOutputReference(this, "agent_transfer");
   public get agentTransfer() {
     return this._agentTransfer;
   }
@@ -1468,12 +694,12 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
     this._agentTransfer.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentTransferInput() {
+  public get agentTransferInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksAgentTransfer | undefined {
     return this._agentTransfer.internalValue;
   }
 
   // blob - computed: false, optional: true, required: false
-  private _blob = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlobOutputReference(this, "blob");
+  private _blob = new GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference(this, "blob");
   public get blob() {
     return this._blob;
   }
@@ -1484,12 +710,12 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
     this._blob.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get blobInput() {
+  public get blobInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksBlob | undefined {
     return this._blob.internalValue;
   }
 
   // image - computed: false, optional: true, required: false
-  private _image = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImageOutputReference(this, "image");
+  private _image = new GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference(this, "image");
   public get image() {
     return this._image;
   }
@@ -1500,12 +726,12 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
     this._image.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get imageInput() {
+  public get imageInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksImage | undefined {
     return this._image.internalValue;
   }
 
   // tool_call - computed: false, optional: true, required: false
-  private _toolCall = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCallOutputReference(this, "tool_call");
+  private _toolCall = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallOutputReference(this, "tool_call");
   public get toolCall() {
     return this._toolCall;
   }
@@ -1516,12 +742,12 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
     this._toolCall.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolCallInput() {
+  public get toolCallInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolCall | undefined {
     return this._toolCall.internalValue;
   }
 
   // tool_response - computed: false, optional: true, required: false
-  private _toolResponse = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponseOutputReference(this, "tool_response");
+  private _toolResponse = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference(this, "tool_response");
   public get toolResponse() {
     return this._toolResponse;
   }
@@ -1532,7 +758,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksOu
     this._toolResponse.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolResponseInput() {
+  public get toolResponseInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToolResponse | undefined {
     return this._toolResponse.internalValue;
   }
 }
@@ -1813,108 +1039,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseT
   readonly toolset: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse {
   /**
@@ -1946,174 +1076,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse 
   readonly toolsetTool?: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
-    tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToTerraform(struct!.toolsetTool),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.response),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    tool: {
-      value: cdktn.stringToHclTerraform(struct!.tool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset_tool: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    if (this._tool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tool = this._tool;
-    }
-    if (this._toolsetTool?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolsetTool = this._toolsetTool?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._response = undefined;
-      this._tool = undefined;
-      this._toolsetTool.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._response = value.response;
-      this._tool = value.tool;
-      this._toolsetTool.internalValue = value.toolsetTool;
-    }
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: { [key: string]: string }; 
-  public get response() {
-    return this.getStringMapAttribute('response');
-  }
-  public set response(value: { [key: string]: string }) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
-
-  // tool - computed: false, optional: true, required: false
-  private _tool?: string; 
-  public get tool() {
-    return this.getStringAttribute('tool');
-  }
-  public set tool(value: string) {
-    this._tool = value;
-  }
-  public resetTool() {
-    this._tool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolInput() {
-    return this._tool;
-  }
-
-  // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetToolOutputReference(this, "toolset_tool");
-  public get toolsetTool() {
-    return this._toolsetTool;
-  }
-  public putToolsetTool(value: GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToolsetTool) {
-    this._toolsetTool.internalValue = value;
-  }
-  public resetToolsetTool() {
-    this._toolsetTool.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
-    return this._toolsetTool.internalValue;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetTool {
   /**
@@ -2447,108 +1415,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseTools
   readonly toolset: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponse {
   /**
@@ -2589,7 +1461,7 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerr
     id: cdktn.stringToTerraform(struct!.id),
     response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
     tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToTerraform(struct!.toolsetTool),
+    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct!.toolsetTool),
   }
 }
 
@@ -2619,10 +1491,10 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclT
       storageClassType: "string",
     },
     toolset_tool: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolList",
     },
   };
 
@@ -2734,7 +1606,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputRef
   }
 
   // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetToolOutputReference(this, "toolset_tool");
+  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference(this, "toolset_tool");
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -2745,7 +1617,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputRef
     this._toolsetTool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
+  public get toolsetToolInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseToolsetTool | undefined {
     return this._toolsetTool.internalValue;
   }
 }
@@ -2889,7 +1761,7 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationToTerraform(struct
     note: cdktn.stringToTerraform(struct!.note),
     agent_response: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseToTerraform(struct!.agentResponse),
     agent_transfer: googleCesEvaluationGoldenTurnsStepsExpectationAgentTransferToTerraform(struct!.agentTransfer),
-    mock_tool_response: googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToTerraform(struct!.mockToolResponse),
+    mock_tool_response: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct!.mockToolResponse),
     tool_call: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToTerraform(struct!.toolCall),
     tool_response: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct!.toolResponse),
     updated_variables: googleCesEvaluationGoldenTurnsStepsExpectationUpdatedVariablesToTerraform(struct!.updatedVariables),
@@ -2922,10 +1794,10 @@ export function googleCesEvaluationGoldenTurnsStepsExpectationToHclTerraform(str
       storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentTransferList",
     },
     mock_tool_response: {
-      value: googleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseToHclTerraform(struct!.mockToolResponse),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclTerraform(struct!.mockToolResponse),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseList",
     },
     tool_call: {
       value: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToHclTerraform(struct!.toolCall),
@@ -3068,7 +1940,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationOutputReference exten
   }
 
   // mock_tool_response - computed: false, optional: true, required: false
-  private _mockToolResponse = new GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponseOutputReference(this, "mock_tool_response");
+  private _mockToolResponse = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference(this, "mock_tool_response");
   public get mockToolResponse() {
     return this._mockToolResponse;
   }
@@ -3079,7 +1951,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsExpectationOutputReference exten
     this._mockToolResponse.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mockToolResponseInput() {
+  public get mockToolResponseInput(): GoogleCesEvaluationGoldenTurnsStepsExpectationMockToolResponse | undefined {
     return this._mockToolResponse.internalValue;
   }
 
@@ -3344,105 +2216,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsUserInputImage {
   readonly mimeType: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsUserInputImageToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputImageOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data: cdktn.stringToTerraform(struct!.data),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function googleCesEvaluationGoldenTurnsStepsUserInputImageToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsUserInputImageToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputImageOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data: {
-      value: cdktn.stringToHclTerraform(struct!.data),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsUserInputImageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsUserInputImage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._data !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.data = this._data;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsUserInputImage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._data = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._data = value.data;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // data - computed: false, optional: false, required: true
-  private _data?: string; 
-  public get data() {
-    return this.getStringAttribute('data');
-  }
-  public set data(value: string) {
-    this._data = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataInput() {
-    return this._data;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function googleCesEvaluationGoldenTurnsStepsUserInputImageToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool {
   /**
@@ -3459,108 +2238,12 @@ export interface GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolRe
   readonly toolset: string;
 }
 
-export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponses {
   /**
@@ -3601,7 +2284,7 @@ export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolRes
     id: cdktn.stringToTerraform(struct!.id),
     response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
     tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToTerraform(struct!.toolsetTool),
+    toolset_tool: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct!.toolsetTool),
   }
 }
 
@@ -3631,10 +2314,10 @@ export function googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolRes
       storageClassType: "string",
     },
     toolset_tool: {
-      value: googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolToHclTerraform(struct!.toolsetTool),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolList",
     },
   };
 
@@ -3755,7 +2438,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolRespon
   }
 
   // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetToolOutputReference(this, "toolset_tool");
+  private _toolsetTool = new GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference(this, "toolset_tool");
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -3766,7 +2449,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolRespon
     this._toolsetTool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
+  public get toolsetToolInput(): GoogleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToolResponsesToolsetTool | undefined {
     return this._toolsetTool.internalValue;
   }
 }
@@ -3946,7 +2629,7 @@ export function googleCesEvaluationGoldenTurnsStepsUserInputToTerraform(struct?:
     will_continue: cdktn.booleanToTerraform(struct!.willContinue),
     blob: googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct!.blob),
     event: googleCesEvaluationGoldenTurnsStepsUserInputEventToTerraform(struct!.event),
-    image: googleCesEvaluationGoldenTurnsStepsUserInputImageToTerraform(struct!.image),
+    image: googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct!.image),
     tool_responses: googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToTerraform(struct!.toolResponses),
   }
 }
@@ -4001,10 +2684,10 @@ export function googleCesEvaluationGoldenTurnsStepsUserInputToHclTerraform(struc
       storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputEventList",
     },
     image: {
-      value: googleCesEvaluationGoldenTurnsStepsUserInputImageToHclTerraform(struct!.image),
+      value: googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct!.image),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputImageList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsUserInputBlobList",
     },
     tool_responses: {
       value: googleCesEvaluationGoldenTurnsStepsUserInputToolResponsesToHclTerraform(struct!.toolResponses),
@@ -4211,7 +2894,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsUserInputOutputReference extends
   }
 
   // image - computed: false, optional: true, required: false
-  private _image = new GoogleCesEvaluationGoldenTurnsStepsUserInputImageOutputReference(this, "image");
+  private _image = new GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference(this, "image");
   public get image() {
     return this._image;
   }
@@ -4222,7 +2905,7 @@ export class GoogleCesEvaluationGoldenTurnsStepsUserInputOutputReference extends
     this._image.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get imageInput() {
+  public get imageInput(): GoogleCesEvaluationGoldenTurnsStepsUserInputImage | undefined {
     return this._image.internalValue;
   }
 
@@ -4678,84 +3361,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly targetAgent: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    target_agent: cdktn.stringToTerraform(struct!.targetAgent),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsAgentTransferOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer): any {
+  return googleCesEvaluationGoldenTurnsStepsAgentTransferToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    target_agent: {
-      value: cdktn.stringToHclTerraform(struct!.targetAgent),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._targetAgent !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.targetAgent = this._targetAgent;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._targetAgent = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._targetAgent = value.targetAgent;
-    }
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // target_agent - computed: false, optional: false, required: true
-  private _targetAgent?: string; 
-  public get targetAgent() {
-    return this.getStringAttribute('target_agent');
-  }
-  public set targetAgent(value: string) {
-    this._targetAgent = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get targetAgentInput() {
-    return this._targetAgent;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsAgentTransferOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer): any {
+  return googleCesEvaluationGoldenTurnsStepsAgentTransferToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob {
   /**
@@ -4772,105 +3383,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly mimeType: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data: cdktn.stringToTerraform(struct!.data),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data: {
-      value: cdktn.stringToHclTerraform(struct!.data),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._data !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.data = this._data;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._data = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._data = value.data;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // data - computed: false, optional: false, required: true
-  private _data?: string; 
-  public get data() {
-    return this.getStringAttribute('data');
-  }
-  public set data(value: string) {
-    this._data = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataInput() {
-    return this._data;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage {
   /**
@@ -4887,105 +3405,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly mimeType: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    data: cdktn.stringToTerraform(struct!.data),
-    mime_type: cdktn.stringToTerraform(struct!.mimeType),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    data: {
-      value: cdktn.stringToHclTerraform(struct!.data),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    mime_type: {
-      value: cdktn.stringToHclTerraform(struct!.mimeType),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._data !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.data = this._data;
-    }
-    if (this._mimeType !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.mimeType = this._mimeType;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._data = undefined;
-      this._mimeType = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._data = value.data;
-      this._mimeType = value.mimeType;
-    }
-  }
-
-  // data - computed: false, optional: false, required: true
-  private _data?: string; 
-  public get data() {
-    return this.getStringAttribute('data');
-  }
-  public set data(value: string) {
-    this._data = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dataInput() {
-    return this._data;
-  }
-
-  // mime_type - computed: false, optional: false, required: true
-  private _mimeType?: string; 
-  public get mimeType() {
-    return this.getStringAttribute('mime_type');
-  }
-  public set mimeType(value: string) {
-    this._mimeType = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get mimeTypeInput() {
-    return this._mimeType;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsUserInputBlobOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage): any {
+  return googleCesEvaluationGoldenTurnsStepsUserInputBlobToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool {
   /**
@@ -5002,108 +3427,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly toolset: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall {
   /**
@@ -5135,174 +3464,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly toolsetTool?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    args: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.args),
-    id: cdktn.stringToTerraform(struct!.id),
-    tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToTerraform(struct!.toolsetTool),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    args: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.args),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    tool: {
-      value: cdktn.stringToHclTerraform(struct!.tool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset_tool: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._args !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.args = this._args;
-    }
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._tool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tool = this._tool;
-    }
-    if (this._toolsetTool?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolsetTool = this._toolsetTool?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._args = undefined;
-      this._id = undefined;
-      this._tool = undefined;
-      this._toolsetTool.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._args = value.args;
-      this._id = value.id;
-      this._tool = value.tool;
-      this._toolsetTool.internalValue = value.toolsetTool;
-    }
-  }
-
-  // args - computed: false, optional: true, required: false
-  private _args?: { [key: string]: string }; 
-  public get args() {
-    return this.getStringMapAttribute('args');
-  }
-  public set args(value: { [key: string]: string }) {
-    this._args = value;
-  }
-  public resetArgs() {
-    this._args = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get argsInput() {
-    return this._args;
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // tool - computed: false, optional: true, required: false
-  private _tool?: string; 
-  public get tool() {
-    return this.getStringAttribute('tool');
-  }
-  public set tool(value: string) {
-    this._tool = value;
-  }
-  public resetTool() {
-    this._tool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolInput() {
-    return this._tool;
-  }
-
-  // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetToolOutputReference(this, "toolset_tool");
-  public get toolsetTool() {
-    return this._toolsetTool;
-  }
-  public putToolsetTool(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToolsetTool) {
-    this._toolsetTool.internalValue = value;
-  }
-  public resetToolsetTool() {
-    this._toolsetTool.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
-    return this._toolsetTool.internalValue;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool {
   /**
@@ -5319,108 +3486,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly toolset: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: false, required: true
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse {
   /**
@@ -5452,174 +3523,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
   readonly toolsetTool?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    id: cdktn.stringToTerraform(struct!.id),
-    response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
-    tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToTerraform(struct!.toolsetTool),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    id: {
-      value: cdktn.stringToHclTerraform(struct!.id),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    response: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.response),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    tool: {
-      value: cdktn.stringToHclTerraform(struct!.tool),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset_tool: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._id !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.id = this._id;
-    }
-    if (this._response !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.response = this._response;
-    }
-    if (this._tool !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.tool = this._tool;
-    }
-    if (this._toolsetTool?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolsetTool = this._toolsetTool?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._id = undefined;
-      this._response = undefined;
-      this._tool = undefined;
-      this._toolsetTool.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._id = value.id;
-      this._response = value.response;
-      this._tool = value.tool;
-      this._toolsetTool.internalValue = value.toolsetTool;
-    }
-  }
-
-  // display_name - computed: true, optional: false, required: false
-  public get displayName() {
-    return this.getStringAttribute('display_name');
-  }
-
-  // id - computed: false, optional: true, required: false
-  private _id?: string; 
-  public get id() {
-    return this.getStringAttribute('id');
-  }
-  public set id(value: string) {
-    this._id = value;
-  }
-  public resetId() {
-    this._id = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get idInput() {
-    return this._id;
-  }
-
-  // response - computed: false, optional: true, required: false
-  private _response?: { [key: string]: string }; 
-  public get response() {
-    return this.getStringMapAttribute('response');
-  }
-  public set response(value: { [key: string]: string }) {
-    this._response = value;
-  }
-  public resetResponse() {
-    this._response = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get responseInput() {
-    return this._response;
-  }
-
-  // tool - computed: false, optional: true, required: false
-  private _tool?: string; 
-  public get tool() {
-    return this.getStringAttribute('tool');
-  }
-  public set tool(value: string) {
-    this._tool = value;
-  }
-  public resetTool() {
-    this._tool = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolInput() {
-    return this._tool;
-  }
-
-  // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetToolOutputReference(this, "toolset_tool");
-  public get toolsetTool() {
-    return this._toolsetTool;
-  }
-  public putToolsetTool(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToolsetTool) {
-    this._toolsetTool.internalValue = value;
-  }
-  public resetToolsetTool() {
-    this._toolsetTool.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
-    return this._toolsetTool.internalValue;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationToolResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationToolResponseToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks {
   /**
@@ -5667,287 +3576,11 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChu
 }
 
 export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    text: cdktn.stringToTerraform(struct!.text),
-    updated_variables: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.updatedVariables),
-    agent_transfer: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToTerraform(struct!.agentTransfer),
-    blob: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToTerraform(struct!.blob),
-    image: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToTerraform(struct!.image),
-    tool_call: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToTerraform(struct!.toolCall),
-    tool_response: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToTerraform(struct!.toolResponse),
-  }
+  return googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToTerraform(struct);
 }
-
 
 export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    text: {
-      value: cdktn.stringToHclTerraform(struct!.text),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    updated_variables: {
-      value: cdktn.hashMapperHcl(cdktn.stringToHclTerraform)(struct!.updatedVariables),
-      isBlock: false,
-      type: "map",
-      storageClassType: "stringMap",
-    },
-    agent_transfer: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferToHclTerraform(struct!.agentTransfer),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferList",
-    },
-    blob: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobToHclTerraform(struct!.blob),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobList",
-    },
-    image: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageToHclTerraform(struct!.image),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageList",
-    },
-    tool_call: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallToHclTerraform(struct!.toolCall),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallList",
-    },
-    tool_response: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseToHclTerraform(struct!.toolResponse),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._text !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.text = this._text;
-    }
-    if (this._updatedVariables !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.updatedVariables = this._updatedVariables;
-    }
-    if (this._agentTransfer?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.agentTransfer = this._agentTransfer?.internalValue;
-    }
-    if (this._blob?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.blob = this._blob?.internalValue;
-    }
-    if (this._image?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.image = this._image?.internalValue;
-    }
-    if (this._toolCall?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolCall = this._toolCall?.internalValue;
-    }
-    if (this._toolResponse?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolResponse = this._toolResponse?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._text = undefined;
-      this._updatedVariables = undefined;
-      this._agentTransfer.internalValue = undefined;
-      this._blob.internalValue = undefined;
-      this._image.internalValue = undefined;
-      this._toolCall.internalValue = undefined;
-      this._toolResponse.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._text = value.text;
-      this._updatedVariables = value.updatedVariables;
-      this._agentTransfer.internalValue = value.agentTransfer;
-      this._blob.internalValue = value.blob;
-      this._image.internalValue = value.image;
-      this._toolCall.internalValue = value.toolCall;
-      this._toolResponse.internalValue = value.toolResponse;
-    }
-  }
-
-  // text - computed: false, optional: true, required: false
-  private _text?: string; 
-  public get text() {
-    return this.getStringAttribute('text');
-  }
-  public set text(value: string) {
-    this._text = value;
-  }
-  public resetText() {
-    this._text = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get textInput() {
-    return this._text;
-  }
-
-  // updated_variables - computed: false, optional: true, required: false
-  private _updatedVariables?: { [key: string]: string }; 
-  public get updatedVariables() {
-    return this.getStringMapAttribute('updated_variables');
-  }
-  public set updatedVariables(value: { [key: string]: string }) {
-    this._updatedVariables = value;
-  }
-  public resetUpdatedVariables() {
-    this._updatedVariables = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get updatedVariablesInput() {
-    return this._updatedVariables;
-  }
-
-  // agent_transfer - computed: false, optional: true, required: false
-  private _agentTransfer = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransferOutputReference(this, "agent_transfer");
-  public get agentTransfer() {
-    return this._agentTransfer;
-  }
-  public putAgentTransfer(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksAgentTransfer) {
-    this._agentTransfer.internalValue = value;
-  }
-  public resetAgentTransfer() {
-    this._agentTransfer.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get agentTransferInput() {
-    return this._agentTransfer.internalValue;
-  }
-
-  // blob - computed: false, optional: true, required: false
-  private _blob = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlobOutputReference(this, "blob");
-  public get blob() {
-    return this._blob;
-  }
-  public putBlob(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksBlob) {
-    this._blob.internalValue = value;
-  }
-  public resetBlob() {
-    this._blob.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get blobInput() {
-    return this._blob.internalValue;
-  }
-
-  // image - computed: false, optional: true, required: false
-  private _image = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImageOutputReference(this, "image");
-  public get image() {
-    return this._image;
-  }
-  public putImage(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksImage) {
-    this._image.internalValue = value;
-  }
-  public resetImage() {
-    this._image.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get imageInput() {
-    return this._image.internalValue;
-  }
-
-  // tool_call - computed: false, optional: true, required: false
-  private _toolCall = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCallOutputReference(this, "tool_call");
-  public get toolCall() {
-    return this._toolCall;
-  }
-  public putToolCall(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolCall) {
-    this._toolCall.internalValue = value;
-  }
-  public resetToolCall() {
-    this._toolCall.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolCallInput() {
-    return this._toolCall.internalValue;
-  }
-
-  // tool_response - computed: false, optional: true, required: false
-  private _toolResponse = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponseOutputReference(this, "tool_response");
-  public get toolResponse() {
-    return this._toolResponse;
-  }
-  public putToolResponse(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToolResponse) {
-    this._toolResponse.internalValue = value;
-  }
-  public resetToolResponse() {
-    this._toolResponse.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolResponseInput() {
-    return this._toolResponse.internalValue;
-  }
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksList extends cdktn.ComplexList {
-  public internalValue? : GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksOutputReference {
-    return new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseChunksToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse {
   /**
@@ -5964,111 +3597,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse {
   readonly chunks?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks[] | cdktn.IResolvable;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    role: cdktn.stringToTerraform(struct!.role),
-    chunks: cdktn.listMapper(googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToTerraform, true)(struct!.chunks),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseToTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    role: {
-      value: cdktn.stringToHclTerraform(struct!.role),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    chunks: {
-      value: cdktn.listMapperHcl(googleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksToHclTerraform, true)(struct!.chunks),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._role !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.role = this._role;
-    }
-    if (this._chunks?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.chunks = this._chunks?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._role = undefined;
-      this._chunks.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._role = value.role;
-      this._chunks.internalValue = value.chunks;
-    }
-  }
-
-  // role - computed: false, optional: true, required: false
-  private _role?: string; 
-  public get role() {
-    return this.getStringAttribute('role');
-  }
-  public set role(value: string) {
-    this._role = value;
-  }
-  public resetRole() {
-    this._role = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get roleInput() {
-    return this._role;
-  }
-
-  // chunks - computed: false, optional: true, required: false
-  private _chunks = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunksList(this, "chunks", false);
-  public get chunks() {
-    return this._chunks;
-  }
-  public putChunks(value: GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseChunks[] | cdktn.IResolvable) {
-    this._chunks.internalValue = value;
-  }
-  public resetChunks() {
-    this._chunks.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get chunksInput() {
-    return this._chunks.internalValue;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsAgentResponseToHclTerraform(struct?: GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse): any {
+  return googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetTool {
   /**
@@ -6405,111 +3939,12 @@ export interface GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationM
   readonly toolset?: string;
 }
 
-export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    tool_id: cdktn.stringToTerraform(struct!.toolId),
-    toolset: cdktn.stringToTerraform(struct!.toolset),
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool): any {
+  return googleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolToTerraform(struct);
 }
 
-
-export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    tool_id: {
-      value: cdktn.stringToHclTerraform(struct!.toolId),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    toolset: {
-      value: cdktn.stringToHclTerraform(struct!.toolset),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._toolId !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolId = this._toolId;
-    }
-    if (this._toolset !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.toolset = this._toolset;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._toolId = undefined;
-      this._toolset = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._toolId = value.toolId;
-      this._toolset = value.toolset;
-    }
-  }
-
-  // tool_id - computed: false, optional: true, required: false
-  private _toolId?: string; 
-  public get toolId() {
-    return this.getStringAttribute('tool_id');
-  }
-  public set toolId(value: string) {
-    this._toolId = value;
-  }
-  public resetToolId() {
-    this._toolId = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolIdInput() {
-    return this._toolId;
-  }
-
-  // toolset - computed: false, optional: true, required: false
-  private _toolset?: string; 
-  public get toolset() {
-    return this.getStringAttribute('toolset');
-  }
-  public set toolset(value: string) {
-    this._toolset = value;
-  }
-  public resetToolset() {
-    this._toolset = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get toolsetInput() {
-    return this._toolset;
-  }
+export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToHclTerraform(struct?: GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolOutputReference | GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool): any {
+  return googleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolToHclTerraform(struct);
 }
 export interface GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponse {
   /**
@@ -6550,7 +3985,7 @@ export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMo
     id: cdktn.stringToTerraform(struct!.id),
     response: cdktn.hashMapper(cdktn.stringToTerraform)(struct!.response),
     tool: cdktn.stringToTerraform(struct!.tool),
-    toolset_tool: googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToTerraform(struct!.toolsetTool),
+    toolset_tool: googleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolToTerraform(struct!.toolsetTool),
   }
 }
 
@@ -6580,10 +4015,10 @@ export function googleCesEvaluationScenarioScenarioExpectationsToolExpectationMo
       storageClassType: "string",
     },
     toolset_tool: {
-      value: googleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolToHclTerraform(struct!.toolsetTool),
+      value: googleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolToHclTerraform(struct!.toolsetTool),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolList",
+      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolList",
     },
   };
 
@@ -6695,7 +4130,7 @@ export class GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockT
   }
 
   // toolset_tool - computed: false, optional: true, required: false
-  private _toolsetTool = new GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetToolOutputReference(this, "toolset_tool");
+  private _toolsetTool = new GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationExpectedToolCallToolsetToolOutputReference(this, "toolset_tool");
   public get toolsetTool() {
     return this._toolsetTool;
   }
@@ -6706,7 +4141,7 @@ export class GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockT
     this._toolsetTool.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get toolsetToolInput() {
+  public get toolsetToolInput(): GoogleCesEvaluationScenarioScenarioExpectationsToolExpectationMockToolResponseToolsetTool | undefined {
     return this._toolsetTool.internalValue;
   }
 }
@@ -6852,7 +4287,7 @@ export function googleCesEvaluationScenarioScenarioExpectationsToTerraform(struc
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    agent_response: googleCesEvaluationScenarioScenarioExpectationsAgentResponseToTerraform(struct!.agentResponse),
+    agent_response: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseToTerraform(struct!.agentResponse),
     tool_expectation: googleCesEvaluationScenarioScenarioExpectationsToolExpectationToTerraform(struct!.toolExpectation),
   }
 }
@@ -6865,10 +4300,10 @@ export function googleCesEvaluationScenarioScenarioExpectationsToHclTerraform(st
   }
   const attrs = {
     agent_response: {
-      value: googleCesEvaluationScenarioScenarioExpectationsAgentResponseToHclTerraform(struct!.agentResponse),
+      value: googleCesEvaluationGoldenTurnsStepsExpectationAgentResponseToHclTerraform(struct!.agentResponse),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseList",
+      storageClassType: "GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseList",
     },
     tool_expectation: {
       value: googleCesEvaluationScenarioScenarioExpectationsToolExpectationToHclTerraform(struct!.toolExpectation),
@@ -6933,7 +4368,7 @@ export class GoogleCesEvaluationScenarioScenarioExpectationsOutputReference exte
   }
 
   // agent_response - computed: false, optional: true, required: false
-  private _agentResponse = new GoogleCesEvaluationScenarioScenarioExpectationsAgentResponseOutputReference(this, "agent_response");
+  private _agentResponse = new GoogleCesEvaluationGoldenTurnsStepsExpectationAgentResponseOutputReference(this, "agent_response");
   public get agentResponse() {
     return this._agentResponse;
   }
@@ -6944,7 +4379,7 @@ export class GoogleCesEvaluationScenarioScenarioExpectationsOutputReference exte
     this._agentResponse.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get agentResponseInput() {
+  public get agentResponseInput(): GoogleCesEvaluationScenarioScenarioExpectationsAgentResponse | undefined {
     return this._agentResponse.internalValue;
   }
 

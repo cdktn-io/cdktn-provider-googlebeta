@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.NewGoogleBillingAccountIamBinding(scope Construct, id *string, config GoogleBillingAccountIamBindingConfig) GoogleBillingAccountIamBinding
 ```
@@ -462,7 +462,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.GoogleBillingAccountIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -494,7 +494,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.GoogleBillingAccountIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ googlebillingaccountiambinding.GoogleBillingAccountIamBinding_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.GoogleBillingAccountIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googlebillingaccountiambinding.GoogleBillingAccountIamBinding_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.GoogleBillingAccountIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -872,7 +872,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 &googlebillingaccountiambinding.GoogleBillingAccountIamBindingCondition {
 	Expression: *string,
@@ -932,7 +932,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 &googlebillingaccountiambinding.GoogleBillingAccountIamBindingConfig {
 	Connection: interface{},
@@ -945,7 +945,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	BillingAccountId: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBillingAccountIamBinding.GoogleBillingAccountIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23.googleBillingAccountIamBinding.GoogleBillingAccountIamBindingCondition,
 	Id: *string,
 }
 ```
@@ -1111,7 +1111,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBillingAccountIamBinding.GoogleBillingAccountIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebillingaccountiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/cloudbilling/v23/googlebillingaccountiambinding"
 
 googlebillingaccountiambinding.NewGoogleBillingAccountIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBillingAccountIamBindingConditionOutputReference
 ```

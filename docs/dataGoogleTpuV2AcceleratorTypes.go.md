@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypes.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 datagoogletpuv2acceleratortypes.NewDataGoogleTpuV2AcceleratorTypes(scope Construct, id *string, config DataGoogleTpuV2AcceleratorTypesConfig) DataGoogleTpuV2AcceleratorTypes
 ```
@@ -354,7 +354,7 @@ func ResetZone()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypes.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypes.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_IsTerraformEleme
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypes.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_IsTerraformDataS
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypes.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypes_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -698,7 +698,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleTpuV2AcceleratorTypes.DataGoogleTpuV2AcceleratorTypesConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogletpuv2acceleratortypes"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/tpuv2/v23/datagoogletpuv2acceleratortypes"
 
 &datagoogletpuv2acceleratortypes.DataGoogleTpuV2AcceleratorTypesConfig {
 	Connection: interface{},

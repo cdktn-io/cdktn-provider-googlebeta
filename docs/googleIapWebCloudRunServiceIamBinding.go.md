@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.NewGoogleIapWebCloudRunServiceIamBinding(scope Construct, id *string, config GoogleIapWebCloudRunServiceIamBindingConfig) GoogleIapWebCloudRunServiceIamBinding
 ```
@@ -476,7 +476,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -508,7 +508,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -522,7 +522,7 @@ googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -930,7 +930,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 &googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBindingCondition {
 	Expression: *string,
@@ -990,7 +990,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 &googleiapwebcloudrunserviceiambinding.GoogleIapWebCloudRunServiceIamBindingConfig {
 	Connection: interface{},
@@ -1003,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleia
 	CloudRunServiceName: *string,
 	Members: *[]*string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBindingCondition,
 	Id: *string,
 	Location: *string,
 	Project: *string,
@@ -1197,7 +1197,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebCloudRunServiceIamBinding.GoogleIapWebCloudRunServiceIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleiapwebcloudrunserviceiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebcloudrunserviceiambinding"
 
 googleiapwebcloudrunserviceiambinding.NewGoogleIapWebCloudRunServiceIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleIapWebCloudRunServiceIamBindingConditionOutputReference
 ```

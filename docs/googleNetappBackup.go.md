@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.NewGoogleNetappBackup(scope Construct, id *string, config GoogleNetappBackupConfig) GoogleNetappBackup
 ```
@@ -524,7 +524,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackup.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.GoogleNetappBackup_IsConstruct(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackup.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.GoogleNetappBackup_IsTerraformElement(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ googlenetappbackup.GoogleNetappBackup_IsTerraformElement(x interface{}) *bool
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackup.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.GoogleNetappBackup_IsTerraformResource(x interface{}) *bool
 ```
@@ -584,7 +584,7 @@ googlenetappbackup.GoogleNetappBackup_IsTerraformResource(x interface{}) *bool
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackup.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.GoogleNetappBackup_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1176,7 +1176,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackupConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 &googlenetappbackup.GoogleNetappBackupConfig {
 	Connection: interface{},
@@ -1193,11 +1193,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlene
 	Description: *string,
 	Id: *string,
 	Labels: *map[string]*string,
-	OntapSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetappBackup.GoogleNetappBackupOntapSource,
+	OntapSource: github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23.googleNetappBackup.GoogleNetappBackupOntapSource,
 	Project: *string,
 	SourceSnapshot: *string,
 	SourceVolume: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetappBackup.GoogleNetappBackupTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23.googleNetappBackup.GoogleNetappBackupTimeouts,
 }
 ```
 
@@ -1483,7 +1483,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackupOntapSource.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 &googlenetappbackup.GoogleNetappBackupOntapSource {
 	StoragePool: *string,
@@ -1549,7 +1549,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackupTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 &googlenetappbackup.GoogleNetappBackupTimeouts {
 	Create: *string,
@@ -1611,7 +1611,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackupOntapSourceOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.NewGoogleNetappBackupOntapSourceOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetappBackupOntapSourceOutputReference
 ```
@@ -1933,7 +1933,7 @@ func InternalValue() GoogleNetappBackupOntapSource
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetappBackup.GoogleNetappBackupTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetappbackup"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/netapp/v23/googlenetappbackup"
 
 googlenetappbackup.NewGoogleNetappBackupTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetappBackupTimeoutsOutputReference
 ```

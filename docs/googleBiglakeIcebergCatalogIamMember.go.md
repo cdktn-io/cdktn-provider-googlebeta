@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMember.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.NewGoogleBiglakeIcebergCatalogIamMember(scope Construct, id *string, config GoogleBiglakeIcebergCatalogIamMemberConfig) GoogleBiglakeIcebergCatalogIamMember
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMember.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMember.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_IsTerr
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMember.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_IsTerr
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMember.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMember_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -901,7 +901,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMemberCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 &googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMemberCondition {
 	Expression: *string,
@@ -961,7 +961,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMemberConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 &googlebiglakeicebergcatalogiammember.GoogleBiglakeIcebergCatalogIamMemberConfig {
 	Connection: interface{},
@@ -974,7 +974,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Member: *string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMemberCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMemberCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1154,7 +1154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeIcebergCatalogIamMember.GoogleBiglakeIcebergCatalogIamMemberConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakeicebergcatalogiammember"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/googlebiglakeicebergcatalogiammember"
 
 googlebiglakeicebergcatalogiammember.NewGoogleBiglakeIcebergCatalogIamMemberConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeIcebergCatalogIamMemberConditionOutputReference
 ```

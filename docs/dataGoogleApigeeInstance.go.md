@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstance.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.NewDataGoogleApigeeInstance(scope Construct, id *string, config DataGoogleApigeeInstanceConfig) DataGoogleApigeeInstance
 ```
@@ -340,7 +340,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstance.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.DataGoogleApigeeInstance_IsConstruct(x interface{}) *bool
 ```
@@ -372,7 +372,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstance.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.DataGoogleApigeeInstance_IsTerraformElement(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ datagoogleapigeeinstance.DataGoogleApigeeInstance_IsTerraformElement(x interface
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstance.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.DataGoogleApigeeInstance_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleapigeeinstance.DataGoogleApigeeInstance_IsTerraformDataSource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstance.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.DataGoogleApigeeInstance_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -805,7 +805,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstanceAccessLoggingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 &datagoogleapigeeinstance.DataGoogleApigeeInstanceAccessLoggingConfig {
 
@@ -818,7 +818,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstanceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 &datagoogleapigeeinstance.DataGoogleApigeeInstanceConfig {
 	Connection: interface{},
@@ -971,7 +971,7 @@ If you experience problems setting this value it might not be settable. Please t
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstanceAccessLoggingConfigList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.NewDataGoogleApigeeInstanceAccessLoggingConfigList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleApigeeInstanceAccessLoggingConfigList
 ```
@@ -1120,7 +1120,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleApigeeInstance.DataGoogleApigeeInstanceAccessLoggingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleapigeeinstance"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/datagoogleapigeeinstance"
 
 datagoogleapigeeinstance.NewDataGoogleApigeeInstanceAccessLoggingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleApigeeInstanceAccessLoggingConfigOutputReference
 ```

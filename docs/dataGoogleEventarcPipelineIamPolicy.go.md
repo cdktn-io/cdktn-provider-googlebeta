@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 datagoogleeventarcpipelineiampolicy.NewDataGoogleEventarcPipelineIamPolicy(scope Construct, id *string, config DataGoogleEventarcPipelineIamPolicyConfig) DataGoogleEventarcPipelineIamPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -731,7 +731,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleEventarcPipelineIamPolicy.DataGoogleEventarcPipelineIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleeventarcpipelineiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/eventarc/v23/datagoogleeventarcpipelineiampolicy"
 
 &datagoogleeventarcpipelineiampolicy.DataGoogleEventarcPipelineIamPolicyConfig {
 	Connection: interface{},

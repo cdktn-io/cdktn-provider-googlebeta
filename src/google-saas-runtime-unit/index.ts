@@ -217,81 +217,11 @@ export interface GoogleSaasRuntimeUnitDependencies {
 }
 
 export function googleSaasRuntimeUnitDependenciesToTerraform(struct?: GoogleSaasRuntimeUnitDependencies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleSaasRuntimeUnitDependentsToTerraform(struct);
 }
-
 
 export function googleSaasRuntimeUnitDependenciesToHclTerraform(struct?: GoogleSaasRuntimeUnitDependencies): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleSaasRuntimeUnitDependenciesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleSaasRuntimeUnitDependencies | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleSaasRuntimeUnitDependencies | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // alias - computed: true, optional: false, required: false
-  public get alias() {
-    return this.getStringAttribute('alias');
-  }
-
-  // unit - computed: true, optional: false, required: false
-  public get unit() {
-    return this.getStringAttribute('unit');
-  }
-}
-
-export class GoogleSaasRuntimeUnitDependenciesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleSaasRuntimeUnitDependenciesOutputReference {
-    return new GoogleSaasRuntimeUnitDependenciesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleSaasRuntimeUnitDependentsToHclTerraform(struct);
 }
 export interface GoogleSaasRuntimeUnitDependents {
 }
@@ -462,86 +392,11 @@ export interface GoogleSaasRuntimeUnitOutputVariables {
 }
 
 export function googleSaasRuntimeUnitOutputVariablesToTerraform(struct?: GoogleSaasRuntimeUnitOutputVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+  return googleSaasRuntimeUnitInputVariablesToTerraform(struct);
 }
-
 
 export function googleSaasRuntimeUnitOutputVariablesToHclTerraform(struct?: GoogleSaasRuntimeUnitOutputVariables): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleSaasRuntimeUnitOutputVariablesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleSaasRuntimeUnitOutputVariables | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleSaasRuntimeUnitOutputVariables | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
-
-  // type - computed: true, optional: false, required: false
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-
-  // value - computed: true, optional: false, required: false
-  public get value() {
-    return this.getStringAttribute('value');
-  }
-
-  // variable - computed: true, optional: false, required: false
-  public get variable() {
-    return this.getStringAttribute('variable');
-  }
-}
-
-export class GoogleSaasRuntimeUnitOutputVariablesList extends cdktn.ComplexList {
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleSaasRuntimeUnitOutputVariablesOutputReference {
-    return new GoogleSaasRuntimeUnitOutputVariablesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleSaasRuntimeUnitInputVariablesToHclTerraform(struct);
 }
 export interface GoogleSaasRuntimeUnitMaintenance {
   /**
@@ -922,7 +777,7 @@ export class GoogleSaasRuntimeUnit extends cdktn.TerraformResource {
   }
 
   // dependencies - computed: true, optional: false, required: false
-  private _dependencies = new GoogleSaasRuntimeUnitDependenciesList(this, "dependencies", false);
+  private _dependencies = new GoogleSaasRuntimeUnitDependentsList(this, "dependencies", false);
   public get dependencies() {
     return this._dependencies;
   }
@@ -1023,7 +878,7 @@ export class GoogleSaasRuntimeUnit extends cdktn.TerraformResource {
   }
 
   // output_variables - computed: true, optional: false, required: false
-  private _outputVariables = new GoogleSaasRuntimeUnitOutputVariablesList(this, "output_variables", false);
+  private _outputVariables = new GoogleSaasRuntimeUnitInputVariablesList(this, "output_variables", false);
   public get outputVariables() {
     return this._outputVariables;
   }

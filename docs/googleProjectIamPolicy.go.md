@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 googleprojectiampolicy.NewGoogleProjectIamPolicy(scope Construct, id *string, config GoogleProjectIamPolicyConfig) GoogleProjectIamPolicy
 ```
@@ -442,7 +442,7 @@ func ResetId()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 googleprojectiampolicy.GoogleProjectIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -474,7 +474,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 googleprojectiampolicy.GoogleProjectIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -488,7 +488,7 @@ googleprojectiampolicy.GoogleProjectIamPolicy_IsTerraformElement(x interface{}) 
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicy.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 googleprojectiampolicy.GoogleProjectIamPolicy_IsTerraformResource(x interface{}) *bool
 ```
@@ -502,7 +502,7 @@ googleprojectiampolicy.GoogleProjectIamPolicy_IsTerraformResource(x interface{})
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 googleprojectiampolicy.GoogleProjectIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -808,7 +808,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleProjectIamPolicy.GoogleProjectIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleprojectiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/resourcemanager/v23/googleprojectiampolicy"
 
 &googleprojectiampolicy.GoogleProjectIamPolicyConfig {
 	Connection: interface{},

@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtension.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtension(scope Construct, id *string, config GoogleNetworkServicesCdnEdgeExtensionConfig) GoogleNetworkServicesCdnEdgeExtension
 ```
@@ -516,7 +516,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtension.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_IsConstruct(x interface{}) *bool
 ```
@@ -548,7 +548,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtension.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_IsTerraformElement(x interface{}) *bool
 ```
@@ -562,7 +562,7 @@ googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_IsTe
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtension.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_IsTerraformResource(x interface{}) *bool
 ```
@@ -576,7 +576,7 @@ googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_IsTe
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtension.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtension_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1047,7 +1047,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionConfig {
 	Connection: interface{},
@@ -1060,13 +1060,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlene
 	ExtensionChains: interface{},
 	Location: *string,
 	Name: *string,
-	Target: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTarget,
+	Target: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTarget,
 	DeletionPolicy: *string,
 	Description: *string,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTimeouts,
 }
 ```
 
@@ -1318,11 +1318,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChains.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionExtensionChains {
 	Extensions: interface{},
-	MatchCondition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchCondition,
+	MatchCondition: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchCondition,
 	Name: *string,
 }
 ```
@@ -1389,7 +1389,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensions {
 	Name: *string,
@@ -1515,7 +1515,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchCondition {
 	CelExpression: *string,
@@ -1549,7 +1549,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTarget.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionTarget {
 	Resources: *[]*string,
@@ -1587,7 +1587,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 &googlenetworkservicescdnedgeextension.GoogleNetworkServicesCdnEdgeExtensionTimeouts {
 	Create: *string,
@@ -1649,7 +1649,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsList
 ```
@@ -1809,7 +1809,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleNetworkServicesCdnEdgeExtensionExtensionChainsExtensionsOutputReference
 ```
@@ -2236,7 +2236,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionExtensionChainsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleNetworkServicesCdnEdgeExtensionExtensionChainsList
 ```
@@ -2396,7 +2396,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchConditionOutputReference
 ```
@@ -2667,7 +2667,7 @@ func InternalValue() GoogleNetworkServicesCdnEdgeExtensionExtensionChainsMatchCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionExtensionChainsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionExtensionChainsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleNetworkServicesCdnEdgeExtensionExtensionChainsOutputReference
 ```
@@ -3026,7 +3026,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTargetOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionTargetOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesCdnEdgeExtensionTargetOutputReference
 ```
@@ -3297,7 +3297,7 @@ func InternalValue() GoogleNetworkServicesCdnEdgeExtensionTarget
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesCdnEdgeExtension.GoogleNetworkServicesCdnEdgeExtensionTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicescdnedgeextension"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices2/v23/googlenetworkservicescdnedgeextension"
 
 googlenetworkservicescdnedgeextension.NewGoogleNetworkServicesCdnEdgeExtensionTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesCdnEdgeExtensionTimeoutsOutputReference
 ```

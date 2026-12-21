@@ -302,51 +302,12 @@ export class GoogleSpannerBackupScheduleFullBackupSpecOutputReference extends cd
 export interface GoogleSpannerBackupScheduleIncrementalBackupSpec {
 }
 
-export function googleSpannerBackupScheduleIncrementalBackupSpecToTerraform(struct?: GoogleSpannerBackupScheduleIncrementalBackupSpecOutputReference | GoogleSpannerBackupScheduleIncrementalBackupSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-  }
+export function googleSpannerBackupScheduleIncrementalBackupSpecToTerraform(struct?: GoogleSpannerBackupScheduleFullBackupSpecOutputReference | GoogleSpannerBackupScheduleIncrementalBackupSpec): any {
+  return googleSpannerBackupScheduleFullBackupSpecToTerraform(struct);
 }
 
-
-export function googleSpannerBackupScheduleIncrementalBackupSpecToHclTerraform(struct?: GoogleSpannerBackupScheduleIncrementalBackupSpecOutputReference | GoogleSpannerBackupScheduleIncrementalBackupSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-  };
-  return attrs;
-}
-
-export class GoogleSpannerBackupScheduleIncrementalBackupSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleSpannerBackupScheduleIncrementalBackupSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleSpannerBackupScheduleIncrementalBackupSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-    }
-  }
+export function googleSpannerBackupScheduleIncrementalBackupSpecToHclTerraform(struct?: GoogleSpannerBackupScheduleFullBackupSpecOutputReference | GoogleSpannerBackupScheduleIncrementalBackupSpec): any {
+  return googleSpannerBackupScheduleFullBackupSpecToHclTerraform(struct);
 }
 export interface GoogleSpannerBackupScheduleSpecCronSpec {
   /**
@@ -896,7 +857,7 @@ export class GoogleSpannerBackupSchedule extends cdktn.TerraformResource {
   }
 
   // incremental_backup_spec - computed: false, optional: true, required: false
-  private _incrementalBackupSpec = new GoogleSpannerBackupScheduleIncrementalBackupSpecOutputReference(this, "incremental_backup_spec");
+  private _incrementalBackupSpec = new GoogleSpannerBackupScheduleFullBackupSpecOutputReference(this, "incremental_backup_spec");
   public get incrementalBackupSpec() {
     return this._incrementalBackupSpec;
   }
@@ -907,7 +868,7 @@ export class GoogleSpannerBackupSchedule extends cdktn.TerraformResource {
     this._incrementalBackupSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get incrementalBackupSpecInput() {
+  public get incrementalBackupSpecInput(): GoogleSpannerBackupScheduleIncrementalBackupSpec | undefined {
     return this._incrementalBackupSpec.internalValue;
   }
 
@@ -958,7 +919,7 @@ export class GoogleSpannerBackupSchedule extends cdktn.TerraformResource {
       retention_duration: cdktn.stringToTerraform(this._retentionDuration),
       encryption_config: googleSpannerBackupScheduleEncryptionConfigToTerraform(this._encryptionConfig.internalValue),
       full_backup_spec: googleSpannerBackupScheduleFullBackupSpecToTerraform(this._fullBackupSpec.internalValue),
-      incremental_backup_spec: googleSpannerBackupScheduleIncrementalBackupSpecToTerraform(this._incrementalBackupSpec.internalValue),
+      incremental_backup_spec: googleSpannerBackupScheduleFullBackupSpecToTerraform(this._incrementalBackupSpec.internalValue),
       spec: googleSpannerBackupScheduleSpecToTerraform(this._spec.internalValue),
       timeouts: googleSpannerBackupScheduleTimeoutsToTerraform(this._timeouts.internalValue),
     };
@@ -1021,10 +982,10 @@ export class GoogleSpannerBackupSchedule extends cdktn.TerraformResource {
         storageClassType: "GoogleSpannerBackupScheduleFullBackupSpecList",
       },
       incremental_backup_spec: {
-        value: googleSpannerBackupScheduleIncrementalBackupSpecToHclTerraform(this._incrementalBackupSpec.internalValue),
+        value: googleSpannerBackupScheduleFullBackupSpecToHclTerraform(this._incrementalBackupSpec.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleSpannerBackupScheduleIncrementalBackupSpecList",
+        storageClassType: "GoogleSpannerBackupScheduleFullBackupSpecList",
       },
       spec: {
         value: googleSpannerBackupScheduleSpecToHclTerraform(this._spec.internalValue),

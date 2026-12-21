@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScope.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.NewGoogleVertexAiAgentAnomalyDetectionScope(scope Construct, id *string, config GoogleVertexAiAgentAnomalyDetectionScopeConfig) GoogleVertexAiAgentAnomalyDetectionScope
 ```
@@ -510,7 +510,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScope.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScope_IsConstruct(x interface{}) *bool
 ```
@@ -542,7 +542,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScope.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScope_IsTerraformElement(x interface{}) *bool
 ```
@@ -556,7 +556,7 @@ googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScop
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScope.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScope_IsTerraformResource(x interface{}) *bool
 ```
@@ -570,7 +570,7 @@ googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScop
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScope.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScope_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1063,7 +1063,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 &googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScopeConfig {
 	Connection: interface{},
@@ -1080,10 +1080,10 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleve
 	AutoEnroll: interface{},
 	DeletionPolicy: *string,
 	DisplayName: *string,
-	EncryptionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpec,
+	EncryptionSpec: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpec,
 	Id: *string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeTimeouts,
 }
 ```
 
@@ -1354,7 +1354,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpec.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 &googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpec {
 	KmsKeyName: *string,
@@ -1388,7 +1388,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 &googlevertexaiagentanomalydetectionscope.GoogleVertexAiAgentAnomalyDetectionScopeTimeouts {
 	Create: *string,
@@ -1436,7 +1436,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpecOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.NewGoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpecOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpecOutputReference
 ```
@@ -1707,7 +1707,7 @@ func InternalValue() GoogleVertexAiAgentAnomalyDetectionScopeEncryptionSpec
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiAgentAnomalyDetectionScope.GoogleVertexAiAgentAnomalyDetectionScopeTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlevertexaiagentanomalydetectionscope"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexaiaad/v23/googlevertexaiagentanomalydetectionscope"
 
 googlevertexaiagentanomalydetectionscope.NewGoogleVertexAiAgentAnomalyDetectionScopeTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleVertexAiAgentAnomalyDetectionScopeTimeoutsOutputReference
 ```

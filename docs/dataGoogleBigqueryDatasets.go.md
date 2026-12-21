@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.NewDataGoogleBigqueryDatasets(scope Construct, id *string, config DataGoogleBigqueryDatasetsConfig) DataGoogleBigqueryDatasets
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasets.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.DataGoogleBigqueryDatasets_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasets.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.DataGoogleBigqueryDatasets_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebigquerydatasets.DataGoogleBigqueryDatasets_IsTerraformElement(x inter
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasets.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.DataGoogleBigqueryDatasets_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebigquerydatasets.DataGoogleBigqueryDatasets_IsTerraformDataSource(x in
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasets.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.DataGoogleBigqueryDatasets_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -669,7 +669,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasetsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 &datagooglebigquerydatasets.DataGoogleBigqueryDatasetsConfig {
 	Connection: interface{},
@@ -806,7 +806,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasetsDatasets.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 &datagooglebigquerydatasets.DataGoogleBigqueryDatasetsDatasets {
 
@@ -821,7 +821,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasetsDatasetsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.NewDataGoogleBigqueryDatasetsDatasetsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleBigqueryDatasetsDatasetsList
 ```
@@ -970,7 +970,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBigqueryDatasets.DataGoogleBigqueryDatasetsDatasetsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebigquerydatasets"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquery/v23/datagooglebigquerydatasets"
 
 datagooglebigquerydatasets.NewDataGoogleBigqueryDatasetsDatasetsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleBigqueryDatasetsDatasetsOutputReference
 ```

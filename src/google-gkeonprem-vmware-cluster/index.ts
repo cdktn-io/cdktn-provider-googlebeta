@@ -1148,79 +1148,12 @@ export interface GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToTerraform(struct?: GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigOutputReference | GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToTerraform(struct?: GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference | GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig): any {
+  return googleGkeonpremVmwareClusterAutoRepairConfigToTerraform(struct);
 }
 
-
-export function googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToHclTerraform(struct?: GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigOutputReference | GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToHclTerraform(struct?: GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference | GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig): any {
+  return googleGkeonpremVmwareClusterAutoRepairConfigToHclTerraform(struct);
 }
 export interface GoogleGkeonpremVmwareClusterControlPlaneNode {
   /**
@@ -1261,7 +1194,7 @@ export function googleGkeonpremVmwareClusterControlPlaneNodeToTerraform(struct?:
     cpus: cdktn.numberToTerraform(struct!.cpus),
     memory: cdktn.numberToTerraform(struct!.memory),
     replicas: cdktn.numberToTerraform(struct!.replicas),
-    auto_resize_config: googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToTerraform(struct!.autoResizeConfig),
+    auto_resize_config: googleGkeonpremVmwareClusterAutoRepairConfigToTerraform(struct!.autoResizeConfig),
   }
 }
 
@@ -1291,10 +1224,10 @@ export function googleGkeonpremVmwareClusterControlPlaneNodeToHclTerraform(struc
       storageClassType: "number",
     },
     auto_resize_config: {
-      value: googleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigToHclTerraform(struct!.autoResizeConfig),
+      value: googleGkeonpremVmwareClusterAutoRepairConfigToHclTerraform(struct!.autoResizeConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigList",
+      storageClassType: "GoogleGkeonpremVmwareClusterAutoRepairConfigList",
     },
   };
 
@@ -1407,7 +1340,7 @@ export class GoogleGkeonpremVmwareClusterControlPlaneNodeOutputReference extends
   }
 
   // auto_resize_config - computed: false, optional: true, required: false
-  private _autoResizeConfig = new GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfigOutputReference(this, "auto_resize_config");
+  private _autoResizeConfig = new GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference(this, "auto_resize_config");
   public get autoResizeConfig() {
     return this._autoResizeConfig;
   }
@@ -1418,7 +1351,7 @@ export class GoogleGkeonpremVmwareClusterControlPlaneNodeOutputReference extends
     this._autoResizeConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get autoResizeConfigInput() {
+  public get autoResizeConfigInput(): GoogleGkeonpremVmwareClusterControlPlaneNodeAutoResizeConfig | undefined {
     return this._autoResizeConfig.internalValue;
   }
 }
@@ -2952,79 +2885,12 @@ export interface GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig {
   readonly enabled: boolean | cdktn.IResolvable;
 }
 
-export function googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToTerraform(struct?: GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigOutputReference | GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    enabled: cdktn.booleanToTerraform(struct!.enabled),
-  }
+export function googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToTerraform(struct?: GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference | GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig): any {
+  return googleGkeonpremVmwareClusterAutoRepairConfigToTerraform(struct);
 }
 
-
-export function googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToHclTerraform(struct?: GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigOutputReference | GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    enabled: {
-      value: cdktn.booleanToHclTerraform(struct!.enabled),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._enabled !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.enabled = this._enabled;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._enabled = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._enabled = value.enabled;
-    }
-  }
-
-  // enabled - computed: false, optional: false, required: true
-  private _enabled?: boolean | cdktn.IResolvable; 
-  public get enabled() {
-    return this.getBooleanAttribute('enabled');
-  }
-  public set enabled(value: boolean | cdktn.IResolvable) {
-    this._enabled = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get enabledInput() {
-    return this._enabled;
-  }
+export function googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToHclTerraform(struct?: GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference | GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig): any {
+  return googleGkeonpremVmwareClusterAutoRepairConfigToHclTerraform(struct);
 }
 export interface GoogleGkeonpremVmwareClusterNetworkConfigHostConfig {
   /**
@@ -3652,7 +3518,7 @@ export function googleGkeonpremVmwareClusterNetworkConfigToTerraform(struct?: Go
     service_address_cidr_blocks: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.serviceAddressCidrBlocks),
     vcenter_network: cdktn.stringToTerraform(struct!.vcenterNetwork),
     control_plane_v2_config: googleGkeonpremVmwareClusterNetworkConfigControlPlaneV2ConfigToTerraform(struct!.controlPlaneV2Config),
-    dhcp_ip_config: googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToTerraform(struct!.dhcpIpConfig),
+    dhcp_ip_config: googleGkeonpremVmwareClusterAutoRepairConfigToTerraform(struct!.dhcpIpConfig),
     host_config: googleGkeonpremVmwareClusterNetworkConfigHostConfigToTerraform(struct!.hostConfig),
     static_ip_config: googleGkeonpremVmwareClusterNetworkConfigStaticIpConfigToTerraform(struct!.staticIpConfig),
   }
@@ -3690,10 +3556,10 @@ export function googleGkeonpremVmwareClusterNetworkConfigToHclTerraform(struct?:
       storageClassType: "GoogleGkeonpremVmwareClusterNetworkConfigControlPlaneV2ConfigList",
     },
     dhcp_ip_config: {
-      value: googleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigToHclTerraform(struct!.dhcpIpConfig),
+      value: googleGkeonpremVmwareClusterAutoRepairConfigToHclTerraform(struct!.dhcpIpConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigList",
+      storageClassType: "GoogleGkeonpremVmwareClusterAutoRepairConfigList",
     },
     host_config: {
       value: googleGkeonpremVmwareClusterNetworkConfigHostConfigToHclTerraform(struct!.hostConfig),
@@ -3840,7 +3706,7 @@ export class GoogleGkeonpremVmwareClusterNetworkConfigOutputReference extends cd
   }
 
   // dhcp_ip_config - computed: false, optional: true, required: false
-  private _dhcpIpConfig = new GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfigOutputReference(this, "dhcp_ip_config");
+  private _dhcpIpConfig = new GoogleGkeonpremVmwareClusterAutoRepairConfigOutputReference(this, "dhcp_ip_config");
   public get dhcpIpConfig() {
     return this._dhcpIpConfig;
   }
@@ -3851,7 +3717,7 @@ export class GoogleGkeonpremVmwareClusterNetworkConfigOutputReference extends cd
     this._dhcpIpConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get dhcpIpConfigInput() {
+  public get dhcpIpConfigInput(): GoogleGkeonpremVmwareClusterNetworkConfigDhcpIpConfig | undefined {
     return this._dhcpIpConfig.internalValue;
   }
 

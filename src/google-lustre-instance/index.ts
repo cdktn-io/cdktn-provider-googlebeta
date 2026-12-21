@@ -905,140 +905,12 @@ export interface GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindow
   readonly year?: number;
 }
 
-export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference | GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateOutputReference | GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
+  return googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToTerraform(struct);
 }
 
-
-export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToHclTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference | GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: true, optional: true, required: false
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  public resetDay() {
-    this._day = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: true, optional: true, required: false
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  public resetMonth() {
-    this._month = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: true, optional: true, required: false
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  public resetYear() {
-    this._year = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToHclTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateOutputReference | GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate): any {
+  return googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToHclTerraform(struct);
 }
 export interface GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTime {
   /**
@@ -1265,7 +1137,7 @@ export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowT
   }
   return {
     end_date: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToTerraform(struct!.endDate),
-    start_date: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToTerraform(struct!.startDate),
+    start_date: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToTerraform(struct!.startDate),
     time: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToTerraform(struct!.time),
   }
 }
@@ -1284,10 +1156,10 @@ export function googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowT
       storageClassType: "GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateList",
     },
     start_date: {
-      value: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateToHclTerraform(struct!.startDate),
+      value: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateToHclTerraform(struct!.startDate),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateList",
+      storageClassType: "GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateList",
     },
     time: {
       value: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToHclTerraform(struct!.time),
@@ -1359,7 +1231,7 @@ export class GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowOutp
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDateOutputReference(this, "start_date");
+  private _startDate = new GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -1367,7 +1239,7 @@ export class GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowOutp
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowStartDate | undefined {
     return this._startDate.internalValue;
   }
 
@@ -1417,169 +1289,12 @@ export interface GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsSt
   readonly seconds?: number;
 }
 
-export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToTerraform(struct?: GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference | GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeOutputReference | GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
+  return googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToTerraform(struct);
 }
 
-
-export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToHclTerraform(struct?: GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference | GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: true, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: true, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: true, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: true, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToHclTerraform(struct?: GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeOutputReference | GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime): any {
+  return googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToHclTerraform(struct);
 }
 export interface GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindows {
   /**
@@ -1610,7 +1325,7 @@ export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsToT
   }
   return {
     day_of_week: cdktn.stringToTerraform(struct!.dayOfWeek),
-    start_time: googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToTerraform(struct!.startTime),
+    start_time: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1628,10 +1343,10 @@ export function googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsToH
       storageClassType: "string",
     },
     start_time: {
-      value: googleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeToHclTerraform(struct!.startTime),
+      value: googleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeList",
+      storageClassType: "GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeList",
     },
   };
 
@@ -1691,7 +1406,7 @@ export class GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsOutput
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTimeOutputReference(this, "start_time");
+  private _startTime = new GoogleLustreInstanceMaintenancePolicyMaintenanceExclusionWindowTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1699,7 +1414,7 @@ export class GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsOutput
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): GoogleLustreInstanceMaintenancePolicyWeeklyMaintenanceWindowsStartTime | undefined {
     return this._startTime.internalValue;
   }
 }

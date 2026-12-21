@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRule(scope Construct, id *string, config GoogleComputeRegionNetworkPolicyTrafficClassificationRuleConfig) GoogleComputeRegionNetworkPolicyTrafficClassificationRule
 ```
@@ -564,7 +564,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule_IsConstruct(x interface{}) *bool
 ```
@@ -596,7 +596,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule_IsTerraformElement(x interface{}) *bool
 ```
@@ -610,7 +610,7 @@ googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNet
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule_IsTerraformResource(x interface{}) *bool
 ```
@@ -624,7 +624,7 @@ googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNet
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRule_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1194,7 +1194,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleAction.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleAction {
 	DscpMode: *string,
@@ -1278,7 +1278,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleConfig {
 	Connection: interface{},
@@ -1288,10 +1288,10 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	Lifecycle: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle,
 	Provider: github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider,
 	Provisioners: *[]interface{},
-	Match: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatch,
+	Match: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatch,
 	NetworkPolicy: *string,
 	Priority: *f64,
-	Action: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleAction,
+	Action: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleAction,
 	DeletionPolicy: *string,
 	Description: *string,
 	Disabled: interface{},
@@ -1301,7 +1301,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleco
 	RuleName: *string,
 	TargetSecureTags: interface{},
 	TargetServiceAccounts: *[]*string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeouts,
 }
 ```
 
@@ -1617,7 +1617,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatch.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatch {
 	Layer4Configs: interface{},
@@ -1683,7 +1683,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4Configs.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4Configs {
 	IpProtocol: *string,
@@ -1739,7 +1739,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTags.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTags {
 	Name: *string,
@@ -1773,7 +1773,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 &googlecomputeregionnetworkpolicytrafficclassificationrule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeouts {
 	Create: *string,
@@ -1835,7 +1835,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleActionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleActionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleActionOutputReference
 ```
@@ -2200,7 +2200,7 @@ func InternalValue() GoogleComputeRegionNetworkPolicyTrafficClassificationRuleAc
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsList
 ```
@@ -2360,7 +2360,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchLayer4ConfigsOutputReference
 ```
@@ -2678,7 +2678,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMatchOutputReference
 ```
@@ -3020,7 +3020,7 @@ func InternalValue() GoogleComputeRegionNetworkPolicyTrafficClassificationRuleMa
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsList
 ```
@@ -3180,7 +3180,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTargetSecureTagsOutputReference
 ```
@@ -3487,7 +3487,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionNetworkPolicyTrafficClassificationRule.GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlecomputeregionnetworkpolicytrafficclassificationrule"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/compute/v23/googlecomputeregionnetworkpolicytrafficclassificationrule"
 
 googlecomputeregionnetworkpolicytrafficclassificationrule.NewGoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleComputeRegionNetworkPolicyTrafficClassificationRuleTimeoutsOutputReference
 ```

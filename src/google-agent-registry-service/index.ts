@@ -453,108 +453,12 @@ export interface GoogleAgentRegistryServiceMcpServerSpec {
   readonly type: string;
 }
 
-export function googleAgentRegistryServiceMcpServerSpecToTerraform(struct?: GoogleAgentRegistryServiceMcpServerSpecOutputReference | GoogleAgentRegistryServiceMcpServerSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    content: cdktn.stringToTerraform(struct!.content),
-    type: cdktn.stringToTerraform(struct!.type),
-  }
+export function googleAgentRegistryServiceMcpServerSpecToTerraform(struct?: GoogleAgentRegistryServiceAgentSpecOutputReference | GoogleAgentRegistryServiceMcpServerSpec): any {
+  return googleAgentRegistryServiceAgentSpecToTerraform(struct);
 }
 
-
-export function googleAgentRegistryServiceMcpServerSpecToHclTerraform(struct?: GoogleAgentRegistryServiceMcpServerSpecOutputReference | GoogleAgentRegistryServiceMcpServerSpec): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    content: {
-      value: cdktn.stringToHclTerraform(struct!.content),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    type: {
-      value: cdktn.stringToHclTerraform(struct!.type),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleAgentRegistryServiceMcpServerSpecOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleAgentRegistryServiceMcpServerSpec | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._content !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.content = this._content;
-    }
-    if (this._type !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.type = this._type;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleAgentRegistryServiceMcpServerSpec | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._content = undefined;
-      this._type = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._content = value.content;
-      this._type = value.type;
-    }
-  }
-
-  // content - computed: false, optional: true, required: false
-  private _content?: string; 
-  public get content() {
-    return this.getStringAttribute('content');
-  }
-  public set content(value: string) {
-    this._content = value;
-  }
-  public resetContent() {
-    this._content = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get contentInput() {
-    return this._content;
-  }
-
-  // type - computed: false, optional: false, required: true
-  private _type?: string; 
-  public get type() {
-    return this.getStringAttribute('type');
-  }
-  public set type(value: string) {
-    this._type = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get typeInput() {
-    return this._type;
-  }
+export function googleAgentRegistryServiceMcpServerSpecToHclTerraform(struct?: GoogleAgentRegistryServiceAgentSpecOutputReference | GoogleAgentRegistryServiceMcpServerSpec): any {
+  return googleAgentRegistryServiceAgentSpecToHclTerraform(struct);
 }
 export interface GoogleAgentRegistryServiceTimeouts {
   /**
@@ -961,7 +865,7 @@ export class GoogleAgentRegistryService extends cdktn.TerraformResource {
   }
 
   // mcp_server_spec - computed: false, optional: true, required: false
-  private _mcpServerSpec = new GoogleAgentRegistryServiceMcpServerSpecOutputReference(this, "mcp_server_spec");
+  private _mcpServerSpec = new GoogleAgentRegistryServiceAgentSpecOutputReference(this, "mcp_server_spec");
   public get mcpServerSpec() {
     return this._mcpServerSpec;
   }
@@ -972,7 +876,7 @@ export class GoogleAgentRegistryService extends cdktn.TerraformResource {
     this._mcpServerSpec.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get mcpServerSpecInput() {
+  public get mcpServerSpecInput(): GoogleAgentRegistryServiceMcpServerSpec | undefined {
     return this._mcpServerSpec.internalValue;
   }
 
@@ -1008,7 +912,7 @@ export class GoogleAgentRegistryService extends cdktn.TerraformResource {
       agent_spec: googleAgentRegistryServiceAgentSpecToTerraform(this._agentSpec.internalValue),
       endpoint_spec: googleAgentRegistryServiceEndpointSpecToTerraform(this._endpointSpec.internalValue),
       interfaces: cdktn.listMapper(googleAgentRegistryServiceInterfacesToTerraform, true)(this._interfaces.internalValue),
-      mcp_server_spec: googleAgentRegistryServiceMcpServerSpecToTerraform(this._mcpServerSpec.internalValue),
+      mcp_server_spec: googleAgentRegistryServiceAgentSpecToTerraform(this._mcpServerSpec.internalValue),
       timeouts: googleAgentRegistryServiceTimeoutsToTerraform(this._timeouts.internalValue),
     };
   }
@@ -1076,10 +980,10 @@ export class GoogleAgentRegistryService extends cdktn.TerraformResource {
         storageClassType: "GoogleAgentRegistryServiceInterfacesList",
       },
       mcp_server_spec: {
-        value: googleAgentRegistryServiceMcpServerSpecToHclTerraform(this._mcpServerSpec.internalValue),
+        value: googleAgentRegistryServiceAgentSpecToHclTerraform(this._mcpServerSpec.internalValue),
         isBlock: true,
         type: "list",
-        storageClassType: "GoogleAgentRegistryServiceMcpServerSpecList",
+        storageClassType: "GoogleAgentRegistryServiceAgentSpecList",
       },
       timeouts: {
         value: googleAgentRegistryServiceTimeoutsToHclTerraform(this._timeouts.internalValue),

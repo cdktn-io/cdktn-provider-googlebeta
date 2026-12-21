@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplate.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.NewGoogleNetworkServicesAgentConnectivityTemplate(scope Construct, id *string, config GoogleNetworkServicesAgentConnectivityTemplateConfig) GoogleNetworkServicesAgentConnectivityTemplate
 ```
@@ -531,7 +531,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplate.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplate_IsConstruct(x interface{}) *bool
 ```
@@ -563,7 +563,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplate.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplate_IsTerraformElement(x interface{}) *bool
 ```
@@ -577,7 +577,7 @@ googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnect
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplate.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplate_IsTerraformResource(x interface{}) *bool
 ```
@@ -591,7 +591,7 @@ googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnect
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplate.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplate_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1172,7 +1172,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 &googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplateConfig {
 	Connection: interface{},
@@ -1190,11 +1190,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlene
 	DeletionPolicy: *string,
 	DeploymentModel: *string,
 	Description: *string,
-	EgressNetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfig,
+	EgressNetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfig,
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateTimeouts,
 }
 ```
 
@@ -1493,12 +1493,12 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 &googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfig {
-	DnsPeeringConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfig,
+	DnsPeeringConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfig,
 	NetworkAttachment: *string,
-	TlsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfig,
+	TlsConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfig,
 	VpcEgress: *string,
 }
 ```
@@ -1575,7 +1575,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 &googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfig {
 	TargetNetwork: *string,
@@ -1649,7 +1649,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 &googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfig {
 	AdditionalRoots: *string,
@@ -1699,7 +1699,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 &googlenetworkservicesagentconnectivitytemplate.GoogleNetworkServicesAgentConnectivityTemplateTimeouts {
 	Create: *string,
@@ -1761,7 +1761,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.NewGoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigDnsPeeringConfigOutputReference
 ```
@@ -2090,7 +2090,7 @@ func InternalValue() GoogleNetworkServicesAgentConnectivityTemplateEgressNetwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.NewGoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigOutputReference
 ```
@@ -2481,7 +2481,7 @@ func InternalValue() GoogleNetworkServicesAgentConnectivityTemplateEgressNetwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.NewGoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesAgentConnectivityTemplateEgressNetworkConfigTlsConfigOutputReference
 ```
@@ -2781,7 +2781,7 @@ func InternalValue() GoogleNetworkServicesAgentConnectivityTemplateEgressNetwork
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkServicesAgentConnectivityTemplate.GoogleNetworkServicesAgentConnectivityTemplateTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlenetworkservicesagentconnectivitytemplate"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkservices/v23/googlenetworkservicesagentconnectivitytemplate"
 
 googlenetworkservicesagentconnectivitytemplate.NewGoogleNetworkServicesAgentConnectivityTemplateTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleNetworkServicesAgentConnectivityTemplateTimeoutsOutputReference
 ```

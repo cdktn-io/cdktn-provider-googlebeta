@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.NewDataGoogleMemorystoreAclPolicy(scope Construct, id *string, config DataGoogleMemorystoreAclPolicyConfig) DataGoogleMemorystoreAclPolicy
 ```
@@ -354,7 +354,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -386,7 +386,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -400,7 +400,7 @@ datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_IsTerraformElement
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -414,7 +414,7 @@ datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_IsTerraformDataSou
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -764,7 +764,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 &datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicyConfig {
 	Connection: interface{},
@@ -935,7 +935,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicyRules.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 &datagooglememorystoreaclpolicy.DataGoogleMemorystoreAclPolicyRules {
 
@@ -950,7 +950,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoog
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicyRulesList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.NewDataGoogleMemorystoreAclPolicyRulesList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) DataGoogleMemorystoreAclPolicyRulesList
 ```
@@ -1099,7 +1099,7 @@ func Fqn() *string
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleMemorystoreAclPolicy.DataGoogleMemorystoreAclPolicyRulesOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglememorystoreaclpolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/memorystore/v23/datagooglememorystoreaclpolicy"
 
 datagooglememorystoreaclpolicy.NewDataGoogleMemorystoreAclPolicyRulesOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) DataGoogleMemorystoreAclPolicyRulesOutputReference
 ```

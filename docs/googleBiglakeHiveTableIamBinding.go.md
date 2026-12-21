@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.NewGoogleBiglakeHiveTableIamBinding(scope Construct, id *string, config GoogleBiglakeHiveTableIamBindingConfig) GoogleBiglakeHiveTableIamBinding
 ```
@@ -469,7 +469,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_IsConstruct(x interface{}) *bool
 ```
@@ -501,7 +501,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_IsTerraformElement(x interface{}) *bool
 ```
@@ -515,7 +515,7 @@ googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_IsTerraformEle
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_IsTerraformResource(x interface{}) *bool
 ```
@@ -529,7 +529,7 @@ googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_IsTerraformRes
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBinding_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -945,7 +945,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 &googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBindingCondition {
 	Expression: *string,
@@ -1005,7 +1005,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 &googlebiglakehivetableiambinding.GoogleBiglakeHiveTableIamBindingConfig {
 	Connection: interface{},
@@ -1020,7 +1020,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebi
 	Members: *[]*string,
 	Name: *string,
 	Role: *string,
-	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition,
+	Condition: github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition,
 	Id: *string,
 	Project: *string,
 }
@@ -1226,7 +1226,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConditionOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlebiglakehivetableiambinding"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/googlebiglakehivetableiambinding"
 
 googlebiglakehivetableiambinding.NewGoogleBiglakeHiveTableIamBindingConditionOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleBiglakeHiveTableIamBindingConditionOutputReference
 ```

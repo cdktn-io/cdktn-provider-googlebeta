@@ -663,140 +663,12 @@ export interface GoogleLookerInstanceDenyMaintenancePeriodStartDate {
   readonly year?: number;
 }
 
-export function googleLookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodStartDateOutputReference | GoogleLookerInstanceDenyMaintenancePeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    day: cdktn.numberToTerraform(struct!.day),
-    month: cdktn.numberToTerraform(struct!.month),
-    year: cdktn.numberToTerraform(struct!.year),
-  }
+export function googleLookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodEndDateOutputReference | GoogleLookerInstanceDenyMaintenancePeriodStartDate): any {
+  return googleLookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct);
 }
 
-
-export function googleLookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodStartDateOutputReference | GoogleLookerInstanceDenyMaintenancePeriodStartDate): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    day: {
-      value: cdktn.numberToHclTerraform(struct!.day),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    month: {
-      value: cdktn.numberToHclTerraform(struct!.month),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    year: {
-      value: cdktn.numberToHclTerraform(struct!.year),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleLookerInstanceDenyMaintenancePeriodStartDateOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleLookerInstanceDenyMaintenancePeriodStartDate | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._day !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.day = this._day;
-    }
-    if (this._month !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.month = this._month;
-    }
-    if (this._year !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.year = this._year;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleLookerInstanceDenyMaintenancePeriodStartDate | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._day = undefined;
-      this._month = undefined;
-      this._year = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._day = value.day;
-      this._month = value.month;
-      this._year = value.year;
-    }
-  }
-
-  // day - computed: false, optional: true, required: false
-  private _day?: number; 
-  public get day() {
-    return this.getNumberAttribute('day');
-  }
-  public set day(value: number) {
-    this._day = value;
-  }
-  public resetDay() {
-    this._day = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get dayInput() {
-    return this._day;
-  }
-
-  // month - computed: false, optional: true, required: false
-  private _month?: number; 
-  public get month() {
-    return this.getNumberAttribute('month');
-  }
-  public set month(value: number) {
-    this._month = value;
-  }
-  public resetMonth() {
-    this._month = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get monthInput() {
-    return this._month;
-  }
-
-  // year - computed: false, optional: true, required: false
-  private _year?: number; 
-  public get year() {
-    return this.getNumberAttribute('year');
-  }
-  public set year(value: number) {
-    this._year = value;
-  }
-  public resetYear() {
-    this._year = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get yearInput() {
-    return this._year;
-  }
+export function googleLookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodEndDateOutputReference | GoogleLookerInstanceDenyMaintenancePeriodStartDate): any {
+  return googleLookerInstanceDenyMaintenancePeriodEndDateToHclTerraform(struct);
 }
 export interface GoogleLookerInstanceDenyMaintenancePeriodTime {
   /**
@@ -1017,7 +889,7 @@ export function googleLookerInstanceDenyMaintenancePeriodToTerraform(struct?: Go
   }
   return {
     end_date: googleLookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct!.endDate),
-    start_date: googleLookerInstanceDenyMaintenancePeriodStartDateToTerraform(struct!.startDate),
+    start_date: googleLookerInstanceDenyMaintenancePeriodEndDateToTerraform(struct!.startDate),
     time: googleLookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.time),
   }
 }
@@ -1036,10 +908,10 @@ export function googleLookerInstanceDenyMaintenancePeriodToHclTerraform(struct?:
       storageClassType: "GoogleLookerInstanceDenyMaintenancePeriodEndDateList",
     },
     start_date: {
-      value: googleLookerInstanceDenyMaintenancePeriodStartDateToHclTerraform(struct!.startDate),
+      value: googleLookerInstanceDenyMaintenancePeriodEndDateToHclTerraform(struct!.startDate),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleLookerInstanceDenyMaintenancePeriodStartDateList",
+      storageClassType: "GoogleLookerInstanceDenyMaintenancePeriodEndDateList",
     },
     time: {
       value: googleLookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.time),
@@ -1111,7 +983,7 @@ export class GoogleLookerInstanceDenyMaintenancePeriodOutputReference extends cd
   }
 
   // start_date - computed: false, optional: false, required: true
-  private _startDate = new GoogleLookerInstanceDenyMaintenancePeriodStartDateOutputReference(this, "start_date");
+  private _startDate = new GoogleLookerInstanceDenyMaintenancePeriodEndDateOutputReference(this, "start_date");
   public get startDate() {
     return this._startDate;
   }
@@ -1119,7 +991,7 @@ export class GoogleLookerInstanceDenyMaintenancePeriodOutputReference extends cd
     this._startDate.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startDateInput() {
+  public get startDateInput(): GoogleLookerInstanceDenyMaintenancePeriodStartDate | undefined {
     return this._startDate.internalValue;
   }
 
@@ -1259,169 +1131,12 @@ export interface GoogleLookerInstanceMaintenanceWindowStartTime {
   readonly seconds?: number;
 }
 
-export function googleLookerInstanceMaintenanceWindowStartTimeToTerraform(struct?: GoogleLookerInstanceMaintenanceWindowStartTimeOutputReference | GoogleLookerInstanceMaintenanceWindowStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleLookerInstanceMaintenanceWindowStartTimeToTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference | GoogleLookerInstanceMaintenanceWindowStartTime): any {
+  return googleLookerInstanceDenyMaintenancePeriodTimeToTerraform(struct);
 }
 
-
-export function googleLookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct?: GoogleLookerInstanceMaintenanceWindowStartTimeOutputReference | GoogleLookerInstanceMaintenanceWindowStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleLookerInstanceMaintenanceWindowStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleLookerInstanceMaintenanceWindowStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleLookerInstanceMaintenanceWindowStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleLookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference | GoogleLookerInstanceMaintenanceWindowStartTime): any {
+  return googleLookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct);
 }
 export interface GoogleLookerInstanceMaintenanceWindow {
   /**
@@ -1453,7 +1168,7 @@ export function googleLookerInstanceMaintenanceWindowToTerraform(struct?: Google
   }
   return {
     day_of_week: cdktn.stringToTerraform(struct!.dayOfWeek),
-    start_time: googleLookerInstanceMaintenanceWindowStartTimeToTerraform(struct!.startTime),
+    start_time: googleLookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1471,10 +1186,10 @@ export function googleLookerInstanceMaintenanceWindowToHclTerraform(struct?: Goo
       storageClassType: "string",
     },
     start_time: {
-      value: googleLookerInstanceMaintenanceWindowStartTimeToHclTerraform(struct!.startTime),
+      value: googleLookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleLookerInstanceMaintenanceWindowStartTimeList",
+      storageClassType: "GoogleLookerInstanceDenyMaintenancePeriodTimeList",
     },
   };
 
@@ -1534,7 +1249,7 @@ export class GoogleLookerInstanceMaintenanceWindowOutputReference extends cdktn.
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new GoogleLookerInstanceMaintenanceWindowStartTimeOutputReference(this, "start_time");
+  private _startTime = new GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1542,7 +1257,7 @@ export class GoogleLookerInstanceMaintenanceWindowOutputReference extends cdktn.
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): GoogleLookerInstanceMaintenanceWindowStartTime | undefined {
     return this._startTime.internalValue;
   }
 }
@@ -1688,169 +1403,12 @@ export interface GoogleLookerInstancePeriodicExportConfigStartTime {
   readonly seconds?: number;
 }
 
-export function googleLookerInstancePeriodicExportConfigStartTimeToTerraform(struct?: GoogleLookerInstancePeriodicExportConfigStartTimeOutputReference | GoogleLookerInstancePeriodicExportConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    hours: cdktn.numberToTerraform(struct!.hours),
-    minutes: cdktn.numberToTerraform(struct!.minutes),
-    nanos: cdktn.numberToTerraform(struct!.nanos),
-    seconds: cdktn.numberToTerraform(struct!.seconds),
-  }
+export function googleLookerInstancePeriodicExportConfigStartTimeToTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference | GoogleLookerInstancePeriodicExportConfigStartTime): any {
+  return googleLookerInstanceDenyMaintenancePeriodTimeToTerraform(struct);
 }
 
-
-export function googleLookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct?: GoogleLookerInstancePeriodicExportConfigStartTimeOutputReference | GoogleLookerInstancePeriodicExportConfigStartTime): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    hours: {
-      value: cdktn.numberToHclTerraform(struct!.hours),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    minutes: {
-      value: cdktn.numberToHclTerraform(struct!.minutes),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    nanos: {
-      value: cdktn.numberToHclTerraform(struct!.nanos),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    seconds: {
-      value: cdktn.numberToHclTerraform(struct!.seconds),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleLookerInstancePeriodicExportConfigStartTimeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleLookerInstancePeriodicExportConfigStartTime | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._hours !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.hours = this._hours;
-    }
-    if (this._minutes !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.minutes = this._minutes;
-    }
-    if (this._nanos !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.nanos = this._nanos;
-    }
-    if (this._seconds !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.seconds = this._seconds;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleLookerInstancePeriodicExportConfigStartTime | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._hours = undefined;
-      this._minutes = undefined;
-      this._nanos = undefined;
-      this._seconds = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._hours = value.hours;
-      this._minutes = value.minutes;
-      this._nanos = value.nanos;
-      this._seconds = value.seconds;
-    }
-  }
-
-  // hours - computed: false, optional: true, required: false
-  private _hours?: number; 
-  public get hours() {
-    return this.getNumberAttribute('hours');
-  }
-  public set hours(value: number) {
-    this._hours = value;
-  }
-  public resetHours() {
-    this._hours = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get hoursInput() {
-    return this._hours;
-  }
-
-  // minutes - computed: false, optional: true, required: false
-  private _minutes?: number; 
-  public get minutes() {
-    return this.getNumberAttribute('minutes');
-  }
-  public set minutes(value: number) {
-    this._minutes = value;
-  }
-  public resetMinutes() {
-    this._minutes = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minutesInput() {
-    return this._minutes;
-  }
-
-  // nanos - computed: false, optional: true, required: false
-  private _nanos?: number; 
-  public get nanos() {
-    return this.getNumberAttribute('nanos');
-  }
-  public set nanos(value: number) {
-    this._nanos = value;
-  }
-  public resetNanos() {
-    this._nanos = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nanosInput() {
-    return this._nanos;
-  }
-
-  // seconds - computed: false, optional: true, required: false
-  private _seconds?: number; 
-  public get seconds() {
-    return this.getNumberAttribute('seconds');
-  }
-  public set seconds(value: number) {
-    this._seconds = value;
-  }
-  public resetSeconds() {
-    this._seconds = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get secondsInput() {
-    return this._seconds;
-  }
+export function googleLookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct?: GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference | GoogleLookerInstancePeriodicExportConfigStartTime): any {
+  return googleLookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct);
 }
 export interface GoogleLookerInstancePeriodicExportConfig {
   /**
@@ -1884,7 +1442,7 @@ export function googleLookerInstancePeriodicExportConfigToTerraform(struct?: Goo
   return {
     gcs_uri: cdktn.stringToTerraform(struct!.gcsUri),
     kms_key: cdktn.stringToTerraform(struct!.kmsKey),
-    start_time: googleLookerInstancePeriodicExportConfigStartTimeToTerraform(struct!.startTime),
+    start_time: googleLookerInstanceDenyMaintenancePeriodTimeToTerraform(struct!.startTime),
   }
 }
 
@@ -1908,10 +1466,10 @@ export function googleLookerInstancePeriodicExportConfigToHclTerraform(struct?: 
       storageClassType: "string",
     },
     start_time: {
-      value: googleLookerInstancePeriodicExportConfigStartTimeToHclTerraform(struct!.startTime),
+      value: googleLookerInstanceDenyMaintenancePeriodTimeToHclTerraform(struct!.startTime),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleLookerInstancePeriodicExportConfigStartTimeList",
+      storageClassType: "GoogleLookerInstanceDenyMaintenancePeriodTimeList",
     },
   };
 
@@ -1990,7 +1548,7 @@ export class GoogleLookerInstancePeriodicExportConfigOutputReference extends cdk
   }
 
   // start_time - computed: false, optional: false, required: true
-  private _startTime = new GoogleLookerInstancePeriodicExportConfigStartTimeOutputReference(this, "start_time");
+  private _startTime = new GoogleLookerInstanceDenyMaintenancePeriodTimeOutputReference(this, "start_time");
   public get startTime() {
     return this._startTime;
   }
@@ -1998,7 +1556,7 @@ export class GoogleLookerInstancePeriodicExportConfigOutputReference extends cdk
     this._startTime.internalValue = value;
   }
   // Temporarily expose input value. Use with caution.
-  public get startTimeInput() {
+  public get startTimeInput(): GoogleLookerInstancePeriodicExportConfigStartTime | undefined {
     return this._startTime.internalValue;
   }
 }

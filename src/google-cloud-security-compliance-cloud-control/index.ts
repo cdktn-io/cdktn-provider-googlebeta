@@ -137,79 +137,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultVa
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValue {
   /**
@@ -254,7 +187,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultVal
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
     oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -290,10 +223,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultVal
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueList",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -422,7 +355,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueO
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -433,7 +366,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueO
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }
@@ -567,79 +500,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultVa
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValue {
   /**
@@ -684,7 +550,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultVal
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
     oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToTerraform(struct!.stringListValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -720,10 +586,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecDefaultVal
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueList",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -852,7 +718,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueO
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -863,7 +729,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueO
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }
@@ -876,79 +742,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue {
   /**
@@ -983,198 +782,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly stringListValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToHclTerraform(struct!.oneofValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueList",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._oneofValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue?.internalValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._stringValue = undefined;
-      this._oneofValue.internalValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._stringValue = value.stringValue;
-      this._oneofValue.internalValue = value.oneofValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueOutputReference(this, "oneof_value");
-  public get oneofValue() {
-    return this._oneofValue;
-  }
-  public putOneofValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue) {
-    this._oneofValue.internalValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue.internalValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue {
   /**
@@ -1191,111 +804,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly parameterValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    parameter_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToTerraform(struct!.parameterValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueToHclTerraform(struct!.parameterValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._parameterValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._parameterValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._parameterValue.internalValue = value.parameterValue;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // parameter_value - computed: false, optional: true, required: false
-  private _parameterValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValueOutputReference(this, "parameter_value");
-  public get parameterValue() {
-    return this._parameterValue;
-  }
-  public putParameterValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueParameterValue) {
-    this._parameterValue.internalValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue {
   /**
@@ -1306,79 +820,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue {
   /**
@@ -1413,198 +860,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly stringListValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToTerraform(struct!.stringListValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueToHclTerraform(struct!.oneofValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueList",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._oneofValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue?.internalValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._stringValue = undefined;
-      this._oneofValue.internalValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._stringValue = value.stringValue;
-      this._oneofValue.internalValue = value.oneofValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValueOutputReference(this, "oneof_value");
-  public get oneofValue() {
-    return this._oneofValue;
-  }
-  public putOneofValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOneofValue) {
-    this._oneofValue.internalValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue.internalValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue {
   /**
@@ -1615,79 +876,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValue {
   /**
@@ -1732,7 +926,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     oneof_value: cdktn.stringToTerraform(struct!.oneofValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -1768,10 +962,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "string",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -1900,7 +1094,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -1911,7 +1105,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }
@@ -2045,79 +1239,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValue {
   /**
@@ -2162,7 +1289,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
     oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToTerraform(struct!.stringListValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -2198,10 +1325,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueList",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -2330,7 +1457,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -2341,7 +1468,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }
@@ -2355,82 +1482,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly attribute?: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attribute = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule {
   /**
@@ -2441,82 +1498,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly attribute?: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attribute = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules {
   /**
@@ -2534,142 +1521,11 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
 }
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct!.attributeSubstitutionRule),
-    placeholder_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct!.placeholderSubstitutionRule),
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToTerraform(struct);
 }
-
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_substitution_rule: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct!.attributeSubstitutionRule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleList",
-    },
-    placeholder_substitution_rule: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct!.placeholderSubstitutionRule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeSubstitutionRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeSubstitutionRule = this._attributeSubstitutionRule?.internalValue;
-    }
-    if (this._placeholderSubstitutionRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.placeholderSubstitutionRule = this._placeholderSubstitutionRule?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributeSubstitutionRule.internalValue = undefined;
-      this._placeholderSubstitutionRule.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributeSubstitutionRule.internalValue = value.attributeSubstitutionRule;
-      this._placeholderSubstitutionRule.internalValue = value.placeholderSubstitutionRule;
-    }
-  }
-
-  // attribute_substitution_rule - computed: false, optional: true, required: false
-  private _attributeSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference(this, "attribute_substitution_rule");
-  public get attributeSubstitutionRule() {
-    return this._attributeSubstitutionRule;
-  }
-  public putAttributeSubstitutionRule(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesAttributeSubstitutionRule) {
-    this._attributeSubstitutionRule.internalValue = value;
-  }
-  public resetAttributeSubstitutionRule() {
-    this._attributeSubstitutionRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeSubstitutionRuleInput() {
-    return this._attributeSubstitutionRule.internalValue;
-  }
-
-  // placeholder_substitution_rule - computed: false, optional: true, required: false
-  private _placeholderSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference(this, "placeholder_substitution_rule");
-  public get placeholderSubstitutionRule() {
-    return this._placeholderSubstitutionRule;
-  }
-  public putPlaceholderSubstitutionRule(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesPlaceholderSubstitutionRule) {
-    this._placeholderSubstitutionRule.internalValue = value;
-  }
-  public resetPlaceholderSubstitutionRule() {
-    this._placeholderSubstitutionRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get placeholderSubstitutionRuleInput() {
-    return this._placeholderSubstitutionRule.internalValue;
-  }
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesList extends cdktn.ComplexList {
-  public internalValue? : GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesOutputReference {
-    return new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue {
   /**
@@ -2680,79 +1536,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue {
   /**
@@ -2787,198 +1576,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly stringListValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    oneof_value: cdktn.stringToTerraform(struct!.oneofValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    oneof_value: {
-      value: cdktn.stringToHclTerraform(struct!.oneofValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._oneofValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._oneofValue = undefined;
-      this._stringValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._oneofValue = value.oneofValue;
-      this._stringValue = value.stringValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue?: string; 
-  public get oneofValue() {
-    return this.getStringAttribute('oneof_value');
-  }
-  public set oneofValue(value: string) {
-    this._oneofValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueParameterValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue {
   /**
@@ -2995,111 +1598,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly parameterValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    parameter_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct!.parameterValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct!.parameterValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._parameterValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._parameterValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._parameterValue.internalValue = value.parameterValue;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // parameter_value - computed: false, optional: true, required: false
-  private _parameterValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference(this, "parameter_value");
-  public get parameterValue() {
-    return this._parameterValue;
-  }
-  public putParameterValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueParameterValue) {
-    this._parameterValue.internalValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue {
   /**
@@ -3110,79 +1614,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValues {
   /**
@@ -3226,8 +1663,8 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
     bool_value: cdktn.booleanToTerraform(struct!.boolValue),
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct!.stringListValue),
+    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueToTerraform(struct!.oneofValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -3257,16 +1694,16 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "string",
     },
     oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct!.oneofValue),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueToHclTerraform(struct!.oneofValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueList",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -3391,7 +1828,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValueOutputReference(this, "oneof_value");
+  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueOneofValueOutputReference(this, "oneof_value");
   public get oneofValue() {
     return this._oneofValue;
   }
@@ -3402,12 +1839,12 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._oneofValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
+  public get oneofValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesOneofValue | undefined {
     return this._oneofValue.internalValue;
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -3418,7 +1855,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesValuesStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }
@@ -3540,105 +1977,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly min: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.stringToTerraform(struct!.max),
-    min: cdktn.stringToTerraform(struct!.min),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.stringToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min: {
-      value: cdktn.stringToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: false, optional: false, required: true
-  private _max?: string; 
-  public get max() {
-    return this.getStringAttribute('max');
-  }
-  public set max(value: string) {
-    this._max = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: false, optional: false, required: true
-  private _min?: string; 
-  public get min() {
-    return this.getStringAttribute('min');
-  }
-  public set min(value: string) {
-    this._min = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern {
   /**
@@ -3649,79 +1993,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly pattern: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidation {
   /**
@@ -3751,8 +2028,8 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
   }
   return {
     allowed_values: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesToTerraform(struct!.allowedValues),
-    int_range: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToTerraform(struct!.intRange),
-    regexp_pattern: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToTerraform(struct!.regexpPattern),
+    int_range: googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToTerraform(struct!.intRange),
+    regexp_pattern: googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToTerraform(struct!.regexpPattern),
   }
 }
 
@@ -3770,16 +2047,16 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationAllowedValuesList",
     },
     int_range: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeToHclTerraform(struct!.intRange),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToHclTerraform(struct!.intRange),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeList",
     },
     regexp_pattern: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternToHclTerraform(struct!.regexpPattern),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToHclTerraform(struct!.regexpPattern),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternList",
     },
   };
 
@@ -3848,7 +2125,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // int_range - computed: false, optional: true, required: false
-  private _intRange = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRangeOutputReference(this, "int_range");
+  private _intRange = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeOutputReference(this, "int_range");
   public get intRange() {
     return this._intRange;
   }
@@ -3859,12 +2136,12 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._intRange.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get intRangeInput() {
+  public get intRangeInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationIntRange | undefined {
     return this._intRange.internalValue;
   }
 
   // regexp_pattern - computed: false, optional: true, required: false
-  private _regexpPattern = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPatternOutputReference(this, "regexp_pattern");
+  private _regexpPattern = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternOutputReference(this, "regexp_pattern");
   public get regexpPattern() {
     return this._regexpPattern;
   }
@@ -3875,7 +2152,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._regexpPattern.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get regexpPatternInput() {
+  public get regexpPatternInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationRegexpPattern | undefined {
     return this._regexpPattern.internalValue;
   }
 }
@@ -3955,7 +2232,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
     sub_parameters: cdktn.stringToTerraform(struct!.subParameters),
     value_type: cdktn.stringToTerraform(struct!.valueType),
     default_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueToTerraform(struct!.defaultValue),
-    substitution_rules: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesToTerraform, true)(struct!.substitutionRules),
+    substitution_rules: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToTerraform, true)(struct!.substitutionRules),
     validation: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationToTerraform(struct!.validation),
   }
 }
@@ -4010,10 +2287,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersDefaultValueList",
     },
     substitution_rules: {
-      value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesToHclTerraform, true)(struct!.substitutionRules),
+      value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToHclTerraform, true)(struct!.substitutionRules),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesList",
     },
     validation: {
       value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersValidationToHclTerraform(struct!.validation),
@@ -4223,7 +2500,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // substitution_rules - computed: false, optional: true, required: false
-  private _substitutionRules = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRulesList(this, "substitution_rules", false);
+  private _substitutionRules = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesList(this, "substitution_rules", false);
   public get substitutionRules() {
     return this._substitutionRules;
   }
@@ -4234,7 +2511,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._substitutionRules.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get substitutionRulesInput() {
+  public get substitutionRulesInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersSubstitutionRules[] | cdktn.IResolvable | undefined {
     return this._substitutionRules.internalValue;
   }
 
@@ -4284,82 +2561,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly attribute?: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attribute = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule {
   /**
@@ -4370,82 +2577,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly attribute?: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attribute = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules {
   /**
@@ -4463,142 +2600,11 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
 }
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct!.attributeSubstitutionRule),
-    placeholder_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct!.placeholderSubstitutionRule),
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToTerraform(struct);
 }
-
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute_substitution_rule: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct!.attributeSubstitutionRule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleList",
-    },
-    placeholder_substitution_rule: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct!.placeholderSubstitutionRule),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attributeSubstitutionRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attributeSubstitutionRule = this._attributeSubstitutionRule?.internalValue;
-    }
-    if (this._placeholderSubstitutionRule?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.placeholderSubstitutionRule = this._placeholderSubstitutionRule?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._attributeSubstitutionRule.internalValue = undefined;
-      this._placeholderSubstitutionRule.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._attributeSubstitutionRule.internalValue = value.attributeSubstitutionRule;
-      this._placeholderSubstitutionRule.internalValue = value.placeholderSubstitutionRule;
-    }
-  }
-
-  // attribute_substitution_rule - computed: false, optional: true, required: false
-  private _attributeSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRuleOutputReference(this, "attribute_substitution_rule");
-  public get attributeSubstitutionRule() {
-    return this._attributeSubstitutionRule;
-  }
-  public putAttributeSubstitutionRule(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesAttributeSubstitutionRule) {
-    this._attributeSubstitutionRule.internalValue = value;
-  }
-  public resetAttributeSubstitutionRule() {
-    this._attributeSubstitutionRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeSubstitutionRuleInput() {
-    return this._attributeSubstitutionRule.internalValue;
-  }
-
-  // placeholder_substitution_rule - computed: false, optional: true, required: false
-  private _placeholderSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRuleOutputReference(this, "placeholder_substitution_rule");
-  public get placeholderSubstitutionRule() {
-    return this._placeholderSubstitutionRule;
-  }
-  public putPlaceholderSubstitutionRule(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesPlaceholderSubstitutionRule) {
-    this._placeholderSubstitutionRule.internalValue = value;
-  }
-  public resetPlaceholderSubstitutionRule() {
-    this._placeholderSubstitutionRule.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get placeholderSubstitutionRuleInput() {
-    return this._placeholderSubstitutionRule.internalValue;
-  }
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesList extends cdktn.ComplexList {
-  public internalValue? : GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesOutputReference {
-    return new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue {
   /**
@@ -4609,79 +2615,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue {
   /**
@@ -4716,198 +2655,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly stringListValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct!.oneofValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueList",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._oneofValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue?.internalValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._stringValue = undefined;
-      this._oneofValue.internalValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._stringValue = value.stringValue;
-      this._oneofValue.internalValue = value.oneofValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueOutputReference(this, "oneof_value");
-  public get oneofValue() {
-    return this._oneofValue;
-  }
-  public putOneofValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue) {
-    this._oneofValue.internalValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue.internalValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue {
   /**
@@ -4924,111 +2677,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly parameterValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    parameter_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct!.parameterValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct!.parameterValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._parameterValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._parameterValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._parameterValue.internalValue = value.parameterValue;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // parameter_value - computed: false, optional: true, required: false
-  private _parameterValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValueOutputReference(this, "parameter_value");
-  public get parameterValue() {
-    return this._parameterValue;
-  }
-  public putParameterValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueParameterValue) {
-    this._parameterValue.internalValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue {
   /**
@@ -5039,79 +2693,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues {
   /**
@@ -5147,229 +2734,11 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
 }
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToTerraform(struct!.stringListValue),
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesToTerraform(struct);
 }
-
 
 export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues | cdktn.IResolvable): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueToHclTerraform(struct!.oneofValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueList",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-  private resolvableValue?: cdktn.IResolvable;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param complexObjectIndex the index of this item in the list
-  * @param complexObjectIsFromSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, complexObjectIndex: number, complexObjectIsFromSet: boolean) {
-    super(terraformResource, terraformAttribute, complexObjectIsFromSet, complexObjectIndex);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues | cdktn.IResolvable | undefined {
-    if (this.resolvableValue) {
-      return this.resolvableValue;
-    }
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._oneofValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue?.internalValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues | cdktn.IResolvable | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this.resolvableValue = undefined;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._stringValue = undefined;
-      this._oneofValue.internalValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else if (cdktn.Tokenization.isResolvable(value)) {
-      this.isEmptyObject = false;
-      this.resolvableValue = value;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this.resolvableValue = undefined;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._stringValue = value.stringValue;
-      this._oneofValue.internalValue = value.oneofValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValueOutputReference(this, "oneof_value");
-  public get oneofValue() {
-    return this._oneofValue;
-  }
-  public putOneofValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOneofValue) {
-    this._oneofValue.internalValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue.internalValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesList extends cdktn.ComplexList {
-  public internalValue? : GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues[] | cdktn.IResolvable
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  * @param wrapsSet whether the list is wrapping a set (will add tolist() to be able to access an item via an index)
-  */
-  constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string, wrapsSet: boolean) {
-    super(terraformResource, terraformAttribute, wrapsSet);
-  }
-
-  /**
-  * @param index the index of the item to return
-  */
-  public get(index: number): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOutputReference {
-    return new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesOutputReference(this.terraformResource, this.terraformAttribute, index, this.wrapsSet);
-  }
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues {
   /**
@@ -5380,79 +2749,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly values: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues[] | cdktn.IResolvable;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesToTerraform, true)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesToHclTerraform, true)(struct!.values),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values.internalValue = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValuesList(this, "values", false);
-  public get values() {
-    return this._values;
-  }
-  public putValues(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesValues[] | cdktn.IResolvable) {
-    this._values.internalValue = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange {
   /**
@@ -5469,105 +2771,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly min: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    max: cdktn.stringToTerraform(struct!.max),
-    min: cdktn.stringToTerraform(struct!.min),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    max: {
-      value: cdktn.stringToHclTerraform(struct!.max),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    min: {
-      value: cdktn.stringToHclTerraform(struct!.min),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._max !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.max = this._max;
-    }
-    if (this._min !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.min = this._min;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._max = undefined;
-      this._min = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._max = value.max;
-      this._min = value.min;
-    }
-  }
-
-  // max - computed: false, optional: false, required: true
-  private _max?: string; 
-  public get max() {
-    return this.getStringAttribute('max');
-  }
-  public set max(value: string) {
-    this._max = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get maxInput() {
-    return this._max;
-  }
-
-  // min - computed: false, optional: false, required: true
-  private _min?: string; 
-  public get min() {
-    return this.getStringAttribute('min');
-  }
-  public set min(value: string) {
-    this._min = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get minInput() {
-    return this._min;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationIntRangeToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern {
   /**
@@ -5578,79 +2787,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly pattern: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    pattern: cdktn.stringToTerraform(struct!.pattern),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    pattern: {
-      value: cdktn.stringToHclTerraform(struct!.pattern),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._pattern !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.pattern = this._pattern;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._pattern = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._pattern = value.pattern;
-    }
-  }
-
-  // pattern - computed: false, optional: false, required: true
-  private _pattern?: string; 
-  public get pattern() {
-    return this.getStringAttribute('pattern');
-  }
-  public set pattern(value: string) {
-    this._pattern = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get patternInput() {
-    return this._pattern;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationRegexpPatternToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation {
   /**
@@ -5673,140 +2815,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParame
   readonly regexpPattern?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    allowed_values: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToTerraform(struct!.allowedValues),
-    int_range: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToTerraform(struct!.intRange),
-    regexp_pattern: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToTerraform(struct!.regexpPattern),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    allowed_values: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesToHclTerraform(struct!.allowedValues),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesList",
-    },
-    int_range: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeToHclTerraform(struct!.intRange),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeList",
-    },
-    regexp_pattern: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternToHclTerraform(struct!.regexpPattern),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._allowedValues?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.allowedValues = this._allowedValues?.internalValue;
-    }
-    if (this._intRange?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.intRange = this._intRange?.internalValue;
-    }
-    if (this._regexpPattern?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.regexpPattern = this._regexpPattern?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._allowedValues.internalValue = undefined;
-      this._intRange.internalValue = undefined;
-      this._regexpPattern.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._allowedValues.internalValue = value.allowedValues;
-      this._intRange.internalValue = value.intRange;
-      this._regexpPattern.internalValue = value.regexpPattern;
-    }
-  }
-
-  // allowed_values - computed: false, optional: true, required: false
-  private _allowedValues = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValuesOutputReference(this, "allowed_values");
-  public get allowedValues() {
-    return this._allowedValues;
-  }
-  public putAllowedValues(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationAllowedValues) {
-    this._allowedValues.internalValue = value;
-  }
-  public resetAllowedValues() {
-    this._allowedValues.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get allowedValuesInput() {
-    return this._allowedValues.internalValue;
-  }
-
-  // int_range - computed: false, optional: true, required: false
-  private _intRange = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRangeOutputReference(this, "int_range");
-  public get intRange() {
-    return this._intRange;
-  }
-  public putIntRange(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationIntRange) {
-    this._intRange.internalValue = value;
-  }
-  public resetIntRange() {
-    this._intRange.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get intRangeInput() {
-    return this._intRange.internalValue;
-  }
-
-  // regexp_pattern - computed: false, optional: true, required: false
-  private _regexpPattern = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPatternOutputReference(this, "regexp_pattern");
-  public get regexpPattern() {
-    return this._regexpPattern;
-  }
-  public putRegexpPattern(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationRegexpPattern) {
-    this._regexpPattern.internalValue = value;
-  }
-  public resetRegexpPattern() {
-    this._regexpPattern.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get regexpPatternInput() {
-    return this._regexpPattern.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecValidationToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters {
   /**
@@ -5882,10 +2896,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
     is_required: cdktn.booleanToTerraform(struct!.isRequired),
     name: cdktn.stringToTerraform(struct!.name),
     value_type: cdktn.stringToTerraform(struct!.valueType),
-    default_value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToTerraform(struct!.defaultValue),
+    default_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueToTerraform(struct!.defaultValue),
     sub_parameters: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersToTerraform, true)(struct!.subParameters),
-    substitution_rules: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesToTerraform, true)(struct!.substitutionRules),
-    validation: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToTerraform(struct!.validation),
+    substitution_rules: cdktn.listMapper(googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToTerraform, true)(struct!.substitutionRules),
+    validation: googleCloudSecurityComplianceCloudControlParameterSpecValidationToTerraform(struct!.validation),
   }
 }
 
@@ -5927,10 +2941,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "string",
     },
     default_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueToHclTerraform(struct!.defaultValue),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueToHclTerraform(struct!.defaultValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueList",
     },
     sub_parameters: {
       value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersToHclTerraform, true)(struct!.subParameters),
@@ -5939,16 +2953,16 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubParamet
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubParametersList",
     },
     substitution_rules: {
-      value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesToHclTerraform, true)(struct!.substitutionRules),
+      value: cdktn.listMapperHcl(googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesToHclTerraform, true)(struct!.substitutionRules),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesList",
     },
     validation: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationToHclTerraform(struct!.validation),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationToHclTerraform(struct!.validation),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationList",
     },
   };
 
@@ -6120,7 +3134,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // default_value - computed: false, optional: true, required: false
-  private _defaultValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValueOutputReference(this, "default_value");
+  private _defaultValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOutputReference(this, "default_value");
   public get defaultValue() {
     return this._defaultValue;
   }
@@ -6131,7 +3145,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._defaultValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get defaultValueInput() {
+  public get defaultValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersDefaultValue | undefined {
     return this._defaultValue.internalValue;
   }
 
@@ -6152,7 +3166,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
   }
 
   // substitution_rules - computed: false, optional: true, required: false
-  private _substitutionRules = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRulesList(this, "substitution_rules", false);
+  private _substitutionRules = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesList(this, "substitution_rules", false);
   public get substitutionRules() {
     return this._substitutionRules;
   }
@@ -6163,12 +3177,12 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._substitutionRules.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get substitutionRulesInput() {
+  public get substitutionRulesInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersSubstitutionRules[] | cdktn.IResolvable | undefined {
     return this._substitutionRules.internalValue;
   }
 
   // validation - computed: false, optional: true, required: false
-  private _validation = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidationOutputReference(this, "validation");
+  private _validation = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationOutputReference(this, "validation");
   public get validation() {
     return this._validation;
   }
@@ -6179,7 +3193,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubParameters
     this._validation.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get validationInput() {
+  public get validationInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubParametersValidation | undefined {
     return this._validation.internalValue;
   }
 }
@@ -6299,82 +3313,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitut
   readonly attribute?: string;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    attribute: cdktn.stringToTerraform(struct!.attribute),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    attribute: {
-      value: cdktn.stringToHclTerraform(struct!.attribute),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._attribute !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.attribute = this._attribute;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._attribute = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._attribute = value.attribute;
-    }
-  }
-
-  // attribute - computed: false, optional: true, required: false
-  private _attribute?: string; 
-  public get attribute() {
-    return this.getStringAttribute('attribute');
-  }
-  public set attribute(value: string) {
-    this._attribute = value;
-  }
-  public resetAttribute() {
-    this._attribute = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get attributeInput() {
-    return this._attribute;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRules {
   /**
@@ -6398,7 +3342,7 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubstituti
   }
   return {
     attribute_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct!.attributeSubstitutionRule),
-    placeholder_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToTerraform(struct!.placeholderSubstitutionRule),
+    placeholder_substitution_rule: googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToTerraform(struct!.placeholderSubstitutionRule),
   }
 }
 
@@ -6416,10 +3360,10 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecSubstituti
       storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleList",
     },
     placeholder_substitution_rule: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleToHclTerraform(struct!.placeholderSubstitutionRule),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleToHclTerraform(struct!.placeholderSubstitutionRule),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleList",
     },
   };
 
@@ -6494,7 +3438,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionR
   }
 
   // placeholder_substitution_rule - computed: false, optional: true, required: false
-  private _placeholderSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRuleOutputReference(this, "placeholder_substitution_rule");
+  private _placeholderSubstitutionRule = new GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesAttributeSubstitutionRuleOutputReference(this, "placeholder_substitution_rule");
   public get placeholderSubstitutionRule() {
     return this._placeholderSubstitutionRule;
   }
@@ -6505,7 +3449,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionR
     this._placeholderSubstitutionRule.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get placeholderSubstitutionRuleInput() {
+  public get placeholderSubstitutionRuleInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecSubstitutionRulesPlaceholderSubstitutionRule | undefined {
     return this._placeholderSubstitutionRule.internalValue;
   }
 }
@@ -6538,79 +3482,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidatio
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue {
   /**
@@ -6645,198 +3522,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidatio
   readonly stringListValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    bool_value: cdktn.booleanToTerraform(struct!.boolValue),
-    number_value: cdktn.numberToTerraform(struct!.numberValue),
-    string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToTerraform(struct!.stringListValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    bool_value: {
-      value: cdktn.booleanToHclTerraform(struct!.boolValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "boolean",
-    },
-    number_value: {
-      value: cdktn.numberToHclTerraform(struct!.numberValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-    string_value: {
-      value: cdktn.stringToHclTerraform(struct!.stringValue),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToHclTerraform(struct!.oneofValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueList",
-    },
-    string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueToHclTerraform(struct!.stringListValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._boolValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.boolValue = this._boolValue;
-    }
-    if (this._numberValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.numberValue = this._numberValue;
-    }
-    if (this._stringValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringValue = this._stringValue;
-    }
-    if (this._oneofValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.oneofValue = this._oneofValue?.internalValue;
-    }
-    if (this._stringListValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.stringListValue = this._stringListValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._boolValue = undefined;
-      this._numberValue = undefined;
-      this._stringValue = undefined;
-      this._oneofValue.internalValue = undefined;
-      this._stringListValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._boolValue = value.boolValue;
-      this._numberValue = value.numberValue;
-      this._stringValue = value.stringValue;
-      this._oneofValue.internalValue = value.oneofValue;
-      this._stringListValue.internalValue = value.stringListValue;
-    }
-  }
-
-  // bool_value - computed: false, optional: true, required: false
-  private _boolValue?: boolean | cdktn.IResolvable; 
-  public get boolValue() {
-    return this.getBooleanAttribute('bool_value');
-  }
-  public set boolValue(value: boolean | cdktn.IResolvable) {
-    this._boolValue = value;
-  }
-  public resetBoolValue() {
-    this._boolValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get boolValueInput() {
-    return this._boolValue;
-  }
-
-  // number_value - computed: false, optional: true, required: false
-  private _numberValue?: number; 
-  public get numberValue() {
-    return this.getNumberAttribute('number_value');
-  }
-  public set numberValue(value: number) {
-    this._numberValue = value;
-  }
-  public resetNumberValue() {
-    this._numberValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get numberValueInput() {
-    return this._numberValue;
-  }
-
-  // string_value - computed: false, optional: true, required: false
-  private _stringValue?: string; 
-  public get stringValue() {
-    return this.getStringAttribute('string_value');
-  }
-  public set stringValue(value: string) {
-    this._stringValue = value;
-  }
-  public resetStringValue() {
-    this._stringValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringValueInput() {
-    return this._stringValue;
-  }
-
-  // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueOutputReference(this, "oneof_value");
-  public get oneofValue() {
-    return this._oneofValue;
-  }
-  public putOneofValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue) {
-    this._oneofValue.internalValue = value;
-  }
-  public resetOneofValue() {
-    this._oneofValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
-    return this._oneofValue.internalValue;
-  }
-
-  // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValueOutputReference(this, "string_list_value");
-  public get stringListValue() {
-    return this._stringListValue;
-  }
-  public putStringListValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueStringListValue) {
-    this._stringListValue.internalValue = value;
-  }
-  public resetStringListValue() {
-    this._stringListValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
-    return this._stringListValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueParameterValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue {
   /**
@@ -6853,111 +3544,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidatio
   readonly parameterValue?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue;
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    name: cdktn.stringToTerraform(struct!.name),
-    parameter_value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToTerraform(struct!.parameterValue),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    name: {
-      value: cdktn.stringToHclTerraform(struct!.name),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "string",
-    },
-    parameter_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueToHclTerraform(struct!.parameterValue),
-      isBlock: true,
-      type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._name !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.name = this._name;
-    }
-    if (this._parameterValue?.internalValue !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.parameterValue = this._parameterValue?.internalValue;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._name = undefined;
-      this._parameterValue.internalValue = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._name = value.name;
-      this._parameterValue.internalValue = value.parameterValue;
-    }
-  }
-
-  // name - computed: false, optional: true, required: false
-  private _name?: string; 
-  public get name() {
-    return this.getStringAttribute('name');
-  }
-  public set name(value: string) {
-    this._name = value;
-  }
-  public resetName() {
-    this._name = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get nameInput() {
-    return this._name;
-  }
-
-  // parameter_value - computed: false, optional: true, required: false
-  private _parameterValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValueOutputReference(this, "parameter_value");
-  public get parameterValue() {
-    return this._parameterValue;
-  }
-  public putParameterValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueParameterValue) {
-    this._parameterValue.internalValue = value;
-  }
-  public resetParameterValue() {
-    this._parameterValue.internalValue = undefined;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get parameterValueInput() {
-    return this._parameterValue.internalValue;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue): any {
+  return googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue {
   /**
@@ -6968,79 +3560,12 @@ export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidatio
   readonly values: string[];
 }
 
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    values: cdktn.listMapper(cdktn.stringToTerraform, false)(struct!.values),
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct);
 }
 
-
-export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    values: {
-      value: cdktn.listMapperHcl(cdktn.stringToHclTerraform, false)(struct!.values),
-      isBlock: false,
-      type: "list",
-      storageClassType: "stringList",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._values !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.values = this._values;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._values = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._values = value.values;
-    }
-  }
-
-  // values - computed: false, optional: false, required: true
-  private _values?: string[]; 
-  public get values() {
-    return this.getListAttribute('values');
-  }
-  public set values(value: string[]) {
-    this._values = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valuesInput() {
-    return this._values;
-  }
+export function googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToHclTerraform(struct?: GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference | GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue): any {
+  return googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct);
 }
 export interface GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValues {
   /**
@@ -7084,8 +3609,8 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecValidation
     bool_value: cdktn.booleanToTerraform(struct!.boolValue),
     number_value: cdktn.numberToTerraform(struct!.numberValue),
     string_value: cdktn.stringToTerraform(struct!.stringValue),
-    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToTerraform(struct!.oneofValue),
-    string_list_value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToTerraform(struct!.stringListValue),
+    oneof_value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToTerraform(struct!.oneofValue),
+    string_list_value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToTerraform(struct!.stringListValue),
   }
 }
 
@@ -7115,16 +3640,16 @@ export function googleCloudSecurityComplianceCloudControlParameterSpecValidation
       storageClassType: "string",
     },
     oneof_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueToHclTerraform(struct!.oneofValue),
+      value: googleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueToHclTerraform(struct!.oneofValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueList",
     },
     string_list_value: {
-      value: googleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueToHclTerraform(struct!.stringListValue),
+      value: googleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesToHclTerraform(struct!.stringListValue),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueList",
+      storageClassType: "GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesList",
     },
   };
 
@@ -7249,7 +3774,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAll
   }
 
   // oneof_value - computed: false, optional: true, required: false
-  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValueOutputReference(this, "oneof_value");
+  private _oneofValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecDefaultValueOneofValueOutputReference(this, "oneof_value");
   public get oneofValue() {
     return this._oneofValue;
   }
@@ -7260,12 +3785,12 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAll
     this._oneofValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get oneofValueInput() {
+  public get oneofValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesOneofValue | undefined {
     return this._oneofValue.internalValue;
   }
 
   // string_list_value - computed: false, optional: true, required: false
-  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValueOutputReference(this, "string_list_value");
+  private _stringListValue = new GoogleCloudSecurityComplianceCloudControlRulesCelExpressionResourceTypesValuesOutputReference(this, "string_list_value");
   public get stringListValue() {
     return this._stringListValue;
   }
@@ -7276,7 +3801,7 @@ export class GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAll
     this._stringListValue.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get stringListValueInput() {
+  public get stringListValueInput(): GoogleCloudSecurityComplianceCloudControlParameterSpecValidationAllowedValuesValuesStringListValue | undefined {
     return this._stringListValue.internalValue;
   }
 }

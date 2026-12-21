@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpoint.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.NewGoogleDnsOutboundEndpoint(scope Construct, id *string, config GoogleDnsOutboundEndpointConfig) GoogleDnsOutboundEndpoint
 ```
@@ -504,7 +504,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpoint.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_IsConstruct(x interface{}) *bool
 ```
@@ -536,7 +536,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpoint.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_IsTerraformElement(x interface{}) *bool
 ```
@@ -550,7 +550,7 @@ googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_IsTerraformElement(x interfa
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpoint.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_IsTerraformResource(x interface{}) *bool
 ```
@@ -564,7 +564,7 @@ googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_IsTerraformResource(x interf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpoint.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.GoogleDnsOutboundEndpoint_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1112,7 +1112,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpointConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 &googlednsoutboundendpoint.GoogleDnsOutboundEndpointConfig {
 	Connection: interface{},
@@ -1133,7 +1133,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledn
 	Id: *string,
 	Labels: *map[string]*string,
 	Project: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpointTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpointTimeouts,
 }
 ```
 
@@ -1422,7 +1422,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpointTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 &googlednsoutboundendpoint.GoogleDnsOutboundEndpointTimeouts {
 	Create: *string,
@@ -1484,7 +1484,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDnsOutboundEndpoint.GoogleDnsOutboundEndpointTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googlednsoutboundendpoint"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dns/v23/googlednsoutboundendpoint"
 
 googlednsoutboundendpoint.NewGoogleDnsOutboundEndpointTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDnsOutboundEndpointTimeoutsOutputReference
 ```

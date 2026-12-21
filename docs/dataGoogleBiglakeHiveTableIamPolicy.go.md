@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 datagooglebiglakehivetableiampolicy.NewDataGoogleBiglakeHiveTableIamPolicy(scope Construct, id *string, config DataGoogleBiglakeHiveTableIamPolicyConfig) DataGoogleBiglakeHiveTableIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_IsTerraf
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_IsTerraf
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -746,7 +746,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleBiglakeHiveTableIamPolicy.DataGoogleBiglakeHiveTableIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagooglebiglakehivetableiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakehive/v23/datagooglebiglakehivetableiampolicy"
 
 &datagooglebiglakehivetableiampolicy.DataGoogleBiglakeHiveTableIamPolicyConfig {
 	Connection: interface{},

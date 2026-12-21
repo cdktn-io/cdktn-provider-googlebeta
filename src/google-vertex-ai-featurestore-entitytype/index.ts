@@ -87,79 +87,12 @@ export interface GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategorical
   readonly value: number;
 }
 
-export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct?: GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference | GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  return {
-    value: cdktn.numberToTerraform(struct!.value),
-  }
+export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct?: GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference | GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
+  return googleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct);
 }
 
-
-export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct?: GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference | GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
-  if (!cdktn.canInspect(struct) || cdktn.Tokenization.isResolvable(struct)) { return struct; }
-  if (cdktn.isComplexElement(struct)) {
-    throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
-  }
-  const attrs = {
-    value: {
-      value: cdktn.numberToHclTerraform(struct!.value),
-      isBlock: false,
-      type: "simple",
-      storageClassType: "number",
-    },
-  };
-
-  // remove undefined attributes
-  return Object.fromEntries(Object.entries(attrs).filter(([_, value]) => value !== undefined && value.value !== undefined));
-}
-
-export class GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference extends cdktn.ComplexObject {
-  private isEmptyObject = false;
-
-  /**
-  * @param terraformResource The parent resource
-  * @param terraformAttribute The attribute on the parent resource this class is referencing
-  */
-  public constructor(terraformResource: cdktn.IInterpolatingParent, terraformAttribute: string) {
-    super(terraformResource, terraformAttribute, false, 0);
-  }
-
-  public get internalValue(): GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined {
-    let hasAnyValues = this.isEmptyObject;
-    const internalValueResult: any = {};
-    if (this._value !== undefined) {
-      hasAnyValues = true;
-      internalValueResult.value = this._value;
-    }
-    return hasAnyValues ? internalValueResult : undefined;
-  }
-
-  public set internalValue(value: GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined) {
-    if (value === undefined) {
-      this.isEmptyObject = false;
-      this._value = undefined;
-    }
-    else {
-      this.isEmptyObject = Object.keys(value).length === 0;
-      this._value = value.value;
-    }
-  }
-
-  // value - computed: false, optional: false, required: true
-  private _value?: number; 
-  public get value() {
-    return this.getNumberAttribute('value');
-  }
-  public set value(value: number) {
-    this._value = value;
-  }
-  // Temporarily expose input value. Use with caution.
-  public get valueInput() {
-    return this._value;
-  }
+export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct?: GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference | GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig): any {
+  return googleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToHclTerraform(struct);
 }
 export interface GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysis {
   /**
@@ -598,7 +531,7 @@ export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigToTerraform(
     throw new Error("A complex element was used as configuration, this is not supported: https://cdktn.io/docs/concepts/resources#references");
   }
   return {
-    categorical_threshold_config: googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToTerraform(struct!.categoricalThresholdConfig),
+    categorical_threshold_config: googleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct!.categoricalThresholdConfig),
     import_features_analysis: googleVertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysisToTerraform(struct!.importFeaturesAnalysis),
     numerical_threshold_config: googleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToTerraform(struct!.numericalThresholdConfig),
     snapshot_analysis: googleVertexAiFeaturestoreEntitytypeMonitoringConfigSnapshotAnalysisToTerraform(struct!.snapshotAnalysis),
@@ -613,10 +546,10 @@ export function googleVertexAiFeaturestoreEntitytypeMonitoringConfigToHclTerrafo
   }
   const attrs = {
     categorical_threshold_config: {
-      value: googleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigToHclTerraform(struct!.categoricalThresholdConfig),
+      value: googleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigToHclTerraform(struct!.categoricalThresholdConfig),
       isBlock: true,
       type: "list",
-      storageClassType: "GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigList",
+      storageClassType: "GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigList",
     },
     import_features_analysis: {
       value: googleVertexAiFeaturestoreEntitytypeMonitoringConfigImportFeaturesAnalysisToHclTerraform(struct!.importFeaturesAnalysis),
@@ -693,7 +626,7 @@ export class GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigOutputReference
   }
 
   // categorical_threshold_config - computed: false, optional: true, required: false
-  private _categoricalThresholdConfig = new GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfigOutputReference(this, "categorical_threshold_config");
+  private _categoricalThresholdConfig = new GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigNumericalThresholdConfigOutputReference(this, "categorical_threshold_config");
   public get categoricalThresholdConfig() {
     return this._categoricalThresholdConfig;
   }
@@ -704,7 +637,7 @@ export class GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigOutputReference
     this._categoricalThresholdConfig.internalValue = undefined;
   }
   // Temporarily expose input value. Use with caution.
-  public get categoricalThresholdConfigInput() {
+  public get categoricalThresholdConfigInput(): GoogleVertexAiFeaturestoreEntitytypeMonitoringConfigCategoricalThresholdConfig | undefined {
     return this._categoricalThresholdConfig.internalValue;
   }
 

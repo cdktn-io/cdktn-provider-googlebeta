@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 datagoogleiapwebforwardingruleserviceiampolicy.NewDataGoogleIapWebForwardingRuleServiceIamPolicy(scope Construct, id *string, config DataGoogleIapWebForwardingRuleServiceIamPolicyConfig) DataGoogleIapWebForwardingRuleServiceIamPolicy
 ```
@@ -347,7 +347,7 @@ func ResetProject()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy_IsConstruct(x interface{}) *bool
 ```
@@ -379,7 +379,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy_IsTerraformElement(x interface{}) *bool
 ```
@@ -393,7 +393,7 @@ datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleSer
 ##### `IsTerraformDataSource` <a name="IsTerraformDataSource" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy.isTerraformDataSource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy_IsTerraformDataSource(x interface{}) *bool
 ```
@@ -407,7 +407,7 @@ datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleSer
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleServiceIamPolicy_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -702,7 +702,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.dataGoogleIapWebForwardingRuleServiceIamPolicy.DataGoogleIapWebForwardingRuleServiceIamPolicyConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/datagoogleiapwebforwardingruleserviceiampolicy"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/datagoogleiapwebforwardingruleserviceiampolicy"
 
 &datagoogleiapwebforwardingruleserviceiampolicy.DataGoogleIapWebForwardingRuleServiceIamPolicyConfig {
 	Connection: interface{},

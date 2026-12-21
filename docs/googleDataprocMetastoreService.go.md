@@ -9,7 +9,7 @@ Represents a {@link https://registry.terraform.io/providers/hashicorp/google-bet
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreService.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreService(scope Construct, id *string, config GoogleDataprocMetastoreServiceConfig) GoogleDataprocMetastoreService
 ```
@@ -699,7 +699,7 @@ func ResetTimeouts()
 ##### `IsConstruct` <a name="IsConstruct" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreService.isConstruct"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.GoogleDataprocMetastoreService_IsConstruct(x interface{}) *bool
 ```
@@ -731,7 +731,7 @@ Any object.
 ##### `IsTerraformElement` <a name="IsTerraformElement" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreService.isTerraformElement"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.GoogleDataprocMetastoreService_IsTerraformElement(x interface{}) *bool
 ```
@@ -745,7 +745,7 @@ googledataprocmetastoreservice.GoogleDataprocMetastoreService_IsTerraformElement
 ##### `IsTerraformResource` <a name="IsTerraformResource" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreService.isTerraformResource"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.GoogleDataprocMetastoreService_IsTerraformResource(x interface{}) *bool
 ```
@@ -759,7 +759,7 @@ googledataprocmetastoreservice.GoogleDataprocMetastoreService_IsTerraformResourc
 ##### `GenerateConfigForImport` <a name="GenerateConfigForImport" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreService.generateConfigForImport"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.GoogleDataprocMetastoreService_GenerateConfigForImport(scope Construct, importToId *string, importFromId *string, provider TerraformProvider) ImportableResource
 ```
@@ -1582,7 +1582,7 @@ func TfResourceType() *string
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceConfig {
 	Connection: interface{},
@@ -1596,24 +1596,24 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googleda
 	DatabaseType: *string,
 	DeletionPolicy: *string,
 	DeletionProtection: interface{},
-	EncryptionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceEncryptionConfig,
-	HiveMetastoreConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfig,
+	EncryptionConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceEncryptionConfig,
+	HiveMetastoreConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfig,
 	Id: *string,
 	Labels: *map[string]*string,
 	Location: *string,
-	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMaintenanceWindow,
-	MetadataIntegration: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegration,
+	MaintenanceWindow: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMaintenanceWindow,
+	MetadataIntegration: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegration,
 	Network: *string,
-	NetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfig,
+	NetworkConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfig,
 	Port: *f64,
 	Project: *string,
 	ReleaseChannel: *string,
-	ScalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfig,
-	ScheduledBackup: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScheduledBackup,
+	ScalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfig,
+	ScheduledBackup: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScheduledBackup,
 	Tags: *map[string]*string,
-	TelemetryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTelemetryConfig,
+	TelemetryConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTelemetryConfig,
 	Tier: *string,
-	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTimeouts,
+	Timeouts: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTimeouts,
 }
 ```
 
@@ -2049,7 +2049,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceEncryptionConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceEncryptionConfig {
 	KmsKey: *string,
@@ -2083,14 +2083,14 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceHiveMetastoreConfig {
 	Version: *string,
 	AuxiliaryVersions: interface{},
 	ConfigOverrides: *map[string]*string,
 	EndpointProtocol: *string,
-	KerberosConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfig,
+	KerberosConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfig,
 }
 ```
 
@@ -2183,7 +2183,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersions.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersions {
 	Key: *string,
@@ -2247,10 +2247,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfig {
-	Keytab: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytab,
+	Keytab: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytab,
 	Krb5ConfigGcsUri: *string,
 	Principal: *string,
 }
@@ -2315,7 +2315,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytab.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytab {
 	CloudSecret: *string,
@@ -2351,7 +2351,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMaintenanceWindow.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceMaintenanceWindow {
 	DayOfWeek: *string,
@@ -2401,10 +2401,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegration.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceMetadataIntegration {
-	DataCatalogConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfig,
+	DataCatalogConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfig,
 }
 ```
 
@@ -2435,7 +2435,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfig {
 	Enabled: interface{},
@@ -2471,7 +2471,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceNetworkConfig {
 	Consumers: interface{},
@@ -2521,7 +2521,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfigConsumers.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceNetworkConfigConsumers {
 	Subnetwork: *string,
@@ -2559,10 +2559,10 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceScalingConfig {
-	AutoscalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfig,
+	AutoscalingConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfig,
 	InstanceSize: *string,
 	ScalingFactor: *f64,
 }
@@ -2625,11 +2625,11 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfig {
 	AutoscalingEnabled: interface{},
-	LimitConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfig,
+	LimitConfig: github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfig,
 }
 ```
 
@@ -2675,7 +2675,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfig {
 	MaxScalingFactor: *f64,
@@ -2725,7 +2725,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScheduledBackup.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceScheduledBackup {
 	BackupLocation: *string,
@@ -2811,7 +2811,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTelemetryConfig.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceTelemetryConfig {
 	LogFormat: *string,
@@ -2845,7 +2845,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializer <a name="Initializer" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTimeouts.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 &googledataprocmetastoreservice.GoogleDataprocMetastoreServiceTimeouts {
 	Create: *string,
@@ -2907,7 +2907,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceEncryptionConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceEncryptionConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceEncryptionConfigOutputReference
 ```
@@ -3178,7 +3178,7 @@ func InternalValue() GoogleDataprocMetastoreServiceEncryptionConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsList
 ```
@@ -3338,7 +3338,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDataprocMetastoreServiceHiveMetastoreConfigAuxiliaryVersionsOutputReference
 ```
@@ -3678,7 +3678,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytabOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytabOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigKeytabOutputReference
 ```
@@ -3949,7 +3949,7 @@ func InternalValue() GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosConfigOutputReference
 ```
@@ -4277,7 +4277,7 @@ func InternalValue() GoogleDataprocMetastoreServiceHiveMetastoreConfigKerberosCo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceHiveMetastoreConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceHiveMetastoreConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceHiveMetastoreConfigOutputReference
 ```
@@ -4690,7 +4690,7 @@ func InternalValue() GoogleDataprocMetastoreServiceHiveMetastoreConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMaintenanceWindowOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceMaintenanceWindowOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceMaintenanceWindowOutputReference
 ```
@@ -4983,7 +4983,7 @@ func InternalValue() GoogleDataprocMetastoreServiceMaintenanceWindow
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalogConfigOutputReference
 ```
@@ -5254,7 +5254,7 @@ func InternalValue() GoogleDataprocMetastoreServiceMetadataIntegrationDataCatalo
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceMetadataIntegrationOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceMetadataIntegrationOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceMetadataIntegrationOutputReference
 ```
@@ -5538,7 +5538,7 @@ func InternalValue() GoogleDataprocMetastoreServiceMetadataIntegration
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfigConsumersList.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceNetworkConfigConsumersList(terraformResource IInterpolatingParent, terraformAttribute *string, wrapsSet *bool) GoogleDataprocMetastoreServiceNetworkConfigConsumersList
 ```
@@ -5698,7 +5698,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfigConsumersOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceNetworkConfigConsumersOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string, complexObjectIndex *f64, complexObjectIsFromSet *bool) GoogleDataprocMetastoreServiceNetworkConfigConsumersOutputReference
 ```
@@ -5998,7 +5998,7 @@ func InternalValue() interface{}
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceNetworkConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceNetworkConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceNetworkConfigOutputReference
 ```
@@ -6311,7 +6311,7 @@ func InternalValue() GoogleDataprocMetastoreServiceNetworkConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigLimitConfigOutputReference
 ```
@@ -6618,7 +6618,7 @@ func InternalValue() GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfigOutputReference
 ```
@@ -6949,7 +6949,7 @@ func InternalValue() GoogleDataprocMetastoreServiceScalingConfigAutoscalingConfi
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScalingConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceScalingConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceScalingConfigOutputReference
 ```
@@ -7298,7 +7298,7 @@ func InternalValue() GoogleDataprocMetastoreServiceScalingConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceScheduledBackupOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceScheduledBackupOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceScheduledBackupOutputReference
 ```
@@ -7656,7 +7656,7 @@ func InternalValue() GoogleDataprocMetastoreServiceScheduledBackup
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTelemetryConfigOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceTelemetryConfigOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceTelemetryConfigOutputReference
 ```
@@ -7934,7 +7934,7 @@ func InternalValue() GoogleDataprocMetastoreServiceTelemetryConfig
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDataprocMetastoreService.GoogleDataprocMetastoreServiceTimeoutsOutputReference.Initializer"></a>
 
 ```go
-import "github.com/cdktn-io/cdktn-provider-googlebeta-go/googlebeta/v22/googledataprocmetastoreservice"
+import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dataprocmetastore/v23/googledataprocmetastoreservice"
 
 googledataprocmetastoreservice.NewGoogleDataprocMetastoreServiceTimeoutsOutputReference(terraformResource IInterpolatingParent, terraformAttribute *string) GoogleDataprocMetastoreServiceTimeoutsOutputReference
 ```
