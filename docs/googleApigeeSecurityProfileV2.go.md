@@ -4,7 +4,9 @@
 
 ### GoogleApigeeSecurityProfileV2 <a name="GoogleApigeeSecurityProfileV2" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2 google_apigee_security_profile_v2}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2 | google_apigee_security_profile_v2}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2.Initializer"></a>
 
@@ -578,7 +580,7 @@ The construct id used in the generated config for the GoogleApigeeSecurityProfil
 
 The id of the existing GoogleApigeeSecurityProfileV2 that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1001,7 +1003,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigee
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.profileId">ProfileId</a></code> | <code>*string</code> | Resource ID of the security profile. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.description">Description</a></code> | <code>*string</code> | Description of the security profile. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#id GoogleApigeeSecurityProfileV2#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#id \| GoogleApigeeSecurityProfileV2#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Config.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts">GoogleApigeeSecurityProfileV2Timeouts</a></code> | timeouts block. |
 
 ---
@@ -1086,7 +1088,7 @@ OrgId *string
 
 The Apigee Organization associated with the Apigee Security Profile V2, in the format 'organizations/{{org_name}}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#org_id GoogleApigeeSecurityProfileV2#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#org_id | GoogleApigeeSecurityProfileV2#org_id}
 
 ---
 
@@ -1100,7 +1102,7 @@ ProfileAssessmentConfigs interface{}
 
 profile_assessment_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#profile_assessment_configs GoogleApigeeSecurityProfileV2#profile_assessment_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#profile_assessment_configs | GoogleApigeeSecurityProfileV2#profile_assessment_configs}
 
 ---
 
@@ -1114,7 +1116,7 @@ ProfileId *string
 
 Resource ID of the security profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#profile_id GoogleApigeeSecurityProfileV2#profile_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#profile_id | GoogleApigeeSecurityProfileV2#profile_id}
 
 ---
 
@@ -1135,7 +1137,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#deletion_policy GoogleApigeeSecurityProfileV2#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#deletion_policy | GoogleApigeeSecurityProfileV2#deletion_policy}
 
 ---
 
@@ -1149,7 +1151,7 @@ Description *string
 
 Description of the security profile.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#description GoogleApigeeSecurityProfileV2#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#description | GoogleApigeeSecurityProfileV2#description}
 
 ---
 
@@ -1161,7 +1163,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#id GoogleApigeeSecurityProfileV2#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#id | GoogleApigeeSecurityProfileV2#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1178,7 +1180,7 @@ Timeouts GoogleApigeeSecurityProfileV2Timeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#timeouts GoogleApigeeSecurityProfileV2#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#timeouts | GoogleApigeeSecurityProfileV2#timeouts}
 
 ---
 
@@ -1199,7 +1201,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigee
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigs.property.assessment">Assessment</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#assessment GoogleApigeeSecurityProfileV2#assessment}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigs.property.assessment">Assessment</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#assessment \| GoogleApigeeSecurityProfileV2#assessment}. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigs.property.weight">Weight</a></code> | <code>*string</code> | The weight of the assessment. Possible values: ["MINOR", "MODERATE", "MAJOR"]. |
 
 ---
@@ -1212,7 +1214,7 @@ Assessment *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#assessment GoogleApigeeSecurityProfileV2#assessment}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#assessment | GoogleApigeeSecurityProfileV2#assessment}.
 
 ---
 
@@ -1226,7 +1228,7 @@ Weight *string
 
 The weight of the assessment. Possible values: ["MINOR", "MODERATE", "MAJOR"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#weight GoogleApigeeSecurityProfileV2#weight}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#weight | GoogleApigeeSecurityProfileV2#weight}
 
 ---
 
@@ -1248,9 +1250,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/apigee/v23/googleapigee
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#create GoogleApigeeSecurityProfileV2#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#delete GoogleApigeeSecurityProfileV2#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#update GoogleApigeeSecurityProfileV2#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#create \| GoogleApigeeSecurityProfileV2#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#delete \| GoogleApigeeSecurityProfileV2#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2Timeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#update \| GoogleApigeeSecurityProfileV2#update}. |
 
 ---
 
@@ -1262,7 +1264,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#create GoogleApigeeSecurityProfileV2#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#create | GoogleApigeeSecurityProfileV2#create}.
 
 ---
 
@@ -1274,7 +1276,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#delete GoogleApigeeSecurityProfileV2#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#delete | GoogleApigeeSecurityProfileV2#delete}.
 
 ---
 
@@ -1286,13 +1288,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#update GoogleApigeeSecurityProfileV2#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_security_profile_v2#update | GoogleApigeeSecurityProfileV2#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsList <a name="GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsList" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsList.Initializer"></a>
 
@@ -1453,6 +1457,8 @@ func InternalValue() interface{}
 
 
 ### GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsOutputReference <a name="GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsOutputReference" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2ProfileAssessmentConfigsOutputReference.Initializer"></a>
 
@@ -1764,6 +1770,8 @@ func InternalValue() interface{}
 
 
 ### GoogleApigeeSecurityProfileV2TimeoutsOutputReference <a name="GoogleApigeeSecurityProfileV2TimeoutsOutputReference" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2TimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSecurityProfileV2.GoogleApigeeSecurityProfileV2TimeoutsOutputReference.Initializer"></a>
 

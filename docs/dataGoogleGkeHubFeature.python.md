@@ -4,7 +4,9 @@
 
 ### DataGoogleGkeHubFeature <a name="DataGoogleGkeHubFeature" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature google_gke_hub_feature}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature | google_gke_hub_feature}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer"></a>
 
@@ -41,8 +43,8 @@ dataGoogleGkeHubFeature.DataGoogleGkeHubFeature(
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.location">location</a></code> | <code>str</code> | The location for the resource. |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.name">name</a></code> | <code>str</code> | The full, unique name of this Feature resource. |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id DataGoogleGkeHubFeature#id}. |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project DataGoogleGkeHubFeature#project}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id \| DataGoogleGkeHubFeature#id}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeature.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project \| DataGoogleGkeHubFeature#project}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 The location for the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#location DataGoogleGkeHubFeature#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#location | DataGoogleGkeHubFeature#location}
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The full, unique name of this Feature resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#name DataGoogleGkeHubFeature#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#name | DataGoogleGkeHubFeature#name}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id DataGoogleGkeHubFeature#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id | DataGoogleGkeHubFeature#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -141,7 +143,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project DataGoogleGkeHubFeature#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project | DataGoogleGkeHubFeature#project}.
 
 ---
 
@@ -577,7 +579,7 @@ The construct id used in the generated config for the DataGoogleGkeHubFeature to
 
 The id of the existing DataGoogleGkeHubFeature that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -994,8 +996,8 @@ dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig(
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.location">location</a></code> | <code>str</code> | The location for the resource. |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.name">name</a></code> | <code>str</code> | The full, unique name of this Feature resource. |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id DataGoogleGkeHubFeature#id}. |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project DataGoogleGkeHubFeature#project}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id \| DataGoogleGkeHubFeature#id}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project \| DataGoogleGkeHubFeature#project}. |
 
 ---
 
@@ -1079,7 +1081,7 @@ location: str
 
 The location for the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#location DataGoogleGkeHubFeature#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#location | DataGoogleGkeHubFeature#location}
 
 ---
 
@@ -1093,7 +1095,7 @@ name: str
 
 The full, unique name of this Feature resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#name DataGoogleGkeHubFeature#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#name | DataGoogleGkeHubFeature#name}
 
 ---
 
@@ -1105,7 +1107,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id DataGoogleGkeHubFeature#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#id | DataGoogleGkeHubFeature#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1120,7 +1122,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project DataGoogleGkeHubFeature#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_gke_hub_feature#project | DataGoogleGkeHubFeature#project}.
 
 ---
 
@@ -1491,6 +1493,8 @@ dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateState()
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitList.Initializer"></a>
 
 ```python
@@ -1649,6 +1653,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncGitOutputReference.Initializer"></a>
 
@@ -2032,6 +2038,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementC
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncList.Initializer"></a>
 
 ```python
@@ -2191,6 +2199,8 @@ fqn: str
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciList.Initializer"></a>
 
 ```python
@@ -2349,6 +2359,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOciOutputReference.Initializer"></a>
 
@@ -2710,6 +2722,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementC
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementConfigSyncOutputReference.Initializer"></a>
 
 ```python
@@ -3070,6 +3084,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementC
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementList.Initializer"></a>
 
 ```python
@@ -3228,6 +3244,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagementOutputReference.Initializer"></a>
 
@@ -3556,6 +3574,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigConfigmanagement
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigList.Initializer"></a>
 
 ```python
@@ -3715,6 +3735,8 @@ fqn: str
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshList.Initializer"></a>
 
 ```python
@@ -3873,6 +3895,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigMeshOutputReference.Initializer"></a>
 
@@ -4178,6 +4202,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigMesh
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigOutputReference.Initializer"></a>
 
@@ -4506,6 +4532,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfig
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerList.Initializer"></a>
 
 ```python
@@ -4664,6 +4692,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerOutputReference.Initializer"></a>
 
@@ -4981,6 +5011,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontroller
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsList.Initializer"></a>
 
 ```python
@@ -5139,6 +5171,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesLimitsOutputReference.Initializer"></a>
 
@@ -5456,6 +5490,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesList.Initializer"></a>
 
 ```python
@@ -5614,6 +5650,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsContainerResourcesOutputReference.Initializer"></a>
 
@@ -5931,6 +5969,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsList.Initializer"></a>
 
 ```python
@@ -6089,6 +6129,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsOutputReference.Initializer"></a>
 
@@ -6439,6 +6481,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationList.Initializer"></a>
 
 ```python
@@ -6597,6 +6641,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigDeploymentConfigsPodTolerationOutputReference.Initializer"></a>
 
@@ -6936,6 +6982,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigList.Initializer"></a>
 
 ```python
@@ -7095,6 +7143,8 @@ fqn: str
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringList.Initializer"></a>
 
 ```python
@@ -7253,6 +7303,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigMonitoringOutputReference.Initializer"></a>
 
@@ -7558,6 +7610,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigOutputReference.Initializer"></a>
 
@@ -7963,6 +8017,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesList.Initializer"></a>
 
 ```python
@@ -8121,6 +8177,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentBundlesOutputReference.Initializer"></a>
 
@@ -8438,6 +8496,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentList.Initializer"></a>
 
 ```python
@@ -8596,6 +8656,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentOutputReference.Initializer"></a>
 
@@ -8913,6 +8975,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryList <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryList.Initializer"></a>
 
 ```python
@@ -9071,6 +9135,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryOutputReference <a name="DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerPolicyControllerHubConfigPolicyContentTemplateLibraryOutputReference.Initializer"></a>
 
@@ -9377,6 +9443,8 @@ internal_value: DataGoogleGkeHubFeatureFleetDefaultMemberConfigPolicycontrollerP
 
 ### DataGoogleGkeHubFeatureResourceStateList <a name="DataGoogleGkeHubFeatureResourceStateList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureResourceStateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureResourceStateList.Initializer"></a>
 
 ```python
@@ -9535,6 +9603,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureResourceStateOutputReference <a name="DataGoogleGkeHubFeatureResourceStateOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureResourceStateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureResourceStateOutputReference.Initializer"></a>
 
@@ -9852,6 +9922,8 @@ internal_value: DataGoogleGkeHubFeatureResourceState
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesList <a name="DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesList.Initializer"></a>
 
 ```python
@@ -10010,6 +10082,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputReference <a name="DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesOutputReference.Initializer"></a>
 
@@ -10327,6 +10401,8 @@ internal_value: DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverrides
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeList <a name="DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeList.Initializer"></a>
 
 ```python
@@ -10485,6 +10561,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeOutputReference <a name="DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgradeOutputReference.Initializer"></a>
 
@@ -10802,6 +10880,8 @@ internal_value: DataGoogleGkeHubFeatureSpecClusterupgradeGkeUpgradeOverridesUpgr
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeList <a name="DataGoogleGkeHubFeatureSpecClusterupgradeList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeList.Initializer"></a>
 
 ```python
@@ -10960,6 +11040,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradeOutputReference <a name="DataGoogleGkeHubFeatureSpecClusterupgradeOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradeOutputReference.Initializer"></a>
 
@@ -11288,6 +11370,8 @@ internal_value: DataGoogleGkeHubFeatureSpecClusterupgrade
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsList <a name="DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsList.Initializer"></a>
 
 ```python
@@ -11446,6 +11530,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference <a name="DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecClusterupgradePostConditionsOutputReference.Initializer"></a>
 
@@ -11752,6 +11838,8 @@ internal_value: DataGoogleGkeHubFeatureSpecClusterupgradePostConditions
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityList <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityList.Initializer"></a>
 
 ```python
@@ -11911,6 +11999,8 @@ fqn: str
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigList.Initializer"></a>
 
 ```python
@@ -12069,6 +12159,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaultConfigOutputReference.Initializer"></a>
 
@@ -12375,6 +12467,8 @@ internal_value: DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigDefaul
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigList <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigList.Initializer"></a>
 
 ```python
@@ -12533,6 +12627,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReference <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfigOutputReference.Initializer"></a>
 
@@ -12850,6 +12946,8 @@ internal_value: DataGoogleGkeHubFeatureSpecFleetobservabilityLoggingConfig
 
 ### DataGoogleGkeHubFeatureSpecFleetobservabilityOutputReference <a name="DataGoogleGkeHubFeatureSpecFleetobservabilityOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityOutputReference"></a>
 
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecFleetobservabilityOutputReference.Initializer"></a>
 
 ```python
@@ -13155,6 +13253,8 @@ internal_value: DataGoogleGkeHubFeatureSpecFleetobservability
 
 ### DataGoogleGkeHubFeatureSpecList <a name="DataGoogleGkeHubFeatureSpecList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecList.Initializer"></a>
 
 ```python
@@ -13314,6 +13414,8 @@ fqn: str
 
 ### DataGoogleGkeHubFeatureSpecMulticlusteringressList <a name="DataGoogleGkeHubFeatureSpecMulticlusteringressList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecMulticlusteringressList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecMulticlusteringressList.Initializer"></a>
 
 ```python
@@ -13472,6 +13574,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecMulticlusteringressOutputReference <a name="DataGoogleGkeHubFeatureSpecMulticlusteringressOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecMulticlusteringressOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecMulticlusteringressOutputReference.Initializer"></a>
 
@@ -13777,6 +13881,8 @@ internal_value: DataGoogleGkeHubFeatureSpecMulticlusteringress
 
 
 ### DataGoogleGkeHubFeatureSpecOutputReference <a name="DataGoogleGkeHubFeatureSpecOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecOutputReference.Initializer"></a>
 
@@ -14127,6 +14233,8 @@ internal_value: DataGoogleGkeHubFeatureSpec
 
 ### DataGoogleGkeHubFeatureSpecRbacrolebindingactuationList <a name="DataGoogleGkeHubFeatureSpecRbacrolebindingactuationList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecRbacrolebindingactuationList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecRbacrolebindingactuationList.Initializer"></a>
 
 ```python
@@ -14285,6 +14393,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecRbacrolebindingactuationOutputReference <a name="DataGoogleGkeHubFeatureSpecRbacrolebindingactuationOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecRbacrolebindingactuationOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecRbacrolebindingactuationOutputReference.Initializer"></a>
 
@@ -14591,6 +14701,8 @@ internal_value: DataGoogleGkeHubFeatureSpecRbacrolebindingactuation
 
 ### DataGoogleGkeHubFeatureSpecWorkloadidentityList <a name="DataGoogleGkeHubFeatureSpecWorkloadidentityList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecWorkloadidentityList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecWorkloadidentityList.Initializer"></a>
 
 ```python
@@ -14749,6 +14861,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureSpecWorkloadidentityOutputReference <a name="DataGoogleGkeHubFeatureSpecWorkloadidentityOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecWorkloadidentityOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureSpecWorkloadidentityOutputReference.Initializer"></a>
 
@@ -15055,6 +15169,8 @@ internal_value: DataGoogleGkeHubFeatureSpecWorkloadidentity
 
 ### DataGoogleGkeHubFeatureStateList <a name="DataGoogleGkeHubFeatureStateList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateList.Initializer"></a>
 
 ```python
@@ -15213,6 +15329,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureStateOutputReference <a name="DataGoogleGkeHubFeatureStateOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateOutputReference.Initializer"></a>
 
@@ -15519,6 +15637,8 @@ internal_value: DataGoogleGkeHubFeatureState
 
 ### DataGoogleGkeHubFeatureStateStateList <a name="DataGoogleGkeHubFeatureStateStateList" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateStateList"></a>
 
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateStateList.Initializer"></a>
 
 ```python
@@ -15677,6 +15797,8 @@ fqn: str
 
 
 ### DataGoogleGkeHubFeatureStateStateOutputReference <a name="DataGoogleGkeHubFeatureStateStateOutputReference" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateStateOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleGkeHubFeature.DataGoogleGkeHubFeatureStateStateOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GoogleStorageManagedFolderIamPolicy <a name="GoogleStorageManagedFolderIamPolicy" id="@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy google_storage_managed_folder_iam_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy | google_storage_managed_folder_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicy.Initializer"></a>
 
@@ -531,7 +533,7 @@ The construct id used in the generated config for the GoogleStorageManagedFolder
 
 The id of the existing GoogleStorageManagedFolderIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -858,10 +860,10 @@ new GoogleStorageManagedFolderIamPolicyConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.bucket">Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#bucket GoogleStorageManagedFolderIamPolicy#bucket}. |
-| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.managedFolder">ManagedFolder</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#managed_folder GoogleStorageManagedFolderIamPolicy#managed_folder}. |
-| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#policy_data GoogleStorageManagedFolderIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#id GoogleStorageManagedFolderIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.bucket">Bucket</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#bucket \| GoogleStorageManagedFolderIamPolicy#bucket}. |
+| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.managedFolder">ManagedFolder</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#managed_folder \| GoogleStorageManagedFolderIamPolicy#managed_folder}. |
+| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#policy_data \| GoogleStorageManagedFolderIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google-beta.googleStorageManagedFolderIamPolicy.GoogleStorageManagedFolderIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#id \| GoogleStorageManagedFolderIamPolicy#id}. |
 
 ---
 
@@ -943,7 +945,7 @@ public string Bucket { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#bucket GoogleStorageManagedFolderIamPolicy#bucket}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#bucket | GoogleStorageManagedFolderIamPolicy#bucket}.
 
 ---
 
@@ -955,7 +957,7 @@ public string ManagedFolder { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#managed_folder GoogleStorageManagedFolderIamPolicy#managed_folder}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#managed_folder | GoogleStorageManagedFolderIamPolicy#managed_folder}.
 
 ---
 
@@ -967,7 +969,7 @@ public string PolicyData { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#policy_data GoogleStorageManagedFolderIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#policy_data | GoogleStorageManagedFolderIamPolicy#policy_data}.
 
 ---
 
@@ -979,7 +981,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#id GoogleStorageManagedFolderIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_storage_managed_folder_iam_policy#id | GoogleStorageManagedFolderIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

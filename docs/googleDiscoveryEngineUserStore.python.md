@@ -4,7 +4,9 @@
 
 ### GoogleDiscoveryEngineUserStore <a name="GoogleDiscoveryEngineUserStore" id="@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store google_discovery_engine_user_store}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store | google_discovery_engine_user_store}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer"></a>
 
@@ -47,8 +49,8 @@ googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore(
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.defaultLicenseConfig">default_license_config</a></code> | <code>str</code> | The resource name of the default license config assigned to users created in this user store. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.enableExpiredLicenseAutoUpdate">enable_expired_license_auto_update</a></code> | <code>bool \| cdktn.IResolvable</code> | Whether to enable automatic license update for users with expired licenses in this user store. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.enableLicenseAutoRegister">enable_license_auto_register</a></code> | <code>bool \| cdktn.IResolvable</code> | Whether to enable automatic license registration for new users created in this user store. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id GoogleDiscoveryEngineUserStore#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project GoogleDiscoveryEngineUserStore#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id \| GoogleDiscoveryEngineUserStore#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project \| GoogleDiscoveryEngineUserStore#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts">GoogleDiscoveryEngineUserStoreTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStore.Initializer.parameter.userStoreId">user_store_id</a></code> | <code>str</code> | The ID of the user store. Currently only accepts "default_user_store". |
 
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 The geographic location where the data store should reside. The value can only be one of "global", "us" and "eu".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#location GoogleDiscoveryEngineUserStore#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#location | GoogleDiscoveryEngineUserStore#location}
 
 ---
 
@@ -137,7 +139,7 @@ register under the default subscription.
 If the default license config doesn't have remaining license seats left,
 new users will not be assigned with license.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#default_license_config GoogleDiscoveryEngineUserStore#default_license_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#default_license_config | GoogleDiscoveryEngineUserStore#default_license_config}
 
 ---
 
@@ -151,7 +153,7 @@ If enabled, users with expired licenses will
 automatically be updated to the default subscription if there are
 remaining license seats.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_expired_license_auto_update GoogleDiscoveryEngineUserStore#enable_expired_license_auto_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_expired_license_auto_update | GoogleDiscoveryEngineUserStore#enable_expired_license_auto_update}
 
 ---
 
@@ -164,7 +166,7 @@ Whether to enable automatic license registration for new users created in this u
 If enabled, new users will automatically register under
 the default subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_license_auto_register GoogleDiscoveryEngineUserStore#enable_license_auto_register}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_license_auto_register | GoogleDiscoveryEngineUserStore#enable_license_auto_register}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id GoogleDiscoveryEngineUserStore#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id | GoogleDiscoveryEngineUserStore#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -183,7 +185,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project GoogleDiscoveryEngineUserStore#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project | GoogleDiscoveryEngineUserStore#project}.
 
 ---
 
@@ -193,7 +195,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#timeouts GoogleDiscoveryEngineUserStore#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#timeouts | GoogleDiscoveryEngineUserStore#timeouts}
 
 ---
 
@@ -203,7 +205,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The ID of the user store. Currently only accepts "default_user_store".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#user_store_id GoogleDiscoveryEngineUserStore#user_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#user_store_id | GoogleDiscoveryEngineUserStore#user_store_id}
 
 ---
 
@@ -647,7 +649,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create GoogleDiscoveryEngineUserStore#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create | GoogleDiscoveryEngineUserStore#create}.
 
 ---
 
@@ -655,7 +657,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete GoogleDiscoveryEngineUserStore#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete | GoogleDiscoveryEngineUserStore#delete}.
 
 ---
 
@@ -663,7 +665,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update GoogleDiscoveryEngineUserStore#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update | GoogleDiscoveryEngineUserStore#update}.
 
 ---
 
@@ -823,7 +825,7 @@ The construct id used in the generated config for the GoogleDiscoveryEngineUserS
 
 The id of the existing GoogleDiscoveryEngineUserStore that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1246,8 +1248,8 @@ googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.defaultLicenseConfig">default_license_config</a></code> | <code>str</code> | The resource name of the default license config assigned to users created in this user store. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.enableExpiredLicenseAutoUpdate">enable_expired_license_auto_update</a></code> | <code>bool \| cdktn.IResolvable</code> | Whether to enable automatic license update for users with expired licenses in this user store. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.enableLicenseAutoRegister">enable_license_auto_register</a></code> | <code>bool \| cdktn.IResolvable</code> | Whether to enable automatic license registration for new users created in this user store. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id GoogleDiscoveryEngineUserStore#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project GoogleDiscoveryEngineUserStore#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id \| GoogleDiscoveryEngineUserStore#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project \| GoogleDiscoveryEngineUserStore#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts">GoogleDiscoveryEngineUserStoreTimeouts</a></code> | timeouts block. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreConfig.property.userStoreId">user_store_id</a></code> | <code>str</code> | The ID of the user store. Currently only accepts "default_user_store". |
 
@@ -1333,7 +1335,7 @@ location: str
 
 The geographic location where the data store should reside. The value can only be one of "global", "us" and "eu".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#location GoogleDiscoveryEngineUserStore#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#location | GoogleDiscoveryEngineUserStore#location}
 
 ---
 
@@ -1354,7 +1356,7 @@ register under the default subscription.
 If the default license config doesn't have remaining license seats left,
 new users will not be assigned with license.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#default_license_config GoogleDiscoveryEngineUserStore#default_license_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#default_license_config | GoogleDiscoveryEngineUserStore#default_license_config}
 
 ---
 
@@ -1372,7 +1374,7 @@ If enabled, users with expired licenses will
 automatically be updated to the default subscription if there are
 remaining license seats.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_expired_license_auto_update GoogleDiscoveryEngineUserStore#enable_expired_license_auto_update}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_expired_license_auto_update | GoogleDiscoveryEngineUserStore#enable_expired_license_auto_update}
 
 ---
 
@@ -1389,7 +1391,7 @@ Whether to enable automatic license registration for new users created in this u
 If enabled, new users will automatically register under
 the default subscription.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_license_auto_register GoogleDiscoveryEngineUserStore#enable_license_auto_register}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#enable_license_auto_register | GoogleDiscoveryEngineUserStore#enable_license_auto_register}
 
 ---
 
@@ -1401,7 +1403,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id GoogleDiscoveryEngineUserStore#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#id | GoogleDiscoveryEngineUserStore#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1416,7 +1418,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project GoogleDiscoveryEngineUserStore#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#project | GoogleDiscoveryEngineUserStore#project}.
 
 ---
 
@@ -1430,7 +1432,7 @@ timeouts: GoogleDiscoveryEngineUserStoreTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#timeouts GoogleDiscoveryEngineUserStore#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#timeouts | GoogleDiscoveryEngineUserStore#timeouts}
 
 ---
 
@@ -1444,7 +1446,7 @@ user_store_id: str
 
 The ID of the user store. Currently only accepts "default_user_store".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#user_store_id GoogleDiscoveryEngineUserStore#user_store_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#user_store_id | GoogleDiscoveryEngineUserStore#user_store_id}
 
 ---
 
@@ -1466,9 +1468,9 @@ googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create GoogleDiscoveryEngineUserStore#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete GoogleDiscoveryEngineUserStore#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update GoogleDiscoveryEngineUserStore#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create \| GoogleDiscoveryEngineUserStore#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete \| GoogleDiscoveryEngineUserStore#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update \| GoogleDiscoveryEngineUserStore#update}. |
 
 ---
 
@@ -1480,7 +1482,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create GoogleDiscoveryEngineUserStore#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#create | GoogleDiscoveryEngineUserStore#create}.
 
 ---
 
@@ -1492,7 +1494,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete GoogleDiscoveryEngineUserStore#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#delete | GoogleDiscoveryEngineUserStore#delete}.
 
 ---
 
@@ -1504,13 +1506,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update GoogleDiscoveryEngineUserStore#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_user_store#update | GoogleDiscoveryEngineUserStore#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleDiscoveryEngineUserStoreTimeoutsOutputReference <a name="GoogleDiscoveryEngineUserStoreTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineUserStore.GoogleDiscoveryEngineUserStoreTimeoutsOutputReference.Initializer"></a>
 

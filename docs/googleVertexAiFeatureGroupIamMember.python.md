@@ -4,7 +4,9 @@
 
 ### GoogleVertexAiFeatureGroupIamMember <a name="GoogleVertexAiFeatureGroupIamMember" id="@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member google_vertex_ai_feature_group_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member | google_vertex_ai_feature_group_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer"></a>
 
@@ -42,13 +44,13 @@ googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember(
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.featureGroup">feature_group</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group GoogleVertexAiFeatureGroupIamMember#feature_group}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member GoogleVertexAiFeatureGroupIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role GoogleVertexAiFeatureGroupIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.featureGroup">feature_group</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group \| GoogleVertexAiFeatureGroupIamMember#feature_group}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member \| GoogleVertexAiFeatureGroupIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role \| GoogleVertexAiFeatureGroupIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition">GoogleVertexAiFeatureGroupIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id GoogleVertexAiFeatureGroupIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project GoogleVertexAiFeatureGroupIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region GoogleVertexAiFeatureGroupIamMember#region}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id \| GoogleVertexAiFeatureGroupIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project \| GoogleVertexAiFeatureGroupIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMember.Initializer.parameter.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region \| GoogleVertexAiFeatureGroupIamMember#region}. |
 
 ---
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group GoogleVertexAiFeatureGroupIamMember#feature_group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group | GoogleVertexAiFeatureGroupIamMember#feature_group}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member GoogleVertexAiFeatureGroupIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member | GoogleVertexAiFeatureGroupIamMember#member}.
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role GoogleVertexAiFeatureGroupIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role | GoogleVertexAiFeatureGroupIamMember#role}.
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#condition GoogleVertexAiFeatureGroupIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#condition | GoogleVertexAiFeatureGroupIamMember#condition}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id GoogleVertexAiFeatureGroupIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id | GoogleVertexAiFeatureGroupIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -161,7 +163,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project GoogleVertexAiFeatureGroupIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project | GoogleVertexAiFeatureGroupIamMember#project}.
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region GoogleVertexAiFeatureGroupIamMember#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region | GoogleVertexAiFeatureGroupIamMember#region}.
 
 ---
 
@@ -610,7 +612,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression GoogleVertexAiFeatureGroupIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression | GoogleVertexAiFeatureGroupIamMember#expression}.
 
 ---
 
@@ -618,7 +620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title GoogleVertexAiFeatureGroupIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title | GoogleVertexAiFeatureGroupIamMember#title}.
 
 ---
 
@@ -626,7 +628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description GoogleVertexAiFeatureGroupIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description | GoogleVertexAiFeatureGroupIamMember#description}.
 
 ---
 
@@ -768,7 +770,7 @@ The construct id used in the generated config for the GoogleVertexAiFeatureGroup
 
 The id of the existing GoogleVertexAiFeatureGroupIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1146,9 +1148,9 @@ googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression GoogleVertexAiFeatureGroupIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title GoogleVertexAiFeatureGroupIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description GoogleVertexAiFeatureGroupIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression \| GoogleVertexAiFeatureGroupIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title \| GoogleVertexAiFeatureGroupIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description \| GoogleVertexAiFeatureGroupIamMember#description}. |
 
 ---
 
@@ -1160,7 +1162,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression GoogleVertexAiFeatureGroupIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#expression | GoogleVertexAiFeatureGroupIamMember#expression}.
 
 ---
 
@@ -1172,7 +1174,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title GoogleVertexAiFeatureGroupIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#title | GoogleVertexAiFeatureGroupIamMember#title}.
 
 ---
 
@@ -1184,7 +1186,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description GoogleVertexAiFeatureGroupIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#description | GoogleVertexAiFeatureGroupIamMember#description}.
 
 ---
 
@@ -1224,13 +1226,13 @@ googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.featureGroup">feature_group</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group GoogleVertexAiFeatureGroupIamMember#feature_group}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member GoogleVertexAiFeatureGroupIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role GoogleVertexAiFeatureGroupIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.featureGroup">feature_group</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group \| GoogleVertexAiFeatureGroupIamMember#feature_group}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member \| GoogleVertexAiFeatureGroupIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role \| GoogleVertexAiFeatureGroupIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberCondition">GoogleVertexAiFeatureGroupIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id GoogleVertexAiFeatureGroupIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project GoogleVertexAiFeatureGroupIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region GoogleVertexAiFeatureGroupIamMember#region}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id \| GoogleVertexAiFeatureGroupIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project \| GoogleVertexAiFeatureGroupIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConfig.property.region">region</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region \| GoogleVertexAiFeatureGroupIamMember#region}. |
 
 ---
 
@@ -1312,7 +1314,7 @@ feature_group: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group GoogleVertexAiFeatureGroupIamMember#feature_group}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#feature_group | GoogleVertexAiFeatureGroupIamMember#feature_group}.
 
 ---
 
@@ -1324,7 +1326,7 @@ member: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member GoogleVertexAiFeatureGroupIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#member | GoogleVertexAiFeatureGroupIamMember#member}.
 
 ---
 
@@ -1336,7 +1338,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role GoogleVertexAiFeatureGroupIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#role | GoogleVertexAiFeatureGroupIamMember#role}.
 
 ---
 
@@ -1350,7 +1352,7 @@ condition: GoogleVertexAiFeatureGroupIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#condition GoogleVertexAiFeatureGroupIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#condition | GoogleVertexAiFeatureGroupIamMember#condition}
 
 ---
 
@@ -1362,7 +1364,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id GoogleVertexAiFeatureGroupIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#id | GoogleVertexAiFeatureGroupIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1377,7 +1379,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project GoogleVertexAiFeatureGroupIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#project | GoogleVertexAiFeatureGroupIamMember#project}.
 
 ---
 
@@ -1389,13 +1391,15 @@ region: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region GoogleVertexAiFeatureGroupIamMember#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_feature_group_iam_member#region | GoogleVertexAiFeatureGroupIamMember#region}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleVertexAiFeatureGroupIamMemberConditionOutputReference <a name="GoogleVertexAiFeatureGroupIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiFeatureGroupIamMember.GoogleVertexAiFeatureGroupIamMemberConditionOutputReference.Initializer"></a>
 

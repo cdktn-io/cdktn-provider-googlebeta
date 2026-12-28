@@ -4,7 +4,9 @@
 
 ### GoogleGeminiDataAnalyticsDataAgentIamPolicy <a name="GoogleGeminiDataAnalyticsDataAgentIamPolicy" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy google_gemini_data_analytics_data_agent_iam_policy}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy | google_gemini_data_analytics_data_agent_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the GoogleGeminiDataAnalyticsD
 
 The id of the existing GoogleGeminiDataAnalyticsDataAgentIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -895,11 +897,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/geminidataanalytics/v23
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.dataAgentId">DataAgentId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#data_agent_id GoogleGeminiDataAnalyticsDataAgentIamPolicy#data_agent_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#policy_data GoogleGeminiDataAnalyticsDataAgentIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#id GoogleGeminiDataAnalyticsDataAgentIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#location GoogleGeminiDataAnalyticsDataAgentIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#project GoogleGeminiDataAnalyticsDataAgentIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.dataAgentId">DataAgentId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#data_agent_id \| GoogleGeminiDataAnalyticsDataAgentIamPolicy#data_agent_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#policy_data \| GoogleGeminiDataAnalyticsDataAgentIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#id \| GoogleGeminiDataAnalyticsDataAgentIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#location \| GoogleGeminiDataAnalyticsDataAgentIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiDataAnalyticsDataAgentIamPolicy.GoogleGeminiDataAnalyticsDataAgentIamPolicyConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#project \| GoogleGeminiDataAnalyticsDataAgentIamPolicy#project}. |
 
 ---
 
@@ -981,7 +983,7 @@ DataAgentId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#data_agent_id GoogleGeminiDataAnalyticsDataAgentIamPolicy#data_agent_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#data_agent_id | GoogleGeminiDataAnalyticsDataAgentIamPolicy#data_agent_id}.
 
 ---
 
@@ -993,7 +995,7 @@ PolicyData *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#policy_data GoogleGeminiDataAnalyticsDataAgentIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#policy_data | GoogleGeminiDataAnalyticsDataAgentIamPolicy#policy_data}.
 
 ---
 
@@ -1005,7 +1007,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#id GoogleGeminiDataAnalyticsDataAgentIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#id | GoogleGeminiDataAnalyticsDataAgentIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1020,7 +1022,7 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#location GoogleGeminiDataAnalyticsDataAgentIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#location | GoogleGeminiDataAnalyticsDataAgentIamPolicy#location}.
 
 ---
 
@@ -1032,7 +1034,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#project GoogleGeminiDataAnalyticsDataAgentIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_data_analytics_data_agent_iam_policy#project | GoogleGeminiDataAnalyticsDataAgentIamPolicy#project}.
 
 ---
 

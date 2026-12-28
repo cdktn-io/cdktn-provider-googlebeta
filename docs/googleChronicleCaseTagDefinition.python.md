@@ -4,7 +4,9 @@
 
 ### GoogleChronicleCaseTagDefinition <a name="GoogleChronicleCaseTagDefinition" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition google_chronicle_case_tag_definition}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition | google_chronicle_case_tag_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer"></a>
 
@@ -57,8 +59,8 @@ googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition(
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.priority">priority</a></code> | <code>typing.Union[int, float]</code> | Note that Google Security Operations merges priority with other alerts and entities and events so that the priority here is not absolute. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.value">value</a></code> | <code>str</code> | Specific value to search in case - in addition to SearchIn property. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id GoogleChronicleCaseTagDefinition#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project GoogleChronicleCaseTagDefinition#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id \| GoogleChronicleCaseTagDefinition#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project \| GoogleChronicleCaseTagDefinition#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.propertyName">property_name</a></code> | <code>str</code> | Specific Entity property name to search in case. This is relevant only when a SearchIn of type BY_ENTITY_PROPERTY_NAME was chosen. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinition.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts">GoogleChronicleCaseTagDefinitionTimeouts</a></code> | timeouts block. |
 
@@ -130,7 +132,7 @@ Must be unique amongst siblings in the same scope
 
 When checked, the tag will be assigned as the title of the case if it meets the conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#can_be_case_title GoogleChronicleCaseTagDefinition#can_be_case_title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#can_be_case_title | GoogleChronicleCaseTagDefinition#can_be_case_title}
 
 ---
 
@@ -142,7 +144,7 @@ The type of comparison to be used when comparing the value to the case.
 
 Possible values: ["EXACT", "START_WITH", "CONTAIN", "ENDS_WITH"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#comparison_type GoogleChronicleCaseTagDefinition#comparison_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#comparison_type | GoogleChronicleCaseTagDefinition#comparison_type}
 
 ---
 
@@ -152,7 +154,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 This is the name of the tag that will be applied to the case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#display_name GoogleChronicleCaseTagDefinition#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#display_name | GoogleChronicleCaseTagDefinition#display_name}
 
 ---
 
@@ -162,7 +164,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#instance GoogleChronicleCaseTagDefinition#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#instance | GoogleChronicleCaseTagDefinition#instance}
 
 ---
 
@@ -172,7 +174,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#location GoogleChronicleCaseTagDefinition#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#location | GoogleChronicleCaseTagDefinition#location}
 
 ---
 
@@ -182,7 +184,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The criteria to match the case against. Possible values: ["BY_VENDOR", "BY_PRODUCT", "BY_RULE_GENERATOR", "BY_ENTITY_PROPERTY_NAME", "DATA_DRIVEN", "SYSTEM"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#match_criteria GoogleChronicleCaseTagDefinition#match_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#match_criteria | GoogleChronicleCaseTagDefinition#match_criteria}
 
 ---
 
@@ -192,7 +194,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Note that Google Security Operations merges priority with other alerts and entities and events so that the priority here is not absolute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#priority GoogleChronicleCaseTagDefinition#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#priority | GoogleChronicleCaseTagDefinition#priority}
 
 ---
 
@@ -202,7 +204,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specific value to search in case - in addition to SearchIn property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#value GoogleChronicleCaseTagDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#value | GoogleChronicleCaseTagDefinition#value}
 
 ---
 
@@ -219,7 +221,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#deletion_policy GoogleChronicleCaseTagDefinition#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#deletion_policy | GoogleChronicleCaseTagDefinition#deletion_policy}
 
 ---
 
@@ -227,7 +229,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id GoogleChronicleCaseTagDefinition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id | GoogleChronicleCaseTagDefinition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -238,7 +240,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project GoogleChronicleCaseTagDefinition#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project | GoogleChronicleCaseTagDefinition#project}.
 
 ---
 
@@ -248,7 +250,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Specific Entity property name to search in case. This is relevant only when a SearchIn of type BY_ENTITY_PROPERTY_NAME was chosen.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#property_name GoogleChronicleCaseTagDefinition#property_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#property_name | GoogleChronicleCaseTagDefinition#property_name}
 
 ---
 
@@ -258,7 +260,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#timeouts GoogleChronicleCaseTagDefinition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#timeouts | GoogleChronicleCaseTagDefinition#timeouts}
 
 ---
 
@@ -700,7 +702,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create GoogleChronicleCaseTagDefinition#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create | GoogleChronicleCaseTagDefinition#create}.
 
 ---
 
@@ -708,7 +710,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete GoogleChronicleCaseTagDefinition#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete | GoogleChronicleCaseTagDefinition#delete}.
 
 ---
 
@@ -716,7 +718,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update GoogleChronicleCaseTagDefinition#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update | GoogleChronicleCaseTagDefinition#update}.
 
 ---
 
@@ -864,7 +866,7 @@ The construct id used in the generated config for the GoogleChronicleCaseTagDefi
 
 The id of the existing GoogleChronicleCaseTagDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1418,8 +1420,8 @@ googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.priority">priority</a></code> | <code>typing.Union[int, float]</code> | Note that Google Security Operations merges priority with other alerts and entities and events so that the priority here is not absolute. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.value">value</a></code> | <code>str</code> | Specific value to search in case - in addition to SearchIn property. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.deletionPolicy">deletion_policy</a></code> | <code>str</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id GoogleChronicleCaseTagDefinition#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project GoogleChronicleCaseTagDefinition#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id \| GoogleChronicleCaseTagDefinition#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project \| GoogleChronicleCaseTagDefinition#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.propertyName">property_name</a></code> | <code>str</code> | Specific Entity property name to search in case. This is relevant only when a SearchIn of type BY_ENTITY_PROPERTY_NAME was chosen. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts">GoogleChronicleCaseTagDefinitionTimeouts</a></code> | timeouts block. |
 
@@ -1505,7 +1507,7 @@ can_be_case_title: bool | IResolvable
 
 When checked, the tag will be assigned as the title of the case if it meets the conditions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#can_be_case_title GoogleChronicleCaseTagDefinition#can_be_case_title}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#can_be_case_title | GoogleChronicleCaseTagDefinition#can_be_case_title}
 
 ---
 
@@ -1521,7 +1523,7 @@ The type of comparison to be used when comparing the value to the case.
 
 Possible values: ["EXACT", "START_WITH", "CONTAIN", "ENDS_WITH"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#comparison_type GoogleChronicleCaseTagDefinition#comparison_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#comparison_type | GoogleChronicleCaseTagDefinition#comparison_type}
 
 ---
 
@@ -1535,7 +1537,7 @@ display_name: str
 
 This is the name of the tag that will be applied to the case.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#display_name GoogleChronicleCaseTagDefinition#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#display_name | GoogleChronicleCaseTagDefinition#display_name}
 
 ---
 
@@ -1549,7 +1551,7 @@ instance: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#instance GoogleChronicleCaseTagDefinition#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#instance | GoogleChronicleCaseTagDefinition#instance}
 
 ---
 
@@ -1563,7 +1565,7 @@ location: str
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#location GoogleChronicleCaseTagDefinition#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#location | GoogleChronicleCaseTagDefinition#location}
 
 ---
 
@@ -1577,7 +1579,7 @@ match_criteria: str
 
 The criteria to match the case against. Possible values: ["BY_VENDOR", "BY_PRODUCT", "BY_RULE_GENERATOR", "BY_ENTITY_PROPERTY_NAME", "DATA_DRIVEN", "SYSTEM"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#match_criteria GoogleChronicleCaseTagDefinition#match_criteria}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#match_criteria | GoogleChronicleCaseTagDefinition#match_criteria}
 
 ---
 
@@ -1591,7 +1593,7 @@ priority: typing.Union[int, float]
 
 Note that Google Security Operations merges priority with other alerts and entities and events so that the priority here is not absolute.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#priority GoogleChronicleCaseTagDefinition#priority}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#priority | GoogleChronicleCaseTagDefinition#priority}
 
 ---
 
@@ -1605,7 +1607,7 @@ value: str
 
 Specific value to search in case - in addition to SearchIn property.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#value GoogleChronicleCaseTagDefinition#value}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#value | GoogleChronicleCaseTagDefinition#value}
 
 ---
 
@@ -1626,7 +1628,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#deletion_policy GoogleChronicleCaseTagDefinition#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#deletion_policy | GoogleChronicleCaseTagDefinition#deletion_policy}
 
 ---
 
@@ -1638,7 +1640,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id GoogleChronicleCaseTagDefinition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#id | GoogleChronicleCaseTagDefinition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1653,7 +1655,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project GoogleChronicleCaseTagDefinition#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#project | GoogleChronicleCaseTagDefinition#project}.
 
 ---
 
@@ -1667,7 +1669,7 @@ property_name: str
 
 Specific Entity property name to search in case. This is relevant only when a SearchIn of type BY_ENTITY_PROPERTY_NAME was chosen.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#property_name GoogleChronicleCaseTagDefinition#property_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#property_name | GoogleChronicleCaseTagDefinition#property_name}
 
 ---
 
@@ -1681,7 +1683,7 @@ timeouts: GoogleChronicleCaseTagDefinitionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#timeouts GoogleChronicleCaseTagDefinition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#timeouts | GoogleChronicleCaseTagDefinition#timeouts}
 
 ---
 
@@ -1703,9 +1705,9 @@ googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create GoogleChronicleCaseTagDefinition#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete GoogleChronicleCaseTagDefinition#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update GoogleChronicleCaseTagDefinition#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create \| GoogleChronicleCaseTagDefinition#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete \| GoogleChronicleCaseTagDefinition#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update \| GoogleChronicleCaseTagDefinition#update}. |
 
 ---
 
@@ -1717,7 +1719,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create GoogleChronicleCaseTagDefinition#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#create | GoogleChronicleCaseTagDefinition#create}.
 
 ---
 
@@ -1729,7 +1731,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete GoogleChronicleCaseTagDefinition#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#delete | GoogleChronicleCaseTagDefinition#delete}.
 
 ---
 
@@ -1741,13 +1743,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update GoogleChronicleCaseTagDefinition#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_tag_definition#update | GoogleChronicleCaseTagDefinition#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleChronicleCaseTagDefinitionTimeoutsOutputReference <a name="GoogleChronicleCaseTagDefinitionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseTagDefinition.GoogleChronicleCaseTagDefinitionTimeoutsOutputReference.Initializer"></a>
 

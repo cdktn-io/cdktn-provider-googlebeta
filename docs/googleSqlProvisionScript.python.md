@@ -4,7 +4,9 @@
 
 ### GoogleSqlProvisionScript <a name="GoogleSqlProvisionScript" id="@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script google_sql_provision_script}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script | google_sql_provision_script}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer"></a>
 
@@ -49,7 +51,7 @@ googleSqlProvisionScript.GoogleSqlProvisionScript(
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.database">database</a></code> | <code>str</code> | The name of the database to which Terraform connects. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.deletionPolicy">deletion_policy</a></code> | <code>str</code> | The deletion policy for the resources created by the script. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.description">description</a></code> | <code>str</code> | The description of the provision script. |
-| <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id GoogleSqlProvisionScript#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id \| GoogleSqlProvisionScript#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.passwordSecretVersion">password_secret_version</a></code> | <code>str</code> | The resource name of the Secret Manager secret storing the password. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.project">project</a></code> | <code>str</code> | The ID of the project in which the resource belongs. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScript.Initializer.parameter.user">user</a></code> | <code>str</code> | The name of the built-in database user to authenticate as. |
@@ -122,7 +124,7 @@ Must be unique amongst siblings in the same scope
 
 The name of the Cloud SQL instance. Changing this forces the script to be run on the new instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#instance GoogleSqlProvisionScript#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#instance | GoogleSqlProvisionScript#instance}
 
 ---
 
@@ -138,7 +140,7 @@ You can use statements like "create if not exists …" or
 "if not exists (select …) then … end if" to prevent existence-related errors. If it's not
 possible to make a statement idempotent, you can run it once and then remove it from this script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#script GoogleSqlProvisionScript#script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#script | GoogleSqlProvisionScript#script}
 
 ---
 
@@ -154,7 +156,7 @@ required for Postgres instances. It's optional for MySQL, but some of your queri
 a database. You can create and use a database in the script or explicitly reference a
 google_sql_database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#database GoogleSqlProvisionScript#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#database | GoogleSqlProvisionScript#database}
 
 ---
 
@@ -168,7 +170,7 @@ The default is "ABANDON".
 It must be "ABANDON" to allow Terraform to abandon the resources. If you want to delete resources, add statements
 in the script such as "drop … if exists".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#deletion_policy GoogleSqlProvisionScript#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#deletion_policy | GoogleSqlProvisionScript#deletion_policy}
 
 ---
 
@@ -178,7 +180,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the provision script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#description GoogleSqlProvisionScript#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#description | GoogleSqlProvisionScript#description}
 
 ---
 
@@ -186,7 +188,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id GoogleSqlProvisionScript#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id | GoogleSqlProvisionScript#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -206,7 +208,7 @@ When user and password_secret_version are provided, the script is run using this
 Otherwise, the script is run using the identity account used to apply your Terraform config.
 Changing this field forces the script to be run again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#password_secret_version GoogleSqlProvisionScript#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#password_secret_version | GoogleSqlProvisionScript#password_secret_version}
 
 ---
 
@@ -218,7 +220,7 @@ The ID of the project in which the resource belongs.
 
 If it is not provided, the provider project is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#project GoogleSqlProvisionScript#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#project | GoogleSqlProvisionScript#project}
 
 ---
 
@@ -234,7 +236,7 @@ When user and password_secret_version are provided, the script is run using this
 the script is run using the identity account used to apply your Terraform config.
 Changing this forces the script to be run using the new user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#user GoogleSqlProvisionScript#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#user | GoogleSqlProvisionScript#user}
 
 ---
 
@@ -819,7 +821,7 @@ The construct id used in the generated config for the GoogleSqlProvisionScript t
 
 The id of the existing GoogleSqlProvisionScript that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1255,7 +1257,7 @@ googleSqlProvisionScript.GoogleSqlProvisionScriptConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.database">database</a></code> | <code>str</code> | The name of the database to which Terraform connects. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.deletionPolicy">deletion_policy</a></code> | <code>str</code> | The deletion policy for the resources created by the script. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.description">description</a></code> | <code>str</code> | The description of the provision script. |
-| <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id GoogleSqlProvisionScript#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id \| GoogleSqlProvisionScript#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.passwordSecretVersion">password_secret_version</a></code> | <code>str</code> | The resource name of the Secret Manager secret storing the password. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.project">project</a></code> | <code>str</code> | The ID of the project in which the resource belongs. |
 | <code><a href="#@cdktn/provider-google-beta.googleSqlProvisionScript.GoogleSqlProvisionScriptConfig.property.user">user</a></code> | <code>str</code> | The name of the built-in database user to authenticate as. |
@@ -1342,7 +1344,7 @@ instance: str
 
 The name of the Cloud SQL instance. Changing this forces the script to be run on the new instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#instance GoogleSqlProvisionScript#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#instance | GoogleSqlProvisionScript#instance}
 
 ---
 
@@ -1362,7 +1364,7 @@ You can use statements like "create if not exists …" or
 "if not exists (select …) then … end if" to prevent existence-related errors. If it's not
 possible to make a statement idempotent, you can run it once and then remove it from this script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#script GoogleSqlProvisionScript#script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#script | GoogleSqlProvisionScript#script}
 
 ---
 
@@ -1382,7 +1384,7 @@ required for Postgres instances. It's optional for MySQL, but some of your queri
 a database. You can create and use a database in the script or explicitly reference a
 google_sql_database.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#database GoogleSqlProvisionScript#database}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#database | GoogleSqlProvisionScript#database}
 
 ---
 
@@ -1400,7 +1402,7 @@ The default is "ABANDON".
 It must be "ABANDON" to allow Terraform to abandon the resources. If you want to delete resources, add statements
 in the script such as "drop … if exists".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#deletion_policy GoogleSqlProvisionScript#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#deletion_policy | GoogleSqlProvisionScript#deletion_policy}
 
 ---
 
@@ -1414,7 +1416,7 @@ description: str
 
 The description of the provision script.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#description GoogleSqlProvisionScript#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#description | GoogleSqlProvisionScript#description}
 
 ---
 
@@ -1426,7 +1428,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id GoogleSqlProvisionScript#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#id | GoogleSqlProvisionScript#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1450,7 +1452,7 @@ When user and password_secret_version are provided, the script is run using this
 Otherwise, the script is run using the identity account used to apply your Terraform config.
 Changing this field forces the script to be run again.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#password_secret_version GoogleSqlProvisionScript#password_secret_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#password_secret_version | GoogleSqlProvisionScript#password_secret_version}
 
 ---
 
@@ -1466,7 +1468,7 @@ The ID of the project in which the resource belongs.
 
 If it is not provided, the provider project is used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#project GoogleSqlProvisionScript#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#project | GoogleSqlProvisionScript#project}
 
 ---
 
@@ -1486,7 +1488,7 @@ When user and password_secret_version are provided, the script is run using this
 the script is run using the identity account used to apply your Terraform config.
 Changing this forces the script to be run using the new user.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#user GoogleSqlProvisionScript#user}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_sql_provision_script#user | GoogleSqlProvisionScript#user}
 
 ---
 

@@ -4,7 +4,9 @@
 
 ### GoogleIapAgentRegistryMcpServerIamPolicy <a name="GoogleIapAgentRegistryMcpServerIamPolicy" id="@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy google_iap_agent_registry_mcp_server_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy | google_iap_agent_registry_mcp_server_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the GoogleIapAgentRegistryMcpS
 
 The id of the existing GoogleIapAgentRegistryMcpServerIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -882,11 +884,11 @@ const googleIapAgentRegistryMcpServerIamPolicyConfig: googleIapAgentRegistryMcpS
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.mcpServerId">mcpServerId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#mcp_server_id GoogleIapAgentRegistryMcpServerIamPolicy#mcp_server_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#policy_data GoogleIapAgentRegistryMcpServerIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#id GoogleIapAgentRegistryMcpServerIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#location GoogleIapAgentRegistryMcpServerIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#project GoogleIapAgentRegistryMcpServerIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.mcpServerId">mcpServerId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#mcp_server_id \| GoogleIapAgentRegistryMcpServerIamPolicy#mcp_server_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#policy_data \| GoogleIapAgentRegistryMcpServerIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#id \| GoogleIapAgentRegistryMcpServerIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#location \| GoogleIapAgentRegistryMcpServerIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryMcpServerIamPolicy.GoogleIapAgentRegistryMcpServerIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#project \| GoogleIapAgentRegistryMcpServerIamPolicy#project}. |
 
 ---
 
@@ -968,7 +970,7 @@ public readonly mcpServerId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#mcp_server_id GoogleIapAgentRegistryMcpServerIamPolicy#mcp_server_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#mcp_server_id | GoogleIapAgentRegistryMcpServerIamPolicy#mcp_server_id}.
 
 ---
 
@@ -980,7 +982,7 @@ public readonly policyData: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#policy_data GoogleIapAgentRegistryMcpServerIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#policy_data | GoogleIapAgentRegistryMcpServerIamPolicy#policy_data}.
 
 ---
 
@@ -992,7 +994,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#id GoogleIapAgentRegistryMcpServerIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#id | GoogleIapAgentRegistryMcpServerIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1007,7 +1009,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#location GoogleIapAgentRegistryMcpServerIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#location | GoogleIapAgentRegistryMcpServerIamPolicy#location}.
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#project GoogleIapAgentRegistryMcpServerIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_mcp_server_iam_policy#project | GoogleIapAgentRegistryMcpServerIamPolicy#project}.
 
 ---
 

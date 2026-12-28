@@ -4,7 +4,9 @@
 
 ### GoogleHypercomputeclusterCluster <a name="GoogleHypercomputeclusterCluster" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterCluster"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster google_hypercomputecluster_cluster}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster | google_hypercomputecluster_cluster}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterCluster.Initializer"></a>
 
@@ -652,7 +654,7 @@ The construct id used in the generated config for the GoogleHypercomputeclusterC
 
 The id of the existing GoogleHypercomputeclusterCluster that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1195,7 +1197,7 @@ new GoogleHypercomputeclusterClusterComputeResources {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResources.property.config">Config</a></code> | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfig">GoogleHypercomputeclusterClusterComputeResourcesConfig</a></code> | config block. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id \| GoogleHypercomputeclusterCluster#id}. |
 
 ---
 
@@ -1209,7 +1211,7 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfig Config { get; set;
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config GoogleHypercomputeclusterCluster#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config | GoogleHypercomputeclusterCluster#config}
 
 ---
 
@@ -1221,7 +1223,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1264,7 +1266,7 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstanc
 
 new_flex_start_instances block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_flex_start_instances GoogleHypercomputeclusterCluster#new_flex_start_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_flex_start_instances | GoogleHypercomputeclusterCluster#new_flex_start_instances}
 
 ---
 
@@ -1278,7 +1280,7 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstance
 
 new_on_demand_instances block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_on_demand_instances GoogleHypercomputeclusterCluster#new_on_demand_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_on_demand_instances | GoogleHypercomputeclusterCluster#new_on_demand_instances}
 
 ---
 
@@ -1292,7 +1294,7 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstance
 
 new_reserved_instances block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_reserved_instances GoogleHypercomputeclusterCluster#new_reserved_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_reserved_instances | GoogleHypercomputeclusterCluster#new_reserved_instances}
 
 ---
 
@@ -1306,7 +1308,7 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstances Ne
 
 new_spot_instances block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_spot_instances GoogleHypercomputeclusterCluster#new_spot_instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_spot_instances | GoogleHypercomputeclusterCluster#new_spot_instances}
 
 ---
 
@@ -1346,7 +1348,7 @@ public string MachineType { get; set; }
 
 Name of the Compute Engine [machine type](https://cloud.google.com/compute/docs/machine-resource) to use, e.g. 'n2-standard-2'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type GoogleHypercomputeclusterCluster#machine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type | GoogleHypercomputeclusterCluster#machine_type}
 
 ---
 
@@ -1360,7 +1362,7 @@ public string MaxDuration { get; set; }
 
 Specifies the time limit for created instances. Instances will be terminated at the end of this duration.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#max_duration GoogleHypercomputeclusterCluster#max_duration}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#max_duration | GoogleHypercomputeclusterCluster#max_duration}
 
 ---
 
@@ -1374,7 +1376,7 @@ public string Zone { get; set; }
 
 Name of the zone in which VM instances should run, e.g., 'us-central1-a'. Must be in the same region as the cluster, and must match the zone of any other resources specified in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone GoogleHypercomputeclusterCluster#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone | GoogleHypercomputeclusterCluster#zone}
 
 ---
 
@@ -1388,7 +1390,7 @@ public string[] NetworkTags { get; set; }
 
 A list of network tags to attach to the VM instances. A maximum of 64 network tags are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags GoogleHypercomputeclusterCluster#network_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags | GoogleHypercomputeclusterCluster#network_tags}
 
 ---
 
@@ -1426,7 +1428,7 @@ public string MachineType { get; set; }
 
 Name of the Compute Engine [machine type](https://cloud.google.com/compute/docs/machine-resource) to use, e.g. 'n2-standard-2'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type GoogleHypercomputeclusterCluster#machine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type | GoogleHypercomputeclusterCluster#machine_type}
 
 ---
 
@@ -1440,7 +1442,7 @@ public string Zone { get; set; }
 
 Name of the zone in which VM instances should run, e.g., 'us-central1-a'. Must be in the same region as the cluster, and must match the zone of any other resources specified in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone GoogleHypercomputeclusterCluster#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone | GoogleHypercomputeclusterCluster#zone}
 
 ---
 
@@ -1454,7 +1456,7 @@ public string[] NetworkTags { get; set; }
 
 A list of network tags to attach to the VM instances. A maximum of 64 network tags are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags GoogleHypercomputeclusterCluster#network_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags | GoogleHypercomputeclusterCluster#network_tags}
 
 ---
 
@@ -1490,7 +1492,7 @@ public string[] NetworkTags { get; set; }
 
 A list of network tags to attach to the VM instances. A maximum of 64 network tags are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags GoogleHypercomputeclusterCluster#network_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags | GoogleHypercomputeclusterCluster#network_tags}
 
 ---
 
@@ -1504,7 +1506,7 @@ public string Reservation { get; set; }
 
 Name of the reservation from which VM instances should be created, in the format 'projects/{project}/zones/{zone}/reservations/{reservation}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#reservation GoogleHypercomputeclusterCluster#reservation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#reservation | GoogleHypercomputeclusterCluster#reservation}
 
 ---
 
@@ -1544,7 +1546,7 @@ public string MachineType { get; set; }
 
 Name of the Compute Engine [machine type](https://cloud.google.com/compute/docs/machine-resource) to use, e.g. 'n2-standard-2'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type GoogleHypercomputeclusterCluster#machine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type | GoogleHypercomputeclusterCluster#machine_type}
 
 ---
 
@@ -1558,7 +1560,7 @@ public string Zone { get; set; }
 
 Name of the zone in which VM instances should run, e.g., 'us-central1-a'. Must be in the same region as the cluster, and must match the zone of any other resources specified in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone GoogleHypercomputeclusterCluster#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone | GoogleHypercomputeclusterCluster#zone}
 
 ---
 
@@ -1572,7 +1574,7 @@ public string[] NetworkTags { get; set; }
 
 A list of network tags to attach to the VM instances. A maximum of 64 network tags are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags GoogleHypercomputeclusterCluster#network_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags | GoogleHypercomputeclusterCluster#network_tags}
 
 ---
 
@@ -1586,7 +1588,7 @@ public string TerminationAction { get; set; }
 
 Specifies the termination action of the instance Possible values: STOP DELETE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#termination_action GoogleHypercomputeclusterCluster#termination_action}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#termination_action | GoogleHypercomputeclusterCluster#termination_action}
 
 ---
 
@@ -1637,10 +1639,10 @@ new GoogleHypercomputeclusterClusterConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.computeResources">ComputeResources</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResources">GoogleHypercomputeclusterClusterComputeResources</a>[]</code> | compute_resources block. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.description">Description</a></code> | <code>string</code> | User-provided description of the cluster. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id \| GoogleHypercomputeclusterCluster#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.labels">Labels</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | [Labels](https://cloud.google.com/compute/docs/labeling-resources) applied to the cluster. Labels can be used to organize clusters and to filter them in queries. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.orchestrator">Orchestrator</a></code> | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestrator">GoogleHypercomputeclusterClusterOrchestrator</a></code> | orchestrator block. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#project GoogleHypercomputeclusterCluster#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#project \| GoogleHypercomputeclusterCluster#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.storageResources">StorageResources</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResources">GoogleHypercomputeclusterClusterStorageResources</a>[]</code> | storage_resources block. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts">GoogleHypercomputeclusterClusterTimeouts</a></code> | timeouts block. |
 
@@ -1729,7 +1731,7 @@ ID of the cluster to create.
 Must start with a lowercase letter,
 use only lowercase letters and numbers, and be at most 10 characters long.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#cluster_id GoogleHypercomputeclusterCluster#cluster_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#cluster_id | GoogleHypercomputeclusterCluster#cluster_id}
 
 ---
 
@@ -1743,7 +1745,7 @@ public string Location { get; set; }
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#location GoogleHypercomputeclusterCluster#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#location | GoogleHypercomputeclusterCluster#location}
 
 ---
 
@@ -1757,7 +1759,7 @@ public IResolvable|GoogleHypercomputeclusterClusterNetworkResources[] NetworkRes
 
 network_resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_resources GoogleHypercomputeclusterCluster#network_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_resources | GoogleHypercomputeclusterCluster#network_resources}
 
 ---
 
@@ -1771,7 +1773,7 @@ public IResolvable|GoogleHypercomputeclusterClusterComputeResources[] ComputeRes
 
 compute_resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_resources GoogleHypercomputeclusterCluster#compute_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_resources | GoogleHypercomputeclusterCluster#compute_resources}
 
 ---
 
@@ -1792,7 +1794,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#deletion_policy GoogleHypercomputeclusterCluster#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#deletion_policy | GoogleHypercomputeclusterCluster#deletion_policy}
 
 ---
 
@@ -1806,7 +1808,7 @@ public string Description { get; set; }
 
 User-provided description of the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description GoogleHypercomputeclusterCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description | GoogleHypercomputeclusterCluster#description}
 
 ---
 
@@ -1818,7 +1820,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1838,7 +1840,7 @@ public System.Collections.Generic.IDictionary<string, string> Labels { get; set;
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels GoogleHypercomputeclusterCluster#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels | GoogleHypercomputeclusterCluster#labels}
 
 ---
 
@@ -1852,7 +1854,7 @@ public GoogleHypercomputeclusterClusterOrchestrator Orchestrator { get; set; }
 
 orchestrator block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#orchestrator GoogleHypercomputeclusterCluster#orchestrator}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#orchestrator | GoogleHypercomputeclusterCluster#orchestrator}
 
 ---
 
@@ -1864,7 +1866,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#project GoogleHypercomputeclusterCluster#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#project | GoogleHypercomputeclusterCluster#project}.
 
 ---
 
@@ -1878,7 +1880,7 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResources[] StorageRes
 
 storage_resources block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_resources GoogleHypercomputeclusterCluster#storage_resources}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_resources | GoogleHypercomputeclusterCluster#storage_resources}
 
 ---
 
@@ -1892,7 +1894,7 @@ public GoogleHypercomputeclusterClusterTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#timeouts GoogleHypercomputeclusterCluster#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#timeouts | GoogleHypercomputeclusterCluster#timeouts}
 
 ---
 
@@ -1913,7 +1915,7 @@ new GoogleHypercomputeclusterClusterNetworkResources {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id \| GoogleHypercomputeclusterCluster#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResources.property.config">Config</a></code> | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfig">GoogleHypercomputeclusterClusterNetworkResourcesConfig</a></code> | config block. |
 
 ---
@@ -1926,7 +1928,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1943,7 +1945,7 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfig Config { get; set;
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config GoogleHypercomputeclusterCluster#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config | GoogleHypercomputeclusterCluster#config}
 
 ---
 
@@ -1979,7 +1981,7 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetwork Exi
 
 existing_network block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_network GoogleHypercomputeclusterCluster#existing_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_network | GoogleHypercomputeclusterCluster#existing_network}
 
 ---
 
@@ -1993,7 +1995,7 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetwork NewNetwo
 
 new_network block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_network GoogleHypercomputeclusterCluster#new_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_network | GoogleHypercomputeclusterCluster#new_network}
 
 ---
 
@@ -2029,7 +2031,7 @@ public string Network { get; set; }
 
 Name of the network to import, in the format 'projects/{project}/global/networks/{network}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network GoogleHypercomputeclusterCluster#network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network | GoogleHypercomputeclusterCluster#network}
 
 ---
 
@@ -2043,7 +2045,7 @@ public string Subnetwork { get; set; }
 
 Particular subnetwork to use, in the format 'projects/{project}/regions/{region}/subnetworks/{subnetwork}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#subnetwork GoogleHypercomputeclusterCluster#subnetwork}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#subnetwork | GoogleHypercomputeclusterCluster#subnetwork}
 
 ---
 
@@ -2079,7 +2081,7 @@ public string Network { get; set; }
 
 Name of the network to create, in the format 'projects/{project}/global/networks/{network}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network GoogleHypercomputeclusterCluster#network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network | GoogleHypercomputeclusterCluster#network}
 
 ---
 
@@ -2093,7 +2095,7 @@ public string Description { get; set; }
 
 Description of the network. Maximum of 2048 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description GoogleHypercomputeclusterCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description | GoogleHypercomputeclusterCluster#description}
 
 ---
 
@@ -2140,7 +2142,7 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurm Slurm { get; set; }
 
 slurm block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#slurm GoogleHypercomputeclusterCluster#slurm}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#slurm | GoogleHypercomputeclusterCluster#slurm}
 
 ---
 
@@ -2184,7 +2186,7 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodes LoginNodes { 
 
 login_nodes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#login_nodes GoogleHypercomputeclusterCluster#login_nodes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#login_nodes | GoogleHypercomputeclusterCluster#login_nodes}
 
 ---
 
@@ -2198,7 +2200,7 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSets[] N
 
 node_sets block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#node_sets GoogleHypercomputeclusterCluster#node_sets}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#node_sets | GoogleHypercomputeclusterCluster#node_sets}
 
 ---
 
@@ -2212,7 +2214,7 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmPartitions[]
 
 partitions block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#partitions GoogleHypercomputeclusterCluster#partitions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#partitions | GoogleHypercomputeclusterCluster#partitions}
 
 ---
 
@@ -2229,7 +2231,7 @@ Default partition to use for submitted jobs that do not explicitly specify a par
 Required if and only if there is more than one partition, in
 which case it must match the id of one of the partitions.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#default_partition GoogleHypercomputeclusterCluster#default_partition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#default_partition | GoogleHypercomputeclusterCluster#default_partition}
 
 ---
 
@@ -2243,7 +2245,7 @@ public string[] EpilogBashScripts { get; set; }
 
 Slurm [epilog scripts](https://slurm.schedmd.com/prolog_epilog.html), which will be executed by compute nodes whenever a node finishes running a job. Values must not be empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#epilog_bash_scripts GoogleHypercomputeclusterCluster#epilog_bash_scripts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#epilog_bash_scripts | GoogleHypercomputeclusterCluster#epilog_bash_scripts}
 
 ---
 
@@ -2257,7 +2259,7 @@ public string[] PrologBashScripts { get; set; }
 
 Slurm [prolog scripts](https://slurm.schedmd.com/prolog_epilog.html), which will be executed by compute nodes before a node begins running a new job. Values must not be empty.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#prolog_bash_scripts GoogleHypercomputeclusterCluster#prolog_bash_scripts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#prolog_bash_scripts | GoogleHypercomputeclusterCluster#prolog_bash_scripts}
 
 ---
 
@@ -2309,7 +2311,7 @@ public string Count { get; set; }
 
 Number of login node instances to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#count GoogleHypercomputeclusterCluster#count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#count | GoogleHypercomputeclusterCluster#count}
 
 ---
 
@@ -2323,7 +2325,7 @@ public string MachineType { get; set; }
 
 Name of the Compute Engine [machine type](https://cloud.google.com/compute/docs/machine-resource) to use for login nodes, e.g. 'n2-standard-2'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type GoogleHypercomputeclusterCluster#machine_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#machine_type | GoogleHypercomputeclusterCluster#machine_type}
 
 ---
 
@@ -2337,7 +2339,7 @@ public string Zone { get; set; }
 
 Name of the zone in which login nodes should run, e.g., 'us-central1-a'. Must be in the same region as the cluster, and must match the zone of any other resources specified in the cluster.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone GoogleHypercomputeclusterCluster#zone}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#zone | GoogleHypercomputeclusterCluster#zone}
 
 ---
 
@@ -2351,7 +2353,7 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDisk BootD
 
 boot_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#boot_disk GoogleHypercomputeclusterCluster#boot_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#boot_disk | GoogleHypercomputeclusterCluster#boot_disk}
 
 ---
 
@@ -2365,7 +2367,7 @@ public bool|IResolvable EnableOsLogin { get; set; }
 
 Whether [OS Login](https://cloud.google.com/compute/docs/oslogin) should be enabled on login node instances.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enable_os_login GoogleHypercomputeclusterCluster#enable_os_login}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enable_os_login | GoogleHypercomputeclusterCluster#enable_os_login}
 
 ---
 
@@ -2379,7 +2381,7 @@ public bool|IResolvable EnablePublicIps { get; set; }
 
 Whether login node instances should be assigned [external IP addresses](https://cloud.google.com/compute/docs/ip-addresses#externaladdresses).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enable_public_ips GoogleHypercomputeclusterCluster#enable_public_ips}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enable_public_ips | GoogleHypercomputeclusterCluster#enable_public_ips}
 
 ---
 
@@ -2393,7 +2395,7 @@ public System.Collections.Generic.IDictionary<string, string> Labels { get; set;
 
 [Labels](https://cloud.google.com/compute/docs/labeling-resources) that should be applied to each login node instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels GoogleHypercomputeclusterCluster#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels | GoogleHypercomputeclusterCluster#labels}
 
 ---
 
@@ -2407,7 +2409,7 @@ public string[] NetworkTags { get; set; }
 
 A list of network tags to attach to the VM instances. A maximum of 64 network tags are allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags GoogleHypercomputeclusterCluster#network_tags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#network_tags | GoogleHypercomputeclusterCluster#network_tags}
 
 ---
 
@@ -2421,7 +2423,7 @@ public string StartupScript { get; set; }
 
 [Startup script](https://cloud.google.com/compute/docs/instances/startup-scripts/linux) to be run on each login node instance. Max 256KB. The script must complete within the system-defined default timeout of 5 minutes. For tasks that require more time, consider running them in the background using methods such as '&' or 'nohup'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#startup_script GoogleHypercomputeclusterCluster#startup_script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#startup_script | GoogleHypercomputeclusterCluster#startup_script}
 
 ---
 
@@ -2435,7 +2437,7 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesSt
 
 storage_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_configs GoogleHypercomputeclusterCluster#storage_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_configs | GoogleHypercomputeclusterCluster#storage_configs}
 
 ---
 
@@ -2471,7 +2473,7 @@ public string SizeGb { get; set; }
 
 Size of the disk in gigabytes. Must be at least 10GB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#size_gb GoogleHypercomputeclusterCluster#size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#size_gb | GoogleHypercomputeclusterCluster#size_gb}
 
 ---
 
@@ -2485,7 +2487,7 @@ public string Type { get; set; }
 
 [Persistent disk type](https://cloud.google.com/compute/docs/disks#disk-types), in the format 'projects/{project}/zones/{zone}/diskTypes/{disk_type}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#type GoogleHypercomputeclusterCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#type | GoogleHypercomputeclusterCluster#type}
 
 ---
 
@@ -2534,7 +2536,7 @@ public string Id { get; set; }
 
 ID of the storage resource to mount, which must match a key in the cluster's [storage_resources](Cluster.storage_resources).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2551,7 +2553,7 @@ public string LocalMount { get; set; }
 
 A directory inside the VM instance's file system where the storage resource should be mounted (e.g., '/mnt/share').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#local_mount GoogleHypercomputeclusterCluster#local_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#local_mount | GoogleHypercomputeclusterCluster#local_mount}
 
 ---
 
@@ -2599,7 +2601,7 @@ Must conform to
 [RFC-1034](https://datatracker.ietf.org/doc/html/rfc1034) (lower-case,
 alphanumeric, and at most 63 characters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2616,7 +2618,7 @@ public string ComputeId { get; set; }
 
 ID of the compute resource on which this nodeset will run. Must match a key in the cluster's [compute_resources](Cluster.compute_resources).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_id GoogleHypercomputeclusterCluster#compute_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_id | GoogleHypercomputeclusterCluster#compute_id}
 
 ---
 
@@ -2630,7 +2632,7 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstance 
 
 compute_instance block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_instance GoogleHypercomputeclusterCluster#compute_instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#compute_instance | GoogleHypercomputeclusterCluster#compute_instance}
 
 ---
 
@@ -2649,7 +2651,7 @@ number of additional nodes the cluster can bring online. Leave empty if you
 do not want the cluster to create nodes dynamically, and instead rely only
 on static nodes.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#max_dynamic_node_count GoogleHypercomputeclusterCluster#max_dynamic_node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#max_dynamic_node_count | GoogleHypercomputeclusterCluster#max_dynamic_node_count}
 
 ---
 
@@ -2666,7 +2668,7 @@ Number of nodes to be statically created for this nodeset.
 The cluster will
 attempt to ensure that at least this many nodes exist at all times.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#static_node_count GoogleHypercomputeclusterCluster#static_node_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#static_node_count | GoogleHypercomputeclusterCluster#static_node_count}
 
 ---
 
@@ -2680,7 +2682,7 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStor
 
 storage_configs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_configs GoogleHypercomputeclusterCluster#storage_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_configs | GoogleHypercomputeclusterCluster#storage_configs}
 
 ---
 
@@ -2718,7 +2720,7 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceB
 
 boot_disk block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#boot_disk GoogleHypercomputeclusterCluster#boot_disk}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#boot_disk | GoogleHypercomputeclusterCluster#boot_disk}
 
 ---
 
@@ -2732,7 +2734,7 @@ public System.Collections.Generic.IDictionary<string, string> Labels { get; set;
 
 [Labels](https://cloud.google.com/compute/docs/labeling-resources) that should be applied to each VM instance in the nodeset.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels GoogleHypercomputeclusterCluster#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#labels | GoogleHypercomputeclusterCluster#labels}
 
 ---
 
@@ -2746,7 +2748,7 @@ public string StartupScript { get; set; }
 
 [Startup script](https://cloud.google.com/compute/docs/instances/startup-scripts/linux) to be run on each VM instance in the nodeset. Max 256KB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#startup_script GoogleHypercomputeclusterCluster#startup_script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#startup_script | GoogleHypercomputeclusterCluster#startup_script}
 
 ---
 
@@ -2782,7 +2784,7 @@ public string SizeGb { get; set; }
 
 Size of the disk in gigabytes. Must be at least 10GB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#size_gb GoogleHypercomputeclusterCluster#size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#size_gb | GoogleHypercomputeclusterCluster#size_gb}
 
 ---
 
@@ -2796,7 +2798,7 @@ public string Type { get; set; }
 
 [Persistent disk type](https://cloud.google.com/compute/docs/disks#disk-types), in the format 'projects/{project}/zones/{zone}/diskTypes/{disk_type}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#type GoogleHypercomputeclusterCluster#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#type | GoogleHypercomputeclusterCluster#type}
 
 ---
 
@@ -2832,7 +2834,7 @@ public string Id { get; set; }
 
 ID of the storage resource to mount, which must match a key in the cluster's [storage_resources](Cluster.storage_resources).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2849,7 +2851,7 @@ public string LocalMount { get; set; }
 
 A directory inside the VM instance's file system where the storage resource should be mounted (e.g., '/mnt/share').
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#local_mount GoogleHypercomputeclusterCluster#local_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#local_mount | GoogleHypercomputeclusterCluster#local_mount}
 
 ---
 
@@ -2889,7 +2891,7 @@ Must conform to
 [RFC-1034](https://datatracker.ietf.org/doc/html/rfc1034) (lower-case,
 alphanumeric, and at most 63 characters).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2906,7 +2908,7 @@ public string[] NodeSetIds { get; set; }
 
 IDs of the nodesets that make up this partition. Values must match SlurmNodeSet.id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#node_set_ids GoogleHypercomputeclusterCluster#node_set_ids}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#node_set_ids | GoogleHypercomputeclusterCluster#node_set_ids}
 
 ---
 
@@ -2928,7 +2930,7 @@ new GoogleHypercomputeclusterClusterStorageResources {
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResources.property.config">Config</a></code> | <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfig">GoogleHypercomputeclusterClusterStorageResourcesConfig</a></code> | config block. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResources.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id \| GoogleHypercomputeclusterCluster#id}. |
 
 ---
 
@@ -2942,7 +2944,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfig Config { get; set;
 
 config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config GoogleHypercomputeclusterCluster#config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#config | GoogleHypercomputeclusterCluster#config}
 
 ---
 
@@ -2954,7 +2956,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id GoogleHypercomputeclusterCluster#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#id | GoogleHypercomputeclusterCluster#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -3016,7 +3018,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucket Exis
 
 existing_bucket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_bucket GoogleHypercomputeclusterCluster#existing_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_bucket | GoogleHypercomputeclusterCluster#existing_bucket}
 
 ---
 
@@ -3030,7 +3032,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestore E
 
 existing_filestore block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_filestore GoogleHypercomputeclusterCluster#existing_filestore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_filestore | GoogleHypercomputeclusterCluster#existing_filestore}
 
 ---
 
@@ -3044,7 +3046,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustre Exis
 
 existing_lustre block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_lustre GoogleHypercomputeclusterCluster#existing_lustre}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_lustre | GoogleHypercomputeclusterCluster#existing_lustre}
 
 ---
 
@@ -3058,7 +3060,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfs Existin
 
 existing_nfs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_nfs GoogleHypercomputeclusterCluster#existing_nfs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#existing_nfs | GoogleHypercomputeclusterCluster#existing_nfs}
 
 ---
 
@@ -3072,7 +3074,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucket NewBucket
 
 new_bucket block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_bucket GoogleHypercomputeclusterCluster#new_bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_bucket | GoogleHypercomputeclusterCluster#new_bucket}
 
 ---
 
@@ -3086,7 +3088,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestore NewFil
 
 new_filestore block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_filestore GoogleHypercomputeclusterCluster#new_filestore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_filestore | GoogleHypercomputeclusterCluster#new_filestore}
 
 ---
 
@@ -3100,7 +3102,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustre NewLustre
 
 new_lustre block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_lustre GoogleHypercomputeclusterCluster#new_lustre}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#new_lustre | GoogleHypercomputeclusterCluster#new_lustre}
 
 ---
 
@@ -3134,7 +3136,7 @@ public string Bucket { get; set; }
 
 Name of the Cloud Storage bucket to import.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#bucket GoogleHypercomputeclusterCluster#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#bucket | GoogleHypercomputeclusterCluster#bucket}
 
 ---
 
@@ -3168,7 +3170,7 @@ public string Filestore { get; set; }
 
 Name of the Filestore instance to import, in the format 'projects/{project}/locations/{location}/instances/{instance}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filestore GoogleHypercomputeclusterCluster#filestore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filestore | GoogleHypercomputeclusterCluster#filestore}
 
 ---
 
@@ -3202,7 +3204,7 @@ public string Lustre { get; set; }
 
 Name of the Managed Lustre instance to import, in the format 'projects/{project}/locations/{location}/instances/{instance}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#lustre GoogleHypercomputeclusterCluster#lustre}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#lustre | GoogleHypercomputeclusterCluster#lustre}
 
 ---
 
@@ -3240,7 +3242,7 @@ public string RemoteMount { get; set; }
 
 Remote mount path of the NFS share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#remote_mount GoogleHypercomputeclusterCluster#remote_mount}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#remote_mount | GoogleHypercomputeclusterCluster#remote_mount}
 
 ---
 
@@ -3254,7 +3256,7 @@ public string ServerIpAddress { get; set; }
 
 Server IP address of the NFS share.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#server_ip_address GoogleHypercomputeclusterCluster#server_ip_address}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#server_ip_address | GoogleHypercomputeclusterCluster#server_ip_address}
 
 ---
 
@@ -3268,7 +3270,7 @@ public string MountOptions { get; set; }
 
 Options to mount the NFS share, as expected by fs_mntops field in fstab(5), for example: "rw,vers=4.1,nconnect=2,noatime".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#mount_options GoogleHypercomputeclusterCluster#mount_options}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#mount_options | GoogleHypercomputeclusterCluster#mount_options}
 
 ---
 
@@ -3308,7 +3310,7 @@ public string Bucket { get; set; }
 
 Name of the Cloud Storage bucket to create.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#bucket GoogleHypercomputeclusterCluster#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#bucket | GoogleHypercomputeclusterCluster#bucket}
 
 ---
 
@@ -3322,7 +3324,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclass 
 
 autoclass block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#autoclass GoogleHypercomputeclusterCluster#autoclass}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#autoclass | GoogleHypercomputeclusterCluster#autoclass}
 
 ---
 
@@ -3336,7 +3338,7 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchic
 
 hierarchical_namespace block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#hierarchical_namespace GoogleHypercomputeclusterCluster#hierarchical_namespace}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#hierarchical_namespace | GoogleHypercomputeclusterCluster#hierarchical_namespace}
 
 ---
 
@@ -3350,7 +3352,7 @@ public string StorageClass { get; set; }
 
 If set, uses the provided storage class as the bucket's default storage class. Possible values: STANDARD NEARLINE COLDLINE ARCHIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_class GoogleHypercomputeclusterCluster#storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#storage_class | GoogleHypercomputeclusterCluster#storage_class}
 
 ---
 
@@ -3386,7 +3388,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Enables Auto-class feature.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enabled GoogleHypercomputeclusterCluster#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enabled | GoogleHypercomputeclusterCluster#enabled}
 
 ---
 
@@ -3400,7 +3402,7 @@ public string TerminalStorageClass { get; set; }
 
 Terminal storage class of the autoclass bucket Possible values: NEARLINE ARCHIVE.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#terminal_storage_class GoogleHypercomputeclusterCluster#terminal_storage_class}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#terminal_storage_class | GoogleHypercomputeclusterCluster#terminal_storage_class}
 
 ---
 
@@ -3434,7 +3436,7 @@ public bool|IResolvable Enabled { get; set; }
 
 Enables hierarchical namespace setup for the bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enabled GoogleHypercomputeclusterCluster#enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#enabled | GoogleHypercomputeclusterCluster#enabled}
 
 ---
 
@@ -3476,7 +3478,7 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResourcesConfigNewFile
 
 file_shares block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#file_shares GoogleHypercomputeclusterCluster#file_shares}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#file_shares | GoogleHypercomputeclusterCluster#file_shares}
 
 ---
 
@@ -3490,7 +3492,7 @@ public string Filestore { get; set; }
 
 Name of the Filestore instance to create, in the format 'projects/{project}/locations/{location}/instances/{instance}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filestore GoogleHypercomputeclusterCluster#filestore}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filestore | GoogleHypercomputeclusterCluster#filestore}
 
 ---
 
@@ -3504,7 +3506,7 @@ public string Tier { get; set; }
 
 Service tier to use for the instance. Possible values: ZONAL REGIONAL Possible values: ["TIER_UNSPECIFIED", "ZONAL", "REGIONAL"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#tier GoogleHypercomputeclusterCluster#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#tier | GoogleHypercomputeclusterCluster#tier}
 
 ---
 
@@ -3518,7 +3520,7 @@ public string Description { get; set; }
 
 Description of the instance. Maximum of 2048 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description GoogleHypercomputeclusterCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description | GoogleHypercomputeclusterCluster#description}
 
 ---
 
@@ -3538,7 +3540,7 @@ Possible values:
 NFSV3
 NFSV41 Possible values: ["PROTOCOL_UNSPECIFIED", "NFSV3", "NFSV41"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#protocol GoogleHypercomputeclusterCluster#protocol}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#protocol | GoogleHypercomputeclusterCluster#protocol}
 
 ---
 
@@ -3574,7 +3576,7 @@ public string CapacityGb { get; set; }
 
 Size of the filestore in GB. Must be between 1024 and 102400, and must meet scalability requirements described at https://cloud.google.com/filestore/docs/service-tiers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#capacity_gb GoogleHypercomputeclusterCluster#capacity_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#capacity_gb | GoogleHypercomputeclusterCluster#capacity_gb}
 
 ---
 
@@ -3588,7 +3590,7 @@ public string FileShare { get; set; }
 
 Filestore share location.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#file_share GoogleHypercomputeclusterCluster#file_share}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#file_share | GoogleHypercomputeclusterCluster#file_share}
 
 ---
 
@@ -3630,7 +3632,7 @@ public string CapacityGb { get; set; }
 
 Storage capacity of the instance in gibibytes (GiB). Allowed values are between 18000 and 7632000.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#capacity_gb GoogleHypercomputeclusterCluster#capacity_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#capacity_gb | GoogleHypercomputeclusterCluster#capacity_gb}
 
 ---
 
@@ -3648,7 +3650,7 @@ This name is used by client-side tools,
 including when mounting the instance. Must be 8 characters or less and can
 only contain letters and numbers.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filesystem GoogleHypercomputeclusterCluster#filesystem}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#filesystem | GoogleHypercomputeclusterCluster#filesystem}
 
 ---
 
@@ -3662,7 +3664,7 @@ public string Lustre { get; set; }
 
 Name of the Managed Lustre instance to create, in the format 'projects/{project}/locations/{location}/instances/{instance}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#lustre GoogleHypercomputeclusterCluster#lustre}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#lustre | GoogleHypercomputeclusterCluster#lustre}
 
 ---
 
@@ -3676,7 +3678,7 @@ public string Description { get; set; }
 
 Description of the Managed Lustre instance. Maximum of 2048 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description GoogleHypercomputeclusterCluster#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#description | GoogleHypercomputeclusterCluster#description}
 
 ---
 
@@ -3695,7 +3697,7 @@ Valid values are 125, 250,
 capacities](https://cloud.google.com/managed-lustre/docs/create-instance#performance-tiers)
 for more information.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#per_unit_storage_throughput GoogleHypercomputeclusterCluster#per_unit_storage_throughput}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#per_unit_storage_throughput | GoogleHypercomputeclusterCluster#per_unit_storage_throughput}
 
 ---
 
@@ -3743,9 +3745,9 @@ new GoogleHypercomputeclusterClusterTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#create GoogleHypercomputeclusterCluster#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#delete GoogleHypercomputeclusterCluster#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#update GoogleHypercomputeclusterCluster#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#create \| GoogleHypercomputeclusterCluster#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#delete \| GoogleHypercomputeclusterCluster#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#update \| GoogleHypercomputeclusterCluster#update}. |
 
 ---
 
@@ -3757,7 +3759,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#create GoogleHypercomputeclusterCluster#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#create | GoogleHypercomputeclusterCluster#create}.
 
 ---
 
@@ -3769,7 +3771,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#delete GoogleHypercomputeclusterCluster#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#delete | GoogleHypercomputeclusterCluster#delete}.
 
 ---
 
@@ -3781,13 +3783,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#update GoogleHypercomputeclusterCluster#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_hypercomputecluster_cluster#update | GoogleHypercomputeclusterCluster#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstancesOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstancesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstancesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstancesOutputReference.Initializer"></a>
 
@@ -4133,6 +4137,8 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewFlexStartInstanc
 
 ### GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstancesOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstancesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstancesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstancesOutputReference.Initializer"></a>
 
 ```csharp
@@ -4455,6 +4461,8 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewOnDemandInstance
 
 ### GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstancesOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstancesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstancesOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstancesOutputReference.Initializer"></a>
 
 ```csharp
@@ -4761,6 +4769,8 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewReservedInstance
 
 
 ### GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstancesOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstancesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstancesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstancesOutputReference.Initializer"></a>
 
@@ -5112,6 +5122,8 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfigNewSpotInstances In
 
 
 ### GoogleHypercomputeclusterClusterComputeResourcesConfigOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesConfigOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesConfigOutputReference.Initializer"></a>
 
@@ -5530,6 +5542,8 @@ public GoogleHypercomputeclusterClusterComputeResourcesConfig InternalValue { ge
 
 ### GoogleHypercomputeclusterClusterComputeResourcesList <a name="GoogleHypercomputeclusterClusterComputeResourcesList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesList.Initializer"></a>
 
 ```csharp
@@ -5689,6 +5703,8 @@ public IResolvable|GoogleHypercomputeclusterClusterComputeResources[] InternalVa
 
 
 ### GoogleHypercomputeclusterClusterComputeResourcesOutputReference <a name="GoogleHypercomputeclusterClusterComputeResourcesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterComputeResourcesOutputReference.Initializer"></a>
 
@@ -6014,6 +6030,8 @@ public IResolvable|GoogleHypercomputeclusterClusterComputeResources InternalValu
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetworkOutputReference <a name="GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetworkOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetworkOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetworkOutputReference.Initializer"></a>
 
 ```csharp
@@ -6306,6 +6324,8 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfigExistingNetwork Int
 
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetworkOutputReference <a name="GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetworkOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetworkOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetworkOutputReference.Initializer"></a>
 
@@ -6606,6 +6626,8 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfigNewNetwork Internal
 
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesConfigOutputReference <a name="GoogleHypercomputeclusterClusterNetworkResourcesConfigOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesConfigOutputReference.Initializer"></a>
 
@@ -6940,6 +6962,8 @@ public GoogleHypercomputeclusterClusterNetworkResourcesConfig InternalValue { ge
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesList <a name="GoogleHypercomputeclusterClusterNetworkResourcesList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesList.Initializer"></a>
 
 ```csharp
@@ -7100,6 +7124,8 @@ public IResolvable|GoogleHypercomputeclusterClusterNetworkResources[] InternalVa
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesNetworkList <a name="GoogleHypercomputeclusterClusterNetworkResourcesNetworkList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesNetworkList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesNetworkList.Initializer"></a>
 
 ```csharp
@@ -7248,6 +7274,8 @@ public string Fqn { get; }
 
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesNetworkOutputReference <a name="GoogleHypercomputeclusterClusterNetworkResourcesNetworkOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesNetworkOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesNetworkOutputReference.Initializer"></a>
 
@@ -7537,6 +7565,8 @@ public GoogleHypercomputeclusterClusterNetworkResourcesNetwork InternalValue { g
 
 
 ### GoogleHypercomputeclusterClusterNetworkResourcesOutputReference <a name="GoogleHypercomputeclusterClusterNetworkResourcesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterNetworkResourcesOutputReference.Initializer"></a>
 
@@ -7880,6 +7910,8 @@ public IResolvable|GoogleHypercomputeclusterClusterNetworkResources InternalValu
 
 ### GoogleHypercomputeclusterClusterOrchestratorOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorOutputReference.Initializer"></a>
 
 ```csharp
@@ -8170,6 +8202,8 @@ public GoogleHypercomputeclusterClusterOrchestrator InternalValue { get; }
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDiskOutputReference.Initializer"></a>
 
@@ -8464,6 +8498,8 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesBootDisk Inter
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesList <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesList.Initializer"></a>
 
 ```csharp
@@ -8612,6 +8648,8 @@ public string Fqn { get; }
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstancesOutputReference.Initializer"></a>
 
@@ -8890,6 +8928,8 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesInstances Inte
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodesOutputReference.Initializer"></a>
 
@@ -9446,6 +9486,8 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmLoginNodes InternalValue
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstanceOutputReference.Initializer"></a>
 
 ```csharp
@@ -9795,6 +9837,8 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsComputeInstance 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsList <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsList.Initializer"></a>
 
 ```csharp
@@ -9954,6 +9998,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSets[] I
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsOutputReference.Initializer"></a>
 
@@ -10415,6 +10461,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSets Int
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsList.Initializer"></a>
 
 ```csharp
@@ -10574,6 +10622,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStor
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStorageConfigsOutputReference.Initializer"></a>
 
@@ -10885,6 +10935,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmNodeSetsStor
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmOutputReference.Initializer"></a>
 
@@ -11327,6 +11379,8 @@ public GoogleHypercomputeclusterClusterOrchestratorSlurm InternalValue { get; }
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsList <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsList.Initializer"></a>
 
 ```csharp
@@ -11486,6 +11540,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmPartitions[]
 
 
 ### GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsOutputReference <a name="GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterOrchestratorSlurmPartitionsOutputReference.Initializer"></a>
 
@@ -11798,6 +11854,8 @@ public IResolvable|GoogleHypercomputeclusterClusterOrchestratorSlurmPartitions I
 
 ### GoogleHypercomputeclusterClusterStorageResourcesBucketList <a name="GoogleHypercomputeclusterClusterStorageResourcesBucketList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesBucketList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesBucketList.Initializer"></a>
 
 ```csharp
@@ -11946,6 +12004,8 @@ public string Fqn { get; }
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesBucketOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesBucketOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesBucketOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesBucketOutputReference.Initializer"></a>
 
@@ -12225,6 +12285,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesBucket InternalValue { ge
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucketOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucketOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucketOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucketOutputReference.Initializer"></a>
 
 ```csharp
@@ -12495,6 +12557,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingBucket Inte
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestoreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestoreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestoreOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestoreOutputReference.Initializer"></a>
 
@@ -12767,6 +12831,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingFilestore I
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustreOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustreOutputReference.Initializer"></a>
 
 ```csharp
@@ -13037,6 +13103,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingLustre Inte
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfsOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfsOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfsOutputReference.Initializer"></a>
 
@@ -13360,6 +13428,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigExistingNfs Interna
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclassOutputReference.Initializer"></a>
 
 ```csharp
@@ -13660,6 +13730,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketAutoclass 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchicalNamespaceOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchicalNamespaceOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchicalNamespaceOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchicalNamespaceOutputReference.Initializer"></a>
 
 ```csharp
@@ -13937,6 +14009,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketHierarchic
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucketOutputReference.Initializer"></a>
 
@@ -14322,6 +14396,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewBucket InternalV
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesList <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesList.Initializer"></a>
 
 ```csharp
@@ -14481,6 +14557,8 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResourcesConfigNewFile
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreFileSharesOutputReference.Initializer"></a>
 
@@ -14792,6 +14870,8 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResourcesConfigNewFile
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestoreOutputReference.Initializer"></a>
 
@@ -15179,6 +15259,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewFilestore Intern
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustreOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustreOutputReference.Initializer"></a>
 
 ```csharp
@@ -15551,6 +15633,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfigNewLustre InternalV
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesConfigOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesConfigOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesConfigOutputReference.Initializer"></a>
 
@@ -16095,6 +16179,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesConfig InternalValue { ge
 
 ### GoogleHypercomputeclusterClusterStorageResourcesFilestoreList <a name="GoogleHypercomputeclusterClusterStorageResourcesFilestoreList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesFilestoreList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesFilestoreList.Initializer"></a>
 
 ```csharp
@@ -16243,6 +16329,8 @@ public string Fqn { get; }
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesFilestoreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesFilestoreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesFilestoreOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesFilestoreOutputReference.Initializer"></a>
 
@@ -16522,6 +16610,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesFilestore InternalValue {
 
 ### GoogleHypercomputeclusterClusterStorageResourcesList <a name="GoogleHypercomputeclusterClusterStorageResourcesList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesList.Initializer"></a>
 
 ```csharp
@@ -16682,6 +16772,8 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResources[] InternalVa
 
 ### GoogleHypercomputeclusterClusterStorageResourcesLustreList <a name="GoogleHypercomputeclusterClusterStorageResourcesLustreList" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesLustreList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesLustreList.Initializer"></a>
 
 ```csharp
@@ -16830,6 +16922,8 @@ public string Fqn { get; }
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesLustreOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesLustreOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesLustreOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesLustreOutputReference.Initializer"></a>
 
@@ -17108,6 +17202,8 @@ public GoogleHypercomputeclusterClusterStorageResourcesLustre InternalValue { ge
 
 
 ### GoogleHypercomputeclusterClusterStorageResourcesOutputReference <a name="GoogleHypercomputeclusterClusterStorageResourcesOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterStorageResourcesOutputReference.Initializer"></a>
 
@@ -17465,6 +17561,8 @@ public IResolvable|GoogleHypercomputeclusterClusterStorageResources InternalValu
 
 
 ### GoogleHypercomputeclusterClusterTimeoutsOutputReference <a name="GoogleHypercomputeclusterClusterTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleHypercomputeclusterCluster.GoogleHypercomputeclusterClusterTimeoutsOutputReference.Initializer"></a>
 

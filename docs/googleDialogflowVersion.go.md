@@ -4,7 +4,9 @@
 
 ### GoogleDialogflowVersion <a name="GoogleDialogflowVersion" id="@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version google_dialogflow_version}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version | google_dialogflow_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersion.Initializer"></a>
 
@@ -572,7 +574,7 @@ The construct id used in the generated config for the GoogleDialogflowVersion to
 
 The id of the existing GoogleDialogflowVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -946,7 +948,7 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledi
 | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.description">Description</a></code> | <code>*string</code> | The developer-provided description of this version. |
-| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#id GoogleDialogflowVersion#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#id \| GoogleDialogflowVersion#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.parent">Parent</a></code> | <code>*string</code> | The Flow to create an Version for. Format: projects/<Project ID>/agent. |
 | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts">GoogleDialogflowVersionTimeouts</a></code> | timeouts block. |
 
@@ -1039,7 +1041,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#deletion_policy GoogleDialogflowVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#deletion_policy | GoogleDialogflowVersion#deletion_policy}
 
 ---
 
@@ -1053,7 +1055,7 @@ Description *string
 
 The developer-provided description of this version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#description GoogleDialogflowVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#description | GoogleDialogflowVersion#description}
 
 ---
 
@@ -1065,7 +1067,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#id GoogleDialogflowVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#id | GoogleDialogflowVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1082,7 +1084,7 @@ Parent *string
 
 The Flow to create an Version for. Format: projects/<Project ID>/agent.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#parent GoogleDialogflowVersion#parent}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#parent | GoogleDialogflowVersion#parent}
 
 ---
 
@@ -1096,7 +1098,7 @@ Timeouts GoogleDialogflowVersionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#timeouts GoogleDialogflowVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#timeouts | GoogleDialogflowVersion#timeouts}
 
 ---
 
@@ -1118,9 +1120,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/dialogflow/v23/googledi
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#create GoogleDialogflowVersion#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#delete GoogleDialogflowVersion#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#update GoogleDialogflowVersion#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#create \| GoogleDialogflowVersion#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#delete \| GoogleDialogflowVersion#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeouts.property.update">Update</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#update \| GoogleDialogflowVersion#update}. |
 
 ---
 
@@ -1132,7 +1134,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#create GoogleDialogflowVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#create | GoogleDialogflowVersion#create}.
 
 ---
 
@@ -1144,7 +1146,7 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#delete GoogleDialogflowVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#delete | GoogleDialogflowVersion#delete}.
 
 ---
 
@@ -1156,13 +1158,15 @@ Update *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#update GoogleDialogflowVersion#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_dialogflow_version#update | GoogleDialogflowVersion#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleDialogflowVersionTimeoutsOutputReference <a name="GoogleDialogflowVersionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDialogflowVersion.GoogleDialogflowVersionTimeoutsOutputReference.Initializer"></a>
 

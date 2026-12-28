@@ -4,7 +4,9 @@
 
 ### GoogleDesignCenterSpaceIamMember <a name="GoogleDesignCenterSpaceIamMember" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member google_design_center_space_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member | google_design_center_space_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer"></a>
 
@@ -42,13 +44,13 @@ googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember(
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member GoogleDesignCenterSpaceIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role GoogleDesignCenterSpaceIamMember#role}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.spaceId">space_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id GoogleDesignCenterSpaceIamMember#space_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member \| GoogleDesignCenterSpaceIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role \| GoogleDesignCenterSpaceIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.spaceId">space_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id \| GoogleDesignCenterSpaceIamMember#space_id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition">GoogleDesignCenterSpaceIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id GoogleDesignCenterSpaceIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location GoogleDesignCenterSpaceIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project GoogleDesignCenterSpaceIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id \| GoogleDesignCenterSpaceIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location \| GoogleDesignCenterSpaceIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project \| GoogleDesignCenterSpaceIamMember#project}. |
 
 ---
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member GoogleDesignCenterSpaceIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member | GoogleDesignCenterSpaceIamMember#member}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role GoogleDesignCenterSpaceIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role | GoogleDesignCenterSpaceIamMember#role}.
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id GoogleDesignCenterSpaceIamMember#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id | GoogleDesignCenterSpaceIamMember#space_id}.
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#condition GoogleDesignCenterSpaceIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#condition | GoogleDesignCenterSpaceIamMember#condition}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id GoogleDesignCenterSpaceIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id | GoogleDesignCenterSpaceIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -161,7 +163,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location GoogleDesignCenterSpaceIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location | GoogleDesignCenterSpaceIamMember#location}.
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project GoogleDesignCenterSpaceIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project | GoogleDesignCenterSpaceIamMember#project}.
 
 ---
 
@@ -610,7 +612,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression GoogleDesignCenterSpaceIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression | GoogleDesignCenterSpaceIamMember#expression}.
 
 ---
 
@@ -618,7 +620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title GoogleDesignCenterSpaceIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title | GoogleDesignCenterSpaceIamMember#title}.
 
 ---
 
@@ -626,7 +628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description GoogleDesignCenterSpaceIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description | GoogleDesignCenterSpaceIamMember#description}.
 
 ---
 
@@ -768,7 +770,7 @@ The construct id used in the generated config for the GoogleDesignCenterSpaceIam
 
 The id of the existing GoogleDesignCenterSpaceIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1146,9 +1148,9 @@ googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression GoogleDesignCenterSpaceIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title GoogleDesignCenterSpaceIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description GoogleDesignCenterSpaceIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression \| GoogleDesignCenterSpaceIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title \| GoogleDesignCenterSpaceIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description \| GoogleDesignCenterSpaceIamMember#description}. |
 
 ---
 
@@ -1160,7 +1162,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression GoogleDesignCenterSpaceIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#expression | GoogleDesignCenterSpaceIamMember#expression}.
 
 ---
 
@@ -1172,7 +1174,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title GoogleDesignCenterSpaceIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#title | GoogleDesignCenterSpaceIamMember#title}.
 
 ---
 
@@ -1184,7 +1186,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description GoogleDesignCenterSpaceIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#description | GoogleDesignCenterSpaceIamMember#description}.
 
 ---
 
@@ -1224,13 +1226,13 @@ googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member GoogleDesignCenterSpaceIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role GoogleDesignCenterSpaceIamMember#role}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.spaceId">space_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id GoogleDesignCenterSpaceIamMember#space_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member \| GoogleDesignCenterSpaceIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role \| GoogleDesignCenterSpaceIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.spaceId">space_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id \| GoogleDesignCenterSpaceIamMember#space_id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberCondition">GoogleDesignCenterSpaceIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id GoogleDesignCenterSpaceIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location GoogleDesignCenterSpaceIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project GoogleDesignCenterSpaceIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id \| GoogleDesignCenterSpaceIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location \| GoogleDesignCenterSpaceIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project \| GoogleDesignCenterSpaceIamMember#project}. |
 
 ---
 
@@ -1312,7 +1314,7 @@ member: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member GoogleDesignCenterSpaceIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#member | GoogleDesignCenterSpaceIamMember#member}.
 
 ---
 
@@ -1324,7 +1326,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role GoogleDesignCenterSpaceIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#role | GoogleDesignCenterSpaceIamMember#role}.
 
 ---
 
@@ -1336,7 +1338,7 @@ space_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id GoogleDesignCenterSpaceIamMember#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#space_id | GoogleDesignCenterSpaceIamMember#space_id}.
 
 ---
 
@@ -1350,7 +1352,7 @@ condition: GoogleDesignCenterSpaceIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#condition GoogleDesignCenterSpaceIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#condition | GoogleDesignCenterSpaceIamMember#condition}
 
 ---
 
@@ -1362,7 +1364,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id GoogleDesignCenterSpaceIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#id | GoogleDesignCenterSpaceIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1377,7 +1379,7 @@ location: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location GoogleDesignCenterSpaceIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#location | GoogleDesignCenterSpaceIamMember#location}.
 
 ---
 
@@ -1389,13 +1391,15 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project GoogleDesignCenterSpaceIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_member#project | GoogleDesignCenterSpaceIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleDesignCenterSpaceIamMemberConditionOutputReference <a name="GoogleDesignCenterSpaceIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamMember.GoogleDesignCenterSpaceIamMemberConditionOutputReference.Initializer"></a>
 

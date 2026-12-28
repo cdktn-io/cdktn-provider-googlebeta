@@ -4,7 +4,9 @@
 
 ### GoogleCesAppVersion <a name="GoogleCesAppVersion" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version google_ces_app_version}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version | google_ces_app_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the GoogleCesAppVersion to imp
 
 The id of the existing GoogleCesAppVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1071,8 +1073,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesappver
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>*string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.description">Description</a></code> | <code>*string</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.displayName">DisplayName</a></code> | <code>*string</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id \| GoogleCesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project \| GoogleCesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts">GoogleCesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1157,7 +1159,7 @@ App *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app GoogleCesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app | GoogleCesAppVersion#app}
 
 ---
 
@@ -1174,7 +1176,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id GoogleCesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id | GoogleCesAppVersion#app_version_id}
 
 ---
 
@@ -1188,7 +1190,7 @@ Location *string
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location GoogleCesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location | GoogleCesAppVersion#location}
 
 ---
 
@@ -1209,7 +1211,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy GoogleCesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy | GoogleCesAppVersion#deletion_policy}
 
 ---
 
@@ -1223,7 +1225,7 @@ Description *string
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description GoogleCesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description | GoogleCesAppVersion#description}
 
 ---
 
@@ -1237,7 +1239,7 @@ DisplayName *string
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name GoogleCesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name | GoogleCesAppVersion#display_name}
 
 ---
 
@@ -1249,7 +1251,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id | GoogleCesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1264,7 +1266,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project | GoogleCesAppVersion#project}.
 
 ---
 
@@ -1278,7 +1280,7 @@ Timeouts GoogleCesAppVersionTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts GoogleCesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts | GoogleCesAppVersion#timeouts}
 
 ---
 
@@ -2898,8 +2900,8 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/ces/v23/googlecesappver
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">Create</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create \| GoogleCesAppVersion#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">Delete</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete \| GoogleCesAppVersion#delete}. |
 
 ---
 
@@ -2911,7 +2913,7 @@ Create *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create | GoogleCesAppVersion#create}.
 
 ---
 
@@ -2923,13 +2925,15 @@ Delete *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete | GoogleCesAppVersion#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList.Initializer"></a>
 
@@ -3079,6 +3083,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference.Initializer"></a>
 
@@ -3391,6 +3397,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsAfterToolCallbacks
 
 ### GoogleCesAppVersionSnapshotAgentsList <a name="GoogleCesAppVersionSnapshotAgentsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList.Initializer"></a>
 
 ```go
@@ -3540,6 +3548,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentList <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList.Initializer"></a>
 
 ```go
@@ -3688,6 +3698,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference.Initializer"></a>
 
@@ -3955,6 +3967,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsLlmAgent
 
 
 ### GoogleCesAppVersionSnapshotAgentsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference.Initializer"></a>
 
@@ -4465,6 +4479,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgents
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList.Initializer"></a>
 
 ```go
@@ -4613,6 +4629,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference.Initializer"></a>
 
@@ -4947,6 +4965,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgent
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsList <a name="GoogleCesAppVersionSnapshotAgentsToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList.Initializer"></a>
 
 ```go
@@ -5095,6 +5115,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference.Initializer"></a>
 
@@ -5385,6 +5407,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsToolsets
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList.Initializer"></a>
 
 ```go
@@ -5533,6 +5557,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference.Initializer"></a>
 
@@ -5812,6 +5838,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministic
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList.Initializer"></a>
 
 ```go
@@ -5960,6 +5988,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference.Initializer"></a>
 
@@ -6250,6 +6280,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministic
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList.Initializer"></a>
 
 ```go
@@ -6398,6 +6430,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference.Initializer"></a>
 
@@ -6677,6 +6711,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministic
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList.Initializer"></a>
 
 ```go
@@ -6825,6 +6861,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference.Initializer"></a>
 
@@ -7104,6 +7142,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlanne
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList.Initializer"></a>
 
 ```go
@@ -7252,6 +7292,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference.Initializer"></a>
 
@@ -7564,6 +7606,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAgentsTransferRules
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList.Initializer"></a>
 
 ```go
@@ -7712,6 +7756,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference.Initializer"></a>
 
@@ -8013,6 +8059,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientS
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList.Initializer"></a>
 
 ```go
@@ -8161,6 +8209,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference.Initializer"></a>
 
@@ -8440,6 +8490,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInC
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList.Initializer"></a>
 
 ```go
@@ -8588,6 +8640,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference.Initializer"></a>
 
@@ -8900,6 +8954,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppAudioProcessingConfig
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList.Initializer"></a>
 
 ```go
@@ -9048,6 +9104,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference.Initializer"></a>
 
@@ -9349,6 +9407,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesi
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsList <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList.Initializer"></a>
 
 ```go
@@ -9497,6 +9557,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference.Initializer"></a>
 
@@ -9798,6 +9860,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppClientCertificateSettings
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList.Initializer"></a>
 
 ```go
@@ -9946,6 +10010,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference.Initializer"></a>
 
@@ -10236,6 +10302,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDataStoreSettingsEngines
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList.Initializer"></a>
 
 ```go
@@ -10384,6 +10452,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference.Initializer"></a>
 
@@ -10663,6 +10733,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDataStoreSettings
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList.Initializer"></a>
 
 ```go
@@ -10811,6 +10883,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference.Initializer"></a>
 
@@ -11156,6 +11230,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDefaultChannelProfile
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList.Initializer"></a>
 
 ```go
@@ -11304,6 +11380,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
@@ -11583,6 +11661,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaP
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList.Initializer"></a>
 
 ```go
@@ -11731,6 +11811,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
@@ -12032,6 +12114,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidge
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList.Initializer"></a>
 
 ```go
@@ -12180,6 +12264,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
@@ -12514,6 +12600,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsapp
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList.Initializer"></a>
 
 ```go
@@ -12662,6 +12750,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference.Initializer"></a>
 
@@ -12941,6 +13031,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessi
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList.Initializer"></a>
 
 ```go
@@ -13089,6 +13181,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference.Initializer"></a>
 
@@ -13379,6 +13473,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallback
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList.Initializer"></a>
 
 ```go
@@ -13527,6 +13623,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference.Initializer"></a>
 
@@ -13828,6 +13926,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppErrorHandlingSettings
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList.Initializer"></a>
 
 ```go
@@ -13976,6 +14076,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14255,6 +14357,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGo
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```go
@@ -14403,6 +14507,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14704,6 +14810,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGo
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList.Initializer"></a>
 
 ```go
@@ -14852,6 +14960,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference.Initializer"></a>
 
@@ -15131,6 +15241,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGo
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList.Initializer"></a>
 
 ```go
@@ -15279,6 +15391,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -15580,6 +15694,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGo
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```go
@@ -15728,6 +15844,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -16029,6 +16147,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholds
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsList <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList.Initializer"></a>
 
 ```go
@@ -16177,6 +16297,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference.Initializer"></a>
 
@@ -16489,6 +16611,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLanguageSettings
 
 ### GoogleCesAppVersionSnapshotAppList <a name="GoogleCesAppVersionSnapshotAppList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList.Initializer"></a>
 
 ```go
@@ -16638,6 +16762,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList.Initializer"></a>
 
 ```go
@@ -16786,6 +16912,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference.Initializer"></a>
 
@@ -17076,6 +17204,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecording
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList.Initializer"></a>
 
 ```go
@@ -17224,6 +17354,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference.Initializer"></a>
 
@@ -17525,6 +17657,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExport
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList.Initializer"></a>
 
 ```go
@@ -17673,6 +17807,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference.Initializer"></a>
 
@@ -17952,6 +18088,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSe
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList.Initializer"></a>
 
 ```go
@@ -18100,6 +18238,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference.Initializer"></a>
 
@@ -18390,6 +18530,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLo
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList.Initializer"></a>
 
 ```go
@@ -18539,6 +18681,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList.Initializer"></a>
 
 ```go
@@ -18687,6 +18831,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference.Initializer"></a>
 
@@ -18965,6 +19111,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysis
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference.Initializer"></a>
 
@@ -19299,6 +19447,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettings
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList.Initializer"></a>
 
 ```go
@@ -19447,6 +19597,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference.Initializer"></a>
 
@@ -19748,6 +19900,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfi
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsList <a name="GoogleCesAppVersionSnapshotAppModelSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList.Initializer"></a>
 
 ```go
@@ -19896,6 +20050,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppModelSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference.Initializer"></a>
 
@@ -20185,6 +20341,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppModelSettings
 
 
 ### GoogleCesAppVersionSnapshotAppOutputReference <a name="GoogleCesAppVersionSnapshotAppOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference.Initializer"></a>
 
@@ -20706,6 +20864,8 @@ func InternalValue() GoogleCesAppVersionSnapshotApp
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsList <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList.Initializer"></a>
 
 ```go
@@ -20854,6 +21014,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference.Initializer"></a>
 
@@ -21133,6 +21295,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppTimeZoneSettings
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsList <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList.Initializer"></a>
 
 ```go
@@ -21281,6 +21445,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference.Initializer"></a>
 
@@ -21582,6 +21748,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppVariableDeclarations
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsList <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList.Initializer"></a>
 
 ```go
@@ -21730,6 +21898,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference.Initializer"></a>
 
@@ -22009,6 +22179,8 @@ func InternalValue() GoogleCesAppVersionSnapshotAppVpcScSettings
 
 ### GoogleCesAppVersionSnapshotExamplesList <a name="GoogleCesAppVersionSnapshotExamplesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList.Initializer"></a>
 
 ```go
@@ -22158,6 +22330,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList.Initializer"></a>
 
 ```go
@@ -22306,6 +22480,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference.Initializer"></a>
 
@@ -22596,6 +22772,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTrans
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList.Initializer"></a>
 
 ```go
@@ -22744,6 +22922,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference.Initializer"></a>
 
@@ -23034,6 +23214,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunksImage
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList.Initializer"></a>
 
 ```go
@@ -23182,6 +23364,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference.Initializer"></a>
 
@@ -23516,6 +23700,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunks
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList.Initializer"></a>
 
 ```go
@@ -23664,6 +23850,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference.Initializer"></a>
 
@@ -23987,6 +24175,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCall
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList.Initializer"></a>
 
 ```go
@@ -24135,6 +24325,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference.Initializer"></a>
 
@@ -24425,6 +24617,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallTo
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList.Initializer"></a>
 
 ```go
@@ -24573,6 +24767,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference.Initializer"></a>
 
@@ -24896,6 +25092,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessagesChunksToolRespon
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesList <a name="GoogleCesAppVersionSnapshotExamplesMessagesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList.Initializer"></a>
 
 ```go
@@ -25044,6 +25242,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference.Initializer"></a>
 
@@ -25333,6 +25533,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamplesMessages
 
 
 ### GoogleCesAppVersionSnapshotExamplesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference.Initializer"></a>
 
@@ -25700,6 +25902,8 @@ func InternalValue() GoogleCesAppVersionSnapshotExamples
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList.Initializer"></a>
 
 ```go
@@ -25848,6 +26052,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference.Initializer"></a>
 
@@ -26127,6 +26333,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswer
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionList <a name="GoogleCesAppVersionSnapshotGuardrailsActionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList.Initializer"></a>
 
 ```go
@@ -26275,6 +26483,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference.Initializer"></a>
 
@@ -26576,6 +26786,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsAction
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList.Initializer"></a>
 
 ```go
@@ -26724,6 +26936,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference.Initializer"></a>
 
@@ -27003,6 +27217,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediate
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList.Initializer"></a>
 
 ```go
@@ -27151,6 +27367,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference.Initializer"></a>
 
@@ -27441,6 +27659,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediate
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList.Initializer"></a>
 
 ```go
@@ -27589,6 +27809,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference.Initializer"></a>
 
@@ -27868,6 +28090,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsActionTransferAgent
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList.Initializer"></a>
 
 ```go
@@ -28016,6 +28240,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference.Initializer"></a>
 
@@ -28328,6 +28554,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsCodeCallback
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterList <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList.Initializer"></a>
 
 ```go
@@ -28476,6 +28704,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference.Initializer"></a>
 
@@ -28799,6 +29029,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsContentFilter
 
 ### GoogleCesAppVersionSnapshotGuardrailsList <a name="GoogleCesAppVersionSnapshotGuardrailsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList.Initializer"></a>
 
 ```go
@@ -28948,6 +29180,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList.Initializer"></a>
 
 ```go
@@ -29096,6 +29330,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference.Initializer"></a>
 
@@ -29419,6 +29655,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsLlmPolicy
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList.Initializer"></a>
 
 ```go
@@ -29567,6 +29805,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference.Initializer"></a>
 
@@ -29846,6 +30086,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefau
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList.Initializer"></a>
 
 ```go
@@ -29994,6 +30236,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference.Initializer"></a>
 
@@ -30295,6 +30539,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurity
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList.Initializer"></a>
 
 ```go
@@ -30443,6 +30689,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference.Initializer"></a>
 
@@ -30722,6 +30970,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsModelSafety
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList.Initializer"></a>
 
 ```go
@@ -30870,6 +31120,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference.Initializer"></a>
 
@@ -31159,6 +31411,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySetti
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference.Initializer"></a>
 
@@ -31570,6 +31824,8 @@ func InternalValue() GoogleCesAppVersionSnapshotGuardrails
 
 ### GoogleCesAppVersionSnapshotList <a name="GoogleCesAppVersionSnapshotList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList.Initializer"></a>
 
 ```go
@@ -31718,6 +31974,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotOutputReference <a name="GoogleCesAppVersionSnapshotOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference.Initializer"></a>
 
@@ -32052,6 +32310,8 @@ func InternalValue() GoogleCesAppVersionSnapshot
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList.Initializer"></a>
 
 ```go
@@ -32200,6 +32460,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference.Initializer"></a>
 
@@ -32512,6 +32774,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsClientFunction
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList.Initializer"></a>
 
 ```go
@@ -32660,6 +32924,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference.Initializer"></a>
 
@@ -33082,6 +33348,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsClientFunctionResponse
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList.Initializer"></a>
 
 ```go
@@ -33230,6 +33498,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference.Initializer"></a>
 
@@ -33520,6 +33790,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecs
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList.Initializer"></a>
 
 ```go
@@ -33668,6 +33940,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference.Initializer"></a>
 
@@ -33958,6 +34232,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList.Initializer"></a>
 
 ```go
@@ -34106,6 +34382,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference.Initializer"></a>
 
@@ -34418,6 +34696,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList.Initializer"></a>
 
 ```go
@@ -34566,6 +34846,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference.Initializer"></a>
 
@@ -34867,6 +35149,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList.Initializer"></a>
 
 ```go
@@ -35015,6 +35299,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference.Initializer"></a>
 
@@ -35294,6 +35580,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList.Initializer"></a>
 
 ```go
@@ -35442,6 +35730,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference.Initializer"></a>
 
@@ -35743,6 +36033,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDa
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList.Initializer"></a>
 
 ```go
@@ -35891,6 +36183,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference.Initializer"></a>
 
@@ -36225,6 +36519,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDa
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList.Initializer"></a>
 
 ```go
@@ -36373,6 +36669,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference.Initializer"></a>
 
@@ -36663,6 +36961,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDa
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList.Initializer"></a>
 
 ```go
@@ -36811,6 +37111,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference.Initializer"></a>
 
@@ -37112,6 +37414,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSource
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList.Initializer"></a>
 
 ```go
@@ -37261,6 +37565,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList.Initializer"></a>
 
 ```go
@@ -37409,6 +37715,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference.Initializer"></a>
 
@@ -37699,6 +38007,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfig
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList.Initializer"></a>
 
 ```go
@@ -37847,6 +38157,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference.Initializer"></a>
 
@@ -38159,6 +38471,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfig
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList.Initializer"></a>
 
 ```go
@@ -38307,6 +38621,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference.Initializer"></a>
 
@@ -38607,6 +38923,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfig
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference.Initializer"></a>
 
@@ -38941,6 +39259,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsDataStoreTool
 
 ### GoogleCesAppVersionSnapshotToolsetsList <a name="GoogleCesAppVersionSnapshotToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList.Initializer"></a>
 
 ```go
@@ -39090,6 +39410,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList.Initializer"></a>
 
 ```go
@@ -39238,6 +39560,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference.Initializer"></a>
 
@@ -39517,6 +39841,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthent
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList.Initializer"></a>
 
 ```go
@@ -39665,6 +39991,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference.Initializer"></a>
 
@@ -39988,6 +40316,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthent
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList.Initializer"></a>
 
 ```go
@@ -40136,6 +40466,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference.Initializer"></a>
 
@@ -40469,6 +40801,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsetsOpenApiToolset
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference.Initializer"></a>
 
@@ -40825,6 +41159,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsets
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolList <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList.Initializer"></a>
 
 ```go
@@ -40973,6 +41309,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference.Initializer"></a>
 
@@ -41274,6 +41612,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsGoogleSearchTool
 
 ### GoogleCesAppVersionSnapshotToolsList <a name="GoogleCesAppVersionSnapshotToolsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList.Initializer"></a>
 
 ```go
@@ -41423,6 +41763,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList.Initializer"></a>
 
 ```go
@@ -41571,6 +41913,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference.Initializer"></a>
 
@@ -41872,6 +42216,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticatio
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList.Initializer"></a>
 
 ```go
@@ -42021,6 +42367,8 @@ func Fqn() *string
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList.Initializer"></a>
 
 ```go
@@ -42169,6 +42517,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference.Initializer"></a>
 
@@ -42492,6 +42842,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticatio
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference.Initializer"></a>
 
 ```go
@@ -42803,6 +43155,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticatio
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList.Initializer"></a>
 
 ```go
@@ -42951,6 +43305,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference.Initializer"></a>
 
@@ -43230,6 +43586,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticatio
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList.Initializer"></a>
 
 ```go
@@ -43378,6 +43736,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference.Initializer"></a>
 
@@ -43734,6 +44094,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiTool
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList.Initializer"></a>
 
 ```go
@@ -43882,6 +44244,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference.Initializer"></a>
 
@@ -44161,6 +44525,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectory
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList.Initializer"></a>
 
 ```go
@@ -44309,6 +44675,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference.Initializer"></a>
 
@@ -44599,6 +44967,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList.Initializer"></a>
 
 ```go
@@ -44747,6 +45117,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference.Initializer"></a>
 
@@ -45025,6 +45397,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfig
 
 
 ### GoogleCesAppVersionSnapshotToolsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference.Initializer"></a>
 
@@ -45436,6 +45810,8 @@ func InternalValue() GoogleCesAppVersionSnapshotTools
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionList <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList.Initializer"></a>
 
 ```go
@@ -45584,6 +45960,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference.Initializer"></a>
 
@@ -45885,6 +46263,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsPythonFunction
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolList <a name="GoogleCesAppVersionSnapshotToolsSystemToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList"></a>
 
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList.Initializer"></a>
 
 ```go
@@ -46033,6 +46413,8 @@ func Fqn() *string
 
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsSystemToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference.Initializer"></a>
 
@@ -46322,6 +46704,8 @@ func InternalValue() GoogleCesAppVersionSnapshotToolsSystemTool
 
 
 ### GoogleCesAppVersionTimeoutsOutputReference <a name="GoogleCesAppVersionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference.Initializer"></a>
 

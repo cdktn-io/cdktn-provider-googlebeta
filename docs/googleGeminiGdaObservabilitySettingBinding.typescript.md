@@ -4,7 +4,9 @@
 
 ### GoogleGeminiGdaObservabilitySettingBinding <a name="GoogleGeminiGdaObservabilitySettingBinding" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding google_gemini_gda_observability_setting_binding}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding | google_gemini_gda_observability_setting_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBinding.Initializer"></a>
 
@@ -586,7 +588,7 @@ The construct id used in the generated config for the GoogleGeminiGdaObservabili
 
 The id of the existing GoogleGeminiGdaObservabilitySettingBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1081,11 +1083,11 @@ const googleGeminiGdaObservabilitySettingBindingConfig: googleGeminiGdaObservabi
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.settingBindingId">settingBindingId</a></code> | <code>string</code> | Id of the setting binding. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.target">target</a></code> | <code>string</code> | Target of the binding. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#id GoogleGeminiGdaObservabilitySettingBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#id \| GoogleGeminiGdaObservabilitySettingBinding#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.labels">labels</a></code> | <code>{[ key: string ]: string}</code> | Labels as key value pairs. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.location">location</a></code> | <code>string</code> | Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.product">product</a></code> | <code>string</code> | Product type of the setting binding. Values include GEMINI_IN_LOOKER. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gdaObservabilitySettings.settingBindings) for a complete list. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#project GoogleGeminiGdaObservabilitySettingBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#project \| GoogleGeminiGdaObservabilitySettingBinding#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts">GoogleGeminiGdaObservabilitySettingBindingTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1170,7 +1172,7 @@ public readonly gdaObservabilitySettingId: string;
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#gda_observability_setting_id GoogleGeminiGdaObservabilitySettingBinding#gda_observability_setting_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#gda_observability_setting_id | GoogleGeminiGdaObservabilitySettingBinding#gda_observability_setting_id}
 
 ---
 
@@ -1184,7 +1186,7 @@ public readonly settingBindingId: string;
 
 Id of the setting binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#setting_binding_id GoogleGeminiGdaObservabilitySettingBinding#setting_binding_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#setting_binding_id | GoogleGeminiGdaObservabilitySettingBinding#setting_binding_id}
 
 ---
 
@@ -1198,7 +1200,7 @@ public readonly target: string;
 
 Target of the binding.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#target GoogleGeminiGdaObservabilitySettingBinding#target}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#target | GoogleGeminiGdaObservabilitySettingBinding#target}
 
 ---
 
@@ -1220,7 +1222,7 @@ management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#deletion_policy GoogleGeminiGdaObservabilitySettingBinding#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#deletion_policy | GoogleGeminiGdaObservabilitySettingBinding#deletion_policy}
 
 ---
 
@@ -1232,7 +1234,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#id GoogleGeminiGdaObservabilitySettingBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#id | GoogleGeminiGdaObservabilitySettingBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1252,7 +1254,7 @@ Labels as key value pairs.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#labels GoogleGeminiGdaObservabilitySettingBinding#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#labels | GoogleGeminiGdaObservabilitySettingBinding#labels}
 
 ---
 
@@ -1266,7 +1268,7 @@ public readonly location: string;
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#location GoogleGeminiGdaObservabilitySettingBinding#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#location | GoogleGeminiGdaObservabilitySettingBinding#location}
 
 ---
 
@@ -1280,7 +1282,7 @@ public readonly product: string;
 
 Product type of the setting binding. Values include GEMINI_IN_LOOKER. See [product reference](https://cloud.google.com/gemini/docs/api/reference/rest/v1/projects.locations.gdaObservabilitySettings.settingBindings) for a complete list.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#product GoogleGeminiGdaObservabilitySettingBinding#product}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#product | GoogleGeminiGdaObservabilitySettingBinding#product}
 
 ---
 
@@ -1292,7 +1294,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#project GoogleGeminiGdaObservabilitySettingBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#project | GoogleGeminiGdaObservabilitySettingBinding#project}.
 
 ---
 
@@ -1306,7 +1308,7 @@ public readonly timeouts: GoogleGeminiGdaObservabilitySettingBindingTimeouts;
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#timeouts GoogleGeminiGdaObservabilitySettingBinding#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#timeouts | GoogleGeminiGdaObservabilitySettingBinding#timeouts}
 
 ---
 
@@ -1324,9 +1326,9 @@ const googleGeminiGdaObservabilitySettingBindingTimeouts: googleGeminiGdaObserva
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#create GoogleGeminiGdaObservabilitySettingBinding#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#delete GoogleGeminiGdaObservabilitySettingBinding#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#update GoogleGeminiGdaObservabilitySettingBinding#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.create">create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#create \| GoogleGeminiGdaObservabilitySettingBinding#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.delete">delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#delete \| GoogleGeminiGdaObservabilitySettingBinding#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeouts.property.update">update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#update \| GoogleGeminiGdaObservabilitySettingBinding#update}. |
 
 ---
 
@@ -1338,7 +1340,7 @@ public readonly create: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#create GoogleGeminiGdaObservabilitySettingBinding#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#create | GoogleGeminiGdaObservabilitySettingBinding#create}.
 
 ---
 
@@ -1350,7 +1352,7 @@ public readonly delete: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#delete GoogleGeminiGdaObservabilitySettingBinding#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#delete | GoogleGeminiGdaObservabilitySettingBinding#delete}.
 
 ---
 
@@ -1362,13 +1364,15 @@ public readonly update: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#update GoogleGeminiGdaObservabilitySettingBinding#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_gemini_gda_observability_setting_binding#update | GoogleGeminiGdaObservabilitySettingBinding#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleGeminiGdaObservabilitySettingBindingTimeoutsOutputReference <a name="GoogleGeminiGdaObservabilitySettingBindingTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleGeminiGdaObservabilitySettingBinding.GoogleGeminiGdaObservabilitySettingBindingTimeoutsOutputReference.Initializer"></a>
 

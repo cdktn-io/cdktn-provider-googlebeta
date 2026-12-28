@@ -4,7 +4,9 @@
 
 ### GoogleIapAgentRegistryIamMember <a name="GoogleIapAgentRegistryIamMember" id="@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member google_iap_agent_registry_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member | google_iap_agent_registry_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleIapAgentRegistryIamM
 
 The id of the existing GoogleIapAgentRegistryIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapagentr
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#expression GoogleIapAgentRegistryIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#title GoogleIapAgentRegistryIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#description GoogleIapAgentRegistryIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#expression \| GoogleIapAgentRegistryIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#title \| GoogleIapAgentRegistryIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#description \| GoogleIapAgentRegistryIamMember#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#expression GoogleIapAgentRegistryIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#expression | GoogleIapAgentRegistryIamMember#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#title GoogleIapAgentRegistryIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#title | GoogleIapAgentRegistryIamMember#title}.
 
 ---
 
@@ -952,7 +954,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#description GoogleIapAgentRegistryIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#description | GoogleIapAgentRegistryIamMember#description}.
 
 ---
 
@@ -991,12 +993,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapagentr
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#location GoogleIapAgentRegistryIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#member GoogleIapAgentRegistryIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#role GoogleIapAgentRegistryIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#location \| GoogleIapAgentRegistryIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#member \| GoogleIapAgentRegistryIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#role \| GoogleIapAgentRegistryIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberCondition">GoogleIapAgentRegistryIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#id GoogleIapAgentRegistryIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#project GoogleIapAgentRegistryIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#id \| GoogleIapAgentRegistryIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#project \| GoogleIapAgentRegistryIamMember#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#location GoogleIapAgentRegistryIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#location | GoogleIapAgentRegistryIamMember#location}.
 
 ---
 
@@ -1090,7 +1092,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#member GoogleIapAgentRegistryIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#member | GoogleIapAgentRegistryIamMember#member}.
 
 ---
 
@@ -1102,7 +1104,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#role GoogleIapAgentRegistryIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#role | GoogleIapAgentRegistryIamMember#role}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Condition GoogleIapAgentRegistryIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#condition GoogleIapAgentRegistryIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#condition | GoogleIapAgentRegistryIamMember#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#id GoogleIapAgentRegistryIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#id | GoogleIapAgentRegistryIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#project GoogleIapAgentRegistryIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_agent_registry_iam_member#project | GoogleIapAgentRegistryIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleIapAgentRegistryIamMemberConditionOutputReference <a name="GoogleIapAgentRegistryIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapAgentRegistryIamMember.GoogleIapAgentRegistryIamMemberConditionOutputReference.Initializer"></a>
 

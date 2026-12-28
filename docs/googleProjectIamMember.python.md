@@ -4,7 +4,9 @@
 
 ### GoogleProjectIamMember <a name="GoogleProjectIamMember" id="@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member google_project_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member | google_project_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer"></a>
 
@@ -40,11 +42,11 @@ googleProjectIamMember.GoogleProjectIamMember(
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member GoogleProjectIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project GoogleProjectIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role GoogleProjectIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member \| GoogleProjectIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project \| GoogleProjectIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role \| GoogleProjectIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition">GoogleProjectIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id GoogleProjectIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id \| GoogleProjectIamMember#id}. |
 
 ---
 
@@ -112,7 +114,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member GoogleProjectIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member | GoogleProjectIamMember#member}.
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project GoogleProjectIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project | GoogleProjectIamMember#project}.
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role GoogleProjectIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role | GoogleProjectIamMember#role}.
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#condition GoogleProjectIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#condition | GoogleProjectIamMember#condition}
 
 ---
 
@@ -146,7 +148,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id GoogleProjectIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id | GoogleProjectIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -588,7 +590,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression GoogleProjectIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression | GoogleProjectIamMember#expression}.
 
 ---
 
@@ -596,7 +598,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title GoogleProjectIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title | GoogleProjectIamMember#title}.
 
 ---
 
@@ -604,7 +606,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description GoogleProjectIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description | GoogleProjectIamMember#description}.
 
 ---
 
@@ -734,7 +736,7 @@ The construct id used in the generated config for the GoogleProjectIamMember to 
 
 The id of the existing GoogleProjectIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1068,9 +1070,9 @@ googleProjectIamMember.GoogleProjectIamMemberCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression GoogleProjectIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title GoogleProjectIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description GoogleProjectIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression \| GoogleProjectIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title \| GoogleProjectIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description \| GoogleProjectIamMember#description}. |
 
 ---
 
@@ -1082,7 +1084,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression GoogleProjectIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#expression | GoogleProjectIamMember#expression}.
 
 ---
 
@@ -1094,7 +1096,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title GoogleProjectIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#title | GoogleProjectIamMember#title}.
 
 ---
 
@@ -1106,7 +1108,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description GoogleProjectIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#description | GoogleProjectIamMember#description}.
 
 ---
 
@@ -1144,11 +1146,11 @@ googleProjectIamMember.GoogleProjectIamMemberConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member GoogleProjectIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project GoogleProjectIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role GoogleProjectIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member \| GoogleProjectIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project \| GoogleProjectIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role \| GoogleProjectIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberCondition">GoogleProjectIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id GoogleProjectIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id \| GoogleProjectIamMember#id}. |
 
 ---
 
@@ -1230,7 +1232,7 @@ member: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member GoogleProjectIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#member | GoogleProjectIamMember#member}.
 
 ---
 
@@ -1242,7 +1244,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project GoogleProjectIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#project | GoogleProjectIamMember#project}.
 
 ---
 
@@ -1254,7 +1256,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role GoogleProjectIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#role | GoogleProjectIamMember#role}.
 
 ---
 
@@ -1268,7 +1270,7 @@ condition: GoogleProjectIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#condition GoogleProjectIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#condition | GoogleProjectIamMember#condition}
 
 ---
 
@@ -1280,7 +1282,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id GoogleProjectIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member#id | GoogleProjectIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1290,6 +1292,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleProjectIamMemberConditionOutputReference <a name="GoogleProjectIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleProjectIamMember.GoogleProjectIamMemberConditionOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GoogleBigqueryDatapolicyv2DataPolicyIamMember <a name="GoogleBigqueryDatapolicyv2DataPolicyIamMember" id="@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member google_bigquery_datapolicyv2_data_policy_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member | google_bigquery_datapolicyv2_data_policy_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMember.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the GoogleBigqueryDatapolicyv2
 
 The id of the existing GoogleBigqueryDatapolicyv2DataPolicyIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,9 +945,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquerydatapolicyv2/v2
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#expression GoogleBigqueryDatapolicyv2DataPolicyIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#title GoogleBigqueryDatapolicyv2DataPolicyIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#description GoogleBigqueryDatapolicyv2DataPolicyIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#expression \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#title \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#description \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#description}. |
 
 ---
 
@@ -957,7 +959,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#expression GoogleBigqueryDatapolicyv2DataPolicyIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#expression | GoogleBigqueryDatapolicyv2DataPolicyIamMember#expression}.
 
 ---
 
@@ -969,7 +971,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#title GoogleBigqueryDatapolicyv2DataPolicyIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#title | GoogleBigqueryDatapolicyv2DataPolicyIamMember#title}.
 
 ---
 
@@ -981,7 +983,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#description GoogleBigqueryDatapolicyv2DataPolicyIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#description | GoogleBigqueryDatapolicyv2DataPolicyIamMember#description}.
 
 ---
 
@@ -1021,13 +1023,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/bigquerydatapolicyv2/v2
 | <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.dataPolicyId">DataPolicyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#data_policy_id GoogleBigqueryDatapolicyv2DataPolicyIamMember#data_policy_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#member GoogleBigqueryDatapolicyv2DataPolicyIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#role GoogleBigqueryDatapolicyv2DataPolicyIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.dataPolicyId">DataPolicyId</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#data_policy_id \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#data_policy_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#member \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#role \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition">GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#id GoogleBigqueryDatapolicyv2DataPolicyIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#location GoogleBigqueryDatapolicyv2DataPolicyIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#project GoogleBigqueryDatapolicyv2DataPolicyIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#id \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.location">Location</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#location \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#project \| GoogleBigqueryDatapolicyv2DataPolicyIamMember#project}. |
 
 ---
 
@@ -1109,7 +1111,7 @@ DataPolicyId *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#data_policy_id GoogleBigqueryDatapolicyv2DataPolicyIamMember#data_policy_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#data_policy_id | GoogleBigqueryDatapolicyv2DataPolicyIamMember#data_policy_id}.
 
 ---
 
@@ -1121,7 +1123,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#member GoogleBigqueryDatapolicyv2DataPolicyIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#member | GoogleBigqueryDatapolicyv2DataPolicyIamMember#member}.
 
 ---
 
@@ -1133,7 +1135,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#role GoogleBigqueryDatapolicyv2DataPolicyIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#role | GoogleBigqueryDatapolicyv2DataPolicyIamMember#role}.
 
 ---
 
@@ -1147,7 +1149,7 @@ Condition GoogleBigqueryDatapolicyv2DataPolicyIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#condition GoogleBigqueryDatapolicyv2DataPolicyIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#condition | GoogleBigqueryDatapolicyv2DataPolicyIamMember#condition}
 
 ---
 
@@ -1159,7 +1161,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#id GoogleBigqueryDatapolicyv2DataPolicyIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#id | GoogleBigqueryDatapolicyv2DataPolicyIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1174,7 +1176,7 @@ Location *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#location GoogleBigqueryDatapolicyv2DataPolicyIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#location | GoogleBigqueryDatapolicyv2DataPolicyIamMember#location}.
 
 ---
 
@@ -1186,13 +1188,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#project GoogleBigqueryDatapolicyv2DataPolicyIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_bigquery_datapolicyv2_data_policy_iam_member#project | GoogleBigqueryDatapolicyv2DataPolicyIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleBigqueryDatapolicyv2DataPolicyIamMemberConditionOutputReference <a name="GoogleBigqueryDatapolicyv2DataPolicyIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBigqueryDatapolicyv2DataPolicyIamMember.GoogleBigqueryDatapolicyv2DataPolicyIamMemberConditionOutputReference.Initializer"></a>
 

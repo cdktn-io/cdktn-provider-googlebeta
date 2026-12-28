@@ -4,7 +4,9 @@
 
 ### GoogleCesAppVersion <a name="GoogleCesAppVersion" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version google_ces_app_version}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version | google_ces_app_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer"></a>
 
@@ -579,7 +581,7 @@ The construct id used in the generated config for the GoogleCesAppVersion to imp
 
 The id of the existing GoogleCesAppVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1071,8 +1073,8 @@ new GoogleCesAppVersionConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.description">Description</a></code> | <code>string</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.displayName">DisplayName</a></code> | <code>string</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id \| GoogleCesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project \| GoogleCesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts">GoogleCesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1157,7 +1159,7 @@ public string App { get; set; }
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app GoogleCesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app | GoogleCesAppVersion#app}
 
 ---
 
@@ -1174,7 +1176,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id GoogleCesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id | GoogleCesAppVersion#app_version_id}
 
 ---
 
@@ -1188,7 +1190,7 @@ public string Location { get; set; }
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location GoogleCesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location | GoogleCesAppVersion#location}
 
 ---
 
@@ -1209,7 +1211,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy GoogleCesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy | GoogleCesAppVersion#deletion_policy}
 
 ---
 
@@ -1223,7 +1225,7 @@ public string Description { get; set; }
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description GoogleCesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description | GoogleCesAppVersion#description}
 
 ---
 
@@ -1237,7 +1239,7 @@ public string DisplayName { get; set; }
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name GoogleCesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name | GoogleCesAppVersion#display_name}
 
 ---
 
@@ -1249,7 +1251,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id | GoogleCesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1264,7 +1266,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project | GoogleCesAppVersion#project}.
 
 ---
 
@@ -1278,7 +1280,7 @@ public GoogleCesAppVersionTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts GoogleCesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts | GoogleCesAppVersion#timeouts}
 
 ---
 
@@ -2898,8 +2900,8 @@ new GoogleCesAppVersionTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create \| GoogleCesAppVersion#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete \| GoogleCesAppVersion#delete}. |
 
 ---
 
@@ -2911,7 +2913,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create | GoogleCesAppVersion#create}.
 
 ---
 
@@ -2923,13 +2925,15 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete | GoogleCesAppVersion#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList.Initializer"></a>
 
@@ -3079,6 +3083,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference.Initializer"></a>
 
@@ -3391,6 +3397,8 @@ public GoogleCesAppVersionSnapshotAgentsAfterToolCallbacks InternalValue { get; 
 
 ### GoogleCesAppVersionSnapshotAgentsList <a name="GoogleCesAppVersionSnapshotAgentsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList.Initializer"></a>
 
 ```csharp
@@ -3540,6 +3548,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentList <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList.Initializer"></a>
 
 ```csharp
@@ -3688,6 +3698,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference.Initializer"></a>
 
@@ -3955,6 +3967,8 @@ public GoogleCesAppVersionSnapshotAgentsLlmAgent InternalValue { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference.Initializer"></a>
 
@@ -4465,6 +4479,8 @@ public GoogleCesAppVersionSnapshotAgents InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList.Initializer"></a>
 
 ```csharp
@@ -4613,6 +4629,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference.Initializer"></a>
 
@@ -4947,6 +4965,8 @@ public GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgent InternalValue { ge
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsList <a name="GoogleCesAppVersionSnapshotAgentsToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList.Initializer"></a>
 
 ```csharp
@@ -5095,6 +5115,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference.Initializer"></a>
 
@@ -5385,6 +5407,8 @@ public GoogleCesAppVersionSnapshotAgentsToolsets InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList.Initializer"></a>
 
 ```csharp
@@ -5533,6 +5557,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference.Initializer"></a>
 
@@ -5812,6 +5838,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpres
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList.Initializer"></a>
 
 ```csharp
@@ -5960,6 +5988,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference.Initializer"></a>
 
@@ -6250,6 +6280,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransfer Inter
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList.Initializer"></a>
 
 ```csharp
@@ -6398,6 +6430,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference.Initializer"></a>
 
@@ -6677,6 +6711,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPython
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList.Initializer"></a>
 
 ```csharp
@@ -6825,6 +6861,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference.Initializer"></a>
 
@@ -7104,6 +7142,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransfer Inte
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList.Initializer"></a>
 
 ```csharp
@@ -7252,6 +7292,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference.Initializer"></a>
 
@@ -7564,6 +7606,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRules InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList.Initializer"></a>
 
 ```csharp
@@ -7712,6 +7756,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference.Initializer"></a>
 
@@ -8013,6 +8059,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfig Int
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList.Initializer"></a>
 
 ```csharp
@@ -8161,6 +8209,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference.Initializer"></a>
 
@@ -8440,6 +8490,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfig Internal
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList.Initializer"></a>
 
 ```csharp
@@ -8588,6 +8640,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference.Initializer"></a>
 
@@ -8900,6 +8954,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfig InternalValue { get; 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList.Initializer"></a>
 
 ```csharp
@@ -9048,6 +9104,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference.Initializer"></a>
 
@@ -9349,6 +9407,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfig
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsList <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList.Initializer"></a>
 
 ```csharp
@@ -9497,6 +9557,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference.Initializer"></a>
 
@@ -9798,6 +9860,8 @@ public GoogleCesAppVersionSnapshotAppClientCertificateSettings InternalValue { g
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList.Initializer"></a>
 
 ```csharp
@@ -9946,6 +10010,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference.Initializer"></a>
 
@@ -10236,6 +10302,8 @@ public GoogleCesAppVersionSnapshotAppDataStoreSettingsEngines InternalValue { ge
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList.Initializer"></a>
 
 ```csharp
@@ -10384,6 +10452,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference.Initializer"></a>
 
@@ -10663,6 +10733,8 @@ public GoogleCesAppVersionSnapshotAppDataStoreSettings InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList.Initializer"></a>
 
 ```csharp
@@ -10811,6 +10883,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference.Initializer"></a>
 
@@ -11156,6 +11230,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfile InternalValue { get; 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList.Initializer"></a>
 
 ```csharp
@@ -11304,6 +11380,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
@@ -11583,6 +11661,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaProperty Intern
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList.Initializer"></a>
 
 ```csharp
@@ -11731,6 +11811,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
@@ -12032,6 +12114,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfig Intern
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList.Initializer"></a>
 
 ```csharp
@@ -12180,6 +12264,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
@@ -12514,6 +12600,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfig Interna
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList.Initializer"></a>
 
 ```csharp
@@ -12662,6 +12750,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference.Initializer"></a>
 
@@ -12941,6 +13031,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfig Inter
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList.Initializer"></a>
 
 ```csharp
@@ -13089,6 +13181,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference.Initializer"></a>
 
@@ -13379,6 +13473,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfig
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList.Initializer"></a>
 
 ```csharp
@@ -13527,6 +13623,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference.Initializer"></a>
 
@@ -13828,6 +13926,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettings InternalValue { get; 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList.Initializer"></a>
 
 ```csharp
@@ -13976,6 +14076,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14255,6 +14357,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```csharp
@@ -14403,6 +14507,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14704,6 +14810,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList.Initializer"></a>
 
 ```csharp
@@ -14852,6 +14960,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference.Initializer"></a>
 
@@ -15131,6 +15241,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList.Initializer"></a>
 
 ```csharp
@@ -15279,6 +15391,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -15580,6 +15694,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```csharp
@@ -15728,6 +15844,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -16029,6 +16147,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholds InternalValue {
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsList <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList.Initializer"></a>
 
 ```csharp
@@ -16177,6 +16297,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference.Initializer"></a>
 
@@ -16489,6 +16611,8 @@ public GoogleCesAppVersionSnapshotAppLanguageSettings InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppList <a name="GoogleCesAppVersionSnapshotAppList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList.Initializer"></a>
 
 ```csharp
@@ -16638,6 +16762,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList.Initializer"></a>
 
 ```csharp
@@ -16786,6 +16912,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference.Initializer"></a>
 
@@ -17076,6 +17204,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfig Interna
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList.Initializer"></a>
 
 ```csharp
@@ -17224,6 +17354,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference.Initializer"></a>
 
@@ -17525,6 +17657,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettings Inter
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList.Initializer"></a>
 
 ```csharp
@@ -17673,6 +17807,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference.Initializer"></a>
 
@@ -17952,6 +18088,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettings Interna
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList.Initializer"></a>
 
 ```csharp
@@ -18100,6 +18238,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference.Initializer"></a>
 
@@ -18390,6 +18530,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettings 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList.Initializer"></a>
 
 ```csharp
@@ -18539,6 +18681,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList.Initializer"></a>
 
 ```csharp
@@ -18687,6 +18831,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference.Initializer"></a>
 
@@ -18965,6 +19111,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettings Inter
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference.Initializer"></a>
 
@@ -19299,6 +19447,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettings InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList.Initializer"></a>
 
 ```csharp
@@ -19447,6 +19597,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference.Initializer"></a>
 
@@ -19748,6 +19900,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfig InternalValu
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsList <a name="GoogleCesAppVersionSnapshotAppModelSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList.Initializer"></a>
 
 ```csharp
@@ -19896,6 +20050,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppModelSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference.Initializer"></a>
 
@@ -20185,6 +20341,8 @@ public GoogleCesAppVersionSnapshotAppModelSettings InternalValue { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppOutputReference <a name="GoogleCesAppVersionSnapshotAppOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference.Initializer"></a>
 
@@ -20706,6 +20864,8 @@ public GoogleCesAppVersionSnapshotApp InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsList <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList.Initializer"></a>
 
 ```csharp
@@ -20854,6 +21014,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference.Initializer"></a>
 
@@ -21133,6 +21295,8 @@ public GoogleCesAppVersionSnapshotAppTimeZoneSettings InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsList <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList.Initializer"></a>
 
 ```csharp
@@ -21281,6 +21445,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference.Initializer"></a>
 
@@ -21582,6 +21748,8 @@ public GoogleCesAppVersionSnapshotAppVariableDeclarations InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsList <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList.Initializer"></a>
 
 ```csharp
@@ -21730,6 +21898,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference.Initializer"></a>
 
@@ -22009,6 +22179,8 @@ public GoogleCesAppVersionSnapshotAppVpcScSettings InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotExamplesList <a name="GoogleCesAppVersionSnapshotExamplesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList.Initializer"></a>
 
 ```csharp
@@ -22158,6 +22330,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList.Initializer"></a>
 
 ```csharp
@@ -22306,6 +22480,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference.Initializer"></a>
 
@@ -22596,6 +22772,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransfer InternalVa
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList.Initializer"></a>
 
 ```csharp
@@ -22744,6 +22922,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference.Initializer"></a>
 
@@ -23034,6 +23214,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksImage InternalValue { ge
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList.Initializer"></a>
 
 ```csharp
@@ -23182,6 +23364,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference.Initializer"></a>
 
@@ -23516,6 +23700,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunks InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList.Initializer"></a>
 
 ```csharp
@@ -23664,6 +23850,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference.Initializer"></a>
 
@@ -23987,6 +24175,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCall InternalValue {
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList.Initializer"></a>
 
 ```csharp
@@ -24135,6 +24325,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference.Initializer"></a>
 
@@ -24425,6 +24617,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetTool Inte
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList.Initializer"></a>
 
 ```csharp
@@ -24573,6 +24767,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference.Initializer"></a>
 
@@ -24896,6 +25092,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponse InternalVal
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesList <a name="GoogleCesAppVersionSnapshotExamplesMessagesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList.Initializer"></a>
 
 ```csharp
@@ -25044,6 +25242,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference.Initializer"></a>
 
@@ -25333,6 +25533,8 @@ public GoogleCesAppVersionSnapshotExamplesMessages InternalValue { get; }
 
 
 ### GoogleCesAppVersionSnapshotExamplesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference.Initializer"></a>
 
@@ -25700,6 +25902,8 @@ public GoogleCesAppVersionSnapshotExamples InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList.Initializer"></a>
 
 ```csharp
@@ -25848,6 +26052,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference.Initializer"></a>
 
@@ -26127,6 +26333,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswer InternalValue
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionList <a name="GoogleCesAppVersionSnapshotGuardrailsActionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList.Initializer"></a>
 
 ```csharp
@@ -26275,6 +26483,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference.Initializer"></a>
 
@@ -26576,6 +26786,8 @@ public GoogleCesAppVersionSnapshotGuardrailsAction InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList.Initializer"></a>
 
 ```csharp
@@ -26724,6 +26936,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference.Initializer"></a>
 
@@ -27003,6 +27217,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediately InternalVal
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList.Initializer"></a>
 
 ```csharp
@@ -27151,6 +27367,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference.Initializer"></a>
 
@@ -27441,6 +27659,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponses In
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList.Initializer"></a>
 
 ```csharp
@@ -27589,6 +27809,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference.Initializer"></a>
 
@@ -27868,6 +28090,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionTransferAgent InternalValue { 
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList.Initializer"></a>
 
 ```csharp
@@ -28016,6 +28240,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference.Initializer"></a>
 
@@ -28328,6 +28554,8 @@ public GoogleCesAppVersionSnapshotGuardrailsCodeCallback InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterList <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList.Initializer"></a>
 
 ```csharp
@@ -28476,6 +28704,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference.Initializer"></a>
 
@@ -28799,6 +29029,8 @@ public GoogleCesAppVersionSnapshotGuardrailsContentFilter InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsList <a name="GoogleCesAppVersionSnapshotGuardrailsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList.Initializer"></a>
 
 ```csharp
@@ -28948,6 +29180,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList.Initializer"></a>
 
 ```csharp
@@ -29096,6 +29330,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference.Initializer"></a>
 
@@ -29419,6 +29655,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPolicy InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList.Initializer"></a>
 
 ```csharp
@@ -29567,6 +29805,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference.Initializer"></a>
 
@@ -29846,6 +30086,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettings Int
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList.Initializer"></a>
 
 ```csharp
@@ -29994,6 +30236,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference.Initializer"></a>
 
@@ -30295,6 +30539,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurity InternalValue { ge
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList.Initializer"></a>
 
 ```csharp
@@ -30443,6 +30689,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference.Initializer"></a>
 
@@ -30722,6 +30970,8 @@ public GoogleCesAppVersionSnapshotGuardrailsModelSafety InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList.Initializer"></a>
 
 ```csharp
@@ -30870,6 +31120,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference.Initializer"></a>
 
@@ -31159,6 +31411,8 @@ public GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettings InternalVa
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference.Initializer"></a>
 
@@ -31570,6 +31824,8 @@ public GoogleCesAppVersionSnapshotGuardrails InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotList <a name="GoogleCesAppVersionSnapshotList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList.Initializer"></a>
 
 ```csharp
@@ -31718,6 +31974,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotOutputReference <a name="GoogleCesAppVersionSnapshotOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference.Initializer"></a>
 
@@ -32052,6 +32310,8 @@ public GoogleCesAppVersionSnapshot InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList.Initializer"></a>
 
 ```csharp
@@ -32200,6 +32460,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference.Initializer"></a>
 
@@ -32512,6 +32774,8 @@ public GoogleCesAppVersionSnapshotToolsClientFunction InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList.Initializer"></a>
 
 ```csharp
@@ -32660,6 +32924,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference.Initializer"></a>
 
@@ -33082,6 +33348,8 @@ public GoogleCesAppVersionSnapshotToolsClientFunctionResponse InternalValue { ge
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList.Initializer"></a>
 
 ```csharp
@@ -33230,6 +33498,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference.Initializer"></a>
 
@@ -33520,6 +33790,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecs InternalValue { g
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList.Initializer"></a>
 
 ```csharp
@@ -33668,6 +33940,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference.Initializer"></a>
 
@@ -33958,6 +34232,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList.Initializer"></a>
 
 ```csharp
@@ -34106,6 +34382,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference.Initializer"></a>
 
@@ -34418,6 +34696,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList.Initializer"></a>
 
 ```csharp
@@ -34566,6 +34846,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference.Initializer"></a>
 
@@ -34867,6 +35149,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList.Initializer"></a>
 
 ```csharp
@@ -35015,6 +35299,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference.Initializer"></a>
 
@@ -35294,6 +35580,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec InternalValue
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList.Initializer"></a>
 
 ```csharp
@@ -35442,6 +35730,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference.Initializer"></a>
 
@@ -35743,6 +36033,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList.Initializer"></a>
 
 ```csharp
@@ -35891,6 +36183,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference.Initializer"></a>
 
@@ -36225,6 +36519,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList.Initializer"></a>
 
 ```csharp
@@ -36373,6 +36669,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference.Initializer"></a>
 
@@ -36663,6 +36961,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList.Initializer"></a>
 
 ```csharp
@@ -36811,6 +37111,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference.Initializer"></a>
 
@@ -37112,6 +37414,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSource InternalValue {
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList.Initializer"></a>
 
 ```csharp
@@ -37261,6 +37565,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList.Initializer"></a>
 
 ```csharp
@@ -37409,6 +37715,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference.Initializer"></a>
 
@@ -37699,6 +38007,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConf
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList.Initializer"></a>
 
 ```csharp
@@ -37847,6 +38157,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference.Initializer"></a>
 
@@ -38159,6 +38471,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigs InternalValu
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList.Initializer"></a>
 
 ```csharp
@@ -38307,6 +38621,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference.Initializer"></a>
 
@@ -38607,6 +38923,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfi
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference.Initializer"></a>
 
@@ -38941,6 +39259,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreTool InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsetsList <a name="GoogleCesAppVersionSnapshotToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList.Initializer"></a>
 
 ```csharp
@@ -39090,6 +39410,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList.Initializer"></a>
 
 ```csharp
@@ -39238,6 +39560,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference.Initializer"></a>
 
@@ -39517,6 +39841,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerT
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList.Initializer"></a>
 
 ```csharp
@@ -39665,6 +39991,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference.Initializer"></a>
 
@@ -39988,6 +40316,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthentication Intern
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList.Initializer"></a>
 
 ```csharp
@@ -40136,6 +40466,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference.Initializer"></a>
 
@@ -40469,6 +40801,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolset InternalValue { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference.Initializer"></a>
 
@@ -40825,6 +41159,8 @@ public GoogleCesAppVersionSnapshotToolsets InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolList <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList.Initializer"></a>
 
 ```csharp
@@ -40973,6 +41309,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference.Initializer"></a>
 
@@ -41274,6 +41612,8 @@ public GoogleCesAppVersionSnapshotToolsGoogleSearchTool InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsList <a name="GoogleCesAppVersionSnapshotToolsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList.Initializer"></a>
 
 ```csharp
@@ -41423,6 +41763,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList.Initializer"></a>
 
 ```csharp
@@ -41571,6 +41913,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference.Initializer"></a>
 
@@ -41872,6 +42216,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfig 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList.Initializer"></a>
 
 ```csharp
@@ -42021,6 +42367,8 @@ public string Fqn { get; }
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList.Initializer"></a>
 
 ```csharp
@@ -42169,6 +42517,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference.Initializer"></a>
 
@@ -42492,6 +42842,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig I
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference.Initializer"></a>
 
 ```csharp
@@ -42803,6 +43155,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthentication InternalValu
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList.Initializer"></a>
 
 ```csharp
@@ -42951,6 +43305,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference.Initializer"></a>
 
@@ -43230,6 +43586,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccoun
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList.Initializer"></a>
 
 ```csharp
@@ -43378,6 +43736,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference.Initializer"></a>
 
@@ -43734,6 +44094,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiTool InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList.Initializer"></a>
 
 ```csharp
@@ -43882,6 +44244,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference.Initializer"></a>
 
@@ -44161,6 +44525,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig Interna
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList.Initializer"></a>
 
 ```csharp
@@ -44309,6 +44675,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference.Initializer"></a>
 
@@ -44599,6 +44967,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts InternalValue
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList.Initializer"></a>
 
 ```csharp
@@ -44747,6 +45117,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference.Initializer"></a>
 
@@ -45025,6 +45397,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfig InternalValue { get;
 
 
 ### GoogleCesAppVersionSnapshotToolsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference.Initializer"></a>
 
@@ -45436,6 +45810,8 @@ public GoogleCesAppVersionSnapshotTools InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionList <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList.Initializer"></a>
 
 ```csharp
@@ -45584,6 +45960,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference.Initializer"></a>
 
@@ -45885,6 +46263,8 @@ public GoogleCesAppVersionSnapshotToolsPythonFunction InternalValue { get; }
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolList <a name="GoogleCesAppVersionSnapshotToolsSystemToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList.Initializer"></a>
 
 ```csharp
@@ -46033,6 +46413,8 @@ public string Fqn { get; }
 
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsSystemToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference.Initializer"></a>
 
@@ -46322,6 +46704,8 @@ public GoogleCesAppVersionSnapshotToolsSystemTool InternalValue { get; }
 
 
 ### GoogleCesAppVersionTimeoutsOutputReference <a name="GoogleCesAppVersionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference.Initializer"></a>
 

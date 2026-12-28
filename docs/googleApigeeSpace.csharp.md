@@ -4,7 +4,9 @@
 
 ### GoogleApigeeSpace <a name="GoogleApigeeSpace" id="@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpace"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space google_apigee_space}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space | google_apigee_space}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpace.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleApigeeSpace to impor
 
 The id of the existing GoogleApigeeSpace that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -957,7 +959,7 @@ new GoogleApigeeSpaceConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.orgId">OrgId</a></code> | <code>string</code> | The Apigee Organization associated with the Apigee Space, in the format 'organizations/{{org_name}}'. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.spaceId">SpaceId</a></code> | <code>string</code> | Space ID of the Apigee Space. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#id GoogleApigeeSpace#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#id \| GoogleApigeeSpace#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts">GoogleApigeeSpaceTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1042,7 +1044,7 @@ public string DisplayName { get; set; }
 
 The display name of the Space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#display_name GoogleApigeeSpace#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#display_name | GoogleApigeeSpace#display_name}
 
 ---
 
@@ -1056,7 +1058,7 @@ public string OrgId { get; set; }
 
 The Apigee Organization associated with the Apigee Space, in the format 'organizations/{{org_name}}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#org_id GoogleApigeeSpace#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#org_id | GoogleApigeeSpace#org_id}
 
 ---
 
@@ -1070,7 +1072,7 @@ public string SpaceId { get; set; }
 
 Space ID of the Apigee Space.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#space_id GoogleApigeeSpace#space_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#space_id | GoogleApigeeSpace#space_id}
 
 ---
 
@@ -1091,7 +1093,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#deletion_policy GoogleApigeeSpace#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#deletion_policy | GoogleApigeeSpace#deletion_policy}
 
 ---
 
@@ -1103,7 +1105,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#id GoogleApigeeSpace#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#id | GoogleApigeeSpace#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1120,7 +1122,7 @@ public GoogleApigeeSpaceTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#timeouts GoogleApigeeSpace#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#timeouts | GoogleApigeeSpace#timeouts}
 
 ---
 
@@ -1142,9 +1144,9 @@ new GoogleApigeeSpaceTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#create GoogleApigeeSpace#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#delete GoogleApigeeSpace#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#update GoogleApigeeSpace#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#create \| GoogleApigeeSpace#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#delete \| GoogleApigeeSpace#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#update \| GoogleApigeeSpace#update}. |
 
 ---
 
@@ -1156,7 +1158,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#create GoogleApigeeSpace#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#create | GoogleApigeeSpace#create}.
 
 ---
 
@@ -1168,7 +1170,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#delete GoogleApigeeSpace#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#delete | GoogleApigeeSpace#delete}.
 
 ---
 
@@ -1180,13 +1182,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#update GoogleApigeeSpace#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_space#update | GoogleApigeeSpace#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleApigeeSpaceTimeoutsOutputReference <a name="GoogleApigeeSpaceTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeSpace.GoogleApigeeSpaceTimeoutsOutputReference.Initializer"></a>
 

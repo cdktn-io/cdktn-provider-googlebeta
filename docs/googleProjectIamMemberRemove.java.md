@@ -4,7 +4,9 @@
 
 ### GoogleProjectIamMemberRemove <a name="GoogleProjectIamMemberRemove" id="@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove google_project_iam_member_remove}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove | google_project_iam_member_remove}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer"></a>
 
@@ -40,7 +42,7 @@ GoogleProjectIamMemberRemove.Builder.create(Construct scope, java.lang.String id
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer.parameter.member">member</a></code> | <code>java.lang.String</code> | The IAM principal that should not have the target role. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | The project id of the target project. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | The target role that should be removed. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id GoogleProjectIamMemberRemove#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemove.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id \| GoogleProjectIamMemberRemove#id}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 The IAM principal that should not have the target role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#member GoogleProjectIamMemberRemove#member}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#member | GoogleProjectIamMemberRemove#member}
 
 ---
 
@@ -120,7 +122,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The project id of the target project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#project GoogleProjectIamMemberRemove#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#project | GoogleProjectIamMemberRemove#project}
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The target role that should be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#role GoogleProjectIamMemberRemove#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#role | GoogleProjectIamMemberRemove#role}
 
 ---
 
@@ -138,7 +140,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id GoogleProjectIamMemberRemove#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id | GoogleProjectIamMemberRemove#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -632,7 +634,7 @@ The construct id used in the generated config for the GoogleProjectIamMemberRemo
 
 The id of the existing GoogleProjectIamMemberRemove that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -951,7 +953,7 @@ GoogleProjectIamMemberRemoveConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemoveConfig.property.member">member</a></code> | <code>java.lang.String</code> | The IAM principal that should not have the target role. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemoveConfig.property.project">project</a></code> | <code>java.lang.String</code> | The project id of the target project. |
 | <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemoveConfig.property.role">role</a></code> | <code>java.lang.String</code> | The target role that should be removed. |
-| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemoveConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id GoogleProjectIamMemberRemove#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleProjectIamMemberRemove.GoogleProjectIamMemberRemoveConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id \| GoogleProjectIamMemberRemove#id}. |
 
 ---
 
@@ -1035,7 +1037,7 @@ public java.lang.String getMember();
 
 The IAM principal that should not have the target role.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#member GoogleProjectIamMemberRemove#member}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#member | GoogleProjectIamMemberRemove#member}
 
 ---
 
@@ -1049,7 +1051,7 @@ public java.lang.String getProject();
 
 The project id of the target project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#project GoogleProjectIamMemberRemove#project}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#project | GoogleProjectIamMemberRemove#project}
 
 ---
 
@@ -1063,7 +1065,7 @@ public java.lang.String getRole();
 
 The target role that should be removed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#role GoogleProjectIamMemberRemove#role}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#role | GoogleProjectIamMemberRemove#role}
 
 ---
 
@@ -1075,7 +1077,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id GoogleProjectIamMemberRemove#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_project_iam_member_remove#id | GoogleProjectIamMemberRemove#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.

@@ -4,7 +4,9 @@
 
 ### GoogleDiscoveryEngineSearchEngineIamBinding <a name="GoogleDiscoveryEngineSearchEngineIamBinding" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding google_discovery_engine_search_engine_iam_binding}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding | google_discovery_engine_search_engine_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer"></a>
 
@@ -41,14 +43,14 @@ GoogleDiscoveryEngineSearchEngineIamBinding.Builder.create(Construct scope, java
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members GoogleDiscoveryEngineSearchEngineIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role GoogleDiscoveryEngineSearchEngineIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id \| GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id \| GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members \| GoogleDiscoveryEngineSearchEngineIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role \| GoogleDiscoveryEngineSearchEngineIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition">GoogleDiscoveryEngineSearchEngineIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id GoogleDiscoveryEngineSearchEngineIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location GoogleDiscoveryEngineSearchEngineIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project GoogleDiscoveryEngineSearchEngineIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id \| GoogleDiscoveryEngineSearchEngineIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location \| GoogleDiscoveryEngineSearchEngineIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBinding.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project \| GoogleDiscoveryEngineSearchEngineIamBinding#project}. |
 
 ---
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id | GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id | GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}.
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members GoogleDiscoveryEngineSearchEngineIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members | GoogleDiscoveryEngineSearchEngineIamBinding#members}.
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role GoogleDiscoveryEngineSearchEngineIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role | GoogleDiscoveryEngineSearchEngineIamBinding#role}.
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#condition GoogleDiscoveryEngineSearchEngineIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#condition | GoogleDiscoveryEngineSearchEngineIamBinding#condition}
 
 ---
 
@@ -158,7 +160,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id GoogleDiscoveryEngineSearchEngineIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id | GoogleDiscoveryEngineSearchEngineIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -169,7 +171,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location GoogleDiscoveryEngineSearchEngineIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location | GoogleDiscoveryEngineSearchEngineIamBinding#location}.
 
 ---
 
@@ -177,7 +179,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project GoogleDiscoveryEngineSearchEngineIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project | GoogleDiscoveryEngineSearchEngineIamBinding#project}.
 
 ---
 
@@ -702,7 +704,7 @@ The construct id used in the generated config for the GoogleDiscoveryEngineSearc
 
 The id of the existing GoogleDiscoveryEngineSearchEngineIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1102,9 +1104,9 @@ GoogleDiscoveryEngineSearchEngineIamBindingCondition.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#expression GoogleDiscoveryEngineSearchEngineIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#title GoogleDiscoveryEngineSearchEngineIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#description GoogleDiscoveryEngineSearchEngineIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#expression \| GoogleDiscoveryEngineSearchEngineIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#title \| GoogleDiscoveryEngineSearchEngineIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#description \| GoogleDiscoveryEngineSearchEngineIamBinding#description}. |
 
 ---
 
@@ -1116,7 +1118,7 @@ public java.lang.String getExpression();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#expression GoogleDiscoveryEngineSearchEngineIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#expression | GoogleDiscoveryEngineSearchEngineIamBinding#expression}.
 
 ---
 
@@ -1128,7 +1130,7 @@ public java.lang.String getTitle();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#title GoogleDiscoveryEngineSearchEngineIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#title | GoogleDiscoveryEngineSearchEngineIamBinding#title}.
 
 ---
 
@@ -1140,7 +1142,7 @@ public java.lang.String getDescription();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#description GoogleDiscoveryEngineSearchEngineIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#description | GoogleDiscoveryEngineSearchEngineIamBinding#description}.
 
 ---
 
@@ -1181,14 +1183,14 @@ GoogleDiscoveryEngineSearchEngineIamBindingConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members GoogleDiscoveryEngineSearchEngineIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role GoogleDiscoveryEngineSearchEngineIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.collectionId">collectionId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id \| GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.engineId">engineId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id \| GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members \| GoogleDiscoveryEngineSearchEngineIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role \| GoogleDiscoveryEngineSearchEngineIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingCondition">GoogleDiscoveryEngineSearchEngineIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id GoogleDiscoveryEngineSearchEngineIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location GoogleDiscoveryEngineSearchEngineIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project GoogleDiscoveryEngineSearchEngineIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id \| GoogleDiscoveryEngineSearchEngineIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location \| GoogleDiscoveryEngineSearchEngineIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project \| GoogleDiscoveryEngineSearchEngineIamBinding#project}. |
 
 ---
 
@@ -1270,7 +1272,7 @@ public java.lang.String getCollectionId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#collection_id | GoogleDiscoveryEngineSearchEngineIamBinding#collection_id}.
 
 ---
 
@@ -1282,7 +1284,7 @@ public java.lang.String getEngineId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#engine_id | GoogleDiscoveryEngineSearchEngineIamBinding#engine_id}.
 
 ---
 
@@ -1294,7 +1296,7 @@ public java.util.List<java.lang.String> getMembers();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members GoogleDiscoveryEngineSearchEngineIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#members | GoogleDiscoveryEngineSearchEngineIamBinding#members}.
 
 ---
 
@@ -1306,7 +1308,7 @@ public java.lang.String getRole();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role GoogleDiscoveryEngineSearchEngineIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#role | GoogleDiscoveryEngineSearchEngineIamBinding#role}.
 
 ---
 
@@ -1320,7 +1322,7 @@ public GoogleDiscoveryEngineSearchEngineIamBindingCondition getCondition();
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#condition GoogleDiscoveryEngineSearchEngineIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#condition | GoogleDiscoveryEngineSearchEngineIamBinding#condition}
 
 ---
 
@@ -1332,7 +1334,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id GoogleDiscoveryEngineSearchEngineIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#id | GoogleDiscoveryEngineSearchEngineIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1347,7 +1349,7 @@ public java.lang.String getLocation();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location GoogleDiscoveryEngineSearchEngineIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#location | GoogleDiscoveryEngineSearchEngineIamBinding#location}.
 
 ---
 
@@ -1359,13 +1361,15 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project GoogleDiscoveryEngineSearchEngineIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_binding#project | GoogleDiscoveryEngineSearchEngineIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleDiscoveryEngineSearchEngineIamBindingConditionOutputReference <a name="GoogleDiscoveryEngineSearchEngineIamBindingConditionOutputReference" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamBinding.GoogleDiscoveryEngineSearchEngineIamBindingConditionOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GoogleAgentIdentityAuthProviderIamPolicy <a name="GoogleAgentIdentityAuthProviderIamPolicy" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy google_agent_identity_auth_provider_iam_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy | google_agent_identity_auth_provider_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the GoogleAgentIdentityAuthPro
 
 The id of the existing GoogleAgentIdentityAuthProviderIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -882,11 +884,11 @@ const googleAgentIdentityAuthProviderIamPolicyConfig: googleAgentIdentityAuthPro
 | <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.authProviderId">authProviderId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#auth_provider_id GoogleAgentIdentityAuthProviderIamPolicy#auth_provider_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#policy_data GoogleAgentIdentityAuthProviderIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#id GoogleAgentIdentityAuthProviderIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#location GoogleAgentIdentityAuthProviderIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#project GoogleAgentIdentityAuthProviderIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.authProviderId">authProviderId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#auth_provider_id \| GoogleAgentIdentityAuthProviderIamPolicy#auth_provider_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.policyData">policyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#policy_data \| GoogleAgentIdentityAuthProviderIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#id \| GoogleAgentIdentityAuthProviderIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.location">location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#location \| GoogleAgentIdentityAuthProviderIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleAgentIdentityAuthProviderIamPolicy.GoogleAgentIdentityAuthProviderIamPolicyConfig.property.project">project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#project \| GoogleAgentIdentityAuthProviderIamPolicy#project}. |
 
 ---
 
@@ -968,7 +970,7 @@ public readonly authProviderId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#auth_provider_id GoogleAgentIdentityAuthProviderIamPolicy#auth_provider_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#auth_provider_id | GoogleAgentIdentityAuthProviderIamPolicy#auth_provider_id}.
 
 ---
 
@@ -980,7 +982,7 @@ public readonly policyData: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#policy_data GoogleAgentIdentityAuthProviderIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#policy_data | GoogleAgentIdentityAuthProviderIamPolicy#policy_data}.
 
 ---
 
@@ -992,7 +994,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#id GoogleAgentIdentityAuthProviderIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#id | GoogleAgentIdentityAuthProviderIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1007,7 +1009,7 @@ public readonly location: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#location GoogleAgentIdentityAuthProviderIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#location | GoogleAgentIdentityAuthProviderIamPolicy#location}.
 
 ---
 
@@ -1019,7 +1021,7 @@ public readonly project: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#project GoogleAgentIdentityAuthProviderIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_agent_identity_auth_provider_iam_policy#project | GoogleAgentIdentityAuthProviderIamPolicy#project}.
 
 ---
 

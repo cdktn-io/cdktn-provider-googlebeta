@@ -4,7 +4,9 @@
 
 ### GoogleIapWebIamMember <a name="GoogleIapWebIamMember" id="@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member google_iap_web_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member | google_iap_web_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleIapWebIamMember to i
 
 The id of the existing GoogleIapWebIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -892,9 +894,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebiam
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#expression GoogleIapWebIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#title GoogleIapWebIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#description GoogleIapWebIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#expression \| GoogleIapWebIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#title \| GoogleIapWebIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#description \| GoogleIapWebIamMember#description}. |
 
 ---
 
@@ -906,7 +908,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#expression GoogleIapWebIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#expression | GoogleIapWebIamMember#expression}.
 
 ---
 
@@ -918,7 +920,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#title GoogleIapWebIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#title | GoogleIapWebIamMember#title}.
 
 ---
 
@@ -930,7 +932,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#description GoogleIapWebIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#description | GoogleIapWebIamMember#description}.
 
 ---
 
@@ -968,11 +970,11 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/iap/v23/googleiapwebiam
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#member GoogleIapWebIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#role GoogleIapWebIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#member \| GoogleIapWebIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#role \| GoogleIapWebIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberCondition">GoogleIapWebIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#id GoogleIapWebIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#project GoogleIapWebIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#id \| GoogleIapWebIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#project \| GoogleIapWebIamMember#project}. |
 
 ---
 
@@ -1054,7 +1056,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#member GoogleIapWebIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#member | GoogleIapWebIamMember#member}.
 
 ---
 
@@ -1066,7 +1068,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#role GoogleIapWebIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#role | GoogleIapWebIamMember#role}.
 
 ---
 
@@ -1080,7 +1082,7 @@ Condition GoogleIapWebIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#condition GoogleIapWebIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#condition | GoogleIapWebIamMember#condition}
 
 ---
 
@@ -1092,7 +1094,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#id GoogleIapWebIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#id | GoogleIapWebIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1107,13 +1109,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#project GoogleIapWebIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_iam_member#project | GoogleIapWebIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleIapWebIamMemberConditionOutputReference <a name="GoogleIapWebIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebIamMember.GoogleIapWebIamMemberConditionOutputReference.Initializer"></a>
 

@@ -4,7 +4,9 @@
 
 ### GoogleBiglakeHiveTableIamBinding <a name="GoogleBiglakeHiveTableIamBinding" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding google_biglake_hive_table_iam_binding}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding | google_biglake_hive_table_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBinding.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleBiglakeHiveTableIamB
 
 The id of the existing GoogleBiglakeHiveTableIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -958,9 +960,9 @@ new GoogleBiglakeHiveTableIamBindingCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#expression GoogleBiglakeHiveTableIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#title GoogleBiglakeHiveTableIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#description GoogleBiglakeHiveTableIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#expression \| GoogleBiglakeHiveTableIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#title \| GoogleBiglakeHiveTableIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#description \| GoogleBiglakeHiveTableIamBinding#description}. |
 
 ---
 
@@ -972,7 +974,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#expression GoogleBiglakeHiveTableIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#expression | GoogleBiglakeHiveTableIamBinding#expression}.
 
 ---
 
@@ -984,7 +986,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#title GoogleBiglakeHiveTableIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#title | GoogleBiglakeHiveTableIamBinding#title}.
 
 ---
 
@@ -996,7 +998,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#description GoogleBiglakeHiveTableIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#description | GoogleBiglakeHiveTableIamBinding#description}.
 
 ---
 
@@ -1037,14 +1039,14 @@ new GoogleBiglakeHiveTableIamBindingConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.catalog">Catalog</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#catalog GoogleBiglakeHiveTableIamBinding#catalog}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.database">Database</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#database GoogleBiglakeHiveTableIamBinding#database}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.members">Members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#members GoogleBiglakeHiveTableIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#name GoogleBiglakeHiveTableIamBinding#name}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#role GoogleBiglakeHiveTableIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.catalog">Catalog</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#catalog \| GoogleBiglakeHiveTableIamBinding#catalog}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.database">Database</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#database \| GoogleBiglakeHiveTableIamBinding#database}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.members">Members</a></code> | <code>string[]</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#members \| GoogleBiglakeHiveTableIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.name">Name</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#name \| GoogleBiglakeHiveTableIamBinding#name}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#role \| GoogleBiglakeHiveTableIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingCondition">GoogleBiglakeHiveTableIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#id GoogleBiglakeHiveTableIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#project GoogleBiglakeHiveTableIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#id \| GoogleBiglakeHiveTableIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#project \| GoogleBiglakeHiveTableIamBinding#project}. |
 
 ---
 
@@ -1126,7 +1128,7 @@ public string Catalog { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#catalog GoogleBiglakeHiveTableIamBinding#catalog}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#catalog | GoogleBiglakeHiveTableIamBinding#catalog}.
 
 ---
 
@@ -1138,7 +1140,7 @@ public string Database { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#database GoogleBiglakeHiveTableIamBinding#database}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#database | GoogleBiglakeHiveTableIamBinding#database}.
 
 ---
 
@@ -1150,7 +1152,7 @@ public string[] Members { get; set; }
 
 - *Type:* string[]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#members GoogleBiglakeHiveTableIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#members | GoogleBiglakeHiveTableIamBinding#members}.
 
 ---
 
@@ -1162,7 +1164,7 @@ public string Name { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#name GoogleBiglakeHiveTableIamBinding#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#name | GoogleBiglakeHiveTableIamBinding#name}.
 
 ---
 
@@ -1174,7 +1176,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#role GoogleBiglakeHiveTableIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#role | GoogleBiglakeHiveTableIamBinding#role}.
 
 ---
 
@@ -1188,7 +1190,7 @@ public GoogleBiglakeHiveTableIamBindingCondition Condition { get; set; }
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#condition GoogleBiglakeHiveTableIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#condition | GoogleBiglakeHiveTableIamBinding#condition}
 
 ---
 
@@ -1200,7 +1202,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#id GoogleBiglakeHiveTableIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#id | GoogleBiglakeHiveTableIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1215,13 +1217,15 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#project GoogleBiglakeHiveTableIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_hive_table_iam_binding#project | GoogleBiglakeHiveTableIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleBiglakeHiveTableIamBindingConditionOutputReference <a name="GoogleBiglakeHiveTableIamBindingConditionOutputReference" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeHiveTableIamBinding.GoogleBiglakeHiveTableIamBindingConditionOutputReference.Initializer"></a>
 

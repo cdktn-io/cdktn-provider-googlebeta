@@ -4,7 +4,9 @@
 
 ### GoogleNetworkConnectivityHubIamBinding <a name="GoogleNetworkConnectivityHubIamBinding" id="@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding google_network_connectivity_hub_iam_binding}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding | google_network_connectivity_hub_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBinding.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleNetworkConnectivityH
 
 The id of the existing GoogleNetworkConnectivityHubIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -914,9 +916,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkconnectivity/v23
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#expression GoogleNetworkConnectivityHubIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#title GoogleNetworkConnectivityHubIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#description GoogleNetworkConnectivityHubIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#expression \| GoogleNetworkConnectivityHubIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#title \| GoogleNetworkConnectivityHubIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#description \| GoogleNetworkConnectivityHubIamBinding#description}. |
 
 ---
 
@@ -928,7 +930,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#expression GoogleNetworkConnectivityHubIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#expression | GoogleNetworkConnectivityHubIamBinding#expression}.
 
 ---
 
@@ -940,7 +942,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#title GoogleNetworkConnectivityHubIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#title | GoogleNetworkConnectivityHubIamBinding#title}.
 
 ---
 
@@ -952,7 +954,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#description GoogleNetworkConnectivityHubIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#description | GoogleNetworkConnectivityHubIamBinding#description}.
 
 ---
 
@@ -991,12 +993,12 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/networkconnectivity/v23
 | <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.hub">Hub</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#hub GoogleNetworkConnectivityHubIamBinding#hub}. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#members GoogleNetworkConnectivityHubIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#role GoogleNetworkConnectivityHubIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.hub">Hub</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#hub \| GoogleNetworkConnectivityHubIamBinding#hub}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.members">Members</a></code> | <code>*[]*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#members \| GoogleNetworkConnectivityHubIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#role \| GoogleNetworkConnectivityHubIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingCondition">GoogleNetworkConnectivityHubIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#id GoogleNetworkConnectivityHubIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#project GoogleNetworkConnectivityHubIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#id \| GoogleNetworkConnectivityHubIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#project \| GoogleNetworkConnectivityHubIamBinding#project}. |
 
 ---
 
@@ -1078,7 +1080,7 @@ Hub *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#hub GoogleNetworkConnectivityHubIamBinding#hub}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#hub | GoogleNetworkConnectivityHubIamBinding#hub}.
 
 ---
 
@@ -1090,7 +1092,7 @@ Members *[]*string
 
 - *Type:* *[]*string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#members GoogleNetworkConnectivityHubIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#members | GoogleNetworkConnectivityHubIamBinding#members}.
 
 ---
 
@@ -1102,7 +1104,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#role GoogleNetworkConnectivityHubIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#role | GoogleNetworkConnectivityHubIamBinding#role}.
 
 ---
 
@@ -1116,7 +1118,7 @@ Condition GoogleNetworkConnectivityHubIamBindingCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#condition GoogleNetworkConnectivityHubIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#condition | GoogleNetworkConnectivityHubIamBinding#condition}
 
 ---
 
@@ -1128,7 +1130,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#id GoogleNetworkConnectivityHubIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#id | GoogleNetworkConnectivityHubIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1143,13 +1145,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#project GoogleNetworkConnectivityHubIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_network_connectivity_hub_iam_binding#project | GoogleNetworkConnectivityHubIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleNetworkConnectivityHubIamBindingConditionOutputReference <a name="GoogleNetworkConnectivityHubIamBindingConditionOutputReference" id="@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleNetworkConnectivityHubIamBinding.GoogleNetworkConnectivityHubIamBindingConditionOutputReference.Initializer"></a>
 

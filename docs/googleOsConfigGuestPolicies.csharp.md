@@ -4,7 +4,9 @@
 
 ### GoogleOsConfigGuestPolicies <a name="GoogleOsConfigGuestPolicies" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPolicies"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies google_os_config_guest_policies}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies | google_os_config_guest_policies}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPolicies.Initializer"></a>
 
@@ -652,7 +654,7 @@ The construct id used in the generated config for the GoogleOsConfigGuestPolicie
 
 The id of the existing GoogleOsConfigGuestPolicies that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1160,7 +1162,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentGroupLabels[] GroupLabel
 
 group_labels block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#group_labels GoogleOsConfigGuestPolicies#group_labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#group_labels | GoogleOsConfigGuestPolicies#group_labels}
 
 ---
 
@@ -1178,7 +1180,7 @@ Like labels, this is another way to group VM instances when targeting configs,
 for example prefix="prod-".
 Only supported for project-level policies.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#instance_name_prefixes GoogleOsConfigGuestPolicies#instance_name_prefixes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#instance_name_prefixes | GoogleOsConfigGuestPolicies#instance_name_prefixes}
 
 ---
 
@@ -1198,7 +1200,7 @@ Instance targeting is uncommon and is supported to facilitate the management of 
 by the instance or to target specific VM instances for development and testing.
 Only supported for project-level policies and must reference instances within this project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#instances GoogleOsConfigGuestPolicies#instances}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#instances | GoogleOsConfigGuestPolicies#instances}
 
 ---
 
@@ -1212,7 +1214,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentOsTypes[] OsTypes { get;
 
 os_types block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_types GoogleOsConfigGuestPolicies#os_types}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_types | GoogleOsConfigGuestPolicies#os_types}
 
 ---
 
@@ -1229,7 +1231,7 @@ Targets instances in any of these zones.
 Leave empty to target instances in any zone.
 Zonal targeting is uncommon and is supported to facilitate the management of changes by zone.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#zones GoogleOsConfigGuestPolicies#zones}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#zones | GoogleOsConfigGuestPolicies#zones}
 
 ---
 
@@ -1263,7 +1265,7 @@ public System.Collections.Generic.IDictionary<string, string> Labels { get; set;
 
 Google Compute Engine instance labels that must be present for an instance to be included in this assignment group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#labels GoogleOsConfigGuestPolicies#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#labels | GoogleOsConfigGuestPolicies#labels}
 
 ---
 
@@ -1301,7 +1303,7 @@ public string OsArchitecture { get; set; }
 
 Targets VM instances with OS Inventory enabled and having the following OS architecture.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_architecture GoogleOsConfigGuestPolicies#os_architecture}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_architecture | GoogleOsConfigGuestPolicies#os_architecture}
 
 ---
 
@@ -1315,7 +1317,7 @@ public string OsShortName { get; set; }
 
 Targets VM instances with OS Inventory enabled and having the following OS short name, for example "debian" or "windows".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_short_name GoogleOsConfigGuestPolicies#os_short_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_short_name | GoogleOsConfigGuestPolicies#os_short_name}
 
 ---
 
@@ -1329,7 +1331,7 @@ public string OsVersion { get; set; }
 
 Targets VM instances with OS Inventory enabled and having the following following OS version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_version GoogleOsConfigGuestPolicies#os_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#os_version | GoogleOsConfigGuestPolicies#os_version}
 
 ---
 
@@ -1378,10 +1380,10 @@ new GoogleOsConfigGuestPoliciesConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.description">Description</a></code> | <code>string</code> | Description of the guest policy. Length of the description is limited to 1024 characters. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.etag">Etag</a></code> | <code>string</code> | The etag for this guest policy. If this is provided on update, it must match the server's etag. |
-| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id GoogleOsConfigGuestPolicies#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id \| GoogleOsConfigGuestPolicies#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.packageRepositories">PackageRepositories</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositories">GoogleOsConfigGuestPoliciesPackageRepositories</a>[]</code> | package_repositories block. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.packages">Packages</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackages">GoogleOsConfigGuestPoliciesPackages</a>[]</code> | packages block. |
-| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#project GoogleOsConfigGuestPolicies#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#project \| GoogleOsConfigGuestPolicies#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.recipes">Recipes</a></code> | <code>Io.Cdktn.IResolvable\|<a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipes">GoogleOsConfigGuestPoliciesRecipes</a>[]</code> | recipes block. |
 | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts">GoogleOsConfigGuestPoliciesTimeouts</a></code> | timeouts block. |
 
@@ -1467,7 +1469,7 @@ public GoogleOsConfigGuestPoliciesAssignment Assignment { get; set; }
 
 assignment block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#assignment GoogleOsConfigGuestPolicies#assignment}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#assignment | GoogleOsConfigGuestPolicies#assignment}
 
 ---
 
@@ -1486,7 +1488,7 @@ The logical name of the guest policy in the project with the following restricti
 * Must end with a number or a letter.
 * Must be unique within the project.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#guest_policy_id GoogleOsConfigGuestPolicies#guest_policy_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#guest_policy_id | GoogleOsConfigGuestPolicies#guest_policy_id}
 
 ---
 
@@ -1507,7 +1509,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#deletion_policy GoogleOsConfigGuestPolicies#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#deletion_policy | GoogleOsConfigGuestPolicies#deletion_policy}
 
 ---
 
@@ -1521,7 +1523,7 @@ public string Description { get; set; }
 
 Description of the guest policy. Length of the description is limited to 1024 characters.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#description GoogleOsConfigGuestPolicies#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#description | GoogleOsConfigGuestPolicies#description}
 
 ---
 
@@ -1535,7 +1537,7 @@ public string Etag { get; set; }
 
 The etag for this guest policy. If this is provided on update, it must match the server's etag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#etag GoogleOsConfigGuestPolicies#etag}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#etag | GoogleOsConfigGuestPolicies#etag}
 
 ---
 
@@ -1547,7 +1549,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id GoogleOsConfigGuestPolicies#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id | GoogleOsConfigGuestPolicies#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1564,7 +1566,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackageRepositories[] PackageRepos
 
 package_repositories block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#package_repositories GoogleOsConfigGuestPolicies#package_repositories}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#package_repositories | GoogleOsConfigGuestPolicies#package_repositories}
 
 ---
 
@@ -1578,7 +1580,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackages[] Packages { get; set; }
 
 packages block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#packages GoogleOsConfigGuestPolicies#packages}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#packages | GoogleOsConfigGuestPolicies#packages}
 
 ---
 
@@ -1590,7 +1592,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#project GoogleOsConfigGuestPolicies#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#project | GoogleOsConfigGuestPolicies#project}.
 
 ---
 
@@ -1604,7 +1606,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipes[] Recipes { get; set; }
 
 recipes block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#recipes GoogleOsConfigGuestPolicies#recipes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#recipes | GoogleOsConfigGuestPolicies#recipes}
 
 ---
 
@@ -1618,7 +1620,7 @@ public GoogleOsConfigGuestPoliciesTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#timeouts GoogleOsConfigGuestPolicies#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#timeouts | GoogleOsConfigGuestPolicies#timeouts}
 
 ---
 
@@ -1658,7 +1660,7 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesApt Apt { get; set; }
 
 apt block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#apt GoogleOsConfigGuestPolicies#apt}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#apt | GoogleOsConfigGuestPolicies#apt}
 
 ---
 
@@ -1672,7 +1674,7 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesGoo Goo { get; set; }
 
 goo block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#goo GoogleOsConfigGuestPolicies#goo}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#goo | GoogleOsConfigGuestPolicies#goo}
 
 ---
 
@@ -1686,7 +1688,7 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesYum Yum { get; set; }
 
 yum block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#yum GoogleOsConfigGuestPolicies#yum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#yum | GoogleOsConfigGuestPolicies#yum}
 
 ---
 
@@ -1700,7 +1702,7 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesZypper Zypper { get; set; }
 
 zypper block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#zypper GoogleOsConfigGuestPolicies#zypper}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#zypper | GoogleOsConfigGuestPolicies#zypper}
 
 ---
 
@@ -1742,7 +1744,7 @@ public string[] Components { get; set; }
 
 List of components for this repository. Must contain at least one item.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#components GoogleOsConfigGuestPolicies#components}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#components | GoogleOsConfigGuestPolicies#components}
 
 ---
 
@@ -1756,7 +1758,7 @@ public string Distribution { get; set; }
 
 Distribution of this repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#distribution GoogleOsConfigGuestPolicies#distribution}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#distribution | GoogleOsConfigGuestPolicies#distribution}
 
 ---
 
@@ -1770,7 +1772,7 @@ public string Uri { get; set; }
 
 URI for this repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#uri GoogleOsConfigGuestPolicies#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#uri | GoogleOsConfigGuestPolicies#uri}
 
 ---
 
@@ -1784,7 +1786,7 @@ public string ArchiveType { get; set; }
 
 Type of archive files in this repository. The default behavior is DEB. Default value: "DEB" Possible values: ["DEB", "DEB_SRC"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_type GoogleOsConfigGuestPolicies#archive_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_type | GoogleOsConfigGuestPolicies#archive_type}
 
 ---
 
@@ -1801,7 +1803,7 @@ URI of the key file for this repository.
 The agent maintains a keyring at
 /etc/apt/trusted.gpg.d/osconfig_agent_managed.gpg containing all the keys in any applied guest policy.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_key GoogleOsConfigGuestPolicies#gpg_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_key | GoogleOsConfigGuestPolicies#gpg_key}
 
 ---
 
@@ -1837,7 +1839,7 @@ public string Name { get; set; }
 
 The name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name GoogleOsConfigGuestPolicies#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name | GoogleOsConfigGuestPolicies#name}
 
 ---
 
@@ -1851,7 +1853,7 @@ public string Url { get; set; }
 
 The url of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#url GoogleOsConfigGuestPolicies#url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#url | GoogleOsConfigGuestPolicies#url}
 
 ---
 
@@ -1891,7 +1893,7 @@ public string BaseUrl { get; set; }
 
 The location of the repository directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#base_url GoogleOsConfigGuestPolicies#base_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#base_url | GoogleOsConfigGuestPolicies#base_url}
 
 ---
 
@@ -1908,7 +1910,7 @@ A one word, unique name for this repository.
 This is the repo id in the Yum config file and also the displayName
 if displayName is omitted. This id is also used as the unique identifier when checking for guest policy conflicts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id GoogleOsConfigGuestPolicies#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id | GoogleOsConfigGuestPolicies#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1925,7 +1927,7 @@ public string DisplayName { get; set; }
 
 The display name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#display_name GoogleOsConfigGuestPolicies#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#display_name | GoogleOsConfigGuestPolicies#display_name}
 
 ---
 
@@ -1939,7 +1941,7 @@ public string[] GpgKeys { get; set; }
 
 URIs of GPG keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_keys GoogleOsConfigGuestPolicies#gpg_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_keys | GoogleOsConfigGuestPolicies#gpg_keys}
 
 ---
 
@@ -1979,7 +1981,7 @@ public string BaseUrl { get; set; }
 
 The location of the repository directory.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#base_url GoogleOsConfigGuestPolicies#base_url}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#base_url | GoogleOsConfigGuestPolicies#base_url}
 
 ---
 
@@ -1996,7 +1998,7 @@ A one word, unique name for this repository.
 This is the repo id in the zypper config file and also the displayName
 if displayName is omitted. This id is also used as the unique identifier when checking for guest policy conflicts.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id GoogleOsConfigGuestPolicies#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id | GoogleOsConfigGuestPolicies#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2013,7 +2015,7 @@ public string DisplayName { get; set; }
 
 The display name of the repository.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#display_name GoogleOsConfigGuestPolicies#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#display_name | GoogleOsConfigGuestPolicies#display_name}
 
 ---
 
@@ -2027,7 +2029,7 @@ public string[] GpgKeys { get; set; }
 
 URIs of GPG keys.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_keys GoogleOsConfigGuestPolicies#gpg_keys}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gpg_keys | GoogleOsConfigGuestPolicies#gpg_keys}
 
 ---
 
@@ -2068,7 +2070,7 @@ The name of the package.
 A package is uniquely identified for conflict validation
 by checking the package name and the manager(s) that the package targets.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name GoogleOsConfigGuestPolicies#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name | GoogleOsConfigGuestPolicies#name}
 
 ---
 
@@ -2084,7 +2086,7 @@ The desiredState the agent should maintain for this package.
 
 The default is to ensure the package is installed. Possible values: ["INSTALLED", "UPDATED", "REMOVED"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#desired_state GoogleOsConfigGuestPolicies#desired_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#desired_state | GoogleOsConfigGuestPolicies#desired_state}
 
 ---
 
@@ -2104,7 +2106,7 @@ the agent attempts to install and remove this package using the default package 
 This is useful when creating a policy that applies to different types of systems.
 The default behavior is ANY. Default value: "ANY" Possible values: ["ANY", "APT", "YUM", "ZYPPER", "GOO"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#manager GoogleOsConfigGuestPolicies#manager}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#manager | GoogleOsConfigGuestPolicies#manager}
 
 ---
 
@@ -2153,7 +2155,7 @@ Names are also used to identify resources which helps to determine whether guest
 This means that requests to create multiple recipes with the same name and version are rejected since they
 could potentially have conflicting assignments.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name GoogleOsConfigGuestPolicies#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#name | GoogleOsConfigGuestPolicies#name}
 
 ---
 
@@ -2167,7 +2169,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesArtifacts[] Artifacts { get
 
 artifacts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifacts GoogleOsConfigGuestPolicies#artifacts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifacts | GoogleOsConfigGuestPolicies#artifacts}
 
 ---
 
@@ -2186,7 +2188,7 @@ INSTALLED_KEEP_UPDATED: The software recipe is installed on the instance. The re
 if a higher version of the recipe is assigned to this instance.
 REMOVE: Remove is unsupported for software recipes and attempts to create or update a recipe to the REMOVE state is rejected. Default value: "INSTALLED" Possible values: ["INSTALLED", "UPDATED", "REMOVED"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#desired_state GoogleOsConfigGuestPolicies#desired_state}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#desired_state | GoogleOsConfigGuestPolicies#desired_state}
 
 ---
 
@@ -2200,7 +2202,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesInstallSteps[] InstallSteps
 
 install_steps block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#install_steps GoogleOsConfigGuestPolicies#install_steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#install_steps | GoogleOsConfigGuestPolicies#install_steps}
 
 ---
 
@@ -2214,7 +2216,7 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesUpdateSteps[] UpdateSteps {
 
 update_steps block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update_steps GoogleOsConfigGuestPolicies#update_steps}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update_steps | GoogleOsConfigGuestPolicies#update_steps}
 
 ---
 
@@ -2228,7 +2230,7 @@ public string Version { get; set; }
 
 The version of this software recipe. Version can be up to 4 period separated numbers (e.g. 12.34.56.78).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#version GoogleOsConfigGuestPolicies#version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#version | GoogleOsConfigGuestPolicies#version}
 
 ---
 
@@ -2270,7 +2272,7 @@ Id of the artifact, which the installation and update steps of this recipe can r
 
 Artifacts in a recipe cannot have the same id.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id GoogleOsConfigGuestPolicies#id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#id | GoogleOsConfigGuestPolicies#id}
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2291,7 +2293,7 @@ When false, recipes are subject to validations based on the artifact type:
 Remote: A checksum must be specified, and only protocols with transport-layer security are permitted.
 GCS: An object generation number must be specified.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allow_insecure GoogleOsConfigGuestPolicies#allow_insecure}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allow_insecure | GoogleOsConfigGuestPolicies#allow_insecure}
 
 ---
 
@@ -2305,7 +2307,7 @@ public GoogleOsConfigGuestPoliciesRecipesArtifactsGcs Gcs { get; set; }
 
 gcs block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gcs GoogleOsConfigGuestPolicies#gcs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#gcs | GoogleOsConfigGuestPolicies#gcs}
 
 ---
 
@@ -2319,7 +2321,7 @@ public GoogleOsConfigGuestPoliciesRecipesArtifactsRemote Remote { get; set; }
 
 remote block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#remote GoogleOsConfigGuestPolicies#remote}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#remote | GoogleOsConfigGuestPolicies#remote}
 
 ---
 
@@ -2357,7 +2359,7 @@ public string Bucket { get; set; }
 
 Bucket of the Google Cloud Storage object. Given an example URL: https://storage.googleapis.com/my-bucket/foo/bar#1234567 this value would be my-bucket.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#bucket GoogleOsConfigGuestPolicies#bucket}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#bucket | GoogleOsConfigGuestPolicies#bucket}
 
 ---
 
@@ -2374,7 +2376,7 @@ Must be provided if allowInsecure is false.
 Generation number of the Google Cloud Storage object.
 https://storage.googleapis.com/my-bucket/foo/bar#1234567 this value would be 1234567.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#generation GoogleOsConfigGuestPolicies#generation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#generation | GoogleOsConfigGuestPolicies#generation}
 
 ---
 
@@ -2388,7 +2390,7 @@ public string Object { get; set; }
 
 Name of the Google Cloud Storage object. Given an example URL: https://storage.googleapis.com/my-bucket/foo/bar#1234567 this value would be foo/bar.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#object GoogleOsConfigGuestPolicies#object}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#object | GoogleOsConfigGuestPolicies#object}
 
 ---
 
@@ -2428,7 +2430,7 @@ SHA256 checksum in hex format, to compare to the checksum of the artifact.
 If the checksum is not empty and it doesn't match the artifact then the recipe installation fails before running any
 of the steps.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#check_sum GoogleOsConfigGuestPolicies#check_sum}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#check_sum | GoogleOsConfigGuestPolicies#check_sum}
 
 ---
 
@@ -2442,7 +2444,7 @@ public string Uri { get; set; }
 
 URI from which to fetch the object. It should contain both the protocol and path following the format {protocol}://{location}.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#uri GoogleOsConfigGuestPolicies#uri}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#uri | GoogleOsConfigGuestPolicies#uri}
 
 ---
 
@@ -2488,7 +2490,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsArchiveExtraction ArchiveEx
 
 archive_extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_extraction GoogleOsConfigGuestPolicies#archive_extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_extraction | GoogleOsConfigGuestPolicies#archive_extraction}
 
 ---
 
@@ -2502,7 +2504,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsDpkgInstallation DpkgInstal
 
 dpkg_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#dpkg_installation GoogleOsConfigGuestPolicies#dpkg_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#dpkg_installation | GoogleOsConfigGuestPolicies#dpkg_installation}
 
 ---
 
@@ -2516,7 +2518,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsFileCopy FileCopy { get; se
 
 file_copy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_copy GoogleOsConfigGuestPolicies#file_copy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_copy | GoogleOsConfigGuestPolicies#file_copy}
 
 ---
 
@@ -2530,7 +2532,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExec FileExec { get; se
 
 file_exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_exec GoogleOsConfigGuestPolicies#file_exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_exec | GoogleOsConfigGuestPolicies#file_exec}
 
 ---
 
@@ -2544,7 +2546,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsMsiInstallation MsiInstalla
 
 msi_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#msi_installation GoogleOsConfigGuestPolicies#msi_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#msi_installation | GoogleOsConfigGuestPolicies#msi_installation}
 
 ---
 
@@ -2558,7 +2560,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsRpmInstallation RpmInstalla
 
 rpm_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#rpm_installation GoogleOsConfigGuestPolicies#rpm_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#rpm_installation | GoogleOsConfigGuestPolicies#rpm_installation}
 
 ---
 
@@ -2572,7 +2574,7 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsScriptRun ScriptRun { get; 
 
 script_run block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script_run GoogleOsConfigGuestPolicies#script_run}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script_run | GoogleOsConfigGuestPolicies#script_run}
 
 ---
 
@@ -2610,7 +2612,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2624,7 +2626,7 @@ public string Type { get; set; }
 
 The type of the archive to extract. Possible values: ["TAR", "TAR_GZIP", "TAR_BZIP", "TAR_LZMA", "TAR_XZ", "ZIP"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#type GoogleOsConfigGuestPolicies#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#type | GoogleOsConfigGuestPolicies#type}
 
 ---
 
@@ -2638,7 +2640,7 @@ public string Destination { get; set; }
 
 Directory to extract archive to. Defaults to / on Linux or C:\ on Windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination GoogleOsConfigGuestPolicies#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination | GoogleOsConfigGuestPolicies#destination}
 
 ---
 
@@ -2672,7 +2674,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2712,7 +2714,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2726,7 +2728,7 @@ public string Destination { get; set; }
 
 The absolute path on the instance to put the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination GoogleOsConfigGuestPolicies#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination | GoogleOsConfigGuestPolicies#destination}
 
 ---
 
@@ -2740,7 +2742,7 @@ public bool|IResolvable Overwrite { get; set; }
 
 Whether to allow this step to overwrite existing files.If this is false and the file already exists the file is not overwritten and the step is considered a success. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#overwrite GoogleOsConfigGuestPolicies#overwrite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#overwrite | GoogleOsConfigGuestPolicies#overwrite}
 
 ---
 
@@ -2761,7 +2763,7 @@ bit corresponds to the execute permission. Default behavior is 755.
 Below are some examples of permissions and their associated values:
 read, write, and execute: 7 read and execute: 5 read and write: 6 read only: 4
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#permissions GoogleOsConfigGuestPolicies#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#permissions | GoogleOsConfigGuestPolicies#permissions}
 
 ---
 
@@ -2801,7 +2803,7 @@ public string AllowedExitCodes { get; set; }
 
 A list of possible return values that the program can return to indicate a success. Defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -2815,7 +2817,7 @@ public string[] Args { get; set; }
 
 Arguments to be passed to the provided executable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#args GoogleOsConfigGuestPolicies#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#args | GoogleOsConfigGuestPolicies#args}
 
 ---
 
@@ -2829,7 +2831,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2843,7 +2845,7 @@ public string LocalPath { get; set; }
 
 The absolute path of the file on the local filesystem.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#local_path GoogleOsConfigGuestPolicies#local_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#local_path | GoogleOsConfigGuestPolicies#local_path}
 
 ---
 
@@ -2881,7 +2883,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2895,7 +2897,7 @@ public double[] AllowedExitCodes { get; set; }
 
 Return codes that indicate that the software installed or updated successfully. Behaviour defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -2909,7 +2911,7 @@ public string[] Flags { get; set; }
 
 The flags to use when installing the MSI. Defaults to the install flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#flags GoogleOsConfigGuestPolicies#flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#flags | GoogleOsConfigGuestPolicies#flags}
 
 ---
 
@@ -2943,7 +2945,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -2981,7 +2983,7 @@ public string Script { get; set; }
 
 The shell script to be executed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script GoogleOsConfigGuestPolicies#script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script | GoogleOsConfigGuestPolicies#script}
 
 ---
 
@@ -2995,7 +2997,7 @@ public double[] AllowedExitCodes { get; set; }
 
 Return codes that indicate that the software installed or updated successfully. Behaviour defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -3012,7 +3014,7 @@ The script interpreter to use to run the script.
 If no interpreter is specified the script is executed directly,
 which likely only succeed for scripts with shebang lines. Possible values: ["SHELL", "POWERSHELL"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#interpreter GoogleOsConfigGuestPolicies#interpreter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#interpreter | GoogleOsConfigGuestPolicies#interpreter}
 
 ---
 
@@ -3058,7 +3060,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtraction ArchiveExt
 
 archive_extraction block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_extraction GoogleOsConfigGuestPolicies#archive_extraction}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#archive_extraction | GoogleOsConfigGuestPolicies#archive_extraction}
 
 ---
 
@@ -3072,7 +3074,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsDpkgInstallation DpkgInstall
 
 dpkg_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#dpkg_installation GoogleOsConfigGuestPolicies#dpkg_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#dpkg_installation | GoogleOsConfigGuestPolicies#dpkg_installation}
 
 ---
 
@@ -3086,7 +3088,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopy FileCopy { get; set
 
 file_copy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_copy GoogleOsConfigGuestPolicies#file_copy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_copy | GoogleOsConfigGuestPolicies#file_copy}
 
 ---
 
@@ -3100,7 +3102,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExec FileExec { get; set
 
 file_exec block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_exec GoogleOsConfigGuestPolicies#file_exec}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#file_exec | GoogleOsConfigGuestPolicies#file_exec}
 
 ---
 
@@ -3114,7 +3116,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallation MsiInstallat
 
 msi_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#msi_installation GoogleOsConfigGuestPolicies#msi_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#msi_installation | GoogleOsConfigGuestPolicies#msi_installation}
 
 ---
 
@@ -3128,7 +3130,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallation RpmInstallat
 
 rpm_installation block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#rpm_installation GoogleOsConfigGuestPolicies#rpm_installation}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#rpm_installation | GoogleOsConfigGuestPolicies#rpm_installation}
 
 ---
 
@@ -3142,7 +3144,7 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRun ScriptRun { get; s
 
 script_run block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script_run GoogleOsConfigGuestPolicies#script_run}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script_run | GoogleOsConfigGuestPolicies#script_run}
 
 ---
 
@@ -3180,7 +3182,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3194,7 +3196,7 @@ public string Type { get; set; }
 
 The type of the archive to extract. Possible values: ["TAR", "TAR_GZIP", "TAR_BZIP", "TAR_LZMA", "TAR_XZ", "ZIP"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#type GoogleOsConfigGuestPolicies#type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#type | GoogleOsConfigGuestPolicies#type}
 
 ---
 
@@ -3208,7 +3210,7 @@ public string Destination { get; set; }
 
 Directory to extract archive to. Defaults to / on Linux or C:\ on Windows.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination GoogleOsConfigGuestPolicies#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination | GoogleOsConfigGuestPolicies#destination}
 
 ---
 
@@ -3242,7 +3244,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3282,7 +3284,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3296,7 +3298,7 @@ public string Destination { get; set; }
 
 The absolute path on the instance to put the file.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination GoogleOsConfigGuestPolicies#destination}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#destination | GoogleOsConfigGuestPolicies#destination}
 
 ---
 
@@ -3310,7 +3312,7 @@ public bool|IResolvable Overwrite { get; set; }
 
 Whether to allow this step to overwrite existing files.If this is false and the file already exists the file is not overwritten and the step is considered a success. Defaults to false.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#overwrite GoogleOsConfigGuestPolicies#overwrite}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#overwrite | GoogleOsConfigGuestPolicies#overwrite}
 
 ---
 
@@ -3331,7 +3333,7 @@ bit corresponds to the execute permission. Default behavior is 755.
 Below are some examples of permissions and their associated values:
 read, write, and execute: 7 read and execute: 5 read and write: 6 read only: 4
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#permissions GoogleOsConfigGuestPolicies#permissions}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#permissions | GoogleOsConfigGuestPolicies#permissions}
 
 ---
 
@@ -3371,7 +3373,7 @@ public double[] AllowedExitCodes { get; set; }
 
 A list of possible return values that the program can return to indicate a success. Defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -3385,7 +3387,7 @@ public string[] Args { get; set; }
 
 Arguments to be passed to the provided executable.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#args GoogleOsConfigGuestPolicies#args}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#args | GoogleOsConfigGuestPolicies#args}
 
 ---
 
@@ -3399,7 +3401,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3413,7 +3415,7 @@ public string LocalPath { get; set; }
 
 The absolute path of the file on the local filesystem.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#local_path GoogleOsConfigGuestPolicies#local_path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#local_path | GoogleOsConfigGuestPolicies#local_path}
 
 ---
 
@@ -3451,7 +3453,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3465,7 +3467,7 @@ public double[] AllowedExitCodes { get; set; }
 
 Return codes that indicate that the software installed or updated successfully. Behaviour defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -3479,7 +3481,7 @@ public string[] Flags { get; set; }
 
 The flags to use when installing the MSI. Defaults to the install flag.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#flags GoogleOsConfigGuestPolicies#flags}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#flags | GoogleOsConfigGuestPolicies#flags}
 
 ---
 
@@ -3513,7 +3515,7 @@ public string ArtifactId { get; set; }
 
 The id of the relevant artifact in the recipe.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id GoogleOsConfigGuestPolicies#artifact_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#artifact_id | GoogleOsConfigGuestPolicies#artifact_id}
 
 ---
 
@@ -3551,7 +3553,7 @@ public string Script { get; set; }
 
 The shell script to be executed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script GoogleOsConfigGuestPolicies#script}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#script | GoogleOsConfigGuestPolicies#script}
 
 ---
 
@@ -3565,7 +3567,7 @@ public double[] AllowedExitCodes { get; set; }
 
 Return codes that indicate that the software installed or updated successfully. Behaviour defaults to [0].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes GoogleOsConfigGuestPolicies#allowed_exit_codes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#allowed_exit_codes | GoogleOsConfigGuestPolicies#allowed_exit_codes}
 
 ---
 
@@ -3582,7 +3584,7 @@ The script interpreter to use to run the script.
 If no interpreter is specified the script is executed directly,
 which likely only succeed for scripts with shebang lines. Possible values: ["SHELL", "POWERSHELL"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#interpreter GoogleOsConfigGuestPolicies#interpreter}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#interpreter | GoogleOsConfigGuestPolicies#interpreter}
 
 ---
 
@@ -3604,9 +3606,9 @@ new GoogleOsConfigGuestPoliciesTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#create GoogleOsConfigGuestPolicies#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#delete GoogleOsConfigGuestPolicies#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update GoogleOsConfigGuestPolicies#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#create \| GoogleOsConfigGuestPolicies#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#delete \| GoogleOsConfigGuestPolicies#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update \| GoogleOsConfigGuestPolicies#update}. |
 
 ---
 
@@ -3618,7 +3620,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#create GoogleOsConfigGuestPolicies#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#create | GoogleOsConfigGuestPolicies#create}.
 
 ---
 
@@ -3630,7 +3632,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#delete GoogleOsConfigGuestPolicies#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#delete | GoogleOsConfigGuestPolicies#delete}.
 
 ---
 
@@ -3642,13 +3644,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update GoogleOsConfigGuestPolicies#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_os_config_guest_policies#update | GoogleOsConfigGuestPolicies#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleOsConfigGuestPoliciesAssignmentGroupLabelsList <a name="GoogleOsConfigGuestPoliciesAssignmentGroupLabelsList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentGroupLabelsList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentGroupLabelsList.Initializer"></a>
 
@@ -3809,6 +3813,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentGroupLabels[] InternalVa
 
 
 ### GoogleOsConfigGuestPoliciesAssignmentGroupLabelsOutputReference <a name="GoogleOsConfigGuestPoliciesAssignmentGroupLabelsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentGroupLabelsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentGroupLabelsOutputReference.Initializer"></a>
 
@@ -4099,6 +4105,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentGroupLabels InternalValu
 
 ### GoogleOsConfigGuestPoliciesAssignmentOsTypesList <a name="GoogleOsConfigGuestPoliciesAssignmentOsTypesList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOsTypesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOsTypesList.Initializer"></a>
 
 ```csharp
@@ -4258,6 +4266,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentOsTypes[] InternalValue 
 
 
 ### GoogleOsConfigGuestPoliciesAssignmentOsTypesOutputReference <a name="GoogleOsConfigGuestPoliciesAssignmentOsTypesOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOsTypesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOsTypesOutputReference.Initializer"></a>
 
@@ -4612,6 +4622,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesAssignmentOsTypes InternalValue { 
 
 
 ### GoogleOsConfigGuestPoliciesAssignmentOutputReference <a name="GoogleOsConfigGuestPoliciesAssignmentOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesAssignmentOutputReference.Initializer"></a>
 
@@ -5033,6 +5045,8 @@ public GoogleOsConfigGuestPoliciesAssignment InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesPackageRepositoriesAptOutputReference <a name="GoogleOsConfigGuestPoliciesPackageRepositoriesAptOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesAptOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesAptOutputReference.Initializer"></a>
 
 ```csharp
@@ -5406,6 +5420,8 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesApt InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesPackageRepositoriesGooOutputReference <a name="GoogleOsConfigGuestPoliciesPackageRepositoriesGooOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesGooOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesGooOutputReference.Initializer"></a>
 
 ```csharp
@@ -5699,6 +5715,8 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesGoo InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesPackageRepositoriesList <a name="GoogleOsConfigGuestPoliciesPackageRepositoriesList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesList.Initializer"></a>
 
 ```csharp
@@ -5858,6 +5876,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackageRepositories[] InternalValu
 
 
 ### GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference <a name="GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesOutputReference.Initializer"></a>
 
@@ -6294,6 +6314,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackageRepositories InternalValue 
 
 ### GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference <a name="GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackageRepositoriesYumOutputReference.Initializer"></a>
 
 ```csharp
@@ -6645,6 +6667,8 @@ public GoogleOsConfigGuestPoliciesPackageRepositoriesYum InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesPackagesList <a name="GoogleOsConfigGuestPoliciesPackagesList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackagesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackagesList.Initializer"></a>
 
 ```csharp
@@ -6804,6 +6828,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackages[] InternalValue { get; }
 
 
 ### GoogleOsConfigGuestPoliciesPackagesOutputReference <a name="GoogleOsConfigGuestPoliciesPackagesOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackagesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesPackagesOutputReference.Initializer"></a>
 
@@ -7152,6 +7178,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesPackages InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesRecipesArtifactsGcsOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesArtifactsGcsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsGcsOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsGcsOutputReference.Initializer"></a>
 
 ```csharp
@@ -7488,6 +7516,8 @@ public GoogleOsConfigGuestPoliciesRecipesArtifactsGcs InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesRecipesArtifactsList <a name="GoogleOsConfigGuestPoliciesRecipesArtifactsList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsList.Initializer"></a>
 
 ```csharp
@@ -7647,6 +7677,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesArtifacts[] InternalValue {
 
 
 ### GoogleOsConfigGuestPoliciesRecipesArtifactsOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesArtifactsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsOutputReference.Initializer"></a>
 
@@ -8050,6 +8082,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesArtifacts InternalValue { g
 
 ### GoogleOsConfigGuestPoliciesRecipesArtifactsRemoteOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesArtifactsRemoteOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsRemoteOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesArtifactsRemoteOutputReference.Initializer"></a>
 
 ```csharp
@@ -8356,6 +8390,8 @@ public GoogleOsConfigGuestPoliciesRecipesArtifactsRemote InternalValue { get; }
 
 
 ### GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExecOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExecOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExecOutputReference.Initializer"></a>
 
@@ -8722,6 +8758,8 @@ public GoogleOsConfigGuestPoliciesRecipesInstallStepsFileExec InternalValue { ge
 
 ### GoogleOsConfigGuestPoliciesRecipesInstallStepsList <a name="GoogleOsConfigGuestPoliciesRecipesInstallStepsList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsList.Initializer"></a>
 
 ```csharp
@@ -8881,6 +8919,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesInstallSteps[] InternalValu
 
 
 ### GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesInstallStepsOutputReference.Initializer"></a>
 
@@ -9443,6 +9483,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesInstallSteps InternalValue 
 
 ### GoogleOsConfigGuestPoliciesRecipesList <a name="GoogleOsConfigGuestPoliciesRecipesList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesList.Initializer"></a>
 
 ```csharp
@@ -9602,6 +9644,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipes[] InternalValue { get; }
 
 
 ### GoogleOsConfigGuestPoliciesRecipesOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesOutputReference.Initializer"></a>
 
@@ -10076,6 +10120,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipes InternalValue { get; }
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtractionOutputReference.Initializer"></a>
 
 ```csharp
@@ -10397,6 +10443,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsArchiveExtraction InternalVa
 
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopyOutputReference.Initializer"></a>
 
@@ -10748,6 +10796,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileCopy InternalValue { get
 
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExecOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExecOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExecOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExecOutputReference.Initializer"></a>
 
@@ -11114,6 +11164,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsFileExec InternalValue { get
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsList <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsList" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsList.Initializer"></a>
 
 ```csharp
@@ -11273,6 +11325,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesUpdateSteps[] InternalValue
 
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallationOutputReference.Initializer"></a>
 
@@ -11602,6 +11656,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsMsiInstallation InternalValu
 
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsOutputReference.Initializer"></a>
 
@@ -12164,6 +12220,8 @@ public IResolvable|GoogleOsConfigGuestPoliciesRecipesUpdateSteps InternalValue {
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference"></a>
 
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallationOutputReference.Initializer"></a>
 
 ```csharp
@@ -12434,6 +12492,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsRpmInstallation InternalValu
 
 
 ### GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference <a name="GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRunOutputReference.Initializer"></a>
 
@@ -12763,6 +12823,8 @@ public GoogleOsConfigGuestPoliciesRecipesUpdateStepsScriptRun InternalValue { ge
 
 
 ### GoogleOsConfigGuestPoliciesTimeoutsOutputReference <a name="GoogleOsConfigGuestPoliciesTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleOsConfigGuestPolicies.GoogleOsConfigGuestPoliciesTimeoutsOutputReference.Initializer"></a>
 
