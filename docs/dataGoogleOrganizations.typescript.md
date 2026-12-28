@@ -4,7 +4,9 @@
 
 ### DataGoogleOrganizations <a name="DataGoogleOrganizations" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizations"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations google_organizations}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations | google_organizations}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizations.Initializer"></a>
 
@@ -436,7 +438,7 @@ The construct id used in the generated config for the DataGoogleOrganizations to
 
 The id of the existing DataGoogleOrganizations that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -685,8 +687,8 @@ const dataGoogleOrganizationsConfig: dataGoogleOrganizations.DataGoogleOrganizat
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.filter">filter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#filter DataGoogleOrganizations#filter}. |
-| <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#id DataGoogleOrganizations#id}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.filter">filter</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#filter \| DataGoogleOrganizations#filter}. |
+| <code><a href="#@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#id \| DataGoogleOrganizations#id}. |
 
 ---
 
@@ -768,7 +770,7 @@ public readonly filter: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#filter DataGoogleOrganizations#filter}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#filter | DataGoogleOrganizations#filter}.
 
 ---
 
@@ -780,7 +782,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#id DataGoogleOrganizations#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/data-sources/google_organizations#id | DataGoogleOrganizations#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -801,6 +803,8 @@ const dataGoogleOrganizationsOrganizations: dataGoogleOrganizations.DataGoogleOr
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### DataGoogleOrganizationsOrganizationsList <a name="DataGoogleOrganizationsOrganizationsList" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsOrganizationsList"></a>
+
+- *Implements:* cdktn.ITerraformAddressable, cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsOrganizationsList.Initializer"></a>
 
@@ -950,6 +954,8 @@ public readonly fqn: string;
 
 
 ### DataGoogleOrganizationsOrganizationsOutputReference <a name="DataGoogleOrganizationsOrganizationsOutputReference" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsOrganizationsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.dataGoogleOrganizations.DataGoogleOrganizationsOrganizationsOutputReference.Initializer"></a>
 

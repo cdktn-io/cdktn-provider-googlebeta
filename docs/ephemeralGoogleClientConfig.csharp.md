@@ -4,7 +4,9 @@
 
 ### EphemeralGoogleClientConfig <a name="EphemeralGoogleClientConfig" id="@cdktn/provider-google-beta.ephemeralGoogleClientConfig.EphemeralGoogleClientConfig"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/ephemeral-resources/google_client_config google_client_config}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformEphemeralResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/ephemeral-resources/google_client_config | google_client_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.ephemeralGoogleClientConfig.EphemeralGoogleClientConfig.Initializer"></a>
 

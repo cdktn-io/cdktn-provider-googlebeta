@@ -4,7 +4,9 @@
 
 ### GoogleFolderIamBinding <a name="GoogleFolderIamBinding" id="@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding google_folder_iam_binding}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding | google_folder_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer"></a>
 
@@ -38,11 +40,11 @@ GoogleFolderIamBinding.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.folder">folder</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder GoogleFolderIamBinding#folder}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members GoogleFolderIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role GoogleFolderIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.folder">folder</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder \| GoogleFolderIamBinding#folder}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members \| GoogleFolderIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role \| GoogleFolderIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition">GoogleFolderIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id GoogleFolderIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id \| GoogleFolderIamBinding#id}. |
 
 ---
 
@@ -110,7 +112,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder GoogleFolderIamBinding#folder}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder | GoogleFolderIamBinding#folder}.
 
 ---
 
@@ -118,7 +120,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members GoogleFolderIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members | GoogleFolderIamBinding#members}.
 
 ---
 
@@ -126,7 +128,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role GoogleFolderIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role | GoogleFolderIamBinding#role}.
 
 ---
 
@@ -136,7 +138,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#condition GoogleFolderIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#condition | GoogleFolderIamBinding#condition}
 
 ---
 
@@ -144,7 +146,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id GoogleFolderIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id | GoogleFolderIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -658,7 +660,7 @@ The construct id used in the generated config for the GoogleFolderIamBinding to 
 
 The id of the existing GoogleFolderIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -992,9 +994,9 @@ GoogleFolderIamBindingCondition.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#expression GoogleFolderIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#title GoogleFolderIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#description GoogleFolderIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#expression \| GoogleFolderIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#title \| GoogleFolderIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#description \| GoogleFolderIamBinding#description}. |
 
 ---
 
@@ -1006,7 +1008,7 @@ public java.lang.String getExpression();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#expression GoogleFolderIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#expression | GoogleFolderIamBinding#expression}.
 
 ---
 
@@ -1018,7 +1020,7 @@ public java.lang.String getTitle();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#title GoogleFolderIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#title | GoogleFolderIamBinding#title}.
 
 ---
 
@@ -1030,7 +1032,7 @@ public java.lang.String getDescription();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#description GoogleFolderIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#description | GoogleFolderIamBinding#description}.
 
 ---
 
@@ -1068,11 +1070,11 @@ GoogleFolderIamBindingConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.folder">folder</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder GoogleFolderIamBinding#folder}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members GoogleFolderIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role GoogleFolderIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.folder">folder</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder \| GoogleFolderIamBinding#folder}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members \| GoogleFolderIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role \| GoogleFolderIamBinding#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingCondition">GoogleFolderIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id GoogleFolderIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id \| GoogleFolderIamBinding#id}. |
 
 ---
 
@@ -1154,7 +1156,7 @@ public java.lang.String getFolder();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder GoogleFolderIamBinding#folder}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#folder | GoogleFolderIamBinding#folder}.
 
 ---
 
@@ -1166,7 +1168,7 @@ public java.util.List<java.lang.String> getMembers();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members GoogleFolderIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#members | GoogleFolderIamBinding#members}.
 
 ---
 
@@ -1178,7 +1180,7 @@ public java.lang.String getRole();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role GoogleFolderIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#role | GoogleFolderIamBinding#role}.
 
 ---
 
@@ -1192,7 +1194,7 @@ public GoogleFolderIamBindingCondition getCondition();
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#condition GoogleFolderIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#condition | GoogleFolderIamBinding#condition}
 
 ---
 
@@ -1204,7 +1206,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id GoogleFolderIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_folder_iam_binding#id | GoogleFolderIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1214,6 +1216,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleFolderIamBindingConditionOutputReference <a name="GoogleFolderIamBindingConditionOutputReference" id="@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleFolderIamBinding.GoogleFolderIamBindingConditionOutputReference.Initializer"></a>
 

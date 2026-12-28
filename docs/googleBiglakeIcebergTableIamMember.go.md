@@ -4,7 +4,9 @@
 
 ### GoogleBiglakeIcebergTableIamMember <a name="GoogleBiglakeIcebergTableIamMember" id="@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member google_biglake_iceberg_table_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member | google_biglake_iceberg_table_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMember.Initializer"></a>
 
@@ -558,7 +560,7 @@ The construct id used in the generated config for the GoogleBiglakeIcebergTableI
 
 The id of the existing GoogleBiglakeIcebergTableIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -958,9 +960,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/goog
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#expression GoogleBiglakeIcebergTableIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#title GoogleBiglakeIcebergTableIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#description GoogleBiglakeIcebergTableIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#expression \| GoogleBiglakeIcebergTableIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#title \| GoogleBiglakeIcebergTableIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#description \| GoogleBiglakeIcebergTableIamMember#description}. |
 
 ---
 
@@ -972,7 +974,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#expression GoogleBiglakeIcebergTableIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#expression | GoogleBiglakeIcebergTableIamMember#expression}.
 
 ---
 
@@ -984,7 +986,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#title GoogleBiglakeIcebergTableIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#title | GoogleBiglakeIcebergTableIamMember#title}.
 
 ---
 
@@ -996,7 +998,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#description GoogleBiglakeIcebergTableIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#description | GoogleBiglakeIcebergTableIamMember#description}.
 
 ---
 
@@ -1037,14 +1039,14 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/biglakeiceberg/v23/goog
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.catalog">Catalog</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#catalog GoogleBiglakeIcebergTableIamMember#catalog}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#member GoogleBiglakeIcebergTableIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#name GoogleBiglakeIcebergTableIamMember#name}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.namespace">Namespace</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#namespace GoogleBiglakeIcebergTableIamMember#namespace}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#role GoogleBiglakeIcebergTableIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.catalog">Catalog</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#catalog \| GoogleBiglakeIcebergTableIamMember#catalog}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#member \| GoogleBiglakeIcebergTableIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.name">Name</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#name \| GoogleBiglakeIcebergTableIamMember#name}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.namespace">Namespace</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#namespace \| GoogleBiglakeIcebergTableIamMember#namespace}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#role \| GoogleBiglakeIcebergTableIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberCondition">GoogleBiglakeIcebergTableIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#id GoogleBiglakeIcebergTableIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#project GoogleBiglakeIcebergTableIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#id \| GoogleBiglakeIcebergTableIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#project \| GoogleBiglakeIcebergTableIamMember#project}. |
 
 ---
 
@@ -1126,7 +1128,7 @@ Catalog *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#catalog GoogleBiglakeIcebergTableIamMember#catalog}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#catalog | GoogleBiglakeIcebergTableIamMember#catalog}.
 
 ---
 
@@ -1138,7 +1140,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#member GoogleBiglakeIcebergTableIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#member | GoogleBiglakeIcebergTableIamMember#member}.
 
 ---
 
@@ -1150,7 +1152,7 @@ Name *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#name GoogleBiglakeIcebergTableIamMember#name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#name | GoogleBiglakeIcebergTableIamMember#name}.
 
 ---
 
@@ -1162,7 +1164,7 @@ Namespace *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#namespace GoogleBiglakeIcebergTableIamMember#namespace}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#namespace | GoogleBiglakeIcebergTableIamMember#namespace}.
 
 ---
 
@@ -1174,7 +1176,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#role GoogleBiglakeIcebergTableIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#role | GoogleBiglakeIcebergTableIamMember#role}.
 
 ---
 
@@ -1188,7 +1190,7 @@ Condition GoogleBiglakeIcebergTableIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#condition GoogleBiglakeIcebergTableIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#condition | GoogleBiglakeIcebergTableIamMember#condition}
 
 ---
 
@@ -1200,7 +1202,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#id GoogleBiglakeIcebergTableIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#id | GoogleBiglakeIcebergTableIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1215,13 +1217,15 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#project GoogleBiglakeIcebergTableIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_biglake_iceberg_table_iam_member#project | GoogleBiglakeIcebergTableIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleBiglakeIcebergTableIamMemberConditionOutputReference <a name="GoogleBiglakeIcebergTableIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleBiglakeIcebergTableIamMember.GoogleBiglakeIcebergTableIamMemberConditionOutputReference.Initializer"></a>
 

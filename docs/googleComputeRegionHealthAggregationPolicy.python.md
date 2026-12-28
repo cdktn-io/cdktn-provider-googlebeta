@@ -4,7 +4,9 @@
 
 ### GoogleComputeRegionHealthAggregationPolicy <a name="GoogleComputeRegionHealthAggregationPolicy" id="@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy google_compute_region_health_aggregation_policy}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy | google_compute_region_health_aggregation_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer"></a>
 
@@ -51,7 +53,7 @@ googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationP
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.healthyPercentThreshold">healthy_percent_threshold</a></code> | <code>typing.Union[int, float]</code> | Can only be set if the 'policyType' field is 'BACKEND_SERVICE_POLICY'. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.minHealthyThreshold">min_healthy_threshold</a></code> | <code>typing.Union[int, float]</code> | Can only be set if the 'policyType' field is 'BACKEND_SERVICE_POLICY'. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.policyType">policy_type</a></code> | <code>str</code> | Specifies the type of the healthAggregationPolicy. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project GoogleComputeRegionHealthAggregationPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project \| GoogleComputeRegionHealthAggregationPolicy#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicy.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts">GoogleComputeRegionHealthAggregationPolicyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -130,7 +132,7 @@ character must be a lowercase letter, and all following characters must
 be a dash, lowercase letter, or digit, except the last character, which
 cannot be a dash.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#name GoogleComputeRegionHealthAggregationPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#name | GoogleComputeRegionHealthAggregationPolicy#name}
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 URL of the region where the health aggregation policy resides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#region GoogleComputeRegionHealthAggregationPolicy#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#region | GoogleComputeRegionHealthAggregationPolicy#region}
 
 ---
 
@@ -157,7 +159,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#deletion_policy GoogleComputeRegionHealthAggregationPolicy#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#deletion_policy | GoogleComputeRegionHealthAggregationPolicy#deletion_policy}
 
 ---
 
@@ -167,7 +169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 An optional description of this resource. Provide this property when you create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#description GoogleComputeRegionHealthAggregationPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#description | GoogleComputeRegionHealthAggregationPolicy#description}
 
 ---
 
@@ -188,7 +190,7 @@ for HEALTHY to be the aggregated result. "Endpoints" refers to network
 endpoints within a Network Endpoint Group or instances within an Instance
 Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#healthy_percent_threshold GoogleComputeRegionHealthAggregationPolicy#healthy_percent_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#healthy_percent_threshold | GoogleComputeRegionHealthAggregationPolicy#healthy_percent_threshold}
 
 ---
 
@@ -209,7 +211,7 @@ order for HEALTHY to be the aggregated result. "Endpoints" refers to
 network endpoints within a Network Endpoint Group or instances within an
 Instance Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#min_healthy_threshold GoogleComputeRegionHealthAggregationPolicy#min_healthy_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#min_healthy_threshold | GoogleComputeRegionHealthAggregationPolicy#min_healthy_threshold}
 
 ---
 
@@ -225,7 +227,7 @@ value for regional resources is 'BACKEND_SERVICE_POLICY'. Must
 be specified when the healthAggregationPolicy is created, and cannot be
 mutated. Default value: "BACKEND_SERVICE_POLICY" Possible values: ["DNS_PUBLIC_IP_POLICY", "BACKEND_SERVICE_POLICY"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#policy_type GoogleComputeRegionHealthAggregationPolicy#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#policy_type | GoogleComputeRegionHealthAggregationPolicy#policy_type}
 
 ---
 
@@ -233,7 +235,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project GoogleComputeRegionHealthAggregationPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project | GoogleComputeRegionHealthAggregationPolicy#project}.
 
 ---
 
@@ -243,7 +245,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#timeouts GoogleComputeRegionHealthAggregationPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#timeouts | GoogleComputeRegionHealthAggregationPolicy#timeouts}
 
 ---
 
@@ -687,7 +689,7 @@ def put_timeouts(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create GoogleComputeRegionHealthAggregationPolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create | GoogleComputeRegionHealthAggregationPolicy#create}.
 
 ---
 
@@ -695,7 +697,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete GoogleComputeRegionHealthAggregationPolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete | GoogleComputeRegionHealthAggregationPolicy#delete}.
 
 ---
 
@@ -703,7 +705,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update GoogleComputeRegionHealthAggregationPolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update | GoogleComputeRegionHealthAggregationPolicy#update}.
 
 ---
 
@@ -863,7 +865,7 @@ The construct id used in the generated config for the GoogleComputeRegionHealthA
 
 The id of the existing GoogleComputeRegionHealthAggregationPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1345,7 +1347,7 @@ googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationP
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.healthyPercentThreshold">healthy_percent_threshold</a></code> | <code>typing.Union[int, float]</code> | Can only be set if the 'policyType' field is 'BACKEND_SERVICE_POLICY'. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.minHealthyThreshold">min_healthy_threshold</a></code> | <code>typing.Union[int, float]</code> | Can only be set if the 'policyType' field is 'BACKEND_SERVICE_POLICY'. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.policyType">policy_type</a></code> | <code>str</code> | Specifies the type of the healthAggregationPolicy. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project GoogleComputeRegionHealthAggregationPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project \| GoogleComputeRegionHealthAggregationPolicy#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts">GoogleComputeRegionHealthAggregationPolicyTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1438,7 +1440,7 @@ character must be a lowercase letter, and all following characters must
 be a dash, lowercase letter, or digit, except the last character, which
 cannot be a dash.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#name GoogleComputeRegionHealthAggregationPolicy#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#name | GoogleComputeRegionHealthAggregationPolicy#name}
 
 ---
 
@@ -1452,7 +1454,7 @@ region: str
 
 URL of the region where the health aggregation policy resides.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#region GoogleComputeRegionHealthAggregationPolicy#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#region | GoogleComputeRegionHealthAggregationPolicy#region}
 
 ---
 
@@ -1473,7 +1475,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#deletion_policy GoogleComputeRegionHealthAggregationPolicy#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#deletion_policy | GoogleComputeRegionHealthAggregationPolicy#deletion_policy}
 
 ---
 
@@ -1487,7 +1489,7 @@ description: str
 
 An optional description of this resource. Provide this property when you create the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#description GoogleComputeRegionHealthAggregationPolicy#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#description | GoogleComputeRegionHealthAggregationPolicy#description}
 
 ---
 
@@ -1512,7 +1514,7 @@ for HEALTHY to be the aggregated result. "Endpoints" refers to network
 endpoints within a Network Endpoint Group or instances within an Instance
 Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#healthy_percent_threshold GoogleComputeRegionHealthAggregationPolicy#healthy_percent_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#healthy_percent_threshold | GoogleComputeRegionHealthAggregationPolicy#healthy_percent_threshold}
 
 ---
 
@@ -1537,7 +1539,7 @@ order for HEALTHY to be the aggregated result. "Endpoints" refers to
 network endpoints within a Network Endpoint Group or instances within an
 Instance Group.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#min_healthy_threshold GoogleComputeRegionHealthAggregationPolicy#min_healthy_threshold}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#min_healthy_threshold | GoogleComputeRegionHealthAggregationPolicy#min_healthy_threshold}
 
 ---
 
@@ -1557,7 +1559,7 @@ value for regional resources is 'BACKEND_SERVICE_POLICY'. Must
 be specified when the healthAggregationPolicy is created, and cannot be
 mutated. Default value: "BACKEND_SERVICE_POLICY" Possible values: ["DNS_PUBLIC_IP_POLICY", "BACKEND_SERVICE_POLICY"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#policy_type GoogleComputeRegionHealthAggregationPolicy#policy_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#policy_type | GoogleComputeRegionHealthAggregationPolicy#policy_type}
 
 ---
 
@@ -1569,7 +1571,7 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project GoogleComputeRegionHealthAggregationPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#project | GoogleComputeRegionHealthAggregationPolicy#project}.
 
 ---
 
@@ -1583,7 +1585,7 @@ timeouts: GoogleComputeRegionHealthAggregationPolicyTimeouts
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#timeouts GoogleComputeRegionHealthAggregationPolicy#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#timeouts | GoogleComputeRegionHealthAggregationPolicy#timeouts}
 
 ---
 
@@ -1605,9 +1607,9 @@ googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationP
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create GoogleComputeRegionHealthAggregationPolicy#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete GoogleComputeRegionHealthAggregationPolicy#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update GoogleComputeRegionHealthAggregationPolicy#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.create">create</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create \| GoogleComputeRegionHealthAggregationPolicy#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.delete">delete</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete \| GoogleComputeRegionHealthAggregationPolicy#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeouts.property.update">update</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update \| GoogleComputeRegionHealthAggregationPolicy#update}. |
 
 ---
 
@@ -1619,7 +1621,7 @@ create: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create GoogleComputeRegionHealthAggregationPolicy#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#create | GoogleComputeRegionHealthAggregationPolicy#create}.
 
 ---
 
@@ -1631,7 +1633,7 @@ delete: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete GoogleComputeRegionHealthAggregationPolicy#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#delete | GoogleComputeRegionHealthAggregationPolicy#delete}.
 
 ---
 
@@ -1643,13 +1645,15 @@ update: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update GoogleComputeRegionHealthAggregationPolicy#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_compute_region_health_aggregation_policy#update | GoogleComputeRegionHealthAggregationPolicy#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleComputeRegionHealthAggregationPolicyTimeoutsOutputReference <a name="GoogleComputeRegionHealthAggregationPolicyTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeoutsOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleComputeRegionHealthAggregationPolicy.GoogleComputeRegionHealthAggregationPolicyTimeoutsOutputReference.Initializer"></a>
 

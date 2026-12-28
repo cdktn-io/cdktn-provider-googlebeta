@@ -4,7 +4,9 @@
 
 ### GoogleDesignCenterSpaceIamBinding <a name="GoogleDesignCenterSpaceIamBinding" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding google_design_center_space_iam_binding}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding | google_design_center_space_iam_binding}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer"></a>
 
@@ -40,13 +42,13 @@ GoogleDesignCenterSpaceIamBinding.Builder.create(Construct scope, java.lang.Stri
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members GoogleDesignCenterSpaceIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role GoogleDesignCenterSpaceIamBinding#role}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id GoogleDesignCenterSpaceIamBinding#space_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members \| GoogleDesignCenterSpaceIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role \| GoogleDesignCenterSpaceIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id \| GoogleDesignCenterSpaceIamBinding#space_id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition">GoogleDesignCenterSpaceIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id GoogleDesignCenterSpaceIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location GoogleDesignCenterSpaceIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project GoogleDesignCenterSpaceIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id \| GoogleDesignCenterSpaceIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location \| GoogleDesignCenterSpaceIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBinding.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project \| GoogleDesignCenterSpaceIamBinding#project}. |
 
 ---
 
@@ -114,7 +116,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members GoogleDesignCenterSpaceIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members | GoogleDesignCenterSpaceIamBinding#members}.
 
 ---
 
@@ -122,7 +124,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role GoogleDesignCenterSpaceIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role | GoogleDesignCenterSpaceIamBinding#role}.
 
 ---
 
@@ -130,7 +132,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id GoogleDesignCenterSpaceIamBinding#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id | GoogleDesignCenterSpaceIamBinding#space_id}.
 
 ---
 
@@ -140,7 +142,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#condition GoogleDesignCenterSpaceIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#condition | GoogleDesignCenterSpaceIamBinding#condition}
 
 ---
 
@@ -148,7 +150,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id GoogleDesignCenterSpaceIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id | GoogleDesignCenterSpaceIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -159,7 +161,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location GoogleDesignCenterSpaceIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location | GoogleDesignCenterSpaceIamBinding#location}.
 
 ---
 
@@ -167,7 +169,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project GoogleDesignCenterSpaceIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project | GoogleDesignCenterSpaceIamBinding#project}.
 
 ---
 
@@ -692,7 +694,7 @@ The construct id used in the generated config for the GoogleDesignCenterSpaceIam
 
 The id of the existing GoogleDesignCenterSpaceIamBinding that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1070,9 +1072,9 @@ GoogleDesignCenterSpaceIamBindingCondition.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#expression GoogleDesignCenterSpaceIamBinding#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#title GoogleDesignCenterSpaceIamBinding#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#description GoogleDesignCenterSpaceIamBinding#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.expression">expression</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#expression \| GoogleDesignCenterSpaceIamBinding#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.title">title</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#title \| GoogleDesignCenterSpaceIamBinding#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition.property.description">description</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#description \| GoogleDesignCenterSpaceIamBinding#description}. |
 
 ---
 
@@ -1084,7 +1086,7 @@ public java.lang.String getExpression();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#expression GoogleDesignCenterSpaceIamBinding#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#expression | GoogleDesignCenterSpaceIamBinding#expression}.
 
 ---
 
@@ -1096,7 +1098,7 @@ public java.lang.String getTitle();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#title GoogleDesignCenterSpaceIamBinding#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#title | GoogleDesignCenterSpaceIamBinding#title}.
 
 ---
 
@@ -1108,7 +1110,7 @@ public java.lang.String getDescription();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#description GoogleDesignCenterSpaceIamBinding#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#description | GoogleDesignCenterSpaceIamBinding#description}.
 
 ---
 
@@ -1148,13 +1150,13 @@ GoogleDesignCenterSpaceIamBindingConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.lifecycle">lifecycle</a></code> | <code>io.cdktn.cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.provider">provider</a></code> | <code>io.cdktn.cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.provisioners">provisioners</a></code> | <code>java.util.List<io.cdktn.cdktn.FileProvisioner\|io.cdktn.cdktn.LocalExecProvisioner\|io.cdktn.cdktn.RemoteExecProvisioner></code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members GoogleDesignCenterSpaceIamBinding#members}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role GoogleDesignCenterSpaceIamBinding#role}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id GoogleDesignCenterSpaceIamBinding#space_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.members">members</a></code> | <code>java.util.List<java.lang.String></code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members \| GoogleDesignCenterSpaceIamBinding#members}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.role">role</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role \| GoogleDesignCenterSpaceIamBinding#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.spaceId">spaceId</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id \| GoogleDesignCenterSpaceIamBinding#space_id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingCondition">GoogleDesignCenterSpaceIamBindingCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id GoogleDesignCenterSpaceIamBinding#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location GoogleDesignCenterSpaceIamBinding#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project GoogleDesignCenterSpaceIamBinding#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id \| GoogleDesignCenterSpaceIamBinding#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.location">location</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location \| GoogleDesignCenterSpaceIamBinding#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project \| GoogleDesignCenterSpaceIamBinding#project}. |
 
 ---
 
@@ -1236,7 +1238,7 @@ public java.util.List<java.lang.String> getMembers();
 
 - *Type:* java.util.List<java.lang.String>
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members GoogleDesignCenterSpaceIamBinding#members}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#members | GoogleDesignCenterSpaceIamBinding#members}.
 
 ---
 
@@ -1248,7 +1250,7 @@ public java.lang.String getRole();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role GoogleDesignCenterSpaceIamBinding#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#role | GoogleDesignCenterSpaceIamBinding#role}.
 
 ---
 
@@ -1260,7 +1262,7 @@ public java.lang.String getSpaceId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id GoogleDesignCenterSpaceIamBinding#space_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#space_id | GoogleDesignCenterSpaceIamBinding#space_id}.
 
 ---
 
@@ -1274,7 +1276,7 @@ public GoogleDesignCenterSpaceIamBindingCondition getCondition();
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#condition GoogleDesignCenterSpaceIamBinding#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#condition | GoogleDesignCenterSpaceIamBinding#condition}
 
 ---
 
@@ -1286,7 +1288,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id GoogleDesignCenterSpaceIamBinding#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#id | GoogleDesignCenterSpaceIamBinding#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1301,7 +1303,7 @@ public java.lang.String getLocation();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location GoogleDesignCenterSpaceIamBinding#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#location | GoogleDesignCenterSpaceIamBinding#location}.
 
 ---
 
@@ -1313,13 +1315,15 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project GoogleDesignCenterSpaceIamBinding#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_design_center_space_iam_binding#project | GoogleDesignCenterSpaceIamBinding#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleDesignCenterSpaceIamBindingConditionOutputReference <a name="GoogleDesignCenterSpaceIamBindingConditionOutputReference" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDesignCenterSpaceIamBinding.GoogleDesignCenterSpaceIamBindingConditionOutputReference.Initializer"></a>
 

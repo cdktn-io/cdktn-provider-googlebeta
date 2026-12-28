@@ -4,7 +4,9 @@
 
 ### GoogleChronicleCaseCloseDefinition <a name="GoogleChronicleCaseCloseDefinition" id="@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition google_chronicle_case_close_definition}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition | google_chronicle_case_close_definition}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer"></a>
 
@@ -46,8 +48,8 @@ GoogleChronicleCaseCloseDefinition.Builder.create(Construct scope, java.lang.Str
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.location">location</a></code> | <code>java.lang.String</code> | The location of the resource. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.rootCause">rootCause</a></code> | <code>java.lang.String</code> | Provides detailed description about the specific root cause option. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id GoogleChronicleCaseCloseDefinition#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project GoogleChronicleCaseCloseDefinition#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id \| GoogleChronicleCaseCloseDefinition#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project \| GoogleChronicleCaseCloseDefinition#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinition.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts">GoogleChronicleCaseCloseDefinitionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -118,7 +120,7 @@ Must be unique amongst siblings in the same scope
 
 Specify why the case was closed. Possible values: ["MALICIOUS", "NOT_MALICIOUS", "MAINTENANCE", "INCONCLUSIVE"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#close_reason GoogleChronicleCaseCloseDefinition#close_reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#close_reason | GoogleChronicleCaseCloseDefinition#close_reason}
 
 ---
 
@@ -128,7 +130,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The unique identifier for the Chronicle instance, which is the same as the customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#instance GoogleChronicleCaseCloseDefinition#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#instance | GoogleChronicleCaseCloseDefinition#instance}
 
 ---
 
@@ -140,7 +142,7 @@ The location of the resource.
 
 This is the geographical region where the Chronicle instance resides, such as "us" or "europe-west2".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#location GoogleChronicleCaseCloseDefinition#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#location | GoogleChronicleCaseCloseDefinition#location}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Provides detailed description about the specific root cause option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#root_cause GoogleChronicleCaseCloseDefinition#root_cause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#root_cause | GoogleChronicleCaseCloseDefinition#root_cause}
 
 ---
 
@@ -167,7 +169,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#deletion_policy GoogleChronicleCaseCloseDefinition#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#deletion_policy | GoogleChronicleCaseCloseDefinition#deletion_policy}
 
 ---
 
@@ -175,7 +177,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id GoogleChronicleCaseCloseDefinition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id | GoogleChronicleCaseCloseDefinition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -186,7 +188,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project GoogleChronicleCaseCloseDefinition#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project | GoogleChronicleCaseCloseDefinition#project}.
 
 ---
 
@@ -196,7 +198,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#timeouts GoogleChronicleCaseCloseDefinition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#timeouts | GoogleChronicleCaseCloseDefinition#timeouts}
 
 ---
 
@@ -721,7 +723,7 @@ The construct id used in the generated config for the GoogleChronicleCaseCloseDe
 
 The id of the existing GoogleChronicleCaseCloseDefinition that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1156,8 +1158,8 @@ GoogleChronicleCaseCloseDefinitionConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.location">location</a></code> | <code>java.lang.String</code> | The location of the resource. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.rootCause">rootCause</a></code> | <code>java.lang.String</code> | Provides detailed description about the specific root cause option. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id GoogleChronicleCaseCloseDefinition#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project GoogleChronicleCaseCloseDefinition#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id \| GoogleChronicleCaseCloseDefinition#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project \| GoogleChronicleCaseCloseDefinition#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts">GoogleChronicleCaseCloseDefinitionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1242,7 +1244,7 @@ public java.lang.String getCloseReason();
 
 Specify why the case was closed. Possible values: ["MALICIOUS", "NOT_MALICIOUS", "MAINTENANCE", "INCONCLUSIVE"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#close_reason GoogleChronicleCaseCloseDefinition#close_reason}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#close_reason | GoogleChronicleCaseCloseDefinition#close_reason}
 
 ---
 
@@ -1256,7 +1258,7 @@ public java.lang.String getInstance();
 
 The unique identifier for the Chronicle instance, which is the same as the customer ID.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#instance GoogleChronicleCaseCloseDefinition#instance}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#instance | GoogleChronicleCaseCloseDefinition#instance}
 
 ---
 
@@ -1272,7 +1274,7 @@ The location of the resource.
 
 This is the geographical region where the Chronicle instance resides, such as "us" or "europe-west2".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#location GoogleChronicleCaseCloseDefinition#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#location | GoogleChronicleCaseCloseDefinition#location}
 
 ---
 
@@ -1286,7 +1288,7 @@ public java.lang.String getRootCause();
 
 Provides detailed description about the specific root cause option.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#root_cause GoogleChronicleCaseCloseDefinition#root_cause}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#root_cause | GoogleChronicleCaseCloseDefinition#root_cause}
 
 ---
 
@@ -1307,7 +1309,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#deletion_policy GoogleChronicleCaseCloseDefinition#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#deletion_policy | GoogleChronicleCaseCloseDefinition#deletion_policy}
 
 ---
 
@@ -1319,7 +1321,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id GoogleChronicleCaseCloseDefinition#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#id | GoogleChronicleCaseCloseDefinition#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1334,7 +1336,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project GoogleChronicleCaseCloseDefinition#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#project | GoogleChronicleCaseCloseDefinition#project}.
 
 ---
 
@@ -1348,7 +1350,7 @@ public GoogleChronicleCaseCloseDefinitionTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#timeouts GoogleChronicleCaseCloseDefinition#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#timeouts | GoogleChronicleCaseCloseDefinition#timeouts}
 
 ---
 
@@ -1370,9 +1372,9 @@ GoogleChronicleCaseCloseDefinitionTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#create GoogleChronicleCaseCloseDefinition#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#delete GoogleChronicleCaseCloseDefinition#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#update GoogleChronicleCaseCloseDefinition#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#create \| GoogleChronicleCaseCloseDefinition#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#delete \| GoogleChronicleCaseCloseDefinition#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeouts.property.update">update</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#update \| GoogleChronicleCaseCloseDefinition#update}. |
 
 ---
 
@@ -1384,7 +1386,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#create GoogleChronicleCaseCloseDefinition#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#create | GoogleChronicleCaseCloseDefinition#create}.
 
 ---
 
@@ -1396,7 +1398,7 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#delete GoogleChronicleCaseCloseDefinition#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#delete | GoogleChronicleCaseCloseDefinition#delete}.
 
 ---
 
@@ -1408,13 +1410,15 @@ public java.lang.String getUpdate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#update GoogleChronicleCaseCloseDefinition#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_chronicle_case_close_definition#update | GoogleChronicleCaseCloseDefinition#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleChronicleCaseCloseDefinitionTimeoutsOutputReference <a name="GoogleChronicleCaseCloseDefinitionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleChronicleCaseCloseDefinition.GoogleChronicleCaseCloseDefinitionTimeoutsOutputReference.Initializer"></a>
 

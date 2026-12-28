@@ -4,7 +4,9 @@
 
 ### GoogleRedisInstance <a name="GoogleRedisInstance" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstance"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance google_redis_instance}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance | google_redis_instance}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstance.Initializer"></a>
 
@@ -738,7 +740,7 @@ The construct id used in the generated config for the GoogleRedisInstance to imp
 
 The id of the existing GoogleRedisInstance that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1747,13 +1749,13 @@ new GoogleRedisInstanceConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.deletionProtection">DeletionProtection</a></code> | <code>bool\|Io.Cdktn.IResolvable</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.displayName">DisplayName</a></code> | <code>string</code> | An arbitrary and optional user-provided name for the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#id GoogleRedisInstance#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#id \| GoogleRedisInstance#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.labels">Labels</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Resource labels to represent user provided metadata. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.locationId">LocationId</a></code> | <code>string</code> | The zone where the instance will be provisioned. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.maintenancePolicy">MaintenancePolicy</a></code> | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicy">GoogleRedisInstanceMaintenancePolicy</a></code> | maintenance_policy block. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.maintenanceVersion">MaintenanceVersion</a></code> | <code>string</code> | The self service update maintenance version. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.persistenceConfig">PersistenceConfig</a></code> | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstancePersistenceConfig">GoogleRedisInstancePersistenceConfig</a></code> | persistence_config block. |
-| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#project GoogleRedisInstance#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#project \| GoogleRedisInstance#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.readReplicasMode">ReadReplicasMode</a></code> | <code>string</code> | Optional. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.redisConfigs">RedisConfigs</a></code> | <code>System.Collections.Generic.IDictionary<string, string></code> | Redis configuration parameters, according to http://redis.io/topics/config. Please check Memorystore documentation for the list of supported parameters: https://cloud.google.com/memorystore/docs/redis/reference/rest/v1/projects.locations.instances#Instance.FIELDS.redis_configs. |
 | <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceConfig.property.redisVersion">RedisVersion</a></code> | <code>string</code> | The version of Redis software. |
@@ -1847,7 +1849,7 @@ public double MemorySizeGb { get; set; }
 
 Redis memory size in GiB.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#memory_size_gb GoogleRedisInstance#memory_size_gb}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#memory_size_gb | GoogleRedisInstance#memory_size_gb}
 
 ---
 
@@ -1861,7 +1863,7 @@ public string Name { get; set; }
 
 The ID of the instance or a fully qualified identifier for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#name GoogleRedisInstance#name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#name | GoogleRedisInstance#name}
 
 ---
 
@@ -1878,7 +1880,7 @@ Only applicable to STANDARD_HA tier which protects the instance against zonal fa
 If provided, it must be a different zone from the one provided in
 [locationId].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#alternative_location_id GoogleRedisInstance#alternative_location_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#alternative_location_id | GoogleRedisInstance#alternative_location_id}
 
 ---
 
@@ -1896,7 +1898,7 @@ Indicates whether OSS Redis AUTH is enabled for the
 instance. If set to "true" AUTH is enabled on the instance.
 Default value is "false" meaning AUTH is disabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#auth_enabled GoogleRedisInstance#auth_enabled}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#auth_enabled | GoogleRedisInstance#auth_enabled}
 
 ---
 
@@ -1913,7 +1915,7 @@ The full name of the Google Compute Engine network to which the instance is conn
 If left unspecified, the default network
 will be used.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#authorized_network GoogleRedisInstance#authorized_network}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#authorized_network | GoogleRedisInstance#authorized_network}
 
 ---
 
@@ -1927,7 +1929,7 @@ public string ConnectMode { get; set; }
 
 The connection mode of the Redis instance. Default value: "DIRECT_PEERING" Possible values: ["DIRECT_PEERING", "PRIVATE_SERVICE_ACCESS"].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#connect_mode GoogleRedisInstance#connect_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#connect_mode | GoogleRedisInstance#connect_mode}
 
 ---
 
@@ -1944,7 +1946,7 @@ Optional.
 The KMS key reference that you want to use to encrypt the data at rest for this Redis
 instance. If this is provided, CMEK is enabled.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#customer_managed_key GoogleRedisInstance#customer_managed_key}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#customer_managed_key | GoogleRedisInstance#customer_managed_key}
 
 ---
 
@@ -1965,7 +1967,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#deletion_policy GoogleRedisInstance#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#deletion_policy | GoogleRedisInstance#deletion_policy}
 
 ---
 
@@ -1985,7 +1987,7 @@ When the field is set to true or unset in Terraform state, a 'terraform apply'
 or 'terraform destroy' that would delete the instance will fail.
 When the field is set to false, deleting the instance is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#deletion_protection GoogleRedisInstance#deletion_protection}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#deletion_protection | GoogleRedisInstance#deletion_protection}
 
 ---
 
@@ -1999,7 +2001,7 @@ public string DisplayName { get; set; }
 
 An arbitrary and optional user-provided name for the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#display_name GoogleRedisInstance#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#display_name | GoogleRedisInstance#display_name}
 
 ---
 
@@ -2011,7 +2013,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#id GoogleRedisInstance#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#id | GoogleRedisInstance#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -2031,7 +2033,7 @@ Resource labels to represent user provided metadata.
 **Note**: This field is non-authoritative, and will only manage the labels present in your configuration.
 Please refer to the field 'effective_labels' for all of the labels present on the resource.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#labels GoogleRedisInstance#labels}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#labels | GoogleRedisInstance#labels}
 
 ---
 
@@ -2051,7 +2053,7 @@ instances will be created across two zones for protection against
 zonal failures. If [alternativeLocationId] is also provided, it must
 be different from [locationId].
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#location_id GoogleRedisInstance#location_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#location_id | GoogleRedisInstance#location_id}
 
 ---
 
@@ -2065,7 +2067,7 @@ public GoogleRedisInstanceMaintenancePolicy MaintenancePolicy { get; set; }
 
 maintenance_policy block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#maintenance_policy GoogleRedisInstance#maintenance_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#maintenance_policy | GoogleRedisInstance#maintenance_policy}
 
 ---
 
@@ -2079,7 +2081,7 @@ public string MaintenanceVersion { get; set; }
 
 The self service update maintenance version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#maintenance_version GoogleRedisInstance#maintenance_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#maintenance_version | GoogleRedisInstance#maintenance_version}
 
 ---
 
@@ -2093,7 +2095,7 @@ public GoogleRedisInstancePersistenceConfig PersistenceConfig { get; set; }
 
 persistence_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#persistence_config GoogleRedisInstance#persistence_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#persistence_config | GoogleRedisInstance#persistence_config}
 
 ---
 
@@ -2105,7 +2107,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#project GoogleRedisInstance#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#project | GoogleRedisInstance#project}.
 
 ---
 
@@ -2127,7 +2129,7 @@ If not set, Memorystore Redis backend will default to READ_REPLICAS_DISABLED.
 * READ_REPLICAS_ENABLED: If enabled, read endpoint will be provided and the instance
   can scale up and down the number of replicas. Possible values: ["READ_REPLICAS_DISABLED", "READ_REPLICAS_ENABLED"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#read_replicas_mode GoogleRedisInstance#read_replicas_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#read_replicas_mode | GoogleRedisInstance#read_replicas_mode}
 
 ---
 
@@ -2141,7 +2143,7 @@ public System.Collections.Generic.IDictionary<string, string> RedisConfigs { get
 
 Redis configuration parameters, according to http://redis.io/topics/config. Please check Memorystore documentation for the list of supported parameters: https://cloud.google.com/memorystore/docs/redis/reference/rest/v1/projects.locations.instances#Instance.FIELDS.redis_configs.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#redis_configs GoogleRedisInstance#redis_configs}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#redis_configs | GoogleRedisInstance#redis_configs}
 
 ---
 
@@ -2159,7 +2161,7 @@ If not provided, latest supported
 version will be used. Please check the API documentation linked
 at the top for the latest valid values.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#redis_version GoogleRedisInstance#redis_version}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#redis_version | GoogleRedisInstance#redis_version}
 
 ---
 
@@ -2173,7 +2175,7 @@ public string Region { get; set; }
 
 The name of the Redis region of the instance.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#region GoogleRedisInstance#region}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#region | GoogleRedisInstance#region}
 
 ---
 
@@ -2192,7 +2194,7 @@ read replicas enabled is [1-5] and defaults to 2. If read replicas are not enabl
 for a Standard Tier instance, the only valid value is 1 and the default is 1.
 The valid value for basic tier is 0 and the default is also 0.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#replica_count GoogleRedisInstance#replica_count}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#replica_count | GoogleRedisInstance#replica_count}
 
 ---
 
@@ -2211,7 +2213,7 @@ block, for example, 10.0.0.0/29 or 192.168.0.0/29. Ranges must be
 unique and non-overlapping with existing subnets in an authorized
 network.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#reserved_ip_range GoogleRedisInstance#reserved_ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#reserved_ip_range | GoogleRedisInstance#reserved_ip_range}
 
 ---
 
@@ -2230,7 +2232,7 @@ an existing instance. For DIRECT_PEERING mode value must be a CIDR range of size
 "auto". For PRIVATE_SERVICE_ACCESS mode value must be the name of an allocated address
 range associated with the private service access connection, or "auto".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#secondary_ip_range GoogleRedisInstance#secondary_ip_range}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#secondary_ip_range | GoogleRedisInstance#secondary_ip_range}
 
 ---
 
@@ -2247,7 +2249,7 @@ The service tier of the instance. Must be one of these values:.
 * BASIC: standalone instance
 * STANDARD_HA: highly available primary/replica instances Default value: "BASIC" Possible values: ["BASIC", "STANDARD_HA"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#tier GoogleRedisInstance#tier}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#tier | GoogleRedisInstance#tier}
 
 ---
 
@@ -2261,7 +2263,7 @@ public GoogleRedisInstanceTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#timeouts GoogleRedisInstance#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#timeouts | GoogleRedisInstance#timeouts}
 
 ---
 
@@ -2277,7 +2279,7 @@ The TLS mode of the Redis instance, If not provided, TLS is disabled for the ins
 
 * SERVER_AUTHENTICATION: Client to Server traffic encryption enabled with server authentication Default value: "DISABLED" Possible values: ["SERVER_AUTHENTICATION", "DISABLED"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#transit_encryption_mode GoogleRedisInstance#transit_encryption_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#transit_encryption_mode | GoogleRedisInstance#transit_encryption_mode}
 
 ---
 
@@ -2313,7 +2315,7 @@ public string Description { get; set; }
 
 Optional. Description of what this policy is for. Create/Update methods return INVALID_ARGUMENT if the length is greater than 512.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#description GoogleRedisInstance#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#description | GoogleRedisInstance#description}
 
 ---
 
@@ -2327,7 +2329,7 @@ public IResolvable|GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindow[]
 
 weekly_maintenance_window block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#weekly_maintenance_window GoogleRedisInstance#weekly_maintenance_window}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#weekly_maintenance_window | GoogleRedisInstance#weekly_maintenance_window}
 
 ---
 
@@ -2372,7 +2374,7 @@ Required. The day of week that maintenance updates occur.
 * SATURDAY: Saturday
 * SUNDAY: Sunday Possible values: ["DAY_OF_WEEK_UNSPECIFIED", "MONDAY", "TUESDAY", "WEDNESDAY", "THURSDAY", "FRIDAY", "SATURDAY", "SUNDAY"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#day GoogleRedisInstance#day}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#day | GoogleRedisInstance#day}
 
 ---
 
@@ -2386,7 +2388,7 @@ public GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTime Star
 
 start_time block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#start_time GoogleRedisInstance#start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#start_time | GoogleRedisInstance#start_time}
 
 ---
 
@@ -2429,7 +2431,7 @@ Hours of day in 24 hour format.
 Should be from 0 to 23.
 An API may choose to allow the value "24:00:00" for scenarios like business closing time.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#hours GoogleRedisInstance#hours}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#hours | GoogleRedisInstance#hours}
 
 ---
 
@@ -2443,7 +2445,7 @@ public double Minutes { get; set; }
 
 Minutes of hour of day. Must be from 0 to 59.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#minutes GoogleRedisInstance#minutes}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#minutes | GoogleRedisInstance#minutes}
 
 ---
 
@@ -2457,7 +2459,7 @@ public double Nanos { get; set; }
 
 Fractions of seconds in nanoseconds. Must be from 0 to 999,999,999.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#nanos GoogleRedisInstance#nanos}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#nanos | GoogleRedisInstance#nanos}
 
 ---
 
@@ -2474,7 +2476,7 @@ Seconds of minutes of the time.
 Must normally be from 0 to 59.
 An API may allow the value 60 if it allows leap-seconds.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#seconds GoogleRedisInstance#seconds}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#seconds | GoogleRedisInstance#seconds}
 
 ---
 
@@ -2541,7 +2543,7 @@ Optional. Controls whether Persistence features are enabled. If not provided, th
 * DISABLED: 	Persistence is disabled for the instance, and any existing snapshots are deleted.
 * RDB: RDB based Persistence is enabled. Possible values: ["DISABLED", "RDB"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#persistence_mode GoogleRedisInstance#persistence_mode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#persistence_mode | GoogleRedisInstance#persistence_mode}
 
 ---
 
@@ -2560,7 +2562,7 @@ Optional. Available snapshot periods for scheduling.
 * TWELVE_HOURS:	Snapshot every 12 hours.
 * TWENTY_FOUR_HOURS:	Snapshot every 24 hours. Possible values: ["ONE_HOUR", "SIX_HOURS", "TWELVE_HOURS", "TWENTY_FOUR_HOURS"]
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#rdb_snapshot_period GoogleRedisInstance#rdb_snapshot_period}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#rdb_snapshot_period | GoogleRedisInstance#rdb_snapshot_period}
 
 ---
 
@@ -2581,7 +2583,7 @@ A timestamp in RFC3339 UTC "Zulu" format, with nanosecond resolution
 and up to nine fractional digits.
 Examples: "2014-10-02T15:01:23Z" and "2014-10-02T15:01:23.045123456Z".
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#rdb_snapshot_start_time GoogleRedisInstance#rdb_snapshot_start_time}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#rdb_snapshot_start_time | GoogleRedisInstance#rdb_snapshot_start_time}
 
 ---
 
@@ -2616,9 +2618,9 @@ new GoogleRedisInstanceTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#create GoogleRedisInstance#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#delete GoogleRedisInstance#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#update GoogleRedisInstance#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#create \| GoogleRedisInstance#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#delete \| GoogleRedisInstance#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#update \| GoogleRedisInstance#update}. |
 
 ---
 
@@ -2630,7 +2632,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#create GoogleRedisInstance#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#create | GoogleRedisInstance#create}.
 
 ---
 
@@ -2642,7 +2644,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#delete GoogleRedisInstance#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#delete | GoogleRedisInstance#delete}.
 
 ---
 
@@ -2654,13 +2656,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#update GoogleRedisInstance#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_redis_instance#update | GoogleRedisInstance#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleRedisInstanceMaintenancePolicyOutputReference <a name="GoogleRedisInstanceMaintenancePolicyOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyOutputReference.Initializer"></a>
 
@@ -3004,6 +3008,8 @@ public GoogleRedisInstanceMaintenancePolicy InternalValue { get; }
 
 ### GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowList <a name="GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowList" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowList.Initializer"></a>
 
 ```csharp
@@ -3163,6 +3169,8 @@ public IResolvable|GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindow[]
 
 
 ### GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowOutputReference <a name="GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowOutputReference.Initializer"></a>
 
@@ -3498,6 +3506,8 @@ public IResolvable|GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindow I
 
 
 ### GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTimeOutputReference <a name="GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTimeOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTimeOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTimeOutputReference.Initializer"></a>
 
@@ -3864,6 +3874,8 @@ public GoogleRedisInstanceMaintenancePolicyWeeklyMaintenanceWindowStartTime Inte
 
 ### GoogleRedisInstanceMaintenanceScheduleList <a name="GoogleRedisInstanceMaintenanceScheduleList" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenanceScheduleList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenanceScheduleList.Initializer"></a>
 
 ```csharp
@@ -4012,6 +4024,8 @@ public string Fqn { get; }
 
 
 ### GoogleRedisInstanceMaintenanceScheduleOutputReference <a name="GoogleRedisInstanceMaintenanceScheduleOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenanceScheduleOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceMaintenanceScheduleOutputReference.Initializer"></a>
 
@@ -4313,6 +4327,8 @@ public GoogleRedisInstanceMaintenanceSchedule InternalValue { get; }
 
 ### GoogleRedisInstanceNodesList <a name="GoogleRedisInstanceNodesList" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceNodesList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceNodesList.Initializer"></a>
 
 ```csharp
@@ -4461,6 +4477,8 @@ public string Fqn { get; }
 
 
 ### GoogleRedisInstanceNodesOutputReference <a name="GoogleRedisInstanceNodesOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceNodesOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceNodesOutputReference.Initializer"></a>
 
@@ -4750,6 +4768,8 @@ public GoogleRedisInstanceNodes InternalValue { get; }
 
 
 ### GoogleRedisInstancePersistenceConfigOutputReference <a name="GoogleRedisInstancePersistenceConfigOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstancePersistenceConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstancePersistenceConfigOutputReference.Initializer"></a>
 
@@ -5098,6 +5118,8 @@ public GoogleRedisInstancePersistenceConfig InternalValue { get; }
 
 ### GoogleRedisInstanceServerCaCertsList <a name="GoogleRedisInstanceServerCaCertsList" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceServerCaCertsList"></a>
 
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceServerCaCertsList.Initializer"></a>
 
 ```csharp
@@ -5246,6 +5268,8 @@ public string Fqn { get; }
 
 
 ### GoogleRedisInstanceServerCaCertsOutputReference <a name="GoogleRedisInstanceServerCaCertsOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceServerCaCertsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceServerCaCertsOutputReference.Initializer"></a>
 
@@ -5568,6 +5592,8 @@ public GoogleRedisInstanceServerCaCerts InternalValue { get; }
 
 
 ### GoogleRedisInstanceTimeoutsOutputReference <a name="GoogleRedisInstanceTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleRedisInstance.GoogleRedisInstanceTimeoutsOutputReference.Initializer"></a>
 

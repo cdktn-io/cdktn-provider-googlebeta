@@ -4,7 +4,9 @@
 
 ### GoogleVertexAiReasoningEngineIamMember <a name="GoogleVertexAiReasoningEngineIamMember" id="@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member google_vertex_ai_reasoning_engine_iam_member}.
+- *Implements:* github.com/aws/constructs-go/constructs/v10.IConstruct, github.com/aws/constructs-go/constructs/v10.IDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformResource, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformDependable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable, github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member | google_vertex_ai_reasoning_engine_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMember.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the GoogleVertexAiReasoningEng
 
 The id of the existing GoogleVertexAiReasoningEngineIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,9 +945,9 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevert
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#expression GoogleVertexAiReasoningEngineIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#title GoogleVertexAiReasoningEngineIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#description GoogleVertexAiReasoningEngineIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.expression">Expression</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#expression \| GoogleVertexAiReasoningEngineIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.title">Title</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#title \| GoogleVertexAiReasoningEngineIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition.property.description">Description</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#description \| GoogleVertexAiReasoningEngineIamMember#description}. |
 
 ---
 
@@ -957,7 +959,7 @@ Expression *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#expression GoogleVertexAiReasoningEngineIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#expression | GoogleVertexAiReasoningEngineIamMember#expression}.
 
 ---
 
@@ -969,7 +971,7 @@ Title *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#title GoogleVertexAiReasoningEngineIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#title | GoogleVertexAiReasoningEngineIamMember#title}.
 
 ---
 
@@ -981,7 +983,7 @@ Description *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#description GoogleVertexAiReasoningEngineIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#description | GoogleVertexAiReasoningEngineIamMember#description}.
 
 ---
 
@@ -1021,13 +1023,13 @@ import "github.com/cdktn-io/cdktn-provider-googlebeta-go/vertexai/v23/googlevert
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.provider">Provider</a></code> | <code>github.com/open-constructs/cdk-terrain-go/cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>*[]interface{}</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#member GoogleVertexAiReasoningEngineIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.reasoningEngine">ReasoningEngine</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#reasoning_engine GoogleVertexAiReasoningEngineIamMember#reasoning_engine}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#role GoogleVertexAiReasoningEngineIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.member">Member</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#member \| GoogleVertexAiReasoningEngineIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.reasoningEngine">ReasoningEngine</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#reasoning_engine \| GoogleVertexAiReasoningEngineIamMember#reasoning_engine}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.role">Role</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#role \| GoogleVertexAiReasoningEngineIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberCondition">GoogleVertexAiReasoningEngineIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#id GoogleVertexAiReasoningEngineIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#project GoogleVertexAiReasoningEngineIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.region">Region</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#region GoogleVertexAiReasoningEngineIamMember#region}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.id">Id</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#id \| GoogleVertexAiReasoningEngineIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.project">Project</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#project \| GoogleVertexAiReasoningEngineIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConfig.property.region">Region</a></code> | <code>*string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#region \| GoogleVertexAiReasoningEngineIamMember#region}. |
 
 ---
 
@@ -1109,7 +1111,7 @@ Member *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#member GoogleVertexAiReasoningEngineIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#member | GoogleVertexAiReasoningEngineIamMember#member}.
 
 ---
 
@@ -1121,7 +1123,7 @@ ReasoningEngine *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#reasoning_engine GoogleVertexAiReasoningEngineIamMember#reasoning_engine}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#reasoning_engine | GoogleVertexAiReasoningEngineIamMember#reasoning_engine}.
 
 ---
 
@@ -1133,7 +1135,7 @@ Role *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#role GoogleVertexAiReasoningEngineIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#role | GoogleVertexAiReasoningEngineIamMember#role}.
 
 ---
 
@@ -1147,7 +1149,7 @@ Condition GoogleVertexAiReasoningEngineIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#condition GoogleVertexAiReasoningEngineIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#condition | GoogleVertexAiReasoningEngineIamMember#condition}
 
 ---
 
@@ -1159,7 +1161,7 @@ Id *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#id GoogleVertexAiReasoningEngineIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#id | GoogleVertexAiReasoningEngineIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1174,7 +1176,7 @@ Project *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#project GoogleVertexAiReasoningEngineIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#project | GoogleVertexAiReasoningEngineIamMember#project}.
 
 ---
 
@@ -1186,13 +1188,15 @@ Region *string
 
 - *Type:* *string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#region GoogleVertexAiReasoningEngineIamMember#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_vertex_ai_reasoning_engine_iam_member#region | GoogleVertexAiReasoningEngineIamMember#region}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleVertexAiReasoningEngineIamMemberConditionOutputReference <a name="GoogleVertexAiReasoningEngineIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConditionOutputReference"></a>
+
+- *Implements:* github.com/open-constructs/cdk-terrain-go/cdktn.IInterpolatingParent, github.com/open-constructs/cdk-terrain-go/cdktn.IResolvable, github.com/open-constructs/cdk-terrain-go/cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleVertexAiReasoningEngineIamMember.GoogleVertexAiReasoningEngineIamMemberConditionOutputReference.Initializer"></a>
 

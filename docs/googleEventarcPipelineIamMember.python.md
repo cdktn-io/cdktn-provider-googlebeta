@@ -4,7 +4,9 @@
 
 ### GoogleEventarcPipelineIamMember <a name="GoogleEventarcPipelineIamMember" id="@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member google_eventarc_pipeline_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member | google_eventarc_pipeline_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer"></a>
 
@@ -42,13 +44,13 @@ googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember(
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member GoogleEventarcPipelineIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id GoogleEventarcPipelineIamMember#pipeline_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role GoogleEventarcPipelineIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member \| GoogleEventarcPipelineIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id \| GoogleEventarcPipelineIamMember#pipeline_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role \| GoogleEventarcPipelineIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition">GoogleEventarcPipelineIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id GoogleEventarcPipelineIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location GoogleEventarcPipelineIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project GoogleEventarcPipelineIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id \| GoogleEventarcPipelineIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location \| GoogleEventarcPipelineIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMember.Initializer.parameter.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project \| GoogleEventarcPipelineIamMember#project}. |
 
 ---
 
@@ -116,7 +118,7 @@ Must be unique amongst siblings in the same scope
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member GoogleEventarcPipelineIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member | GoogleEventarcPipelineIamMember#member}.
 
 ---
 
@@ -124,7 +126,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id GoogleEventarcPipelineIamMember#pipeline_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id | GoogleEventarcPipelineIamMember#pipeline_id}.
 
 ---
 
@@ -132,7 +134,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role GoogleEventarcPipelineIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role | GoogleEventarcPipelineIamMember#role}.
 
 ---
 
@@ -142,7 +144,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#condition GoogleEventarcPipelineIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#condition | GoogleEventarcPipelineIamMember#condition}
 
 ---
 
@@ -150,7 +152,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id GoogleEventarcPipelineIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id | GoogleEventarcPipelineIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -161,7 +163,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location GoogleEventarcPipelineIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location | GoogleEventarcPipelineIamMember#location}.
 
 ---
 
@@ -169,7 +171,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project GoogleEventarcPipelineIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project | GoogleEventarcPipelineIamMember#project}.
 
 ---
 
@@ -610,7 +612,7 @@ def put_condition(
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression GoogleEventarcPipelineIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression | GoogleEventarcPipelineIamMember#expression}.
 
 ---
 
@@ -618,7 +620,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title GoogleEventarcPipelineIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title | GoogleEventarcPipelineIamMember#title}.
 
 ---
 
@@ -626,7 +628,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description GoogleEventarcPipelineIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description | GoogleEventarcPipelineIamMember#description}.
 
 ---
 
@@ -768,7 +770,7 @@ The construct id used in the generated config for the GoogleEventarcPipelineIamM
 
 The id of the existing GoogleEventarcPipelineIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1146,9 +1148,9 @@ googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition(
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression GoogleEventarcPipelineIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title GoogleEventarcPipelineIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description GoogleEventarcPipelineIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.expression">expression</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression \| GoogleEventarcPipelineIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.title">title</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title \| GoogleEventarcPipelineIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition.property.description">description</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description \| GoogleEventarcPipelineIamMember#description}. |
 
 ---
 
@@ -1160,7 +1162,7 @@ expression: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression GoogleEventarcPipelineIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#expression | GoogleEventarcPipelineIamMember#expression}.
 
 ---
 
@@ -1172,7 +1174,7 @@ title: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title GoogleEventarcPipelineIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#title | GoogleEventarcPipelineIamMember#title}.
 
 ---
 
@@ -1184,7 +1186,7 @@ description: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description GoogleEventarcPipelineIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#description | GoogleEventarcPipelineIamMember#description}.
 
 ---
 
@@ -1224,13 +1226,13 @@ googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig(
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.provisioners">provisioners</a></code> | <code>typing.List[cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member GoogleEventarcPipelineIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id GoogleEventarcPipelineIamMember#pipeline_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role GoogleEventarcPipelineIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.member">member</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member \| GoogleEventarcPipelineIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.pipelineId">pipeline_id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id \| GoogleEventarcPipelineIamMember#pipeline_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.role">role</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role \| GoogleEventarcPipelineIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberCondition">GoogleEventarcPipelineIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id GoogleEventarcPipelineIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location GoogleEventarcPipelineIamMember#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project GoogleEventarcPipelineIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.id">id</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id \| GoogleEventarcPipelineIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.location">location</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location \| GoogleEventarcPipelineIamMember#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConfig.property.project">project</a></code> | <code>str</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project \| GoogleEventarcPipelineIamMember#project}. |
 
 ---
 
@@ -1312,7 +1314,7 @@ member: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member GoogleEventarcPipelineIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#member | GoogleEventarcPipelineIamMember#member}.
 
 ---
 
@@ -1324,7 +1326,7 @@ pipeline_id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id GoogleEventarcPipelineIamMember#pipeline_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#pipeline_id | GoogleEventarcPipelineIamMember#pipeline_id}.
 
 ---
 
@@ -1336,7 +1338,7 @@ role: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role GoogleEventarcPipelineIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#role | GoogleEventarcPipelineIamMember#role}.
 
 ---
 
@@ -1350,7 +1352,7 @@ condition: GoogleEventarcPipelineIamMemberCondition
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#condition GoogleEventarcPipelineIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#condition | GoogleEventarcPipelineIamMember#condition}
 
 ---
 
@@ -1362,7 +1364,7 @@ id: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id GoogleEventarcPipelineIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#id | GoogleEventarcPipelineIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1377,7 +1379,7 @@ location: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location GoogleEventarcPipelineIamMember#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#location | GoogleEventarcPipelineIamMember#location}.
 
 ---
 
@@ -1389,13 +1391,15 @@ project: str
 
 - *Type:* str
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project GoogleEventarcPipelineIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_eventarc_pipeline_iam_member#project | GoogleEventarcPipelineIamMember#project}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleEventarcPipelineIamMemberConditionOutputReference <a name="GoogleEventarcPipelineIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleEventarcPipelineIamMember.GoogleEventarcPipelineIamMemberConditionOutputReference.Initializer"></a>
 

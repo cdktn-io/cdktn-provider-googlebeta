@@ -4,7 +4,9 @@
 
 ### GoogleCesAppVersion <a name="GoogleCesAppVersion" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version google_ces_app_version}.
+- *Implements:* software.constructs.IConstruct, software.constructs.IDependable, io.cdktn.cdktn.ITerraformResource, io.cdktn.cdktn.ITerraformDependable, io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version | google_ces_app_version}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer"></a>
 
@@ -48,8 +50,8 @@ GoogleCesAppVersion.Builder.create(Construct scope, java.lang.String id)
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.description">description</a></code> | <code>java.lang.String</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.displayName">displayName</a></code> | <code>java.lang.String</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id \| GoogleCesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project \| GoogleCesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersion.Initializer.parameter.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts">GoogleCesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -120,7 +122,7 @@ Must be unique amongst siblings in the same scope
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app GoogleCesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app | GoogleCesAppVersion#app}
 
 ---
 
@@ -133,7 +135,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id GoogleCesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id | GoogleCesAppVersion#app_version_id}
 
 ---
 
@@ -143,7 +145,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location GoogleCesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location | GoogleCesAppVersion#location}
 
 ---
 
@@ -160,7 +162,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy GoogleCesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy | GoogleCesAppVersion#deletion_policy}
 
 ---
 
@@ -170,7 +172,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description GoogleCesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description | GoogleCesAppVersion#description}
 
 ---
 
@@ -180,7 +182,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name GoogleCesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name | GoogleCesAppVersion#display_name}
 
 ---
 
@@ -188,7 +190,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id | GoogleCesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -199,7 +201,7 @@ If you experience problems setting this value it might not be settable. Please t
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project | GoogleCesAppVersion#project}.
 
 ---
 
@@ -209,7 +211,7 @@ Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashi
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts GoogleCesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts | GoogleCesAppVersion#timeouts}
 
 ---
 
@@ -748,7 +750,7 @@ The construct id used in the generated config for the GoogleCesAppVersion to imp
 
 The id of the existing GoogleCesAppVersion that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1240,8 +1242,8 @@ GoogleCesAppVersionConfig.builder()
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.deletionPolicy">deletionPolicy</a></code> | <code>java.lang.String</code> | Whether Terraform will be prevented from destroying the instance. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.description">description</a></code> | <code>java.lang.String</code> | The description of the app version. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.displayName">displayName</a></code> | <code>java.lang.String</code> | The display name of the app version. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.id">id</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id \| GoogleCesAppVersion#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.project">project</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project \| GoogleCesAppVersion#project}. |
 | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionConfig.property.timeouts">timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts">GoogleCesAppVersionTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1326,7 +1328,7 @@ public java.lang.String getApp();
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app GoogleCesAppVersion#app}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app | GoogleCesAppVersion#app}
 
 ---
 
@@ -1343,7 +1345,7 @@ The ID to use for the app version, which will become the final component of the 
 If not provided, a unique ID will be
 automatically assigned for the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id GoogleCesAppVersion#app_version_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#app_version_id | GoogleCesAppVersion#app_version_id}
 
 ---
 
@@ -1357,7 +1359,7 @@ public java.lang.String getLocation();
 
 Resource ID segment making up resource 'name'. It identifies the resource within its parent collection as described in https://google.aip.dev/122.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location GoogleCesAppVersion#location}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#location | GoogleCesAppVersion#location}
 
 ---
 
@@ -1378,7 +1380,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy GoogleCesAppVersion#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#deletion_policy | GoogleCesAppVersion#deletion_policy}
 
 ---
 
@@ -1392,7 +1394,7 @@ public java.lang.String getDescription();
 
 The description of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description GoogleCesAppVersion#description}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#description | GoogleCesAppVersion#description}
 
 ---
 
@@ -1406,7 +1408,7 @@ public java.lang.String getDisplayName();
 
 The display name of the app version.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name GoogleCesAppVersion#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#display_name | GoogleCesAppVersion#display_name}
 
 ---
 
@@ -1418,7 +1420,7 @@ public java.lang.String getId();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id GoogleCesAppVersion#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#id | GoogleCesAppVersion#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1433,7 +1435,7 @@ public java.lang.String getProject();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project GoogleCesAppVersion#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#project | GoogleCesAppVersion#project}.
 
 ---
 
@@ -1447,7 +1449,7 @@ public GoogleCesAppVersionTimeouts getTimeouts();
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts GoogleCesAppVersion#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#timeouts | GoogleCesAppVersion#timeouts}
 
 ---
 
@@ -2944,8 +2946,8 @@ GoogleCesAppVersionTimeouts.builder()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.create">create</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create \| GoogleCesAppVersion#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeouts.property.delete">delete</a></code> | <code>java.lang.String</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete \| GoogleCesAppVersion#delete}. |
 
 ---
 
@@ -2957,7 +2959,7 @@ public java.lang.String getCreate();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create GoogleCesAppVersion#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#create | GoogleCesAppVersion#create}.
 
 ---
 
@@ -2969,13 +2971,15 @@ public java.lang.String getDelete();
 
 - *Type:* java.lang.String
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete GoogleCesAppVersion#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_ces_app_version#delete | GoogleCesAppVersion#delete}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList"></a>
+
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksList.Initializer"></a>
 
@@ -3125,6 +3129,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference <a name="GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsAfterToolCallbacksOutputReference.Initializer"></a>
 
@@ -3437,6 +3443,8 @@ public GoogleCesAppVersionSnapshotAgentsAfterToolCallbacks getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAgentsList <a name="GoogleCesAppVersionSnapshotAgentsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsList.Initializer"></a>
 
 ```java
@@ -3586,6 +3594,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentList <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentList.Initializer"></a>
 
 ```java
@@ -3734,6 +3744,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsLlmAgentOutputReference.Initializer"></a>
 
@@ -4001,6 +4013,8 @@ public GoogleCesAppVersionSnapshotAgentsLlmAgent getInternalValue();
 
 
 ### GoogleCesAppVersionSnapshotAgentsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsOutputReference.Initializer"></a>
 
@@ -4511,6 +4525,8 @@ public GoogleCesAppVersionSnapshotAgents getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentList.Initializer"></a>
 
 ```java
@@ -4659,6 +4675,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference <a name="GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgentOutputReference.Initializer"></a>
 
@@ -4993,6 +5011,8 @@ public GoogleCesAppVersionSnapshotAgentsRemoteDialogflowAgent getInternalValue()
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsList <a name="GoogleCesAppVersionSnapshotAgentsToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsList.Initializer"></a>
 
 ```java
@@ -5141,6 +5161,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsToolsetsOutputReference.Initializer"></a>
 
@@ -5431,6 +5453,8 @@ public GoogleCesAppVersionSnapshotAgentsToolsets getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionList.Initializer"></a>
 
 ```java
@@ -5579,6 +5603,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpressionConditionOutputReference.Initializer"></a>
 
@@ -5858,6 +5884,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferExpres
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferList.Initializer"></a>
 
 ```java
@@ -6006,6 +6034,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferOutputReference.Initializer"></a>
 
@@ -6296,6 +6326,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransfer getIn
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionList.Initializer"></a>
 
 ```java
@@ -6444,6 +6476,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPythonCodeConditionOutputReference.Initializer"></a>
 
@@ -6723,6 +6757,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDeterministicTransferPython
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferList.Initializer"></a>
 
 ```java
@@ -6871,6 +6907,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransferOutputReference.Initializer"></a>
 
@@ -7150,6 +7188,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRulesDisablePlannerTransfer getI
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesList <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesList.Initializer"></a>
 
 ```java
@@ -7298,6 +7338,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference <a name="GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAgentsTransferRulesOutputReference.Initializer"></a>
 
@@ -7610,6 +7652,8 @@ public GoogleCesAppVersionSnapshotAgentsTransferRules getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigList.Initializer"></a>
 
 ```java
@@ -7758,6 +7802,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfigOutputReference.Initializer"></a>
 
@@ -8059,6 +8105,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigAmbientSoundConfig get
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigList.Initializer"></a>
 
 ```java
@@ -8207,6 +8255,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfigOutputReference.Initializer"></a>
 
@@ -8486,6 +8536,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigBargeInConfig getInter
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigList.Initializer"></a>
 
 ```java
@@ -8634,6 +8686,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigOutputReference.Initializer"></a>
 
@@ -8946,6 +9000,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfig getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsList.Initializer"></a>
 
 ```java
@@ -9094,6 +9150,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference <a name="GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfigsOutputReference.Initializer"></a>
 
@@ -9395,6 +9453,8 @@ public GoogleCesAppVersionSnapshotAppAudioProcessingConfigSynthesizeSpeechConfig
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsList <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsList.Initializer"></a>
 
 ```java
@@ -9543,6 +9603,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppClientCertificateSettingsOutputReference.Initializer"></a>
 
@@ -9844,6 +9906,8 @@ public GoogleCesAppVersionSnapshotAppClientCertificateSettings getInternalValue(
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesList.Initializer"></a>
 
 ```java
@@ -9992,6 +10056,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsEnginesOutputReference.Initializer"></a>
 
@@ -10282,6 +10348,8 @@ public GoogleCesAppVersionSnapshotAppDataStoreSettingsEngines getInternalValue()
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsList <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsList.Initializer"></a>
 
 ```java
@@ -10430,6 +10498,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDataStoreSettingsOutputReference.Initializer"></a>
 
@@ -10709,6 +10779,8 @@ public GoogleCesAppVersionSnapshotAppDataStoreSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileList.Initializer"></a>
 
 ```java
@@ -10857,6 +10929,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileOutputReference.Initializer"></a>
 
@@ -11202,6 +11276,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfile getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyList.Initializer"></a>
 
 ```java
@@ -11350,6 +11426,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaPropertyOutputReference.Initializer"></a>
 
@@ -11629,6 +11707,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfilePersonaProperty getInt
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigList.Initializer"></a>
 
 ```java
@@ -11777,6 +11857,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfigOutputReference.Initializer"></a>
 
@@ -12078,6 +12160,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfileWebWidgetConfig getInt
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigList.Initializer"></a>
 
 ```java
@@ -12226,6 +12310,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfigOutputReference.Initializer"></a>
 
@@ -12560,6 +12646,8 @@ public GoogleCesAppVersionSnapshotAppDefaultChannelProfileWhatsappConfig getInte
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigList.Initializer"></a>
 
 ```java
@@ -12708,6 +12796,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfigOutputReference.Initializer"></a>
 
@@ -12987,6 +13077,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettingsEndSessionConfig getIn
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigList.Initializer"></a>
 
 ```java
@@ -13135,6 +13227,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfigOutputReference.Initializer"></a>
 
@@ -13425,6 +13519,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettingsFallbackResponseConfig
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsList.Initializer"></a>
 
 ```java
@@ -13573,6 +13669,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppErrorHandlingSettingsOutputReference.Initializer"></a>
 
@@ -13874,6 +13972,8 @@ public GoogleCesAppVersionSnapshotAppErrorHandlingSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsList.Initializer"></a>
 
 ```java
@@ -14022,6 +14122,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsExpectationLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14301,6 +14403,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```java
@@ -14449,6 +14553,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -14750,6 +14856,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsList.Initializer"></a>
 
 ```java
@@ -14898,6 +15006,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsToolMatchingSettingsOutputReference.Initializer"></a>
 
@@ -15177,6 +15287,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsList.Initializer"></a>
 
 ```java
@@ -15325,6 +15437,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluationMetricsThresholdsTurnLevelMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -15626,6 +15740,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsGoldenEvaluation
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsList.Initializer"></a>
 
 ```java
@@ -15774,6 +15890,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference <a name="GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholdsOutputReference.Initializer"></a>
 
@@ -16075,6 +16193,8 @@ public GoogleCesAppVersionSnapshotAppEvaluationMetricsThresholds getInternalValu
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsList <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsList.Initializer"></a>
 
 ```java
@@ -16223,6 +16343,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLanguageSettingsOutputReference.Initializer"></a>
 
@@ -16535,6 +16657,8 @@ public GoogleCesAppVersionSnapshotAppLanguageSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppList <a name="GoogleCesAppVersionSnapshotAppList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppList.Initializer"></a>
 
 ```java
@@ -16684,6 +16808,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigList.Initializer"></a>
 
 ```java
@@ -16832,6 +16958,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfigOutputReference.Initializer"></a>
 
@@ -17122,6 +17250,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsAudioRecordingConfig getInte
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsList.Initializer"></a>
 
 ```java
@@ -17270,6 +17400,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettingsOutputReference.Initializer"></a>
 
@@ -17571,6 +17703,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsBigqueryExportSettings getIn
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsList.Initializer"></a>
 
 ```java
@@ -17719,6 +17853,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettingsOutputReference.Initializer"></a>
 
@@ -17998,6 +18134,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsCloudLoggingSettings getInte
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsList.Initializer"></a>
 
 ```java
@@ -18146,6 +18284,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettingsOutputReference.Initializer"></a>
 
@@ -18436,6 +18576,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsConversationLoggingSettings 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsList.Initializer"></a>
 
 ```java
@@ -18585,6 +18727,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsList.Initializer"></a>
 
 ```java
@@ -18733,6 +18877,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettingsOutputReference.Initializer"></a>
 
@@ -19011,6 +19157,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsMetricAnalysisSettings getIn
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsOutputReference.Initializer"></a>
 
@@ -19345,6 +19493,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigList.Initializer"></a>
 
 ```java
@@ -19493,6 +19643,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference <a name="GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfigOutputReference.Initializer"></a>
 
@@ -19794,6 +19946,8 @@ public GoogleCesAppVersionSnapshotAppLoggingSettingsRedactionConfig getInternalV
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsList <a name="GoogleCesAppVersionSnapshotAppModelSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsList.Initializer"></a>
 
 ```java
@@ -19942,6 +20096,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppModelSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppModelSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppModelSettingsOutputReference.Initializer"></a>
 
@@ -20231,6 +20387,8 @@ public GoogleCesAppVersionSnapshotAppModelSettings getInternalValue();
 
 
 ### GoogleCesAppVersionSnapshotAppOutputReference <a name="GoogleCesAppVersionSnapshotAppOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppOutputReference.Initializer"></a>
 
@@ -20752,6 +20910,8 @@ public GoogleCesAppVersionSnapshotApp getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsList <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsList.Initializer"></a>
 
 ```java
@@ -20900,6 +21060,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppTimeZoneSettingsOutputReference.Initializer"></a>
 
@@ -21179,6 +21341,8 @@ public GoogleCesAppVersionSnapshotAppTimeZoneSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsList <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsList.Initializer"></a>
 
 ```java
@@ -21327,6 +21491,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference <a name="GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVariableDeclarationsOutputReference.Initializer"></a>
 
@@ -21628,6 +21794,8 @@ public GoogleCesAppVersionSnapshotAppVariableDeclarations getInternalValue();
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsList <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsList.Initializer"></a>
 
 ```java
@@ -21776,6 +21944,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference <a name="GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotAppVpcScSettingsOutputReference.Initializer"></a>
 
@@ -22055,6 +22225,8 @@ public GoogleCesAppVersionSnapshotAppVpcScSettings getInternalValue();
 
 ### GoogleCesAppVersionSnapshotExamplesList <a name="GoogleCesAppVersionSnapshotExamplesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesList.Initializer"></a>
 
 ```java
@@ -22204,6 +22376,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferList.Initializer"></a>
 
 ```java
@@ -22352,6 +22526,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransferOutputReference.Initializer"></a>
 
@@ -22642,6 +22818,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksAgentTransfer getInterna
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageList.Initializer"></a>
 
 ```java
@@ -22790,6 +22968,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksImageOutputReference.Initializer"></a>
 
@@ -23080,6 +23260,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksImage getInternalValue()
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksList.Initializer"></a>
 
 ```java
@@ -23228,6 +23410,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksOutputReference.Initializer"></a>
 
@@ -23562,6 +23746,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunks getInternalValue();
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallList.Initializer"></a>
 
 ```java
@@ -23710,6 +23896,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallOutputReference.Initializer"></a>
 
@@ -24033,6 +24221,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCall getInternalValu
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolList.Initializer"></a>
 
 ```java
@@ -24181,6 +24371,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetToolOutputReference.Initializer"></a>
 
@@ -24471,6 +24663,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolCallToolsetTool getI
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseList.Initializer"></a>
 
 ```java
@@ -24619,6 +24813,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponseOutputReference.Initializer"></a>
 
@@ -24942,6 +25138,8 @@ public GoogleCesAppVersionSnapshotExamplesMessagesChunksToolResponse getInternal
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesList <a name="GoogleCesAppVersionSnapshotExamplesMessagesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesList.Initializer"></a>
 
 ```java
@@ -25090,6 +25288,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotExamplesMessagesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesMessagesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesMessagesOutputReference.Initializer"></a>
 
@@ -25379,6 +25579,8 @@ public GoogleCesAppVersionSnapshotExamplesMessages getInternalValue();
 
 
 ### GoogleCesAppVersionSnapshotExamplesOutputReference <a name="GoogleCesAppVersionSnapshotExamplesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotExamplesOutputReference.Initializer"></a>
 
@@ -25746,6 +25948,8 @@ public GoogleCesAppVersionSnapshotExamples getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerList.Initializer"></a>
 
 ```java
@@ -25894,6 +26098,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswerOutputReference.Initializer"></a>
 
@@ -26173,6 +26379,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionGenerativeAnswer getInternalVa
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionList <a name="GoogleCesAppVersionSnapshotGuardrailsActionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionList.Initializer"></a>
 
 ```java
@@ -26321,6 +26529,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionOutputReference.Initializer"></a>
 
@@ -26622,6 +26832,8 @@ public GoogleCesAppVersionSnapshotGuardrailsAction getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyList.Initializer"></a>
 
 ```java
@@ -26770,6 +26982,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyOutputReference.Initializer"></a>
 
@@ -27049,6 +27263,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediately getInternal
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesList.Initializer"></a>
 
 ```java
@@ -27197,6 +27413,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponsesOutputReference.Initializer"></a>
 
@@ -27487,6 +27705,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionRespondImmediatelyResponses ge
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentList.Initializer"></a>
 
 ```java
@@ -27635,6 +27855,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsActionTransferAgentOutputReference.Initializer"></a>
 
@@ -27914,6 +28136,8 @@ public GoogleCesAppVersionSnapshotGuardrailsActionTransferAgent getInternalValue
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackList.Initializer"></a>
 
 ```java
@@ -28062,6 +28286,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsCodeCallbackOutputReference.Initializer"></a>
 
@@ -28374,6 +28600,8 @@ public GoogleCesAppVersionSnapshotGuardrailsCodeCallback getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterList <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterList.Initializer"></a>
 
 ```java
@@ -28522,6 +28750,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsContentFilterOutputReference.Initializer"></a>
 
@@ -28845,6 +29075,8 @@ public GoogleCesAppVersionSnapshotGuardrailsContentFilter getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsList <a name="GoogleCesAppVersionSnapshotGuardrailsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsList.Initializer"></a>
 
 ```java
@@ -28994,6 +29226,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyList.Initializer"></a>
 
 ```java
@@ -29142,6 +29376,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPolicyOutputReference.Initializer"></a>
 
@@ -29465,6 +29701,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPolicy getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsList.Initializer"></a>
 
 ```java
@@ -29613,6 +29851,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettingsOutputReference.Initializer"></a>
 
@@ -29892,6 +30132,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityDefaultSettings get
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityList.Initializer"></a>
 
 ```java
@@ -30040,6 +30282,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurityOutputReference.Initializer"></a>
 
@@ -30341,6 +30585,8 @@ public GoogleCesAppVersionSnapshotGuardrailsLlmPromptSecurity getInternalValue()
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyList.Initializer"></a>
 
 ```java
@@ -30489,6 +30735,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetyOutputReference.Initializer"></a>
 
@@ -30768,6 +31016,8 @@ public GoogleCesAppVersionSnapshotGuardrailsModelSafety getInternalValue();
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsList.Initializer"></a>
 
 ```java
@@ -30916,6 +31166,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettingsOutputReference.Initializer"></a>
 
@@ -31205,6 +31457,8 @@ public GoogleCesAppVersionSnapshotGuardrailsModelSafetySafetySettings getInterna
 
 
 ### GoogleCesAppVersionSnapshotGuardrailsOutputReference <a name="GoogleCesAppVersionSnapshotGuardrailsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotGuardrailsOutputReference.Initializer"></a>
 
@@ -31616,6 +31870,8 @@ public GoogleCesAppVersionSnapshotGuardrails getInternalValue();
 
 ### GoogleCesAppVersionSnapshotList <a name="GoogleCesAppVersionSnapshotList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotList.Initializer"></a>
 
 ```java
@@ -31764,6 +32020,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotOutputReference <a name="GoogleCesAppVersionSnapshotOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotOutputReference.Initializer"></a>
 
@@ -32098,6 +32356,8 @@ public GoogleCesAppVersionSnapshot getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionList.Initializer"></a>
 
 ```java
@@ -32246,6 +32506,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionOutputReference.Initializer"></a>
 
@@ -32558,6 +32820,8 @@ public GoogleCesAppVersionSnapshotToolsClientFunction getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseList <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseList.Initializer"></a>
 
 ```java
@@ -32706,6 +32970,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference <a name="GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsClientFunctionResponseOutputReference.Initializer"></a>
 
@@ -33128,6 +33394,8 @@ public GoogleCesAppVersionSnapshotToolsClientFunctionResponse getInternalValue()
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsList.Initializer"></a>
 
 ```java
@@ -33276,6 +33544,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsOutputReference.Initializer"></a>
 
@@ -33566,6 +33836,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecs getInternalValue(
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsList.Initializer"></a>
 
 ```java
@@ -33714,6 +33986,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecControlPointsOutputReference.Initializer"></a>
 
@@ -34004,6 +34278,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecList.Initializer"></a>
 
 ```java
@@ -34152,6 +34428,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsBoostControlSpecOutputReference.Initializer"></a>
 
@@ -34464,6 +34742,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsList.Initializer"></a>
 
 ```java
@@ -34612,6 +34892,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoostSpecsOutputReference.Initializer"></a>
 
@@ -34913,6 +35195,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecConditionBoost
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecList.Initializer"></a>
 
 ```java
@@ -35061,6 +35345,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpecOutputReference.Initializer"></a>
 
@@ -35340,6 +35626,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolBoostSpecsSpec getInternalVa
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigList.Initializer"></a>
 
 ```java
@@ -35488,6 +35776,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreConnectorConfigOutputReference.Initializer"></a>
 
@@ -35789,6 +36079,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreList.Initializer"></a>
 
 ```java
@@ -35937,6 +36229,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesDataStoreOutputReference.Initializer"></a>
 
@@ -36271,6 +36565,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesList.Initializer"></a>
 
 ```java
@@ -36419,6 +36715,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSourcesOutputReference.Initializer"></a>
 
@@ -36709,6 +37007,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceDataStoreSources
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceList.Initializer"></a>
 
 ```java
@@ -36857,6 +37157,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSourceOutputReference.Initializer"></a>
 
@@ -37158,6 +37460,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolEngineSource getInternalValu
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolList.Initializer"></a>
 
 ```java
@@ -37307,6 +37611,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigList.Initializer"></a>
 
 ```java
@@ -37455,6 +37761,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConfigOutputReference.Initializer"></a>
 
@@ -37745,6 +38053,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsGroundingConf
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsList.Initializer"></a>
 
 ```java
@@ -37893,6 +38203,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsOutputReference.Initializer"></a>
 
@@ -38205,6 +38517,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigs getInternalV
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigList.Initializer"></a>
 
 ```java
@@ -38353,6 +38667,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfigOutputReference.Initializer"></a>
 
@@ -38653,6 +38969,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreToolModalityConfigsRewriterConfi
 
 
 ### GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsDataStoreToolOutputReference.Initializer"></a>
 
@@ -38987,6 +39305,8 @@ public GoogleCesAppVersionSnapshotToolsDataStoreTool getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsetsList <a name="GoogleCesAppVersionSnapshotToolsetsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsList.Initializer"></a>
 
 ```java
@@ -39136,6 +39456,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigList.Initializer"></a>
 
 ```java
@@ -39284,6 +39606,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerTokenConfigOutputReference.Initializer"></a>
 
@@ -39563,6 +39887,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationBearerT
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationList.Initializer"></a>
 
 ```java
@@ -39711,6 +40037,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthenticationOutputReference.Initializer"></a>
 
@@ -40034,6 +40362,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetApiAuthentication getInt
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetList.Initializer"></a>
 
 ```java
@@ -40182,6 +40512,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOpenApiToolsetOutputReference.Initializer"></a>
 
@@ -40515,6 +40847,8 @@ public GoogleCesAppVersionSnapshotToolsetsOpenApiToolset getInternalValue();
 
 
 ### GoogleCesAppVersionSnapshotToolsetsOutputReference <a name="GoogleCesAppVersionSnapshotToolsetsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsetsOutputReference.Initializer"></a>
 
@@ -40871,6 +41205,8 @@ public GoogleCesAppVersionSnapshotToolsets getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolList <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolList.Initializer"></a>
 
 ```java
@@ -41019,6 +41355,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsGoogleSearchToolOutputReference.Initializer"></a>
 
@@ -41320,6 +41658,8 @@ public GoogleCesAppVersionSnapshotToolsGoogleSearchTool getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsList <a name="GoogleCesAppVersionSnapshotToolsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsList.Initializer"></a>
 
 ```java
@@ -41469,6 +41809,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigList.Initializer"></a>
 
 ```java
@@ -41617,6 +41959,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfigOutputReference.Initializer"></a>
 
@@ -41918,6 +42262,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationApiKeyConfig 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationList.Initializer"></a>
 
 ```java
@@ -42067,6 +42413,8 @@ public java.lang.String getFqn();
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigList.Initializer"></a>
 
 ```java
@@ -42215,6 +42563,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfigOutputReference.Initializer"></a>
 
@@ -42538,6 +42888,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOauthConfig g
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference"></a>
 
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationOutputReference.Initializer"></a>
 
 ```java
@@ -42849,6 +43201,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthentication getInternalV
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigList.Initializer"></a>
 
 ```java
@@ -42997,6 +43351,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccountAuthConfigOutputReference.Initializer"></a>
 
@@ -43276,6 +43632,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolApiAuthenticationServiceAccoun
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolList.Initializer"></a>
 
 ```java
@@ -43424,6 +43782,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolOutputReference.Initializer"></a>
 
@@ -43780,6 +44140,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiTool getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigList.Initializer"></a>
 
 ```java
@@ -43928,6 +44290,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfigOutputReference.Initializer"></a>
 
@@ -44207,6 +44571,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolServiceDirectoryConfig getInte
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsList.Initializer"></a>
 
 ```java
@@ -44355,6 +44721,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCertsOutputReference.Initializer"></a>
 
@@ -44645,6 +45013,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigCaCerts getInternalVa
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigList.Initializer"></a>
 
 ```java
@@ -44793,6 +45163,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference <a name="GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfigOutputReference.Initializer"></a>
 
@@ -45071,6 +45443,8 @@ public GoogleCesAppVersionSnapshotToolsOpenApiToolTlsConfig getInternalValue();
 
 
 ### GoogleCesAppVersionSnapshotToolsOutputReference <a name="GoogleCesAppVersionSnapshotToolsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsOutputReference.Initializer"></a>
 
@@ -45482,6 +45856,8 @@ public GoogleCesAppVersionSnapshotTools getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionList <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionList.Initializer"></a>
 
 ```java
@@ -45630,6 +46006,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference <a name="GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsPythonFunctionOutputReference.Initializer"></a>
 
@@ -45931,6 +46309,8 @@ public GoogleCesAppVersionSnapshotToolsPythonFunction getInternalValue();
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolList <a name="GoogleCesAppVersionSnapshotToolsSystemToolList" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList"></a>
 
+- *Implements:* io.cdktn.cdktn.ITerraformAddressable, io.cdktn.cdktn.IResolvable
+
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolList.Initializer"></a>
 
 ```java
@@ -46079,6 +46459,8 @@ public java.lang.String getFqn();
 
 
 ### GoogleCesAppVersionSnapshotToolsSystemToolOutputReference <a name="GoogleCesAppVersionSnapshotToolsSystemToolOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionSnapshotToolsSystemToolOutputReference.Initializer"></a>
 
@@ -46368,6 +46750,8 @@ public GoogleCesAppVersionSnapshotToolsSystemTool getInternalValue();
 
 
 ### GoogleCesAppVersionTimeoutsOutputReference <a name="GoogleCesAppVersionTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference"></a>
+
+- *Implements:* io.cdktn.cdktn.IInterpolatingParent, io.cdktn.cdktn.IResolvable, io.cdktn.cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleCesAppVersion.GoogleCesAppVersionTimeoutsOutputReference.Initializer"></a>
 

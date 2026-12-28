@@ -4,7 +4,9 @@
 
 ### GoogleDiscoveryEngineSearchEngineIamPolicy <a name="GoogleDiscoveryEngineSearchEngineIamPolicy" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicy"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy google_discovery_engine_search_engine_iam_policy}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy | google_discovery_engine_search_engine_iam_policy}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicy.Initializer"></a>
 
@@ -545,7 +547,7 @@ The construct id used in the generated config for the GoogleDiscoveryEngineSearc
 
 The id of the existing GoogleDiscoveryEngineSearchEngineIamPolicy that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -918,12 +920,12 @@ new GoogleDiscoveryEngineSearchEngineIamPolicyConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.collectionId">CollectionId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#collection_id GoogleDiscoveryEngineSearchEngineIamPolicy#collection_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.engineId">EngineId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#engine_id GoogleDiscoveryEngineSearchEngineIamPolicy#engine_id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#policy_data GoogleDiscoveryEngineSearchEngineIamPolicy#policy_data}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#id GoogleDiscoveryEngineSearchEngineIamPolicy#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#location GoogleDiscoveryEngineSearchEngineIamPolicy#location}. |
-| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#project GoogleDiscoveryEngineSearchEngineIamPolicy#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.collectionId">CollectionId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#collection_id \| GoogleDiscoveryEngineSearchEngineIamPolicy#collection_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.engineId">EngineId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#engine_id \| GoogleDiscoveryEngineSearchEngineIamPolicy#engine_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.policyData">PolicyData</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#policy_data \| GoogleDiscoveryEngineSearchEngineIamPolicy#policy_data}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#id \| GoogleDiscoveryEngineSearchEngineIamPolicy#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.location">Location</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#location \| GoogleDiscoveryEngineSearchEngineIamPolicy#location}. |
+| <code><a href="#@cdktn/provider-google-beta.googleDiscoveryEngineSearchEngineIamPolicy.GoogleDiscoveryEngineSearchEngineIamPolicyConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#project \| GoogleDiscoveryEngineSearchEngineIamPolicy#project}. |
 
 ---
 
@@ -1005,7 +1007,7 @@ public string CollectionId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#collection_id GoogleDiscoveryEngineSearchEngineIamPolicy#collection_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#collection_id | GoogleDiscoveryEngineSearchEngineIamPolicy#collection_id}.
 
 ---
 
@@ -1017,7 +1019,7 @@ public string EngineId { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#engine_id GoogleDiscoveryEngineSearchEngineIamPolicy#engine_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#engine_id | GoogleDiscoveryEngineSearchEngineIamPolicy#engine_id}.
 
 ---
 
@@ -1029,7 +1031,7 @@ public string PolicyData { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#policy_data GoogleDiscoveryEngineSearchEngineIamPolicy#policy_data}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#policy_data | GoogleDiscoveryEngineSearchEngineIamPolicy#policy_data}.
 
 ---
 
@@ -1041,7 +1043,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#id GoogleDiscoveryEngineSearchEngineIamPolicy#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#id | GoogleDiscoveryEngineSearchEngineIamPolicy#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1056,7 +1058,7 @@ public string Location { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#location GoogleDiscoveryEngineSearchEngineIamPolicy#location}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#location | GoogleDiscoveryEngineSearchEngineIamPolicy#location}.
 
 ---
 
@@ -1068,7 +1070,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#project GoogleDiscoveryEngineSearchEngineIamPolicy#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_discovery_engine_search_engine_iam_policy#project | GoogleDiscoveryEngineSearchEngineIamPolicy#project}.
 
 ---
 

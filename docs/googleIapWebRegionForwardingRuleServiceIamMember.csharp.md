@@ -4,7 +4,9 @@
 
 ### GoogleIapWebRegionForwardingRuleServiceIamMember <a name="GoogleIapWebRegionForwardingRuleServiceIamMember" id="@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member google_iap_web_region_forwarding_rule_service_iam_member}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member | google_iap_web_region_forwarding_rule_service_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMember.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the GoogleIapWebRegionForwardi
 
 The id of the existing GoogleIapWebRegionForwardingRuleServiceIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -943,9 +945,9 @@ new GoogleIapWebRegionForwardingRuleServiceIamMemberCondition {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#expression GoogleIapWebRegionForwardingRuleServiceIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#title GoogleIapWebRegionForwardingRuleServiceIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#description GoogleIapWebRegionForwardingRuleServiceIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.expression">Expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#expression \| GoogleIapWebRegionForwardingRuleServiceIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.title">Title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#title \| GoogleIapWebRegionForwardingRuleServiceIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition.property.description">Description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#description \| GoogleIapWebRegionForwardingRuleServiceIamMember#description}. |
 
 ---
 
@@ -957,7 +959,7 @@ public string Expression { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#expression GoogleIapWebRegionForwardingRuleServiceIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#expression | GoogleIapWebRegionForwardingRuleServiceIamMember#expression}.
 
 ---
 
@@ -969,7 +971,7 @@ public string Title { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#title GoogleIapWebRegionForwardingRuleServiceIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#title | GoogleIapWebRegionForwardingRuleServiceIamMember#title}.
 
 ---
 
@@ -981,7 +983,7 @@ public string Description { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#description GoogleIapWebRegionForwardingRuleServiceIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#description | GoogleIapWebRegionForwardingRuleServiceIamMember#description}.
 
 ---
 
@@ -1021,13 +1023,13 @@ new GoogleIapWebRegionForwardingRuleServiceIamMemberConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.lifecycle">Lifecycle</a></code> | <code>Io.Cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.provider">Provider</a></code> | <code>Io.Cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.provisioners">Provisioners</a></code> | <code>Io.Cdktn.FileProvisioner\|Io.Cdktn.LocalExecProvisioner\|Io.Cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.forwardingRuleRegionServiceName">ForwardingRuleRegionServiceName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#forwarding_rule_region_service_name GoogleIapWebRegionForwardingRuleServiceIamMember#forwarding_rule_region_service_name}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#member GoogleIapWebRegionForwardingRuleServiceIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#role GoogleIapWebRegionForwardingRuleServiceIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.forwardingRuleRegionServiceName">ForwardingRuleRegionServiceName</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#forwarding_rule_region_service_name \| GoogleIapWebRegionForwardingRuleServiceIamMember#forwarding_rule_region_service_name}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.member">Member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#member \| GoogleIapWebRegionForwardingRuleServiceIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.role">Role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#role \| GoogleIapWebRegionForwardingRuleServiceIamMember#role}. |
 | <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.condition">Condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberCondition">GoogleIapWebRegionForwardingRuleServiceIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#id GoogleIapWebRegionForwardingRuleServiceIamMember#id}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#project GoogleIapWebRegionForwardingRuleServiceIamMember#project}. |
-| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.region">Region</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#region GoogleIapWebRegionForwardingRuleServiceIamMember#region}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#id \| GoogleIapWebRegionForwardingRuleServiceIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.project">Project</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#project \| GoogleIapWebRegionForwardingRuleServiceIamMember#project}. |
+| <code><a href="#@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConfig.property.region">Region</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#region \| GoogleIapWebRegionForwardingRuleServiceIamMember#region}. |
 
 ---
 
@@ -1109,7 +1111,7 @@ public string ForwardingRuleRegionServiceName { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#forwarding_rule_region_service_name GoogleIapWebRegionForwardingRuleServiceIamMember#forwarding_rule_region_service_name}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#forwarding_rule_region_service_name | GoogleIapWebRegionForwardingRuleServiceIamMember#forwarding_rule_region_service_name}.
 
 ---
 
@@ -1121,7 +1123,7 @@ public string Member { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#member GoogleIapWebRegionForwardingRuleServiceIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#member | GoogleIapWebRegionForwardingRuleServiceIamMember#member}.
 
 ---
 
@@ -1133,7 +1135,7 @@ public string Role { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#role GoogleIapWebRegionForwardingRuleServiceIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#role | GoogleIapWebRegionForwardingRuleServiceIamMember#role}.
 
 ---
 
@@ -1147,7 +1149,7 @@ public GoogleIapWebRegionForwardingRuleServiceIamMemberCondition Condition { get
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#condition GoogleIapWebRegionForwardingRuleServiceIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#condition | GoogleIapWebRegionForwardingRuleServiceIamMember#condition}
 
 ---
 
@@ -1159,7 +1161,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#id GoogleIapWebRegionForwardingRuleServiceIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#id | GoogleIapWebRegionForwardingRuleServiceIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1174,7 +1176,7 @@ public string Project { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#project GoogleIapWebRegionForwardingRuleServiceIamMember#project}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#project | GoogleIapWebRegionForwardingRuleServiceIamMember#project}.
 
 ---
 
@@ -1186,13 +1188,15 @@ public string Region { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#region GoogleIapWebRegionForwardingRuleServiceIamMember#region}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_iap_web_region_forwarding_rule_service_iam_member#region | GoogleIapWebRegionForwardingRuleServiceIamMember#region}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleIapWebRegionForwardingRuleServiceIamMemberConditionOutputReference <a name="GoogleIapWebRegionForwardingRuleServiceIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConditionOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleIapWebRegionForwardingRuleServiceIamMember.GoogleIapWebRegionForwardingRuleServiceIamMemberConditionOutputReference.Initializer"></a>
 

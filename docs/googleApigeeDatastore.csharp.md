@@ -4,7 +4,9 @@
 
 ### GoogleApigeeDatastore <a name="GoogleApigeeDatastore" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastore"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore google_apigee_datastore}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore | google_apigee_datastore}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastore.Initializer"></a>
 
@@ -571,7 +573,7 @@ The construct id used in the generated config for the GoogleApigeeDatastore to i
 
 The id of the existing GoogleApigeeDatastore that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -1016,7 +1018,7 @@ new GoogleApigeeDatastoreConfig {
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.orgId">OrgId</a></code> | <code>string</code> | The Apigee Organization associated with the Apigee datastore, in the format 'organizations/{{org_name}}'. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.targetType">TargetType</a></code> | <code>string</code> | The type of target for the datastore. Must be 'gcs' for Google Cloud Storage or 'bigquery' for BigQuery. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.deletionPolicy">DeletionPolicy</a></code> | <code>string</code> | Whether Terraform will be prevented from destroying the instance. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#id GoogleApigeeDatastore#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.id">Id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#id \| GoogleApigeeDatastore#id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreConfig.property.timeouts">Timeouts</a></code> | <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts">GoogleApigeeDatastoreTimeouts</a></code> | timeouts block. |
 
 ---
@@ -1101,7 +1103,7 @@ public GoogleApigeeDatastoreDatastoreConfig DatastoreConfig { get; set; }
 
 datastore_config block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#datastore_config GoogleApigeeDatastore#datastore_config}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#datastore_config | GoogleApigeeDatastore#datastore_config}
 
 ---
 
@@ -1115,7 +1117,7 @@ public string DisplayName { get; set; }
 
 The display name for the datastore.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#display_name GoogleApigeeDatastore#display_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#display_name | GoogleApigeeDatastore#display_name}
 
 ---
 
@@ -1129,7 +1131,7 @@ public string OrgId { get; set; }
 
 The Apigee Organization associated with the Apigee datastore, in the format 'organizations/{{org_name}}'.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#org_id GoogleApigeeDatastore#org_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#org_id | GoogleApigeeDatastore#org_id}
 
 ---
 
@@ -1143,7 +1145,7 @@ public string TargetType { get; set; }
 
 The type of target for the datastore. Must be 'gcs' for Google Cloud Storage or 'bigquery' for BigQuery.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#target_type GoogleApigeeDatastore#target_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#target_type | GoogleApigeeDatastore#target_type}
 
 ---
 
@@ -1164,7 +1166,7 @@ When set to "ABANDON", the command will remove the resource from Terraform
 management without updating or deleting the resource in the API.
 When set to "DELETE", deleting the resource is allowed.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#deletion_policy GoogleApigeeDatastore#deletion_policy}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#deletion_policy | GoogleApigeeDatastore#deletion_policy}
 
 ---
 
@@ -1176,7 +1178,7 @@ public string Id { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#id GoogleApigeeDatastore#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#id | GoogleApigeeDatastore#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1193,7 +1195,7 @@ public GoogleApigeeDatastoreTimeouts Timeouts { get; set; }
 
 timeouts block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#timeouts GoogleApigeeDatastore#timeouts}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#timeouts | GoogleApigeeDatastore#timeouts}
 
 ---
 
@@ -1235,7 +1237,7 @@ public string ProjectId { get; set; }
 
 The GCP project ID that the datastore target resides in.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#project_id GoogleApigeeDatastore#project_id}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#project_id | GoogleApigeeDatastore#project_id}
 
 ---
 
@@ -1249,7 +1251,7 @@ public string BucketName { get; set; }
 
 The name of the Cloud Storage bucket. Required for 'gcs' target type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#bucket_name GoogleApigeeDatastore#bucket_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#bucket_name | GoogleApigeeDatastore#bucket_name}
 
 ---
 
@@ -1263,7 +1265,7 @@ public string DatasetName { get; set; }
 
 The name of the BigQuery dataset. Required for 'bigquery' target type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#dataset_name GoogleApigeeDatastore#dataset_name}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#dataset_name | GoogleApigeeDatastore#dataset_name}
 
 ---
 
@@ -1277,7 +1279,7 @@ public string Path { get; set; }
 
 The path within the Cloud Storage bucket. Used for 'gcs' target type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#path GoogleApigeeDatastore#path}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#path | GoogleApigeeDatastore#path}
 
 ---
 
@@ -1291,7 +1293,7 @@ public string TablePrefix { get; set; }
 
 The prefix for BigQuery table names. Used for 'bigquery' target type.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#table_prefix GoogleApigeeDatastore#table_prefix}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#table_prefix | GoogleApigeeDatastore#table_prefix}
 
 ---
 
@@ -1313,9 +1315,9 @@ new GoogleApigeeDatastoreTimeouts {
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#create GoogleApigeeDatastore#create}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#delete GoogleApigeeDatastore#delete}. |
-| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#update GoogleApigeeDatastore#update}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.create">Create</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#create \| GoogleApigeeDatastore#create}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.delete">Delete</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#delete \| GoogleApigeeDatastore#delete}. |
+| <code><a href="#@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeouts.property.update">Update</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#update \| GoogleApigeeDatastore#update}. |
 
 ---
 
@@ -1327,7 +1329,7 @@ public string Create { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#create GoogleApigeeDatastore#create}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#create | GoogleApigeeDatastore#create}.
 
 ---
 
@@ -1339,7 +1341,7 @@ public string Delete { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#delete GoogleApigeeDatastore#delete}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#delete | GoogleApigeeDatastore#delete}.
 
 ---
 
@@ -1351,13 +1353,15 @@ public string Update { get; set; }
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#update GoogleApigeeDatastore#update}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_apigee_datastore#update | GoogleApigeeDatastore#update}.
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleApigeeDatastoreDatastoreConfigOutputReference <a name="GoogleApigeeDatastoreDatastoreConfigOutputReference" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreDatastoreConfigOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreDatastoreConfigOutputReference.Initializer"></a>
 
@@ -1745,6 +1749,8 @@ public GoogleApigeeDatastoreDatastoreConfig InternalValue { get; }
 
 
 ### GoogleApigeeDatastoreTimeoutsOutputReference <a name="GoogleApigeeDatastoreTimeoutsOutputReference" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeoutsOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleApigeeDatastore.GoogleApigeeDatastoreTimeoutsOutputReference.Initializer"></a>
 

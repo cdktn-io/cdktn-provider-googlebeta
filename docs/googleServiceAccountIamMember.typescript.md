@@ -4,7 +4,9 @@
 
 ### GoogleServiceAccountIamMember <a name="GoogleServiceAccountIamMember" id="@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMember"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member google_service_account_iam_member}.
+- *Implements:* constructs.IConstruct, constructs.IDependable, cdktn.ITerraformResource, cdktn.ITerraformDependable, cdktn.ITerraformAddressable, cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member | google_service_account_iam_member}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMember.Initializer"></a>
 
@@ -551,7 +553,7 @@ The construct id used in the generated config for the GoogleServiceAccountIamMem
 
 The id of the existing GoogleServiceAccountIamMember that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -881,9 +883,9 @@ const googleServiceAccountIamMemberCondition: googleServiceAccountIamMember.Goog
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#expression GoogleServiceAccountIamMember#expression}. |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#title GoogleServiceAccountIamMember#title}. |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#description GoogleServiceAccountIamMember#description}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.expression">expression</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#expression \| GoogleServiceAccountIamMember#expression}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.title">title</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#title \| GoogleServiceAccountIamMember#title}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition.property.description">description</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#description \| GoogleServiceAccountIamMember#description}. |
 
 ---
 
@@ -895,7 +897,7 @@ public readonly expression: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#expression GoogleServiceAccountIamMember#expression}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#expression | GoogleServiceAccountIamMember#expression}.
 
 ---
 
@@ -907,7 +909,7 @@ public readonly title: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#title GoogleServiceAccountIamMember#title}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#title | GoogleServiceAccountIamMember#title}.
 
 ---
 
@@ -919,7 +921,7 @@ public readonly description: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#description GoogleServiceAccountIamMember#description}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#description | GoogleServiceAccountIamMember#description}.
 
 ---
 
@@ -944,11 +946,11 @@ const googleServiceAccountIamMemberConfig: googleServiceAccountIamMember.GoogleS
 | <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.lifecycle">lifecycle</a></code> | <code>cdktn.TerraformResourceLifecycle</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.provider">provider</a></code> | <code>cdktn.TerraformProvider</code> | *No description.* |
 | <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.provisioners">provisioners</a></code> | <code>cdktn.FileProvisioner \| cdktn.LocalExecProvisioner \| cdktn.RemoteExecProvisioner[]</code> | *No description.* |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#member GoogleServiceAccountIamMember#member}. |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#role GoogleServiceAccountIamMember#role}. |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.serviceAccountId">serviceAccountId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#service_account_id GoogleServiceAccountIamMember#service_account_id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.member">member</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#member \| GoogleServiceAccountIamMember#member}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.role">role</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#role \| GoogleServiceAccountIamMember#role}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.serviceAccountId">serviceAccountId</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#service_account_id \| GoogleServiceAccountIamMember#service_account_id}. |
 | <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.condition">condition</a></code> | <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberCondition">GoogleServiceAccountIamMemberCondition</a></code> | condition block. |
-| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#id GoogleServiceAccountIamMember#id}. |
+| <code><a href="#@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConfig.property.id">id</a></code> | <code>string</code> | Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#id \| GoogleServiceAccountIamMember#id}. |
 
 ---
 
@@ -1030,7 +1032,7 @@ public readonly member: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#member GoogleServiceAccountIamMember#member}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#member | GoogleServiceAccountIamMember#member}.
 
 ---
 
@@ -1042,7 +1044,7 @@ public readonly role: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#role GoogleServiceAccountIamMember#role}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#role | GoogleServiceAccountIamMember#role}.
 
 ---
 
@@ -1054,7 +1056,7 @@ public readonly serviceAccountId: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#service_account_id GoogleServiceAccountIamMember#service_account_id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#service_account_id | GoogleServiceAccountIamMember#service_account_id}.
 
 ---
 
@@ -1068,7 +1070,7 @@ public readonly condition: GoogleServiceAccountIamMemberCondition;
 
 condition block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#condition GoogleServiceAccountIamMember#condition}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#condition | GoogleServiceAccountIamMember#condition}
 
 ---
 
@@ -1080,7 +1082,7 @@ public readonly id: string;
 
 - *Type:* string
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#id GoogleServiceAccountIamMember#id}.
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/google-beta/8.12.0/docs/resources/google_service_account_iam_member#id | GoogleServiceAccountIamMember#id}.
 
 Please be aware that the id field is automatically added to all resources in Terraform providers using a Terraform provider SDK version below 2.
 If you experience problems setting this value it might not be settable. Please take a look at the provider documentation to ensure it should be settable.
@@ -1090,6 +1092,8 @@ If you experience problems setting this value it might not be settable. Please t
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### GoogleServiceAccountIamMemberConditionOutputReference <a name="GoogleServiceAccountIamMemberConditionOutputReference" id="@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConditionOutputReference"></a>
+
+- *Implements:* cdktn.IInterpolatingParent, cdktn.IResolvable, cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-google-beta.googleServiceAccountIamMember.GoogleServiceAccountIamMemberConditionOutputReference.Initializer"></a>
 
